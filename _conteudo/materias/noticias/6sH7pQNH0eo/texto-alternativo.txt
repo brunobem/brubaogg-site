@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# Descreva o que aparece na imagem e o texto escrito nela, em uma ou duas frases, sem repetir "imagem de".
+
+Card.png: Anitta de óculos escuros e vestido cinza, sentada diante de uma cortina, com o logo do GTA 6 no canto. Texto na arte: "A ANITTA VIROU MÉDICA NO GTA 6" e "BRUBAOGG".
+Thumb.png: Anitta de óculos escuros e vestido cinza diante de uma cortina, com o logo do GTA 6, em formato vertical. Texto na arte: "A ANITTA VIROU MÉDICA NO GTA 6" e "BRUBAOGG".
+img-1_polygon.com.webp: Montagem com a arte de capa do GTA 6, Lucia e Jason num carro sob palmeiras e o logo do jogo, à esquerda, e a Anitta cantando num palco à direita.
+img-2_techtudo.com.br.webp: Anitta de roupa brilhante posando diante de palmeiras num céu de pôr do sol em tons de rosa e roxo.

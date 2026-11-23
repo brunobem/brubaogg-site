@@ -40,6 +40,56 @@
    "fonte": "playstation.com"
   }
  },
+ "-DIFK4mh95Q": {
+  "thumb": {
+   "h": "7f43d812",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    960,
+    1080
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "96359647",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    800,
+    1200
+   ],
+   "nome": "card.png"
+  },
+  "img-1": {
+   "h": "e9bec46c",
+   "w": 1200,
+   "a": 769,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_hardware.com.br.webp",
+   "fonte": "hardware.com.br"
+  },
+  "img-2": {
+   "h": "0dd8fb5d",
+   "w": 739,
+   "a": 415,
+   "ls": [
+    480,
+    739
+   ],
+   "nome": "img-2_hardware.com.br.jpg",
+   "fonte": "hardware.com.br"
+  }
+ },
  "-tOgB2biuSc": {
   "thumb": {
    "h": "173a6f75",
@@ -116,6 +166,58 @@
    ],
    "nome": "img-2_br.ign.com.jpg",
    "fonte": "br.ign.com"
+  }
+ },
+ "0Elyi0ck3ro": {
+  "thumb": {
+   "h": "a1adcd44",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    960,
+    1080
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "ec67566c",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    800,
+    1200
+   ],
+   "nome": "card.png"
+  },
+  "img-1": {
+   "h": "dca01e12",
+   "w": 1600,
+   "a": 893,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_diariodorn.com.br.webp",
+   "fonte": "diariodorn.com.br"
+  },
+  "img-2": {
+   "h": "5957283b",
+   "w": 1200,
+   "a": 675,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_pt.ign.com.jpg",
+   "fonte": "pt.ign.com"
   }
  },
  "0MJSZDtYypY": {
@@ -981,6 +1083,58 @@
    ],
    "nome": "img-1_eurogamer.pt.webp",
    "fonte": "eurogamer.pt"
+  }
+ },
+ "6sH7pQNH0eo": {
+  "thumb": {
+   "h": "2666c639",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    960,
+    1080
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "53fcd804",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    800,
+    1200
+   ],
+   "nome": "card.png"
+  },
+  "img-1": {
+   "h": "73b61c7a",
+   "w": 1200,
+   "a": 675,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_polygon.com.webp",
+   "fonte": "polygon.com"
+  },
+  "img-2": {
+   "h": "d72f410e",
+   "w": 1200,
+   "a": 675,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_techtudo.com.br.webp",
+   "fonte": "techtudo.com.br"
   }
  },
  "6tDX2qyTKHM": {
@@ -2236,6 +2390,58 @@
    "fonte": "reddit.com"
   }
  },
+ "HKtxpyLu8P8": {
+  "thumb": {
+   "h": "7c68a610",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    960,
+    1080
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "910d9dde",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    800,
+    1200
+   ],
+   "nome": "card.png"
+  },
+  "img-1": {
+   "h": "c89fa4e4",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_ultimaficha.com.br.webp",
+   "fonte": "ultimaficha.com.br"
+  },
+  "img-2": {
+   "h": "57909843",
+   "w": 1200,
+   "a": 675,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_viciados.net.webp",
+   "fonte": "viciados.net"
+  }
+ },
  "Hjj_6fVgvKw": {
   "thumb": {
    "h": "ae0b61a4",
@@ -2403,6 +2609,58 @@
    ],
    "nome": "img-2_flowgames.gg.jpg",
    "fonte": "flowgames.gg"
+  }
+ },
+ "IlEvn5cnMS4": {
+  "thumb": {
+   "h": "52fc5320",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    960,
+    1080
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "dfa505ef",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    800,
+    1200
+   ],
+   "nome": "card.png"
+  },
+  "img-1": {
+   "h": "a4bd0507",
+   "w": 1600,
+   "a": 900,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_pcgamer.com.webp",
+   "fonte": "pcgamer.com"
+  },
+  "img-2": {
+   "h": "80f3043c",
+   "w": 3840,
+   "a": 2160,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_pcgamer.com.jpg",
+   "fonte": "pcgamer.com"
   }
  },
  "J9wH9Ic8xpk": {
@@ -2671,6 +2929,58 @@
    "fonte": "steam.com"
   }
  },
+ "Lg0HvDs2ykM": {
+  "thumb": {
+   "h": "4d9ba1c9",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    960,
+    1080
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "5905d33e",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    800,
+    1200
+   ],
+   "nome": "card.png"
+  },
+  "img-1": {
+   "h": "8d1894ae",
+   "w": 1200,
+   "a": 675,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_flowgames.gg.webp",
+   "fonte": "flowgames.gg"
+  },
+  "img-2": {
+   "h": "a70c998a",
+   "w": 1600,
+   "a": 1000,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_flowgames.gg.jpg",
+   "fonte": "flowgames.gg"
+  }
+ },
  "M8IrCRnGibk": {
   "thumb": {
    "h": "acef0ddb",
@@ -2711,6 +3021,58 @@
   },
   "img-2": {
    "h": "08e3a27e",
+   "w": 1600,
+   "a": 900,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_polygon.com.webp",
+   "fonte": "polygon.com"
+  }
+ },
+ "M8dKI96I4Bw": {
+  "thumb": {
+   "h": "7ef34743",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    960,
+    1080
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "32cbe505",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    800,
+    1200
+   ],
+   "nome": "card.png"
+  },
+  "img-1": {
+   "h": "74cf14f8",
+   "w": 1200,
+   "a": 675,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_hogrid.com.webp",
+   "fonte": "hogrid.com"
+  },
+  "img-2": {
+   "h": "02d4153c",
    "w": 1600,
    "a": 900,
    "ls": [
@@ -2852,6 +3214,56 @@
    ],
    "nome": "img-1_olhardigital.com.jpg",
    "fonte": "olhardigital.com"
+  }
+ },
+ "OVWlNa7hEw4": {
+  "thumb": {
+   "h": "4284b034",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    960,
+    1080
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "cf3a7cab",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    800,
+    1200
+   ],
+   "nome": "card.png"
+  },
+  "img-1": {
+   "h": "a3040902",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_us.shop.battle.net.webp",
+   "fonte": "us.shop.battle.net"
+  },
+  "img-2": {
+   "h": "f4ca8f61",
+   "w": 596,
+   "a": 335,
+   "ls": [
+    480,
+    596
+   ],
+   "nome": "img-2_store.playstation.com.jpg",
+   "fonte": "store.playstation.com"
   }
  },
  "OcvySGXkQgY": {
@@ -3209,6 +3621,56 @@
    "fonte": "colunatech.com"
   }
  },
+ "RPbAi9ux9Mg": {
+  "thumb": {
+   "h": "7a1f6a9c",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    960,
+    1080
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "9f9940a5",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    800,
+    1200
+   ],
+   "nome": "card.png"
+  },
+  "img-1": {
+   "h": "25367732",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_br.ign.com.png",
+   "fonte": "br.ign.com"
+  },
+  "img-2": {
+   "h": "b95e8c39",
+   "w": 739,
+   "a": 415,
+   "ls": [
+    480,
+    739
+   ],
+   "nome": "img-2_thegamer.com.jpg",
+   "fonte": "thegamer.com"
+  }
+ },
  "RlcOEz__i8A": {
   "thumb": {
    "h": "c1da8b8b",
@@ -3551,6 +4013,56 @@
    "fonte": "steam.com"
   }
  },
+ "XPfEiPq4Lgo": {
+  "thumb": {
+   "h": "ffb89655",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    960,
+    1080
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "6cf0f7e0",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    800,
+    1200
+   ],
+   "nome": "card.png"
+  },
+  "img-1": {
+   "h": "4e98bf09",
+   "w": 739,
+   "a": 415,
+   "ls": [
+    480,
+    739
+   ],
+   "nome": "img-1_pt.egw.news.jpg",
+   "fonte": "pt.egw.news"
+  },
+  "img-2": {
+   "h": "31306ea7",
+   "w": 2560,
+   "a": 1440,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_pichauarena.com.br.webp",
+   "fonte": "pichauarena.com.br"
+  }
+ },
  "XloeBdjT2Bw": {
   "thumb": {
    "h": "96ec5fd0",
@@ -3833,6 +4345,58 @@
    ],
    "nome": "img-2_newsletter.jornaldosjogos.com.br.jpg",
    "fonte": "newsletter.jornaldosjogos.com.br"
+  }
+ },
+ "_N_zOZPs9ik": {
+  "thumb": {
+   "h": "63a4caae",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    960,
+    1080
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "c0c80a07",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    800,
+    1200
+   ],
+   "nome": "card.png"
+  },
+  "img-1": {
+   "h": "f282db63",
+   "w": 2560,
+   "a": 1708,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_forbes.com.br.jpg",
+   "fonte": "forbes.com.br"
+  },
+  "img-2": {
+   "h": "b81eb8ef",
+   "w": 1200,
+   "a": 675,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_oficinadanet.com.br.webp",
+   "fonte": "oficinadanet.com.br"
   }
  },
  "_ZCSNKhI-0s": {
@@ -6794,6 +7358,58 @@
    ],
    "nome": "img-1_br.ign.com.png",
    "fonte": "br.ign.com"
+  }
+ },
+ "z-gxtUk4jSc": {
+  "thumb": {
+   "h": "f8de1532",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    960,
+    1080
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "d31a336b",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    800,
+    1200
+   ],
+   "nome": "card.png"
+  },
+  "img-1": {
+   "h": "2dfe09a4",
+   "w": 3840,
+   "a": 2160,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_pt.ign.com.jpg",
+   "fonte": "pt.ign.com"
+  },
+  "img-2": {
+   "h": "cab29640",
+   "w": 1898,
+   "a": 1068,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_pt.ign.com.webp",
+   "fonte": "pt.ign.com"
   }
  },
  "zMLq7B3InGY": {

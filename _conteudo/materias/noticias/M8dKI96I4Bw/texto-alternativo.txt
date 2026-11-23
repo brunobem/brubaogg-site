@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# Descreva o que aparece na imagem e o texto escrito nela, em uma ou duas frases, sem repetir "imagem de".
+
+Card.png: Tela do PlayStation 5 com a capa de Grand Theft Auto VI baixando, 223,1 GB, e o logo do GTA 6 no canto. Texto na arte: "GTA 6 DERRUBOU O 4" e "BRUBAOGG".
+Thumb.png: Tela do PlayStation 5 com a capa de Grand Theft Auto VI e o logo do GTA 6, em formato vertical. Texto na arte: "GTA 6 DERRUBOU O 4" e "BRUBAOGG".
+img-1_hogrid.com.webp: Lucia, do GTA 6, segura uma pistola junto ao peito e encara a câmera, com um policial e as luzes de uma viatura ao fundo, à noite.
+img-2_polygon.com.webp: Lucia e Jason, do GTA 6, de costas, carregando armas e bolsas diante de um carro em chamas numa rua industrial.

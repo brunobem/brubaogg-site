@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# Descreva o que aparece na imagem e o texto escrito nela, em uma ou duas frases, sem repetir "imagem de".
+
+Card.png: Campeã de League of Legends de cabelo branco e olhos azuis em close, com o logo de League of Legends à direita. Texto na arte: "NEW DAWN CHEGA EM 2027" e "BRUBAOGG".
+Thumb.png: Campeã de League of Legends de cabelo branco e olhos azuis em close, com o logo de League of Legends, em formato vertical. Texto na arte: "NEW DAWN CHEGA EM 2027" e "BRUBAOGG".
+img-1_diariodorn.com.br.webp: Close da Ahri no teaser do New Dawn, de cabelo escuro e marcas azuis no rosto, com luz quente no olhar.
+img-2_pt.ign.com.jpg: Close da Leona no teaser do New Dawn, ruiva, com coroa e armadura douradas, contra um céu escuro.

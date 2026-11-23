@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# Descreva o que aparece na imagem e o texto escrito nela, em uma ou duas frases, sem repetir "imagem de".
+
+Card.png: Castelo da Disney iluminado ao entardecer, refletido num lago. Texto na arte: "TGA SÓ NA DISNEY+?" e "BRUBAOGG".
+Thumb.png: Castelo da Disney iluminado ao entardecer, refletido num lago, em formato vertical. Texto na arte: "TGA SÓ NA DISNEY+?" e "BRUBAOGG".
+img-1_br.ign.com.png: Troféu do The Game Awards à esquerda e o Mickey Mouse sorrindo e apontando para cima à direita, sobre um fundo azul.
+img-2_thegamer.com.jpg: Geoff Keighley de terno preto, de frente, com o troféu do The Game Awards em tons de laranja ao fundo.
+img-3_thegamer.com.jpg: Geoff Keighley de terno preto, de frente, com o troféu do The Game Awards em tons de laranja ao fundo.
