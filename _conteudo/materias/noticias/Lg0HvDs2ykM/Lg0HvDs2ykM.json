@@ -1,0 +1,45 @@
+{
+  "formato": "short",
+  "categoria": "gta6-novidades",
+  "publicado": "2026-11-23",
+  "publicar_em": "2026-11-26T11:00:00-03:00",
+  "titulo": "GTA 6 a 60 FPS no console: o método que usa o PC",
+  "resumo": "Um programa grátis usa o PC para mostrar GTA 6 a 60 FPS, mas o jogo segue a 30 por dentro. Gosto de FPS alto, só não sei se compensa o esforço.",
+  "tags": [
+    "GTA 6"
+  ],
+  "assunto": "gta6-fps-e-desempenho",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Flow Games",
+      "url": "https://flowgames.gg/gta-6-como-rodar-em-60-fps-com-a-ajuda-do-pc/"
+    },
+    {
+      "nome": "Veyra no GitHub",
+      "url": "https://github.com/Likely7/Veyra-NRVideo"
+    },
+    {
+      "nome": "Insider Gaming",
+      "url": "https://insider-gaming.com/rockstar-games-confirms-30-fps-on-console-all-ps5-pro-features/"
+    }
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Como o PC leva o GTA 6 a 60 FPS"
+    },
+    {
+      "antes": 5,
+      "texto": "Vale o esforço?"
+    }
+  ],
+  "corpo": [
+    "O GTA 6 chegou aos consoles mirando 30 quadros por segundo, e a própria Rockstar confirmou isso no Newswire de 10 de novembro de 2026: o estúdio diz que leva o PS5 e o Xbox Series ao limite para encher o mundo de detalhes. Nem o PS5 Pro escapa. Ele ganha o PSSR, que deixa a imagem mais nítida, e sombras com ray tracing, mas o alvo continua em 30 FPS, sem modo desempenho e sem modo de 40 FPS.",
+    "Para quem quer mais fluidez, apareceu um caminho que passa pelo PC. O Veyra, um programa gratuito e de código aberto publicado no GitHub, captura a imagem que sai do console e usa a placa de vídeo do computador para criar quadros intermediários, a mesma geração de quadros que o DLSS e o FSR fazem nos jogos de PC. O resultado na tela é 60 FPS. O passo a passo foi detalhado pelo Flow Games em 19 de novembro.",
+    "A lista de exigências é longa. É preciso ter o console, um PC com Windows 11 e placa de vídeo dedicada e, no método principal, uma placa de captura. O OBS precisa ficar aberto só para sair o som do jogo, e ainda há bastante configuração de preset. Na NVIDIA, a geração de quadros exige uma placa RTX 40 ou RTX 50; na AMD, o caminho é o FSR 3.1.",
+    "Quem não tem placa de captura pode usar o streaming do PS5 ou do Xbox pela rede de casa, com mais atraso e imagem um pouco pior. No PS5, o pareamento pede o ID da conta PSN e um código de 8 dígitos que vale por 5 minutos; no Xbox, o suporte ainda é experimental. O Windows marca o Veyra como software não verificado, então o download deve vir só da página oficial no GitHub, por conta e risco de quem instala.",
+    "O detalhe mais importante é que o jogo continua rodando a 30 FPS por dentro. A imagem fica mais fluida de ver, mas não mais responsiva, e ainda ganha um pouco de atraso nos comandos, porque cada quadro passa por mais uma etapa antes de chegar à tela. Até agora não há medição de atraso do Veyra com a versão final do GTA 6: os testes divulgados foram feitos antes do lançamento.",
+    "Eu gosto de FPS alto. Em qualquer jogo prefiro 60 a 30, e se desse para jogar a 120, eu jogaria a 120. Mas fico pesando o esforço e o custo contra o resultado: é muito investimento em hardware e muita configuração para ganhar só fluidez, sem o jogo responder mais rápido. Não acho que seja bobagem, e os dois caminhos, com e sem placa de captura, estão bem explicados. Para mim, é mais interessante saber que essa possibilidade existe do que de fato encarar todo esse trampo."
+  ]
+}

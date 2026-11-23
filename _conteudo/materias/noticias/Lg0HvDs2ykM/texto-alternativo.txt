@@ -1,0 +1,7 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Tela inicial do programa Veyra NR, com o logotipo rosa e laranja recheado de coqueiros, e o "VI" do logotipo de GTA 6 por cima do botão de placa de captura. Texto na arte: "GTA 6 A 60 FPS?" e "BRUBAOGG".
+Thumb.png: Versão vertical com o logotipo do Veyra NR em rosa e laranja com coqueiros e o "VI" de GTA 6 logo abaixo. Texto na arte: "GTA 6 A 60 FPS?" e "BRUBAOGG".
+img-1_flowgames.gg.webp: Cena de GTA 6 numa rua de bairro ensolarada: um homem sem camisa e tatuado, de óculos escuros, segura uma arma em primeiro plano, enquanto outros personagens esperam perto de um carro rosa, de um cachorro e de uma casa amarela com uma bandeira do Haiti.
+img-2_flowgames.gg.jpg: Tela inicial do programa Veyra NR com as opções Open video, Capture card, PS5 streaming, PC streaming, Xbox streaming e Screen capture; a opção Capture card está marcada com um retângulo vermelho. Texto: "This software is free and open source".

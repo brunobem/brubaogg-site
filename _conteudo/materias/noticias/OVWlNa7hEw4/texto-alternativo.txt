@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# Descreva o que aparece na imagem e o texto escrito nela, em uma ou duas frases, sem repetir "imagem de".
+
+Card.png: Arte de The Witcher 3: Geralt de espada em punho à frente de Yennefer, Triss e Ciri, com uma figura sombria de coroa espinhosa ao fundo e montanhas na névoa. Texto na arte: "VOZ DO GERALT" e "BRUBAOGG".
+Thumb.png: Arte de The Witcher 3: Geralt de espada em punho à frente de Yennefer, Triss e Ciri, com uma figura sombria de coroa espinhosa ao fundo. Texto na arte: "VOZ DO GERALT" e "BRUBAOGG".
+img-1_us.shop.battle.net.webp: Geralt de costas, ajoelhado no capim com flores amarelas e duas espadas nas costas, encara um grifo de asas abertas voando na direção dele, com montanhas nevadas ao fundo.
+img-2_store.playstation.com.jpg: Geralt cavalga por uma trilha de terra entre pinheiros e mato baixo, num vale com montanhas nevadas ao fundo.

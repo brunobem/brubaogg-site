@@ -1,0 +1,7 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Logan, de Marvel's Wolverine, de smoking rasgado e tapa-olho, ao lado de uma mulher ruiva de roupa verde. Texto na arte: "SONY", "SONY FORA DO GOTY" e "BRUBAOGG".
+Thumb.png: Arte vertical de Logan, de Marvel's Wolverine, de smoking rasgado e tapa-olho. Texto na arte: "SONY", "SONY FORA DO GOTY" e "BRUBAOGG".
+img-1_ultimaficha.com.br.webp: Logan, de Marvel's Wolverine, de costas, com chapéu de caubói e camisa xadrez, encostado no balcão de um bar cheio de garrafas.
+img-2_viciados.net.webp: Kratos, de God of War, de frente, ao lado da estatueta do The Game Awards, sobre um fundo azul.

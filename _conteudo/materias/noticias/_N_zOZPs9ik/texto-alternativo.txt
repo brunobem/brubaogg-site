@@ -1,0 +1,7 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Arte de GTA 6 com Lucia em primeiro plano e Jason atrás dela, num pôr do sol roxo com coqueiros, e ao fundo, apagado, o rosto de JC Denton, de Deus Ex, de óculos escuros. Texto na arte: "Deus Ex", "1 GTA 6 = 100 JOGOS?" e "BRUBAOGG".
+Thumb.png: Arte vertical de GTA 6 com Lucia em primeiro plano e Jason atrás, com o rosto de JC Denton, de Deus Ex, apagado ao fundo. Texto na arte: "Deus Ex", "1 GTA 6 = 100 JOGOS?" e "BRUBAOGG".
+img-1_forbes.com.br.jpg: Uma pessoa de costas, de camiseta preta escrita "Bamboo Gaming Center", olha um painel iluminado com a arte de capa de Grand Theft Auto VI: Lucia e Jason, uma lancha, um helicóptero, um jacaré, um carro esportivo amarelo e uma moto empinando.
+img-2_oficinadanet.com.br.webp: Montagem em quatro faixas coloridas com os símbolos do Xbox, do PlayStation, do Nintendo Switch e de um monitor de PC, cada uma com um personagem na frente: Jason e Lucia, de GTA 6, uma cabra e um personagem de anime de terno segurando um livro.

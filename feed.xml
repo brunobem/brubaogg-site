@@ -6,7 +6,16 @@
   <description>Notícias, reviews, lançamentos e histórias de games do canal BRUBAOGG.</description>
   <language>pt-BR</language>
   <atom:link href="https://brubaogg.com.br/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Fri, 20 Nov 2026 15:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Mon, 23 Nov 2026 15:00:00 GMT</lastBuildDate>
+  <item>
+    <title>The Witcher 3: IA devolve a voz do Geralt polonês após AVC</title>
+    <link>https://brubaogg.com.br/noticias/the-witcher-3-ia-devolve-a-voz-do-geralt-polones-apos-avc</link>
+    <guid isPermaLink="true">https://brubaogg.com.br/noticias/the-witcher-3-ia-devolve-a-voz-do-geralt-polones-apos-avc</guid>
+    <pubDate>Mon, 23 Nov 2026 15:00:00 GMT</pubDate>
+    <category>Notícia</category>
+    <description>A CD Projekt Red usa IA para o dublador polonês do Geralt soar como antes do AVC na expansão Songs of the Past. Para mim, é a IA usada para o bem.</description>
+    <media:thumbnail url="https://img.brubaogg.com.br/m/ovwlna7hew4/card-cf3a7cab-640.webp"/>
+  </item>
   <item>
     <title>GTA 6: as empresas que deram folga para jogar no lançamento</title>
     <link>https://brubaogg.com.br/gta6-novidades/gta-6-as-empresas-que-deram-folga-para-jogar-no-lancamento</link>
@@ -267,15 +276,6 @@
     <category>Notícia</category>
     <description>A Anthropic pôs no Claude Code uma regra contra recriar jogos, em meio à onda de clones na Steam. Fico do lado da Steam: o mercado se regula.</description>
     <media:thumbnail url="https://img.brubaogg.com.br/m/5vzwa1gunha/card-e5ec06ad-640.webp"/>
-  </item>
-  <item>
-    <title>GTA 6 pode passar de 100 horas com tudo o que tem</title>
-    <link>https://brubaogg.com.br/gta6-novidades/gta-6-pode-passar-de-100-horas-com-tudo-o-que-tem</link>
-    <guid isPermaLink="true">https://brubaogg.com.br/gta6-novidades/gta-6-pode-passar-de-100-horas-com-tudo-o-que-tem</guid>
-    <pubDate>Mon, 09 Nov 2026 18:00:00 GMT</pubDate>
-    <category>GTA 6</category>
-    <description>Com 80 horas de história, medidor de casal, Perfil Criminal e atividades extras, estimo que o GTA 6 passe de 100 horas. É estimativa minha, não da Rockstar.</description>
-    <media:thumbnail url="https://img.brubaogg.com.br/m/acew6mco55i/card-9f3e091e-640.webp"/>
   </item>
 </channel>
 </rss>

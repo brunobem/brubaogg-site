@@ -4,8 +4,8 @@
   "d": "2026-10-24"
  },
  "arquivo.html": {
-  "m": "b3382f6eabcd",
-  "d": "2026-11-20"
+  "m": "d3746196d8d6",
+  "d": "2026-11-23"
  },
  "arquivo/2024-12.html": {
   "m": "e466686a9d72",
@@ -76,12 +76,12 @@
   "d": "2026-11-13"
  },
  "arquivo/2026-11.html": {
-  "m": "d90fc553107a",
-  "d": "2026-11-20"
+  "m": "33beb25df639",
+  "d": "2026-11-23"
  },
  "busca.html": {
-  "m": "bdf99b61fde2",
-  "d": "2026-11-20"
+  "m": "a422d157a2ff",
+  "d": "2026-11-23"
  },
  "cortes.html": {
   "m": "2dee98c5f749",
@@ -364,8 +364,8 @@
   "d": "2026-11-23"
  },
  "index.html": {
-  "m": "50efcef20c7f",
-  "d": "2026-11-20"
+  "m": "727e59794d6f",
+  "d": "2026-11-23"
  },
  "lancamentos.html": {
   "m": "582c18a36519",
@@ -440,8 +440,8 @@
   "d": "2026-10-24"
  },
  "noticias.html": {
-  "m": "f8f38c0e471e",
-  "d": "2026-11-20"
+  "m": "f99cd93234b0",
+  "d": "2026-11-23"
  },
  "noticias/1666-amsterdam-chegou-ao-acesso-antecipado-em-25-de-agosto.html": {
   "m": "73b1fc249928",
@@ -1335,9 +1335,13 @@
   "m": "47d70ffe4c77",
   "d": "2026-11-18"
  },
+ "noticias/the-witcher-3-ia-devolve-a-voz-do-geralt-polones-apos-avc.html": {
+  "m": "bc2f6892b905",
+  "d": "2026-11-23"
+ },
  "noticias/the-witcher-3-remastered-maior-nota-de-2026-no-metacritic.html": {
-  "m": "4ee0dda68074",
-  "d": "2026-11-18"
+  "m": "0c4c44f8f467",
+  "d": "2026-11-23"
  },
  "noticias/the-witcher-3-remastered-tem-a-maior-nota-de-2026.html": {
   "m": "609c79804290",
@@ -1971,6 +1975,10 @@
   "m": "62b7782a4d03",
   "d": "2026-11-20"
  },
+ "tag/the-witcher-3.html": {
+  "m": "8142f5546354",
+  "d": "2026-11-23"
+ },
  "tag/xbox-cloud-gaming.html": {
   "m": "f8e4134b1498",
   "d": "2026-11-20"
@@ -1980,8 +1988,8 @@
   "d": "2026-11-18"
  },
  "tags.html": {
-  "m": "01b374c1d911",
-  "d": "2026-11-20"
+  "m": "557446f8690f",
+  "d": "2026-11-23"
  },
  "termos-tiktok.html": {
   "m": "c1a0d43dd9c1",

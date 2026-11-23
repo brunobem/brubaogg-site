@@ -1,0 +1,31 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-11-23",
+  "titulo": "The Witcher 3: IA devolve a voz do Geralt polonês após AVC",
+  "resumo": "A CD Projekt Red usa IA para o dublador polonês do Geralt soar como antes do AVC na expansão Songs of the Past. Para mim, é a IA usada para o bem.",
+  "tags": [
+    "The Witcher 3"
+  ],
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/the-witcher/cd-projekt-used-ai-to-modify-the-voice-of-geralts-polish-actor-after-a-stroke-left-it-significantly-changed-this-was-a-special-case/"
+    },
+    {
+      "nome": "MP1st",
+      "url": "https://mp1st.com/news/the-witcher-3-new-dlc-songs-of-the-past-2027-release"
+    },
+    {
+      "nome": "Gamepressure",
+      "url": "https://gamepressure.com/newsroom/geralts-polish-voice-actor-lost-his-speech/zebe7"
+    }
+  ],
+  "corpo": [
+    "A inteligência artificial ajudou o Geralt a ter a voz de volta, pelo menos o Geralt polonês. Jacek Rozenek dubla o bruxo na versão polonesa de todos os jogos da série The Witcher, mas em 2019 sofreu um AVC e passou um tempo sem conseguir falar. Ele se recuperou e voltou ao trabalho, só que a voz mudou bastante: em 2021, quando gravou falas para a atualização next-gen de The Witcher 3: Wild Hunt, saiu da sessão exausto.",
+    "A solução apareceu com Songs of the Past, a nova expansão de The Witcher 3, anunciada em 27 de maio de 2026 e prevista para 2027 no PS5, no Xbox Series e no PC, feita pela CD Projekt Red junto com a Fool's Theory. Para ela, o estúdio trabalhou com a Respeecher, empresa de voz por IA. O próprio Rozenek continua gravando as falas, e a ferramenta ajusta o timbre para soar como ele soava cerca de dez anos atrás. Foram dezenas de horas de trabalho, entre treino do modelo e revisão com a equipe.",
+    "Tudo foi feito com a autorização dele. Rozenek disse que quer a voz o mais perto possível da que tinha 12 anos atrás e que confia nos criadores do jogo. Mikołaj Szwed, produtor de localização da CD Projekt Red, chamou o caso de especial e admitiu que o uso de IA na dublagem é uma grande preocupação para quem trabalha com dubladores. O estúdio avisou que não vai fazer o mesmo com Doug Cockle, o Geralt em inglês: a mudança vale só para a versão polonesa.",
+    "Eu trago muita notícia sobre inteligência artificial nos games, e quase sempre vem com polêmica, principalmente na dublagem e no uso de propriedade intelectual. Para mim, esse caso mostra o outro lado: a IA sendo usada para o bem. Não tirou o trabalho de ninguém e não copiou ninguém. O ator continua no papel, gravando as próprias falas, e a ferramenta só devolveu a um artista algo que a doença tirou dele. Como a própria CD Projekt Red disse, é um caso especial, e não um sinal verde para trocar dublador por máquina."
+  ]
+}

@@ -1,0 +1,7 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Outdoor com a arte de GTA 6, Jason e Lucia sentados num carro antigo entre palmeiras e o logo Grand Theft Auto, com o logo VI no canto. Texto na arte: "QUANTO TEMPO PRA ZERAR?" e "BRUBAOGG".
+Thumb.png: Outdoor vertical com a arte de GTA 6, Jason e Lucia sentados num carro antigo entre palmeiras, com o logo VI. Texto na arte: "QUANTO TEMPO PRA ZERAR?" e "BRUBAOGG".
+img-1_pt.ign.com.jpg: Lucia e Jason, de colete à prova de balas e fuzis, dentro de um cofre de banco com notas de dinheiro voando; Jason usa máscara de caveira e óculos escuros.
+img-2_pt.ign.com.webp: Lucia e Jason vistos de baixo, de arma na mão, numa escada de metal iluminada por luz fria.

@@ -1,0 +1,7 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Arte de GTA 6 com Jason de pistola na mão e Lucia sentada no capô de um carro vermelho, entre palmeiras ao entardecer, com o logo VI. Texto na arte: "NÃO DÁ PRA REPETIR MISSÃO" e "BRUBAOGG".
+Thumb.png: Arte vertical de GTA 6 com Jason de pistola na mão e Lucia sentada no capô de um carro vermelho, com o logo VI. Texto na arte: "NÃO DÁ PRA REPETIR MISSÃO" e "BRUBAOGG".
+img-1_pcgamer.com.webp: Jason faz supino numa academia ao ar livre na praia, ao pôr do sol, com palmeiras, prédios e uma mulher de roupa de ginástica ao fundo.
+img-2_pcgamer.com.jpg: Duas mulheres dançam em cima do capô de um carro escuro à noite, cercadas por pessoas que filmam com o celular, com prédios iluminados ao fundo.

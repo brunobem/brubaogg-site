@@ -1,0 +1,7 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Um Grotti Cheetah branco com faixas vermelhas estacionado diante do prédio curvo Pegassi South Tower ao entardecer, com o logo VI. Texto na arte: "ONDE ESTÃO OS BÔNUS?" e "BRUBAOGG".
+Thumb.png: Arte vertical com um Grotti Cheetah branco diante do prédio Pegassi South Tower ao entardecer, com o logo VI. Texto na arte: "ONDE ESTÃO OS BÔNUS?" e "BRUBAOGG".
+img-1_hardware.com.br.webp: Ilustração de GTA 6 com duas mulheres posando numa sacada, uma de casaco verde felpudo e outra de jeans rasgado e meia arrastão, com prédios e palmeiras ao fundo.
+img-2_hardware.com.br.jpg: Jason, de bandana no rosto e pistola na mão, assalta uma loja de conveniência com Lucia armada ao lado, enquanto um homem ajoelhado e a atendente levantam as mãos.

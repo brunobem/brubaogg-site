@@ -1,0 +1,7 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Arte de Lucia, de GTA 6, com bandana vermelha no rosto, ao lado de Link, de Zelda, com o logo VI em rosa e roxo. Texto na arte: "NOTA 99 NO METACRITIC" e "BRUBAOGG".
+Thumb.png: Arte vertical de Lucia, de GTA 6, com bandana vermelha no rosto, ao lado de Link, de Zelda, com o logo VI em rosa e roxo. Texto na arte: "NOTA 99 NO METACRITIC" e "BRUBAOGG".
+img-1_pt.egw.news.jpg: Página de GTA VI no Metacritic com a arte de Jason e Lucia num posto de gasolina ao entardecer e o Metascore 99 em destaque, lançado em 19 de novembro de 2026.
+img-2_pichauarena.com.br.webp: Jason, de regata, segura uma mangueira de combustível num posto à noite, ao lado de um carro vermelho com o para-brisa trincado.
