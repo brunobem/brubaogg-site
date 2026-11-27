@@ -1,0 +1,7 @@
+Card.png: Bruno de braços cruzados, com roupa de peregrino, num terraço de Villedor ao pôr do sol, com uma besta na mesa; textos "VALE A PENA EM 2026?" e o logo "Dying Light 2 Stay Human" (arte vertical, repetida duas vezes)
+Thumb.png: Bruno de braços cruzados, com roupa de peregrino, num terraço de Villedor ao pôr do sol; textos "VALE A PENA EM 2026?" e o logo "Dying Light 2 Stay Human"
+img-1_playstation.com.jpg: Arte oficial com o rosto de perfil de um homem de cabelo curto, que se desfaz numa cidade em ruínas em tons de azul, com infectados na parte de baixo, sobre fundo branco; há letras pintadas na peça escura junto ao queixo, sem logo
+img-2_steampowered.com.jpg: Salto em primeira pessoa sobre os telhados da cidade, cobertos de plantas e passarelas de madeira, com uma mão à frente e um arco na outra
+img-3_steampowered.com.jpg: Visão em primeira pessoa de uma descida pendurada num cabo, com a cidade em ruínas sob céu nublado e pássaros voando
+img-4_steampowered.com.jpg: Corredor escuro com infectados avançando e uma lanterna de luz ultravioleta apontada para o que está na frente; placa "EXIT"
+img-5_steampowered.com.jpg: Imagem de Dying Light: The Beast: braço em primeira pessoa com um relógio marcando 19:00, diante de uma rua de cidade antiga com carros abandonados e infectados

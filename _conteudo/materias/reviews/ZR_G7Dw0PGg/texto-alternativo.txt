@@ -1,0 +1,8 @@
+Card.png: Arte oficial do TCG Card Shop Simulator, recortada na vertical: uma loja de cartas com paredes cheias de cartas de monstrinhos, um vendedor de boné de costas e um balcão de vidro com pacotes do Tetramon.
+Thumb.png: Arte oficial do TCG Card Shop Simulator: a loja de cartas com prateleiras cheias, o vendedor de costas, o balcão de vidro com pacotes e o logo "TCG Card Shop Simulator" no canto.
+img-1_steampowered.com.jpg: Interior da loja em primeira pessoa, com cartas expostas no balcão e clientes andando; textos "CLOSED" na porta, "Shop Level 35" e o saldo "$61648.71"
+img-2_steampowered.com.jpg: Sete cartas de monstrinhos do Tetramon abertas em leque, algumas com o selo "NEW"; textos "Total Value $15.06", "Shop Level 96" e o saldo "$589180.08"
+img-3_steampowered.com.jpg: Loja on-line dentro do jogo, com pacotes e caixas de cartas à venda; textos "www.tetramon-tcg.com/store/products", "Tetramon Duel Master", "Booster Packs", "Accessories", "Figurine", "Shop Level 18" e o saldo "$1757.14"
+img-4_steampowered.com.jpg: Álbum aberto com doze cartas brilhantes, várias em versões parecidas lado a lado, cada uma marcada "X 2"; textos "Cards Collected 1452 / 1452", "Page 106 / 121" e "Total Value $12015401.00"
+img-5_steampowered.com.jpg: Clientes sentados às mesas de jogo com cartas na mão, e a loja cheia ao fundo; textos "Shop Level 95", o saldo "$590523.99", "+12 xp" e "+$230.00"
+img-6_steampowered.com.jpg: Vista do alto da loja, com prateleiras cheias de pacotes e caixas coloridas, balcões de cartas e mesas vazias; sem texto em destaque

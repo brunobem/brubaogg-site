@@ -1,0 +1,7 @@
+Card.png: Arte vertical com um enorme olho vermelho no Inferno e uma figura de costas sobre a rocha; texto "VALE A PENA JOGAR?" e o logo de The Alighieri Circle: Dante's Bloodline
+Thumb.png: Bruno sorrindo e apontando para um enorme olho vermelho no Inferno, com uma figura de costas sobre a rocha; logo de The Alighieri Circle: Dante's Bloodline e o texto "VALE A PENA JOGAR?"
+img-1_steampowered.com.jpg: Uma figura de costas sobre uma rocha, diante de um enorme olho vermelho numa caverna do Inferno; faixas pretas em cima e embaixo
+img-2_steampowered.com.jpg: Ruínas de um prédio de mármore com colunas, tortas entre rochas brancas e cinza, com um arco quebrado, uma esfera escura e um brilho vermelho
+img-3_steampowered.com.jpg: Porão escuro com mesa de trabalho e estantes de metal; textos "Find the 3 statues and activate the portal 0/3" e "Basement"
+img-4_steampowered.com.jpg: Portal de pedra com brilho laranja no meio de uma paisagem de rochas cinza, sob céu amarelo, com uma poça d'água ao lado; sem texto
+img-5_steampowered.com.jpg: Caverna escura com um caminho de placas hexagonais douradas até uma construção de cúpula iluminada; sem texto

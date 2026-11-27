@@ -4,7 +4,7 @@
   "d": "2026-10-24"
  },
  "arquivo.html": {
-  "m": "98b67f86474d",
+  "m": "715f72b952a9",
   "d": "2026-11-27"
  },
  "arquivo/2024-12.html": {
@@ -76,11 +76,11 @@
   "d": "2026-11-13"
  },
  "arquivo/2026-11.html": {
-  "m": "4236fe7678d6",
+  "m": "56a610368454",
   "d": "2026-11-27"
  },
  "busca.html": {
-  "m": "96682a8bbe34",
+  "m": "293b75efa5f6",
   "d": "2026-11-27"
  },
  "cortes.html": {
@@ -404,7 +404,7 @@
   "d": "2026-11-27"
  },
  "index.html": {
-  "m": "a314e2bf0b9b",
+  "m": "15badc857487",
   "d": "2026-11-27"
  },
  "lancamentos.html": {
@@ -1348,8 +1348,8 @@
   "d": "2026-11-18"
  },
  "noticias/tcg-card-shop-simulator-ganha-mod-de-yu-gi-oh.html": {
-  "m": "c7e97970eef4",
-  "d": "2026-11-18"
+  "m": "f1671533d886",
+  "d": "2026-11-27"
  },
  "noticias/tft-draven-ivern-e-lux-voltam-no-set-enchanted-wilds.html": {
   "m": "cc6682ebc7ab",
@@ -1496,8 +1496,8 @@
   "d": "2026-11-18"
  },
  "reviews.html": {
-  "m": "9f741ec1dc46",
-  "d": "2026-11-18"
+  "m": "3954bbbdf3e2",
+  "d": "2026-11-27"
  },
  "reviews/a-i-l-a-vale-a-pena-o-terror-brasileiro-com-ia.html": {
   "m": "232990ec088e",
@@ -1575,6 +1575,10 @@
   "m": "33f6d69942c6",
   "d": "2026-11-18"
  },
+ "reviews/dying-light-2-joguei-ate-o-final-e-dou-nota-8.html": {
+  "m": "078936d7deb2",
+  "d": "2026-11-27"
+ },
  "reviews/dying-light-nota-7-e-ainda-vale-pelo-parkour.html": {
   "m": "0ec9aa5a1122",
   "d": "2026-11-18"
@@ -1594,6 +1598,10 @@
  "reviews/ghostrunner-joguei-sem-saber-nada-e-virei-fa.html": {
   "m": "4acd5203fac1",
   "d": "2026-11-18"
+ },
+ "reviews/grim-trials-o-hades-com-heavy-metal-vale-a-pena.html": {
+  "m": "29f94cef25c2",
+  "d": "2026-11-27"
  },
  "reviews/helldivers-2-vale-a-pena-jogar-mesmo-sem-campanha.html": {
   "m": "7681a21a4ea0",
@@ -1750,6 +1758,14 @@
  "reviews/streamer-life-simulator-2-vale-a-pena-o-simulador.html": {
   "m": "9d271b37d349",
   "d": "2026-11-18"
+ },
+ "reviews/tcg-card-shop-simulator-vale-a-pena-dou-nota-9.html": {
+  "m": "579c40b13b1c",
+  "d": "2026-11-27"
+ },
+ "reviews/the-alighieri-circle-puzzles-bons-sustos-zero-e-nota-6.html": {
+  "m": "aa96665b0952",
+  "d": "2026-11-27"
  },
  "reviews/the-baby-in-yellow-200-milhoes-de-downloads-mas-e-bom.html": {
   "m": "3331a65c288c",
@@ -2023,6 +2039,10 @@
   "m": "c5f49063dacb",
   "d": "2026-10-24"
  },
+ "tag/tcg-card-shop-simulator.html": {
+  "m": "9bb3671a7ecb",
+  "d": "2026-11-27"
+ },
  "tag/teamfight-tactics.html": {
   "m": "96c3c6750460",
   "d": "2026-10-24"
@@ -2056,7 +2076,7 @@
   "d": "2026-11-18"
  },
  "tags.html": {
-  "m": "52baebd31853",
+  "m": "f90da1d65dc8",
   "d": "2026-11-27"
  },
  "termos-tiktok.html": {

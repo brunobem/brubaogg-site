@@ -1111,6 +1111,97 @@
    "fonte": "fastcompanybrasil.com"
   }
  },
+ "69lZ9aMZN0o": {
+  "thumb": {
+   "h": "442f77f4",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    960,
+    1280
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "cc060eda",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    800,
+    1080
+   ],
+   "nome": "card.png"
+  },
+  "img-1": {
+   "h": "7570f2b6",
+   "w": 3840,
+   "a": 2160,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_playstation.com.jpg",
+   "fonte": "playstation.com"
+  },
+  "img-2": {
+   "h": "f7a9aa2d",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-3": {
+   "h": "8a5563cd",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-4": {
+   "h": "06b66b3e",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-4_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-5": {
+   "h": "7898551e",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-5_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  }
+ },
  "6iAX0UsxGMg": {
   "thumb": {
    "h": "3ef976cf",
@@ -4778,6 +4869,110 @@
    "fonte": "steam.com"
   }
  },
+ "ZR_G7Dw0PGg": {
+  "thumb": {
+   "h": "52019e78",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    960,
+    1280
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "16ec2acb",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    800,
+    1080
+   ],
+   "nome": "card.png"
+  },
+  "img-1": {
+   "h": "d7558acf",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-2": {
+   "h": "bb544cfc",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-3": {
+   "h": "d18f1d82",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-4": {
+   "h": "a7a95a41",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-4_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-5": {
+   "h": "d12e71e9",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-5_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-6": {
+   "h": "9e7370f6",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-6_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  }
+ },
  "_BcWDMjx7JU": {
   "thumb": {
    "h": "175313f7",
@@ -7324,6 +7519,97 @@
    "nome": "card.png"
   }
  },
+ "qfaaGI30MAM": {
+  "thumb": {
+   "h": "61b5a2eb",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    960,
+    1280
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "eef92fec",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    800,
+    1080
+   ],
+   "nome": "card.png"
+  },
+  "img-1": {
+   "h": "9540074b",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-2": {
+   "h": "d7d7d9a8",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-3": {
+   "h": "002515b7",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-4": {
+   "h": "af219046",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-4_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-5": {
+   "h": "63aec14d",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-5_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  }
+ },
  "quMJj806e_s": {
   "thumb": {
    "h": "b764f781",
@@ -7954,6 +8240,84 @@
    ],
    "nome": "img-3_steam.com.jpg",
    "fonte": "steam.com"
+  }
+ },
+ "yB7_bGFlhBo": {
+  "thumb": {
+   "h": "2ee000fe",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    960,
+    1280
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "455389d0",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    800,
+    1080
+   ],
+   "nome": "card.png"
+  },
+  "img-1": {
+   "h": "41021240",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-2": {
+   "h": "ec87b264",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-3": {
+   "h": "29cd2889",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-4": {
+   "h": "2e8334b3",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-4_steampowered.com.jpg",
+   "fonte": "steampowered.com"
   }
  },
  "yPlChFjgzvQ": {

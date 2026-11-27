@@ -1,0 +1,6 @@
+Card.png: Arte vertical com Avelin, de cabelo rosa e capa verde, girando a foice sobre fundo rosa; texto "JOGUEI O HADES HEAVY METAL" e parte do logo de Grim Trials
+Thumb.png: Avelin, de cabelo rosa e capa verde, atacando com a foice sobre fundo rosa e preto; logo de Grim Trials e o texto "JOGUEI O HADES HEAVY METAL"
+img-1_steampowered.com.jpg: Avelin, de cabelo rosa e capa roxa, de braços cruzados num salão da Academia, com uma estátua alada de foice ao fundo; caixa de fala com "Avelin, The Cocoon" e "Back to the real world. To my life. Someone's waiting for me."
+img-2_steampowered.com.jpg: Avelin lutando contra a chefe Luxuria, entre criaturas de pernas longas, rochas roxas e círculos mágicos; textos "LUXURIA", "FACE YOUR SIN VI", "Return to Trial Ground and defeat the sixth Sinful Soul" e os números de dano 489, 479 e 505
+img-3_steampowered.com.jpg: Um cachorro dourado de vários olhos em destaque e, ao fundo, Avelin perto dele na Academia; caixa de fala com "Namélés, The Dog" e "Woofhh.", além do botão "Skip"
+img-4_steampowered.com.jpg: Avelin lutando numa arena vermelha cercada de inimigos, com o minimapa de salas hexagonais no canto superior direito; lista de itens coletados: "Raw Meat", "Small Beast Bones x2", "Cursed Claw" e "Purified Soul"
