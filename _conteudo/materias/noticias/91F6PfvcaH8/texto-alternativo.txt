@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Hotel em forma de guitarra iluminado em neon roxo e azul à noite, com o "VI" do logotipo de GTA 6 em rosa e laranja. Texto na arte: "SEM CASSINO NO GTA 6" e "BRUBAOGG".
+Thumb.png: Versão vertical do hotel em forma de guitarra em neon, com o "VI" de GTA 6. Texto na arte: "SEM CASSINO NO GTA 6" e "BRUBAOGG".
+img-1_rockstargames.com.jpg: Cena de GTA 6 com os prédios iluminados de Vice City à noite, um rio cortando a cidade e um helicóptero no céu.
+img-2_kotaku.com.jpg: Cena de GTA 6 com um SUV prateado parado num cruzamento em frente à fachada do Merlin's Palace Casino, com torres de castelo e letreiros dourados.
+img-3_brubaogg.com.br.png: Cena de gameplay de GTA 6: um helicóptero sobrevoa ilhas, canais e mansões de Leonida, com o nome do local "Peacock Estates" e o minimapa no canto inferior esquerdo.

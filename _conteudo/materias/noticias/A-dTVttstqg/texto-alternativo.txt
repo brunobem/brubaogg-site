@@ -1,0 +1,6 @@
+Card.png: Jason, de GTA 6, sentado numa varanda à noite com uma cobra no pescoço, ao lado do logo VI. Texto na arte: "132 MISSÕES NO GTA 6?" e "BRUBAOGG".
+Thumb.png: Mesma arte, na versão vertical. Texto na arte: "132 MISSÕES NO GTA 6?" e "BRUBAOGG".
+img-1_rockstargames.com.jpg: Jason e Lucia, de bandana no rosto e armas na mão, assaltando uma agência com clientes rendidos no chão.
+img-2_rockstargames.com.jpg: Lucia atira de um conversível dirigido por Jason, perseguidos por viaturas e motos numa avenida.
+img-3_rockstargames.com.jpg: Jason e comparsas de capacete fogem de moto pelo corredor de um shopping iluminado por neon.
+img-4_brubaogg.com.br.png: Menu de história do GTA 6 com a lista de missões e o mapa de Catalan Key. Texto na tela: "AJUDE A LIBERTAR A ORCA".

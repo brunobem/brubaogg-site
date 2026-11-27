@@ -1,0 +1,49 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-11-27",
+  "publicar_em": "2026-11-28T08:00:00-03:00",
+  "titulo": "Ragnarok Yggdrasil chega ao Brasil em 3 de dezembro",
+  "resumo": "Sai no Android, no iOS e no PC, mas o anúncio fala em início dos testes. Para mim, vale ficar de olho, só que quero ver rodando no celular antes de empolgar.",
+  "tags": [
+    "Ragnarok: Yggdrasil"
+  ],
+  "assunto": "ragnarok-yggdrasil",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Mobile Gamer Brasil",
+      "url": "https://www.mobilegamer.com.br/2026/11/ragnarok-yggdrasil-ganha-data-de-lancamento-no-brasil-para-android-ios-e-pc.html"
+    },
+    {
+      "nome": "Critical Hits",
+      "url": "https://criticalhits.com.br/games/ragnarok-yggdrasil-chega-ao-brasil-e-abre-pre-registro-para-o-beta/"
+    },
+    {
+      "nome": "Omelete",
+      "url": "https://www.omelete.com.br/games/ragnarok-yggdrasil-abre-pre-registros-para-beta-no-brasil"
+    }
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que o Ragnarok Yggdrasil tem de diferente"
+    },
+    {
+      "antes": 4,
+      "texto": "Pré-registro e o que ainda não foi anunciado"
+    },
+    {
+      "antes": 6,
+      "texto": "O que eu espero do jogo"
+    }
+  ],
+  "corpo": [
+    "O Ragnarok Yggdrasil tem data para chegar ao Brasil: 3 de dezembro de 2026, junto com o resto da América do Sul. O jogo sai no Android, no iOS e também no PC, pela Steam. Ele é desenvolvido pela Shanghai Dream Network e distribuído pela Gravity Game Hub, e o anúncio vem depois de um beta fechado no Brasil, aberto após a apresentação do jogo na Brasil Game Show 2026.",
+    "O jogo se baseia no Ragnarok clássico, mas mistura MMORPG com estratégia. São seis classes, e dá para trocar entre elas sem perder o progresso. O visual é 3D e colorido, parecido com o do Ragnarok X: Next Generation.",
+    "O destaque é a guerra de território. Seis facções disputam um mapa com 76 cidades, e os territórios são liberados por temporada. As batalhas podem reunir até 300 jogadores ao mesmo tempo.",
+    "O pré-registro está aberto na Google Play, na Steam e no site oficial, e já passou de 600 mil inscritos. Há recompensas coletivas por metas, em 200 mil, 500 mil, 1 milhão, 1,5 milhão, 2 milhões e 3 milhões de inscrições, e as duas primeiras já foram batidas. O que vem em cada meta, porém, ainda não foi detalhado. Preço, modelo de monetização e requisitos mínimos para Android e iOS também não foram divulgados.",
+    "Tem um detalhe importante: o próprio comunicado chama a abertura de 3 de dezembro de início dos testes. Então pode ser que essa ainda não seja a versão final do jogo, e sim mais uma etapa de teste. O estúdio disse que no PC a taxa de quadros ficou estável nos testes, mas a interface do celular ainda está sendo adaptada.",
+    "Ragnarok fez muita parte da minha infância, então qualquer jogo novo da série mexe com a minha nostalgia, mesmo que existam tantas versões que eu já fico confuso. Para mim, o Yggdrasil vale ficar de olho, principalmente pela troca de classe sem perder o progresso, que no celular ajuda muito. Mas eu quero ver o jogo rodando no celular antes de me empolgar."
+  ]
+}

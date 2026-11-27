@@ -1,0 +1,37 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-11-27",
+  "publicar_em": "2026-11-30T11:00:00-03:00",
+  "titulo": "Rockstar: equipe de GTA 6 vota sindicato no Reino Unido",
+  "resumo": "Mais de 1.600 funcionários da Rockstar votaram o sindicato no lançamento de GTA 6. Para mim, o momento era deles. Atualização: o sindicato não passou.",
+  "tags": [
+    "GTA 6"
+  ],
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/gaming-industry/we-need-to-come-together-on-the-eve-of-gta-6-1-600-rockstar-workers-are-voting-on-unionization/"
+    },
+    {
+      "nome": "Kotaku",
+      "url": "https://kotaku.com/rockstar-games-union-vote-fails-as-75-percent-of-devs-vote-no-2001000621"
+    },
+    {
+      "nome": "PC Gamer (Expedition 33)",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/expedition-33-lead-writer-says-grand-theft-auto-6-layoff-concerns-show-that-people-creating-the-value-do-not-receive-a-proportionate-amount-of-that-value/"
+    },
+    {
+      "nome": "PC Gamer (data da votação)",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstar-will-hold-union-vote-right-on-top-of-grand-theft-auto-6-release/"
+    }
+  ],
+  "corpo": [
+    "A Rockstar pode ganhar um sindicato ainda em novembro. Mais de 1.600 funcionários da empresa no Reino Unido estão votando se reconhecem o IWGB Rockstar Game Workers Union. A votação começou em 12 de novembro de 2026 e termina no dia 26, ou seja, pegou exatamente o lançamento de GTA 6, no dia 19. Se passar, vira o maior sindicato da indústria de games do Reino Unido, num dos estúdios mais famosos do mundo, o que pesa muito para o resto da indústria.",
+    "Com o sindicato, os funcionários ganham voz em salário, bônus, hora extra, demissões, licença parental e regras de uso de inteligência artificial, coisas que a gente já está bem acostumado aqui no Brasil e que não são tão normais lá fora. Eles reclamam da diferença de salário entre homens e mulheres, de regras de hora extra que mudam toda hora e do medo de perder o emprego depois do lançamento. A Rockstar não comentou a votação, mas Jennifer Kolbe, chefe de publicação, disse à Bloomberg que, se a equipe quiser um sindicato, vai ter um sindicato.",
+    "Só que o caminho até aqui não foi tranquilo. Em outubro de 2025, a Rockstar demitiu 31 funcionários, e o sindicato chamou isso de ataque contra a organização dos trabalhadores. A Rockstar disse que eles vazaram informações de GTA 6 num Discord público. O caso ainda está num tribunal do trabalho na Escócia.",
+    "Para mim, o momento é deles. Eles lançaram o maior jogo da década, e eu acho que têm muito poder agora. E tem muita gente de outros estúdios olhando, provavelmente pensando no próprio sindicato.",
+    "Atualização (27/11): a votação terminou em 26 de novembro e o sindicato não passou. Cerca de 75% dos funcionários votaram contra o acordo de reconhecimento, segundo o Kotaku. Jennifer Kolbe disse que o resultado mostra o apoio da equipe às relações diretas e ao diálogo aberto. O sindicato respondeu que não é sinal de recuo e que vai seguir brigando por transparência salarial, pagamento de hora extra e proteção contra IA e demissões."
+  ]
+}

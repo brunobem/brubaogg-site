@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Arte clássica de Ragnarok Online com vários heróis de anime, um cavaleiro de armadura e um castelo ao fundo, sob o logotipo azul do Ragnarok. Texto na arte: "BRUBAOGG" e "TANTOS RAGNAROK?".
+Thumb.png: Versão vertical da mesma arte clássica de Ragnarok Online, com o logotipo azul do Ragnarok no alto. Texto na arte: "TANTOS RAGNAROK?" e "BRUBAOGG".
+img-1_tecmundo.com.br.jpg: Multidão de personagens de Ragnarok Online em pixel art, reunidos numa praça de pedra, com o logotipo do Ragnarok Online no canto inferior esquerdo.
+img-2_play.google.com.jpg: Arte de Ragnarok Origin com personagens de quimono num festival de cerejeiras à noite, com fogos de artifício, um cachorro shiba e um poring rosa. Texto na arte: "Sakura Cai em Amatsu nesta Noite Formosa".
+img-3_play.google.com.jpg: Arte de Ragnarok: Yggdrasil com heróis em volta de uma mesa de mapa de guerra, um dragão roxo e um poring rosa, e a interface de estratégia ao fundo. Texto na arte: "Master the battlefield. Unite with Allies, and Win the War".

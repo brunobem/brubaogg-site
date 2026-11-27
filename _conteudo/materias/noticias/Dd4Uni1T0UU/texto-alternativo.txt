@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Cena de GTA 6 com Jason, de costas e de óculos escuros, na porta de um apartamento, enquanto a Mandy, de regata branca e short jeans, segura a porta aberta, com o "VI" do logotipo de GTA 6. Texto na arte: "HOMEM DE FAMÍLIA" e "BRUBAOGG".
+Thumb.png: Versão vertical com a Mandy na porta do apartamento e o "VI" de GTA 6. Texto na arte: "HOMEM DE FAMÍLIA" e "BRUBAOGG".
+img-1_rockstargames.com.jpg: Cena de GTA 6 com Jason e Lucia abraçados num pântano ao pôr do sol, cercados por barcos da polícia e um helicóptero.
+img-2_rockstargames.com.jpg: Cena de GTA 6 com Lucia encostada em Jason, que segura uma pistola, com prédios e um barco ao fundo.
+img-3_rockstargames.com.jpg: Cena de GTA 6 com Lucia de óculos escuros apoiada na borda de uma piscina, ao lado de um drinque com morango.
+img-4_brubaogg.com.br.png: Cena de gameplay de GTA 6 com Jason e Lucia abraçados, de costas, caminhando por uma estrada de terra entre caminhonetes e árvores.

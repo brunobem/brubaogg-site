@@ -1,0 +1,38 @@
+{
+  "formato": "short",
+  "categoria": "gta6-novidades",
+  "publicado": "2026-11-27",
+  "publicar_em": "2026-11-29T16:00:00-03:00",
+  "titulo": "GTA 6 no PC em uma semana? A promessa veio de hackers",
+  "resumo": "O Cyberleek vazou a versão de Xbox do GTA 6 e prometeu o jogo emulado no PC em uma semana. Eu acho que a Rockstar já tem um port guardado na gaveta.",
+  "tags": [
+    "GTA 6"
+  ],
+  "assunto": "gta6-no-pc",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/grand-theft-auto/modders-reckon-gta-6-will-be-playable-on-pc-within-a-week/"
+    },
+    {
+      "nome": "Kotaku",
+      "url": "https://kotaku.com/cyberleek-is-threatening-to-unleash-chaos-again-after-tossing-an-alleged-xbox-build-of-gta-6-onto-the-internet-2000758544"
+    },
+    {
+      "nome": "Omelete",
+      "url": "https://www.omelete.com.br/gta-6/gta-6-pc-rockstar-derruba-projeto-pirata-leonida"
+    },
+    {
+      "nome": "TweakTown",
+      "url": "https://www.tweaktown.com/news/113880/gta-6-leak-claims-explode-as-multiple-cyberleek-full-build-downloads-appear-online/index.html"
+    }
+  ],
+  "corpo": [
+    "O GTA 6 jogável no PC em uma semana não foi promessa da Rockstar: veio de hackers. O jogo saiu em 19 de novembro de 2026 só para PlayStation 5 e Xbox Series X|S, e a Rockstar segue sem data nem janela para o PC. No dia do lançamento, o Cyberleek, que já tinha vazado arquivos do GTA 6 antes, soltou o que diz ser a versão de Xbox do jogo, com cerca de 209 GB, menos o executável principal, o arquivo que faz o jogo abrir.",
+    "Ele prometeu liberar esse executável quando a criptomoeda dele chegasse a 15 milhões de dólares de valor de mercado, ou no dia 23 de novembro de qualquer jeito. E disse que, com o arquivo na mão, a comunidade teria o jogo emulado em uma semana, rodando bem acima de 30 quadros por segundo.",
+    "Os modders entraram na conversa. O OptiJuegos lembrou que o GTA 6 de Xbox é feito com o GDK, o kit da Microsoft, e compartilha quase toda a arquitetura com o Windows. A vx-underground, conta conhecida de segurança digital, olhou os arquivos e disse que acha que são reais. A ideia deles é converter a versão de Xbox para rodar no Windows, mas ainda faltavam arquivos do sistema do console, e ninguém confirmou que os arquivos são legítimos. A Rockstar não comentou.",
+    "Depois disso, o Cyberleek soltou o executável, e projetos de fãs começaram a tentar o port. O maior deles, o Projeto Leonida, saiu do ar logo em seguida: o criador disse que a Rockstar derrubou o servidor e o repositório, mas a Rockstar não confirmou. Vale lembrar que baixar a cópia vazada de um jogo é pirataria, e arquivos falsos com o nome do Cyberleek já foram ligados a vírus.",
+    "Eu discuto muito isso com os meus amigos. Eu acho que a Rockstar tem, guardado em alguma gaveta, um port do PC pronto ou quase pronto. Ela só está esperando: no primeiro sinal de que os hackers têm algo que roda de verdade, lança a versão oficial no PC, porque não vai deixar dinheiro na mesa. Ela não é boba. É leitura minha: a Take-Two diz que o foco agora é o console e que os anúncios virão no devido tempo."
+  ]
+}

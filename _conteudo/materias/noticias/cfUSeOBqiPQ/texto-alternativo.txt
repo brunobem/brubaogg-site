@@ -1,0 +1,5 @@
+Card.png: Faye, de costas, mira com arco num inimigo alado em chamas diante de um templo, ao lado do logo God of War. Texto na arte: "ACERTOU EM CHEIO!" e "BRUBAOGG".
+Thumb.png: Mesma arte, na versão vertical. Texto na arte: "ACERTOU EM CHEIO!" e "BRUBAOGG".
+img-1_blog.playstation.com.jpg: Faye deitada de olhos fechados sobre um vitral, cercada de mariposas roxas. Texto na imagem: "God of War Laufey".
+img-2_blog.playstation.com.jpg: Faye com uma espada na mão, faíscas saindo dos dedos, num cenário em chamas. Texto na imagem: "God of War Laufey".
+img-3_blog.playstation.com.jpg: Faye avança com uma espada contra um gigante e criaturas com flores num campo de batalha ao pôr do sol.

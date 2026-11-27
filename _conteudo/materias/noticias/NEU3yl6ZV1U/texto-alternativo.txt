@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Dois heróis de anime de Ragnarok, um rapaz loiro e uma moça de cabelo claro, diante de uma cidade num penhasco, com o logotipo azul do Ragnarok. Texto na arte: "BRUBAOGG" e "ANDROID E PC!".
+Thumb.png: Versão vertical com os dois heróis de anime e o logotipo azul do Ragnarok. Texto na arte: "ANDROID E PC!" e "BRUBAOGG".
+img-1_play.google.com.jpg: Arte de Ragnarok: Yggdrasil com um cavaleiro ruivo de capa branca apontando a espada para um campo de batalha, a árvore Yggdrasil e um castelo ao fundo, e um poring rosa com asas. Texto na arte: "Um Clássico RO Renascido, a Estratégia Reinventada" e "Explore, Construa e Conquiste em um Novo Mundo de Aventuras MMORPG x SLG".
+img-2_play.google.com.jpg: Arte de Ragnarok: Yggdrasil com seis personagens em estilo chibi lado a lado numa cidade, um monstro de fogo e um poring de mochila. Texto na arte: "Seis Classes, Possibilidades Infinitas".
+img-3_play.google.com.jpg: Arte de Ragnarok: Yggdrasil com a tela de temporada e cinco cartas de modos de jogo, uma deusa alada e um poring rosa. Texto na arte: "O Campeão Molda a Próxima Temporada, Sua Vitória Escreve um Novo Capítulo".

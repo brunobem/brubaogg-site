@@ -1,0 +1,5 @@
+Thumb.png: Arte vertical com um jacaré rosa de óculos escuros segurando um drinque, o logo VI do GTA 6 e o texto Sem site no GTA 6, BRUBAOGG.
+Card.png: Arte com um jacaré rosa de óculos escuros segurando um drinque, o logo VI do GTA 6 e o texto Sem site no GTA 6, BRUBAOGG.
+img-1_brubaogg.com.br.png: Mão do Jason segurando o celular do jogo na tela inicial, com os ícones dos aplicativos e um aviso de lembretes, na gameplay do GTA 6.
+img-2_rockstargames.com.jpg: Homem sentado no capô de um carro tunado rosa, mexendo no celular, num encontro de carros à beira-mar em Vice City, em imagem oficial do GTA 6.
+img-3_rockstargames.com.jpg: Marina de Vice City com lanchas e iates, e os prédios do centro da cidade ao fundo, em imagem oficial do GTA 6.

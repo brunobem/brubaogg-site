@@ -4,8 +4,8 @@
   "d": "2026-10-24"
  },
  "arquivo.html": {
-  "m": "d3746196d8d6",
-  "d": "2026-11-23"
+  "m": "98b67f86474d",
+  "d": "2026-11-27"
  },
  "arquivo/2024-12.html": {
   "m": "e466686a9d72",
@@ -76,12 +76,12 @@
   "d": "2026-11-13"
  },
  "arquivo/2026-11.html": {
-  "m": "33beb25df639",
-  "d": "2026-11-23"
+  "m": "4236fe7678d6",
+  "d": "2026-11-27"
  },
  "busca.html": {
-  "m": "a422d157a2ff",
-  "d": "2026-11-23"
+  "m": "96682a8bbe34",
+  "d": "2026-11-27"
  },
  "cortes.html": {
   "m": "2dee98c5f749",
@@ -103,9 +103,21 @@
   "m": "8dea7b884cc8",
   "d": "2026-11-18"
  },
+ "gta6-novidades/gta-4-era-o-gta-mais-bem-avaliado-ate-o-gta-6.html": {
+  "m": "98e4e33dfd0d",
+  "d": "2026-11-23"
+ },
  "gta6-novidades/gta-6-25-minutos-de-gameplay-vazam-rockstar-nao-comenta.html": {
   "m": "66f8418b3637",
   "d": "2026-11-18"
+ },
+ "gta6-novidades/gta-6-a-60-fps-no-console-o-metodo-que-usa-o-pc.html": {
+  "m": "386bcefb6603",
+  "d": "2026-11-26"
+ },
+ "gta6-novidades/gta-6-anitta-vira-a-dra-nita-na-radio-the-wipe.html": {
+  "m": "e5012a6c6fea",
+  "d": "2026-11-24"
  },
  "gta6-novidades/gta-6-aparece-em-south-park-com-cena-de-gameplay.html": {
   "m": "c6ba7d9b2d96",
@@ -183,6 +195,14 @@
   "m": "29eb7cb8dd3d",
   "d": "2026-11-18"
  },
+ "gta6-novidades/gta-6-nao-tem-internet-por-que-a-rockstar-tirou-os-sites.html": {
+  "m": "6ca9c40c1951",
+  "d": "2026-11-27"
+ },
+ "gta6-novidades/gta-6-nao-tem-replay-de-missao-a-unica-saida-e-o-save.html": {
+  "m": "a4b7b2459f8a",
+  "d": "2026-11-24"
+ },
  "gta6-novidades/gta-6-no-xbox-one-jogo-chega-pela-nuvem-no-lancamento.html": {
   "m": "70e140c40eea",
   "d": "2026-11-20"
@@ -210,6 +230,10 @@
  "gta6-novidades/gta-6-pre-venda-no-ps5-supera-o-xbox-diz-levantamento.html": {
   "m": "11b7a2f72268",
   "d": "2026-11-18"
+ },
+ "gta6-novidades/gta-6-quanto-tempo-leva-para-zerar-de-40-a-200-horas.html": {
+  "m": "2b5730dedf11",
+  "d": "2026-11-25"
  },
  "gta6-novidades/gta-6-rockstar-andou-com-policiais-e-gangues-na-florida.html": {
   "m": "ce814b10a1b1",
@@ -263,6 +287,10 @@
   "m": "3716a67acdef",
   "d": "2026-11-18"
  },
+ "gta6-novidades/gta-6-tira-99-no-metacritic-e-a-campanha-volta-ao-centro.html": {
+  "m": "eebb08ec522f",
+  "d": "2026-11-24"
+ },
  "gta6-novidades/gta-6-trailer-reforca-a-campanha-da-sony-pelo-ps5.html": {
   "m": "ddd2fb0badd3",
   "d": "2026-11-18"
@@ -271,6 +299,10 @@
   "m": "1d3142ba8070",
   "d": "2026-11-18"
  },
+ "gta6-novidades/gta-6-ultimate-os-bonus-de-cada-capitulo-da-campanha.html": {
+  "m": "fadeaa85bdf5",
+  "d": "2026-11-25"
+ },
  "gta6-novidades/gta-6-um-playtest-saiu-dos-trilhos-por-duas-horas.html": {
   "m": "162b05e4dffb",
   "d": "2026-11-18"
@@ -278,6 +310,10 @@
  "gta6-novidades/gta-6-vazamento-da-best-buy-citava-18-a-21-de-maio.html": {
   "m": "1ba246826df1",
   "d": "2026-11-18"
+ },
+ "gta6-novidades/gta-6-warren-spector-quer-que-seja-o-ultimo-do-tipo.html": {
+  "m": "066299e2a517",
+  "d": "2026-11-26"
  },
  "gta6-novidades/gta-6-xbox-nega-streaming-exclusivo-e-acesso-no-pc.html": {
   "m": "7c9a7dc7bdcf",
@@ -292,8 +328,8 @@
   "d": "2026-11-18"
  },
  "gta6-novidades/gta6-celular.html": {
-  "m": "4600baedcff5",
-  "d": "2026-11-18"
+  "m": "517da75cee4d",
+  "d": "2026-11-27"
  },
  "gta6-novidades/gta6-marcas-na-vida-real.html": {
   "m": "2024fce494a3",
@@ -311,13 +347,17 @@
   "m": "e3f24d79a0c3",
   "d": "2026-11-18"
  },
+ "gta6-novidades/gta6-nota-99-metacritic.html": {
+  "m": "862522b8bcf9",
+  "d": "2026-11-27"
+ },
  "gta6-novidades/gta6-preco-e-pre-venda.html": {
-  "m": "09f4e37ed460",
-  "d": "2026-10-24"
+  "m": "2c3c0c7c9216",
+  "d": "2026-11-27"
  },
  "gta6-novidades/gta6-radios-e-podcasts.html": {
-  "m": "2dc1d75cbd2b",
-  "d": "2026-11-18"
+  "m": "d29121503c0a",
+  "d": "2026-11-27"
  },
  "gta6-novidades/gta6-revista-love.html": {
   "m": "86913b363764",
@@ -360,12 +400,12 @@
   "d": "2026-11-18"
  },
  "gta6.html": {
-  "m": "a753d442ebaf",
-  "d": "2026-11-23"
+  "m": "8a698a686306",
+  "d": "2026-11-27"
  },
  "index.html": {
-  "m": "727e59794d6f",
-  "d": "2026-11-23"
+  "m": "a314e2bf0b9b",
+  "d": "2026-11-27"
  },
  "lancamentos.html": {
   "m": "582c18a36519",
@@ -440,8 +480,8 @@
   "d": "2026-10-24"
  },
  "noticias.html": {
-  "m": "f99cd93234b0",
-  "d": "2026-11-23"
+  "m": "67dc807876f7",
+  "d": "2026-11-27"
  },
  "noticias/1666-amsterdam-chegou-ao-acesso-antecipado-em-25-de-agosto.html": {
   "m": "73b1fc249928",
@@ -916,8 +956,12 @@
   "d": "2026-11-18"
  },
  "noticias/league-of-legends-classic-acaba-em-6-de-janeiro-de-2027.html": {
-  "m": "07a3e20101c2",
-  "d": "2026-11-18"
+  "m": "8cfb04e2241b",
+  "d": "2026-11-27"
+ },
+ "noticias/league-of-legends-new-dawn-o-lol-vai-mudar-em-2027.html": {
+  "m": "ef7a0f702e3e",
+  "d": "2026-11-23"
  },
  "noticias/lies-of-p-2-sai-da-prototipagem-e-entra-em-producao.html": {
   "m": "1f8efe4857d9",
@@ -1132,8 +1176,12 @@
   "d": "2026-11-18"
  },
  "noticias/ragnarok-online-brasil-tem-fim-marcado-para-29-de-julho.html": {
-  "m": "f12deb8bbb7a",
-  "d": "2026-11-18"
+  "m": "a8d2cff9a0bb",
+  "d": "2026-11-27"
+ },
+ "noticias/ragnarok-por-que-existem-tantas-versoes-do-jogo.html": {
+  "m": "2e93f8558c8b",
+  "d": "2026-11-27"
  },
  "noticias/red-dead-redemption-2-ganha-mod-com-sistema-nemesis.html": {
   "m": "fce0ec79b150",
@@ -1326,6 +1374,18 @@
  "noticias/the-duskbloods-mantem-2026-e-continua-sem-data.html": {
   "m": "e712c5a83e15",
   "d": "2026-11-18"
+ },
+ "noticias/the-game-awards-2026-na-disney-nao-sai-do-youtube.html": {
+  "m": "081db1166dda",
+  "d": "2026-11-23"
+ },
+ "noticias/the-game-awards-2026-sony-fica-fora-do-goty-apos-11-anos.html": {
+  "m": "e93c45560d81",
+  "d": "2026-11-25"
+ },
+ "noticias/the-game-awards-2026.html": {
+  "m": "c5c4354976eb",
+  "d": "2026-11-27"
  },
  "noticias/the-last-of-us-online-estava-80-pronto-diz-ex-diretor.html": {
   "m": "8fd0b68ce4bf",
@@ -1875,6 +1935,10 @@
   "m": "84d24541e306",
   "d": "2026-11-20"
  },
+ "tag/league-of-legends.html": {
+  "m": "1699a85390ee",
+  "d": "2026-11-27"
+ },
  "tag/marvel-s-wolverine.html": {
   "m": "52ecab489ea3",
   "d": "2026-10-24"
@@ -1914,6 +1978,10 @@
  "tag/pragmata.html": {
   "m": "fa4d5be55e7f",
   "d": "2026-10-24"
+ },
+ "tag/ragnarok-online.html": {
+  "m": "4f57292f2407",
+  "d": "2026-11-27"
  },
  "tag/resident-evil-6.html": {
   "m": "3bd51e845123",
@@ -1972,8 +2040,8 @@
   "d": "2026-10-24"
  },
  "tag/the-game-awards.html": {
-  "m": "62b7782a4d03",
-  "d": "2026-11-20"
+  "m": "c740dda69bf5",
+  "d": "2026-11-27"
  },
  "tag/the-witcher-3.html": {
   "m": "8142f5546354",
@@ -1988,8 +2056,8 @@
   "d": "2026-11-18"
  },
  "tags.html": {
-  "m": "557446f8690f",
-  "d": "2026-11-23"
+  "m": "52baebd31853",
+  "d": "2026-11-27"
  },
  "termos-tiktok.html": {
   "m": "c1a0d43dd9c1",
@@ -2004,12 +2072,12 @@
   "d": "2026-10-24"
  },
  "wiki.html": {
-  "m": "eccae504692f",
-  "d": "2026-11-20"
+  "m": "45fff1cbeccf",
+  "d": "2026-11-27"
  },
  "wiki/gta.html": {
-  "m": "b82336333708",
-  "d": "2026-11-20"
+  "m": "b85f6cf16d86",
+  "d": "2026-11-27"
  },
  "wiki/resident-evil.html": {
   "m": "14d4b335a447",

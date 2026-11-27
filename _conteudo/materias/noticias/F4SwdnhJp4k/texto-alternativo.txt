@@ -1,0 +1,5 @@
+Thumb.png: Arte vertical com dois homens sentados num sofá, o logo do Grand Theft Auto VI e o texto Android e PC!, BRUBAOGG.
+Card.png: Arte com dois homens sentados num sofá, um deles com um controle na mão, o logo do Grand Theft Auto VI e o texto Android e PC!, BRUBAOGG.
+img-1_kotaku.com.jpg: Jason de boné jogando videogame com um controle na mão, sentado num sofá ao lado de um amigo de óculos e boné vermelho, no GTA 6.
+img-2_kotaku.com.jpg: Sala toda branca com uma fileira de portas e um homem de terno de costas, com a legenda em inglês na parte de baixo, no jogo Tenebrae Lux de dentro do GTA 6.
+img-3_kotaku.com.jpg: Galpão de madeira em preto e branco com o crédito Mise-en-scène by Johannes Zuch, no jogo Tenebrae Lux de dentro do GTA 6.
