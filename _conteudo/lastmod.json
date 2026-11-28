@@ -4,8 +4,8 @@
   "d": "2026-10-24"
  },
  "arquivo.html": {
-  "m": "715f72b952a9",
-  "d": "2026-11-27"
+  "m": "addf2b88b77f",
+  "d": "2026-11-28"
  },
  "arquivo/2024-12.html": {
   "m": "e466686a9d72",
@@ -76,12 +76,12 @@
   "d": "2026-11-13"
  },
  "arquivo/2026-11.html": {
-  "m": "56a610368454",
-  "d": "2026-11-27"
+  "m": "d2a305d62f32",
+  "d": "2026-11-28"
  },
  "busca.html": {
-  "m": "293b75efa5f6",
-  "d": "2026-11-27"
+  "m": "ac0a42c660a2",
+  "d": "2026-11-28"
  },
  "cortes.html": {
   "m": "2dee98c5f749",
@@ -167,6 +167,10 @@
   "m": "07860b21afad",
   "d": "2026-11-18"
  },
+ "gta6-novidades/gta-6-e-oficial-nao-da-para-trair-a-lucia.html": {
+  "m": "fd69f51d287d",
+  "d": "2026-11-28"
+ },
  "gta6-novidades/gta-6-entra-no-the-game-awards-2026-por-um-dia.html": {
   "m": "248851ca39d4",
   "d": "2026-11-20"
@@ -226,6 +230,10 @@
  "gta6-novidades/gta-6-pode-passar-de-100-horas-com-tudo-o-que-tem.html": {
   "m": "14ddfb166c51",
   "d": "2026-11-18"
+ },
+ "gta6-novidades/gta-6-por-que-nao-da-para-apostar-nos-cassinos.html": {
+  "m": "ebc77c54848a",
+  "d": "2026-11-28"
  },
  "gta6-novidades/gta-6-pre-venda-no-ps5-supera-o-xbox-diz-levantamento.html": {
   "m": "11b7a2f72268",
@@ -324,8 +332,8 @@
   "d": "2026-11-18"
  },
  "gta6-novidades/gta6-atividades-secundarias.html": {
-  "m": "faa694af7e88",
-  "d": "2026-11-18"
+  "m": "8a14d31a1b61",
+  "d": "2026-11-28"
  },
  "gta6-novidades/gta6-celular.html": {
   "m": "517da75cee4d",
@@ -336,8 +344,8 @@
   "d": "2026-11-18"
  },
  "gta6-novidades/gta6-moralidade-e-relacionamento.html": {
-  "m": "a3a82477e018",
-  "d": "2026-11-18"
+  "m": "27178547e96c",
+  "d": "2026-11-28"
  },
  "gta6-novidades/gta6-mundo-vivo.html": {
   "m": "6e74c716cf53",
@@ -400,12 +408,12 @@
   "d": "2026-11-18"
  },
  "gta6.html": {
-  "m": "8a698a686306",
-  "d": "2026-11-27"
+  "m": "ebc6665d22fc",
+  "d": "2026-11-28"
  },
  "index.html": {
-  "m": "15badc857487",
-  "d": "2026-11-27"
+  "m": "4c41d3f7744f",
+  "d": "2026-11-28"
  },
  "lancamentos.html": {
   "m": "582c18a36519",
@@ -480,8 +488,8 @@
   "d": "2026-10-24"
  },
  "noticias.html": {
-  "m": "67dc807876f7",
-  "d": "2026-11-27"
+  "m": "bf0a134fda2f",
+  "d": "2026-11-28"
  },
  "noticias/1666-amsterdam-chegou-ao-acesso-antecipado-em-25-de-agosto.html": {
   "m": "73b1fc249928",
@@ -1180,8 +1188,16 @@
   "d": "2026-11-27"
  },
  "noticias/ragnarok-por-que-existem-tantas-versoes-do-jogo.html": {
-  "m": "2e93f8558c8b",
-  "d": "2026-11-27"
+  "m": "a88e7527858f",
+  "d": "2026-11-28"
+ },
+ "noticias/ragnarok-yggdrasil-chega-ao-brasil-em-3-de-dezembro.html": {
+  "m": "e0de9477f836",
+  "d": "2026-11-28"
+ },
+ "noticias/ragnarok-yggdrasil.html": {
+  "m": "f66e01f87f55",
+  "d": "2026-11-28"
  },
  "noticias/red-dead-redemption-2-ganha-mod-com-sistema-nemesis.html": {
   "m": "fce0ec79b150",
@@ -1999,6 +2015,10 @@
   "m": "4f57292f2407",
   "d": "2026-11-27"
  },
+ "tag/ragnarok-yggdrasil.html": {
+  "m": "1f4043c7dcc2",
+  "d": "2026-11-28"
+ },
  "tag/resident-evil-6.html": {
   "m": "3bd51e845123",
   "d": "2026-11-18"
@@ -2076,8 +2096,8 @@
   "d": "2026-11-18"
  },
  "tags.html": {
-  "m": "f90da1d65dc8",
-  "d": "2026-11-27"
+  "m": "94ea8a00085e",
+  "d": "2026-11-28"
  },
  "termos-tiktok.html": {
   "m": "c1a0d43dd9c1",
@@ -2092,12 +2112,12 @@
   "d": "2026-10-24"
  },
  "wiki.html": {
-  "m": "45fff1cbeccf",
-  "d": "2026-11-27"
+  "m": "096f71b42afa",
+  "d": "2026-11-28"
  },
  "wiki/gta.html": {
-  "m": "b85f6cf16d86",
-  "d": "2026-11-27"
+  "m": "3680b56f9261",
+  "d": "2026-11-28"
  },
  "wiki/resident-evil.html": {
   "m": "14d4b335a447",

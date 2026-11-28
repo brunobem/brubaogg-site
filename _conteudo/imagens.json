@@ -5231,6 +5231,227 @@
    "fonte": "newsletter.jornaldosjogos.com.br"
   }
  },
+ "acHajJeqGpk": {
+  "thumb": {
+   "h": "ccb2d5f0",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    960,
+    1280
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "17bf4494",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    800,
+    1080
+   ],
+   "nome": "card.png"
+  },
+  "img-2": {
+   "h": "8eebf9d6",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-3": {
+   "h": "808b132e",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-4": {
+   "h": "7e734273",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-4_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-5": {
+   "h": "2e7fa769",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-5_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-6": {
+   "h": "4f7fb78e",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-6_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-7": {
+   "h": "297bc4be",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-7_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-8": {
+   "h": "5af06614",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-8_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-9": {
+   "h": "1c3d23f0",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-9_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-10": {
+   "h": "ed206abd",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-10_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-11": {
+   "h": "3bb56957",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-11_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-12": {
+   "h": "62eb07fc",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-12_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-13": {
+   "h": "721d12f8",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-13_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-14": {
+   "h": "75c4e980",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-14_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-15": {
+   "h": "c995eb3b",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-15_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-16": {
+   "h": "2af060dd",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-16_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  }
+ },
  "anQ5KleNFck": {
   "thumb": {
    "h": "1408699c",
