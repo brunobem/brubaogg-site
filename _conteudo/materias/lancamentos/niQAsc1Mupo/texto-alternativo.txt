@@ -1,0 +1,12 @@
+Card.png: Arte vertical com o Rayman correndo em primeiro plano, um guerreiro alado com lança diante de um castelo em chamas ao fundo, Bruno Bem com a mão no queixo no canto de baixo e o texto "10 jogos pra dezembro, o Rayman voltou!"
+Thumb.png: Rayman correndo à esquerda, um guerreiro alado com lança sobre a muralha de um castelo em chamas, uma personagem e sua montaria diante de um arco de pedra, Bruno Bem com a mão no queixo à direita e o texto "10 jogos pra dezembro, o Rayman voltou!"
+img-2_steampowered.com.jpg: Rayman, refeito em 3D, olha assustado ao lado de Murfy e de Barbara, a guerreira ruiva de capacete com asas, num cenário de ruínas em Rayman Legends Retold
+img-3_steampowered.com.jpg: Eline e uma aliada de espadas em punho enfrentam monstros de tronco e raiz com olhos laranja brilhando, num campo colorido de Edge of Memories
+img-4_steampowered.com.jpg: Esquadrão de Space Marines de armadura vermelha avança ao lado de uma cápsula de desembarque aberta, com fogo e fumaça no campo de batalha de Warhammer 40,000: Dawn of War IV
+img-5_steampowered.com.jpg: Dois jogadores disputam a bola num carrinho em campo de grama, com outros jogadores correndo e casas coloridas de morro ao fundo, em Freestyle Football 2
+img-6_steampowered.com.jpg: Visão em primeira pessoa de Garrett com o arco apontado para uma tocha na parede de pedra; no canto, o texto "Water Arrow" e a barra de vida, em Thief: The Dark Project Remastered
+img-7_play.google.com.jpg: Arte de Petit Planet com uma menina e vizinhos peludos sobre um planetinha verde no espaço estrelado, o logo do jogo e o texto "Seu pequeno planeta. Seu próprio universo!"
+img-8_nintendo.com.jpg: Dois caçadores com espada gigante e besta montados em suas montarias, perseguidos por um monstro coberto de escamas e espinhos, com o logo de Monster Hunter Wilds
+img-9_steampowered.com.jpg: Banda tocando num palco com grafite para uma plateia, com a pista de notas coloridas e a pontuação na tela de Stage Tour
+img-10_steampowered.com.jpg: Vista de cima de uma luta em Path of Exile 2, com explosões de fogo e um raio cruzando o chão de pedra; no topo, a barra do chefe "Phanos, Last Disciple of Auria"
+img-11_elementagames.com.jpg: Personagem de cabelo prateado, chapéu e manopla de metal estende o braço numa rua escura de Silver Palace

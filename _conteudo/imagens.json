@@ -7181,6 +7181,162 @@
    "nome": "card.png"
   }
  },
+ "niQAsc1Mupo": {
+  "thumb": {
+   "h": "463548fc",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    960,
+    1280
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "3a98ecce",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    800,
+    1080
+   ],
+   "nome": "card.png"
+  },
+  "img-2": {
+   "h": "c3bff79b",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-3": {
+   "h": "30dc7273",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-4": {
+   "h": "7db3f591",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-4_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-5": {
+   "h": "23ca5f29",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-5_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-6": {
+   "h": "8ecb6360",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-6_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-7": {
+   "h": "6aabb6fa",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-7_play.google.com.jpg",
+   "fonte": "play.google.com"
+  },
+  "img-8": {
+   "h": "a2678528",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-8_nintendo.com.jpg",
+   "fonte": "nintendo.com"
+  },
+  "img-9": {
+   "h": "20c93637",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-9_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-10": {
+   "h": "796cb688",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-10_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-11": {
+   "h": "e74b2598",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-11_elementagames.com.jpg",
+   "fonte": "elementagames.com"
+  }
+ },
  "nmw4iMidUUk": {
   "thumb": {
    "h": "5c1bd48c",
