@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Arte de GTA 5 com Franklin, Trevor e Michael armados diante de prédios de Los Santos, com o logotipo da Steam e o selo BGG. Texto na arte: "GTA 5 OU RED DEAD?" e "BRUBAOGG".
+Thumb.png: Versão vertical da arte de GTA 5 com Trevor em destaque, Franklin e Michael, o logotipo da Steam e o selo BGG. Texto na arte: "GTA 5 OU RED DEAD?" e "BRUBAOGG".
+img-1_steampowered.com.jpg: Arte oficial do Steam Awards 2026, em fundo amarelo, com personagens desenhados flutuando ao lado de uma trombeta. Texto na arte: "THE STEAM AWARDS 2026" e "NOMINATE YOUR FAVORITE GAMES".
+img-2_pcgamer.com.png: Tela da Steam com as capas dos dez candidatos ao Hall da Fama, cada uma com o ano da edição e um botão "Nominate": GTA V, The Witcher 3, PUBG, Sekiro, Red Dead Redemption 2, Resident Evil Village, Elden Ring, Baldur's Gate 3, Black Myth: Wukong e Hollow Knight: Silksong.
+img-3_steampowered.com.jpg: Cena de Red Dead Redemption 2 com Arthur Morgan de chapéu e camisa azul, em close, numa paisagem enevoada.

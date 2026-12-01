@@ -1,0 +1,5 @@
+Thumb.png: Arte vertical com o topo de um Xbox Series X em verde, cheio de furos de ventilação, o logo do Xbox e o texto Xbox online grátis?, BRUBAOGG.
+Card.png: Arte com o topo de um Xbox Series X em verde, cheio de furos de ventilação, o logo do Xbox e o texto Xbox online grátis?, BRUBAOGG.
+img-1_news.xbox.com.jpg: Logo do Project Helix, um símbolo branco arredondado sobre fundo preto com o nome Project Helix embaixo.
+img-2_news.xbox.com.jpg: Funcionários do Xbox assistindo a uma apresentação num palco redondo, sentados no térreo e debruçados nos andares de um prédio com vários níveis.
+img-3_flowgames.gg.jpg: Logo do Xbox em verde brilhante, flutuando sobre fundo preto com um reflexo de luz verde embaixo.

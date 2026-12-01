@@ -1,0 +1,41 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-01",
+  "publicar_em": "2026-12-03T11:00:00-03:00",
+  "titulo": "Xbox Project Helix sem online pago? O que diz o rumor",
+  "resumo": "Um rumor diz que o próximo Xbox não cobraria pelo online, mas o plano pode ter mudado. Foi a Microsoft que começou a cobrança: se tirar, é um golaço.",
+  "tags": [
+    "Xbox"
+  ],
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Flow Games",
+      "url": "https://flowgames.gg/xbox-project-helix-pode-largar-online-pago/"
+    },
+    {
+      "nome": "Insider Gaming",
+      "url": "https://insider-gaming.com/xbox-eliminating-paid-multiplayer/"
+    },
+    {
+      "nome": "Kotaku",
+      "url": "https://kotaku.com/next-gen-xbox-paid-multiplayer-game-pass-2000639263"
+    },
+    {
+      "nome": "GameSpot",
+      "url": "https://www.gamespot.com/articles/xbox-live-drops-subscription-requirement-for-free-to-play-games-today/1100-6490426/"
+    },
+    {
+      "nome": "Wccftech",
+      "url": "https://wccftech.com/xbox-asha-sharma-memory-crisis-project-helix-price/amp/"
+    }
+  ],
+  "corpo": [
+    "O próximo Xbox pode deixar de cobrar pelo multiplayer, mas por enquanto é rumor. Desde outubro de 2025, o jornalista Jez Corden, do Windows Central, dizia que o plano para o Project Helix, a nova geração do Xbox, era não cobrar mais assinatura para jogar online. Em 23 de novembro de 2026, o Insider Gaming repercutiu uma atualização dele, com base em fontes anônimas. A Microsoft não confirmou nem comentou.",
+    "E a atualização tem um detalhe que pouca gente está contando. O plano de online grátis seria da gestão anterior, de Phil Spencer e Sarah Bond, quando o Helix seria praticamente um PC gamer, com loja de PC e tudo. Com a Asha Sharma no comando do Xbox, o Helix estaria sendo pensado mais como um console tradicional que também roda jogo de PC. E, nesse caminho, o online pago continuaria.",
+    "A própria Asha Sharma já descreveu o Helix como uma família de aparelhos, não um console só. O hardware de teste para desenvolvedores só sai em 2027, ainda sem data de lançamento nem preço, e ela já disse que a crise no preço das memórias pesa na conta. Com peça cara, a Microsoft tem motivo para não abrir mão de receita.",
+    "Muita gente não lembra, mas quem começou a cobrança foi a própria Microsoft: o Xbox Live chegou em 2002, no primeiro Xbox, cobrando pelo multiplayer. A Sony só foi atrás no PlayStation 4, em 2013, porque no PlayStation 3 o online era grátis, e a Nintendo começou a cobrar com o Switch, em 2018. A Microsoft já afrouxou a regra: desde abril de 2021, jogos gratuitos rodam online sem assinatura, e no PC o online do Xbox sempre foi grátis.",
+    "Para mim, comprar um console e ainda ter que pagar assinatura para jogar online com os amigos é intragável. Se a Microsoft tirar essa cobrança, é um golaço: ela criou, as concorrentes copiaram, e ela seria a primeira a tirar. Se a Microsoft começou esse problema, ela que tem que terminar. E faz diferença: eu acho que muita gente poderia migrar do PlayStation para o Xbox só por isso."
+  ]
+}

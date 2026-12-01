@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Arte de GTA 6 com dois tornados sobre o mar perto de uma ponte e de ilhas com vegetação, o logotipo de Grand Theft Auto VI e o selo BGG. Texto na arte: "CADÊ A CHUVA?!" e "BRUBAOGG".
+Thumb.png: Versão vertical da arte com o tornado sobre o mar, o logotipo de Grand Theft Auto VI e o selo BGG. Texto na arte: "CADÊ A CHUVA?!" e "BRUBAOGG".
+img-1_gameinformer.com.jpg: Cena de GTA 6 com um hidroavião sobrevoando a costa de Leonida, com nuvens carregadas e raios ao fundo sobre a cidade e o mar azul-turquesa.
+img-2_brubaogg.com.br.png: Cena de gameplay de GTA 6 com uma picape vermelha numa avenida movimentada, céu com muitas nuvens e o GPS no canto da tela.
+img-3_rockstargames.com.jpg: Vista aérea de Vice City em GTA 6 ao anoitecer, com prédios iluminados, canais e céu roxo com nuvens.

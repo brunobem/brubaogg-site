@@ -1,0 +1,42 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-01",
+  "publicar_em": "2026-12-03T07:00:00-03:00",
+  "titulo": "Steam: Mercado da Comunidade ganha novo layout",
+  "resumo": "A Valve refez a página do Mercado da Steam e deixou mudar o preço sem tirar o anúncio. Para mim, tem algo estranho em tanta mudança, mas é incrível.",
+  "tags": [
+    "Steam",
+    "Counter-Strike 2"
+  ],
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Flow Games",
+      "url": "https://flowgames.gg/steam-atualiza-mercado-da-comunidade-com-novo-layout/"
+    },
+    {
+      "nome": "Rock Paper Shotgun",
+      "url": "https://www.rockpapershotgun.com/valve-push-on-with-their-steam-improvements-by-revamping-the-community-market-home-page-and-adding-a-watchlist-to-it-so-youre-bookmarks-will-be-a-lot-lighter"
+    },
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/valve-made-more-than-27-million-unique-images-for-counter-strike-listings-as-part-of-its-new-major-update-to-steams-community-market/"
+    },
+    {
+      "nome": "Tech Times",
+      "url": "https://www.techtimes.com/articles/322114/20260729/valve-closes-cs2-vacnet-bypass-that-let-rage-cheats-evade-ai-detection-months.htm"
+    },
+    {
+      "nome": "Suporte Steam",
+      "url": "https://help.steampowered.com/faqs/view/61F0-72B7-9A18-C70B"
+    }
+  ],
+  "corpo": [
+    "Tem alguma coisa acontecendo na Valve. Em 24 de novembro de 2026, o Mercado da Comunidade da Steam ganhou mais uma atualização. A página inicial do Mercado foi refeita para carregar mais rápido e mostrar itens mais relevantes, e a parte de itens em alta agora mostra só o que tem ligação com os jogos que você anda jogando. Também chegou uma lista de interesses, para salvar anúncios específicos e filtros de busca.",
+    "Tem mais. Dá para mudar o preço de um item já anunciado sem tirar o anúncio e criar outro: é só abrir o anúncio e trocar o valor. Uma seção nova junta os itens da comunidade, como cartas colecionáveis, emoticons e planos de fundo, e destaca a insígnia que você tiver em progresso. E quem usa o autenticador móvel do Steam Guard ficou com menos trabalho para confirmar anúncios no celular.",
+    "E não é a primeira mexida do ano. Em maio, o Mercado ganhou uma reforma grande, com imagens maiores, gráfico de preço com volume de vendas e filtros novos. Só para o Counter-Strike, a Valve gerou mais de 27 milhões de imagens para mostrar o desgaste e o padrão de cada skin. Em junho, a página inicial da loja mudou para todo mundo. E em julho, no anti-cheat do CS2, a Valve fechou uma brecha que deixava trapaceiros escaparem do VACnet.",
+    "O Mercado também é dinheiro. A cada venda, a Steam fica com uma taxa de 5%, e o jogo pode cobrar a dele, que no CS2 é de 10%. Como a Valve é dona da Steam e do CS2, uns 15% de cada skin de CS vendida ficam com ela. Então um mercado mais fácil de usar é bom para quem compra e vende, e é bom para a Valve.",
+    "Para mim, tem algo estranho aí. A Valve está trazendo muito mais benefício do que ela já trazia, e ela costuma ficar muito tempo em silêncio. Agora está se mexendo em tudo ao mesmo tempo: loja, anti-cheat e Mercado. Não tenho prova de nenhuma segunda intenção, é só a minha leitura. E, sendo sincero, é incrível. Que continue assim, Valve."
+  ]
+}

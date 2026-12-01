@@ -1,0 +1,40 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-01",
+  "publicar_em": "2026-12-02T07:00:00-03:00",
+  "titulo": "Steam Awards 2026: GTA 5 ou Red Dead 2 no Hall da Fama?",
+  "resumo": "A 10ª edição do Steam Awards põe os jogos do ano da década frente a frente. Meu palpite: a briga é entre GTA 5 e Red Dead 2.",
+  "tags": [
+    "Steam",
+    "GTA 5",
+    "Red Dead Redemption 2"
+  ],
+  "assunto": "steam-awards-2026",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/2026-steam-awards-pit-the-goty-winners-of-the-past-10-years-against-each-other-in-an-all-out-battle-for-supremacy/"
+    },
+    {
+      "nome": "AccountShark",
+      "url": "https://accountshark.net/blog/steam-awards-2026-nominations-hall-of-fame-award-categories-deadline-voting-dates"
+    },
+    {
+      "nome": "Critical Hits",
+      "url": "https://criticalhits.com.br/games/steam-awards-2026-ganha-duas-categorias-ineditas/"
+    },
+    {
+      "nome": "PC Gamer (Steam Awards 2025)",
+      "url": "https://www.pcgamer.com/gaming-industry/events-conferences/steam-awards-2025-give-game-of-the-year-to-hollow-knight-silksong"
+    }
+  ],
+  "corpo": [
+    "GTA 5 ou Red Dead Redemption 2? A Steam vai colocar os dois frente a frente numa briga de verdade. O Steam Awards chega à 10ª edição em 2026 e, para comemorar, a Valve criou uma categoria nova, o Hall da Fama: os jogos que levaram o prêmio principal nesses dez anos disputam entre si o título de melhor da década. Eu gosto muito desse tipo de evento, porque é quase um evento da comunidade: a Valve está no meio, mas quem indica e vota são os jogadores.",
+    "A lista tem GTA 5, The Witcher 3: Wild Hunt, PUBG: Battlegrounds, Sekiro: Shadows Die Twice, Red Dead Redemption 2, Resident Evil Village, Elden Ring, Baldur's Gate 3, Black Myth: Wukong e Hollow Knight: Silksong. É muito jogo bom. Um detalhe: as duas primeiras edições, de 2016 e 2017, não tinham categoria de jogo do ano, então GTA 5 e The Witcher 3 entraram pelos prêmios que ocupavam esse lugar na época.",
+    "O Silksong é o mais novo da lista. Lançado em 4 de setembro de 2025, foi o jogo do ano do Steam Awards de 2025, à frente de Clair Obscur: Expedition 33. O Wukong levou o prêmio em 2024. Confesso que o Wukong na lista me surpreendeu bastante, e o Resident Evil Village também.",
+    "As indicações foram de 23 a 30 de novembro de 2026, e a votação dos finalistas abre em 17 de dezembro, junto com a Promoção de Inverno da Steam. Pode votar qualquer conta que não seja limitada, ou seja, que já gastou pelo menos 5 dólares na loja. A edição tem 14 categorias, e o GTA 6 fica de fora de todas, porque não tem versão na Steam. A Valve ainda não disse se o Hall da Fama vai levar os dez jogos à votação ou só cinco finalistas, como as outras categorias.",
+    "Agora, meu palpite. O GTA 5 tem mais de dez anos e continua sendo jogado até hoje. O Red Dead 2 é aquele mundo que todo mundo lembra e, para mim, chega a ser mais imersivo que o GTA 6. Por isso eu acho que a luta de verdade está entre os dois jogos da Rockstar. Mas é palpite: Elden Ring e Baldur's Gate 3 têm comunidades enormes, e o Silksong acabou de mostrar muita força no último prêmio."
+  ]
+}

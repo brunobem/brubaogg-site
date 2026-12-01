@@ -1,0 +1,38 @@
+{
+  "formato": "short",
+  "categoria": "gta6-novidades",
+  "publicado": "2026-12-01",
+  "publicar_em": "2026-12-02T15:00:00-03:00",
+  "titulo": "GTA 6 no PC: projeto pirata Leonida sai do ar",
+  "resumo": "O Projeto Leonida, que tentava levar o GTA 6 vazado de Xbox para o PC, acabou. Para mim, a corrida continua: todo mundo quer jogar GTA 6.",
+  "tags": [
+    "GTA 6"
+  ],
+  "assunto": "gta6-no-pc",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Omelete",
+      "url": "https://www.omelete.com.br/gta-6/gta-6-pc-rockstar-derruba-projeto-pirata-leonida"
+    },
+    {
+      "nome": "Decrypt",
+      "url": "https://decrypt.co/383860/gta-6-pc-ports-nuked-just-days-before-devs-expected-it-to-be-playable"
+    },
+    {
+      "nome": "Yahoo Tech",
+      "url": "https://tech.yahoo.com/gaming/articles/rockstar-nukes-15-old-gta-152403879.html"
+    },
+    {
+      "nome": "TorrentFreak",
+      "url": "https://torrentfreak.com/take-two-expands-gta-6-leak-hunt-with-dmca-subpoenas/"
+    }
+  ],
+  "corpo": [
+    "A corrida para rodar o GTA 6 no PC teve a primeira baixa. O Projeto Leonida, o maior grupo de fãs que tentava adaptar a versão vazada do jogo de Xbox para o computador, acabou. O servidor no Discord saiu do ar, o repositório no GitHub também, e o líder do projeto, que usa o nome NotRexed, anunciou o fim no X. Segundo ele, foi a Rockstar que derrubou o servidor. A Rockstar não comentou.",
+    "Para entender: o hacker CyberLeek soltou a versão completa do GTA 6 de Xbox, da build que ele tinha, e depois soltou até o executável, o arquivo que faz o jogo abrir. Aí um grupo de gente que entende do assunto, desenvolvedores mesmo, montou o Projeto Leonida para recompilar o jogo para o PC, usando ferramentas de inteligência artificial para ajudar. Eles chegaram a mostrar o GTA 6 abrindo num computador, mas o jogo travava logo depois, numa tela preta.",
+    "A derrubada veio só um dia depois de o executável vazar. O NotRexed diz ter 15 anos e contou que a ação da Rockstar foi parte do motivo para encerrar; a outra parte foi a dificuldade de conciliar o projeto com a escola. Outros servidores ligados a ports feitos com ajuda de inteligência artificial também fecharam, mas o Leonida era o maior e mais conhecido, e há outros projetos por aí.",
+    "Não é a primeira vez que a dona do GTA vai atrás de vazamento. Em agosto de 2026, a Take-Two pediu na justiça americana, pela lei de direitos autorais, dados à Microsoft e ao Discord sobre quem vazou o jogo, e depois estendeu os pedidos ao X e ao YouTube. E a versão oficial de PC segue sem anúncio: o GTA 6 saiu em 19 de novembro só para PlayStation 5 e Xbox Series X|S. Vale lembrar que mexer com jogo vazado é pirataria.",
+    "Para mim, começou oficialmente: os cavalos já estão posicionados na raia, de um lado os hackers e do outro a Rockstar. Ela derrubou um projeto, mas eu acho que a corrida provavelmente continua. Não sei se a Rockstar consegue fazer como a Sony e a Nintendo e derrubar todo mundo. O que tudo isso mostra é que todo mundo quer jogar GTA 6, inclusive quem só tem computador e continua de fora, olhando os outros jogarem."
+  ]
+}

@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Ilustração de GTA 6 com um homem de barba grisalha e camisa florida apoiado numa mesa com um mapa e garrafas, num galpão de barcos, com o logotipo de Grand Theft Auto VI e o selo BGG. Texto na arte: "FUROU A BOLHA!" e "BRUBAOGG".
+Thumb.png: Versão vertical da ilustração do homem de camisa florida apoiado na mesa, com o logotipo de Grand Theft Auto VI e o selo BGG. Texto na arte: "FUROU A BOLHA!" e "BRUBAOGG".
+img-1_blog.playstation.com.jpg: Mosaico de ilustrações de GTA 6 em volta do logotipo de Grand Theft Auto VI, com Jason e Lucia, um helicóptero, uma lancha, um jacaré, um carro esportivo amarelo e uma moto.
+img-2_rockstargames.com.jpg: Ilustração oficial de GTA 6 com Jason de pé segurando uma pistola e Lucia sentada no capô de um carro vermelho, ao pôr do sol, com palmeiras e prédios ao fundo.
+img-3_brubaogg.com.br.png: Cena de gameplay de GTA 6 com um carro vermelho antigo estacionado na frente de um mercado 24/7 ao pôr do sol, com o GPS no canto da tela.

@@ -1,0 +1,6 @@
+Thumb.png: Arte vertical com uma moça de camisa de futebol número 15 encostada num carro esportivo estampado, o logo do GTA VI e o texto Derrubou tudo!, BRUBAOGG.
+Card.png: Arte com uma moça de camisa de futebol número 15 encostada num carro esportivo estampado diante de uma loja, o logo do GTA VI e o texto Derrubou tudo!, BRUBAOGG.
+img-1_rockstargames.com.jpg: Jason e Lucia armados numa varanda, com a cidade de Vice City e um helicóptero ao fundo ao entardecer, em arte oficial do GTA 6.
+img-2_rockstargames.com.jpg: Colagem oficial do GTA 6 com o logo do jogo no centro, Jason e Lucia, uma lancha, um jacaré, uma moto empinando e outros personagens.
+img-3_rockstargames.com.jpg: Vista noturna do porto e dos prédios de Vice City iluminados, com barcos na água, em imagem oficial do GTA 6.
+img-4_brubaogg.com.br.png: Jason de quadriciclo numa rua de terra com palmeiras, passando por um policial, com o minimapa e a indicação Vire à esquerda na tela, na gameplay do GTA 6.

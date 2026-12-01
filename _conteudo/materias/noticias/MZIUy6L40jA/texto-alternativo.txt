@@ -1,0 +1,10 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Montagem com a foto de uma mulher de cabelo cacheado e blusa branca à esquerda e a Mandy, personagem de GTA 6, à direita, num quintal com cerca de arame, com o logotipo de Grand Theft Auto VI e o selo BGG. Texto na arte: "FINGEM SER ELA!" e "BRUBAOGG".
+Thumb.png: Versão vertical com a foto da mulher de cabelo cacheado e blusa branca, o logotipo de Grand Theft Auto VI e o selo BGG. Texto na arte: "FINGEM SER ELA!" e "BRUBAOGG".
+img-1_insider-gaming.com.png: Cena de GTA 6 na cozinha da Mandy: ela de biquíni, em pé ao lado da bancada, enquanto Jason, de boné, mexe no encanamento embaixo da pia.
+img-2_rockstargames.com.jpg: Ilustração oficial de GTA 6 com Jason de pé segurando uma pistola e Lucia sentada no capô de um carro vermelho, ao pôr do sol, com palmeiras e prédios ao fundo.
+img-3_rockstargames.com.jpg: Cena oficial de GTA 6 com um casal abraçado, encostado num carro esportivo verde, numa rua à beira da praia com prédios altos ao fundo.
+img-4_brubaogg.com.br.png: Cena de gameplay de GTA 6 na casa da Mandy: ela na cozinha, de corpo inteiro, e Jason de costas, com as opções do jogo FALAR, ZOMBAR e MANDY no canto da tela.
+img-5_brubaogg.com.br.png: Cena de gameplay de GTA 6 com a Mandy no jardim de casa conversando com Jason, de costas, e a legenda do jogo: "Não sou seu senhorio, Mandy... e eu tava falando dos seus vizinhos."

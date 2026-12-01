@@ -1,0 +1,5 @@
+Thumb.png: Arte vertical com a tela do Mercado da Comunidade da Steam cheia de caixas de CS ao fundo, o logo da Steam e o texto Derrubou tudo!, BRUBAOGG.
+Card.png: Arte com a tela do Mercado da Comunidade da Steam cheia de caixas de CS ao fundo, o logo da Steam e o texto Derrubou tudo!, BRUBAOGG.
+img-1_rockpapershotgun.com.jpg: Nova página inicial do Mercado da Comunidade da Steam, com o filtro por jogo, os anúncios ativos e o quadro My Watchlist, a lista de interesses.
+img-2_pcgamer.com.jpg: Página de um item do Mercado da Steam na reforma de maio, com o fuzil AK-47 Ice Coaled do Counter-Strike em imagem grande e a lista de adesivos ao lado.
+img-3_steampowered.com.jpg: Cinco soldados do Counter-Strike 2 armados numa rua de pedra, com os nomes das equipes no alto e o logo CS2 no canto.
