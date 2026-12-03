@@ -1201,6 +1201,71 @@
    "fonte": "flowgames.gg"
   }
  },
+ "4pXZ9uow2Nk": {
+  "thumb": {
+   "h": "3c679aca",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    960,
+    1280
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "4bf161fb",
+   "w": 1080,
+   "a": 1920,
+   "ls": [
+    480,
+    640,
+    800,
+    1080
+   ],
+   "nome": "card.png"
+  },
+  "img-1": {
+   "h": "27088a71",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-2": {
+   "h": "48f6b90c",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-3": {
+   "h": "0362c364",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  }
+ },
  "5DAEdoWzfFU": {
   "thumb": {
    "h": "7b8772da",
