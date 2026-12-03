@@ -4,8 +4,8 @@
   "d": "2026-10-24"
  },
  "arquivo.html": {
-  "m": "7f36e3ebf14a",
-  "d": "2026-11-30"
+  "m": "e73600535e20",
+  "d": "2026-12-03"
  },
  "arquivo/2024-12.html": {
   "m": "e466686a9d72",
@@ -76,12 +76,16 @@
   "d": "2026-11-13"
  },
  "arquivo/2026-11.html": {
-  "m": "ffbcbea80558",
-  "d": "2026-11-30"
+  "m": "ac4b01be4fc3",
+  "d": "2026-12-03"
+ },
+ "arquivo/2026-12.html": {
+  "m": "aba5b42071fd",
+  "d": "2026-12-03"
  },
  "busca.html": {
-  "m": "bf1a9fbe93b1",
-  "d": "2026-11-30"
+  "m": "fa04bbff3f97",
+  "d": "2026-12-03"
  },
  "cortes.html": {
   "m": "2dee98c5f749",
@@ -115,6 +119,10 @@
   "m": "386bcefb6603",
   "d": "2026-11-26"
  },
+ "gta6-novidades/gta-6-a-fama-da-mandy-virou-problema-para-a-atriz.html": {
+  "m": "ffde8247c9ae",
+  "d": "2026-12-02"
+ },
  "gta6-novidades/gta-6-anitta-vira-a-dra-nita-na-radio-the-wipe.html": {
   "m": "e5012a6c6fea",
   "d": "2026-11-24"
@@ -136,8 +144,8 @@
   "d": "2026-11-18"
  },
  "gta6-novidades/gta-6-bate-recorde-na-twitch-e-eu-nao-esperava-menos.html": {
-  "m": "7abe9098fc9a",
-  "d": "2026-11-29"
+  "m": "a6d0634dd20a",
+  "d": "2026-12-03"
  },
  "gta6-novidades/gta-6-carros-reais-com-visual-do-jogo-rodam-em-miami.html": {
   "m": "c7145e77c10c",
@@ -183,6 +191,10 @@
   "m": "e5cf2dfc9511",
   "d": "2026-11-18"
  },
+ "gta6-novidades/gta-6-furou-a-bolha-recorde-de-jogadores-no-ps5.html": {
+  "m": "b216774ff1b6",
+  "d": "2026-12-01"
+ },
  "gta6-novidades/gta-6-game-informer-descreve-furacoes-e-tempestades.html": {
   "m": "0ef3e034be64",
   "d": "2026-11-18"
@@ -215,6 +227,10 @@
   "m": "98e5b75c42e0",
   "d": "2026-11-29"
  },
+ "gta6-novidades/gta-6-no-pc-projeto-pirata-leonida-sai-do-ar.html": {
+  "m": "7ad84e672589",
+  "d": "2026-12-02"
+ },
  "gta6-novidades/gta-6-no-xbox-one-jogo-chega-pela-nuvem-no-lancamento.html": {
   "m": "70e140c40eea",
   "d": "2026-11-20"
@@ -222,6 +238,10 @@
  "gta6-novidades/gta-6-o-assalto-a-banco-do-trailer-e-a-lucia.html": {
   "m": "c13807948fb2",
   "d": "2026-11-18"
+ },
+ "gta6-novidades/gta-6-o-clima-estava-quebrado-e-a-rockstar-corrigiu.html": {
+  "m": "f88273f9eecc",
+  "d": "2026-12-01"
  },
  "gta6-novidades/gta-6-o-joysystem-tem-jogos-que-parecem-completos.html": {
   "m": "c3333efb6558",
@@ -368,8 +388,8 @@
   "d": "2026-11-18"
  },
  "gta6-novidades/gta6-no-pc.html": {
-  "m": "49d4ccc9eeab",
-  "d": "2026-11-30"
+  "m": "094368637ef5",
+  "d": "2026-12-03"
  },
  "gta6-novidades/gta6-nota-99-metacritic.html": {
   "m": "862522b8bcf9",
@@ -382,6 +402,10 @@
  "gta6-novidades/gta6-radios-e-podcasts.html": {
   "m": "d29121503c0a",
   "d": "2026-11-27"
+ },
+ "gta6-novidades/gta6-recordes-de-lancamento.html": {
+  "m": "25eb860c5084",
+  "d": "2026-12-03"
  },
  "gta6-novidades/gta6-revista-love.html": {
   "m": "86913b363764",
@@ -424,12 +448,12 @@
   "d": "2026-11-18"
  },
  "gta6.html": {
-  "m": "8d2ab7dbd7f7",
-  "d": "2026-11-30"
+  "m": "ba39158eb511",
+  "d": "2026-12-03"
  },
  "index.html": {
-  "m": "19031f4e8fda",
-  "d": "2026-11-30"
+  "m": "1579bfde8396",
+  "d": "2026-12-03"
  },
  "lancamentos.html": {
   "m": "8105c28230f5",
@@ -512,8 +536,8 @@
   "d": "2026-10-24"
  },
  "noticias.html": {
-  "m": "989781bedd0c",
-  "d": "2026-11-30"
+  "m": "eb78ab4b0907",
+  "d": "2026-12-03"
  },
  "noticias/1666-amsterdam-chegou-ao-acesso-antecipado-em-25-de-agosto.html": {
   "m": "73b1fc249928",
@@ -843,6 +867,10 @@
   "m": "37cf4a0f5d01",
   "d": "2026-11-18"
  },
+ "noticias/fortnite-da-skin-dourada-gratis-no-fim-dos-capitulos.html": {
+  "m": "1563142e1778",
+  "d": "2026-12-03"
+ },
  "noticias/fortnite-salve-o-mundo-vira-gratuito-em-16-de-abril.html": {
   "m": "50e39d1b533e",
   "d": "2026-11-18"
@@ -890,6 +918,10 @@
  "noticias/gerente-do-xbox-desativa-conta-no-x-apos-falar-de-ia.html": {
   "m": "c8a6e69fa78a",
   "d": "2026-11-18"
+ },
+ "noticias/god-of-war-deborah-ann-woll-sera-a-faye-na-serie-do-prime.html": {
+  "m": "949f39348230",
+  "d": "2026-12-01"
  },
  "noticias/god-of-war-laufey-e-adiado-para-20-de-maio-de-2027.html": {
   "m": "733baa3bd03d",
@@ -1224,8 +1256,8 @@
   "d": "2026-11-28"
  },
  "noticias/red-dead-redemption-2-ganha-mod-com-sistema-nemesis.html": {
-  "m": "fce0ec79b150",
-  "d": "2026-11-18"
+  "m": "c2cf8ba60a83",
+  "d": "2026-12-03"
  },
  "noticias/remake-de-ocarina-of-time-ja-roda-fora-do-switch-2.html": {
   "m": "b53c9118260a",
@@ -1363,6 +1395,10 @@
   "m": "979faad83c5e",
   "d": "2026-11-18"
  },
+ "noticias/steam-awards-2026-gta-5-ou-red-dead-2-no-hall-da-fama.html": {
+  "m": "c9b35a4efbb7",
+  "d": "2026-12-02"
+ },
  "noticias/steam-clones-e-ia.html": {
   "m": "5c8cdaf31d32",
   "d": "2026-11-18"
@@ -1370,6 +1406,10 @@
  "noticias/steam-libera-conjuntos-de-conquistas-no-cliente-beta.html": {
   "m": "5caa86d94914",
   "d": "2026-11-18"
+ },
+ "noticias/steam-mercado-da-comunidade-ganha-novo-layout.html": {
+  "m": "51ce567b29d6",
+  "d": "2026-12-03"
  },
  "noticias/steam-verifica-idade-sem-documento-e-no-brasil.html": {
   "m": "93ef2c4ec769",
@@ -1510,6 +1550,10 @@
  "noticias/xbox-pergunta-se-fallout-e-minecraft-devem-ser-exclusivos.html": {
   "m": "752f28341506",
   "d": "2026-11-18"
+ },
+ "noticias/xbox-project-helix-sem-online-pago-o-que-diz-o-rumor.html": {
+  "m": "b4dba78872ae",
+  "d": "2026-12-03"
  },
  "noticias/xbox-testa-cobranca-por-hora-na-nuvem.html": {
   "m": "bf36d45461fa",
@@ -1944,8 +1988,8 @@
   "d": "2026-10-24"
  },
  "tag/counter-strike-2.html": {
-  "m": "6cdde97f0e36",
-  "d": "2026-11-18"
+  "m": "51784a24aa57",
+  "d": "2026-12-03"
  },
  "tag/cyberpunk-2077.html": {
   "m": "15b88d3ac8bd",
@@ -1972,8 +2016,8 @@
   "d": "2026-10-24"
  },
  "tag/fortnite.html": {
-  "m": "c079fab5d346",
-  "d": "2026-10-24"
+  "m": "a3fcb00759f4",
+  "d": "2026-12-03"
  },
  "tag/game-pass.html": {
   "m": "401911f26d45",
@@ -1984,8 +2028,8 @@
   "d": "2026-11-18"
  },
  "tag/god-of-war.html": {
-  "m": "70f2f898806c",
-  "d": "2026-11-18"
+  "m": "8cbe53de9701",
+  "d": "2026-12-03"
  },
  "tag/helldivers-2.html": {
   "m": "578e51e24a6c",
@@ -2047,6 +2091,10 @@
   "m": "1f4043c7dcc2",
   "d": "2026-11-28"
  },
+ "tag/red-dead-redemption-2.html": {
+  "m": "7aed891a80bc",
+  "d": "2026-12-03"
+ },
  "tag/resident-evil-6.html": {
   "m": "3bd51e845123",
   "d": "2026-11-18"
@@ -2076,8 +2124,8 @@
   "d": "2026-10-24"
  },
  "tag/steam.html": {
-  "m": "cdeac86cdeb1",
-  "d": "2026-11-20"
+  "m": "26e3d02ab5e6",
+  "d": "2026-12-03"
  },
  "tag/stellar-blade.html": {
   "m": "7fa3d3787e32",
@@ -2120,12 +2168,12 @@
   "d": "2026-11-20"
  },
  "tag/xbox.html": {
-  "m": "521c0b99e08a",
-  "d": "2026-11-18"
+  "m": "c3293d03339a",
+  "d": "2026-12-03"
  },
  "tags.html": {
-  "m": "251702715595",
-  "d": "2026-11-30"
+  "m": "ef1a99c66174",
+  "d": "2026-12-03"
  },
  "termos-tiktok.html": {
   "m": "c1a0d43dd9c1",
@@ -2140,12 +2188,12 @@
   "d": "2026-10-24"
  },
  "wiki.html": {
-  "m": "bcda90c7482e",
-  "d": "2026-11-30"
+  "m": "c02c184c0384",
+  "d": "2026-12-03"
  },
  "wiki/gta.html": {
-  "m": "f440a0a418d9",
-  "d": "2026-11-30"
+  "m": "2992d0e489cb",
+  "d": "2026-12-03"
  },
  "wiki/resident-evil.html": {
   "m": "14d4b335a447",

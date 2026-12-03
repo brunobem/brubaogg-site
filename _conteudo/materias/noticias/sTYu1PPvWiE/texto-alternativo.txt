@@ -1,0 +1,5 @@
+Thumb.png: Arte vertical com o robozinho Astro e o cachorro-robô do Astro Bot, o logo do jogo e o texto Port caseiro, BRUBAOGG.
+Card.png: Arte com o robozinho Astro e o cachorro-robô do Astro Bot, o logo do jogo e o texto Port caseiro, BRUBAOGG.
+img-1_playstation.com.jpg: Arte oficial do Astro Bot: o robozinho Astro voando no espaço sobre um deserto, cercado de outros robôs, alienígenas e um PS5, com o logo Astro Bot no centro.
+img-2_playstation.com.jpg: Cena do Astro Bot: o robozinho Astro pilota uma nave em forma de controle do PS5 sobre o mar azul, com ilhas e uma gaivota ao fundo.
+img-3_playstation.com.jpg: Cena do Astro Bot: o robozinho Astro corre por um riacho raso entre gramados, árvores de folhas cor-de-rosa e flamingos.

@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Arthur Morgan, de Red Dead Redemption 2, de costas, a cavalo, numa colina olhando um vale de deserto com rochas vermelhas e uma estrada de terra ao pôr do sol, com o logotipo de Red Dead Redemption II e o selo BGG. Texto na arte: "105 MIL JOGANDO" e "BRUBAOGG".
+Thumb.png: Versão vertical com Arthur Morgan a cavalo, de costas, diante do deserto ao pôr do sol, com o logotipo de Red Dead Redemption II e o selo BGG. Texto na arte: "105 MIL JOGANDO" e "BRUBAOGG".
+img-1_steampowered.com.jpg: Arthur Morgan, de Red Dead Redemption 2, de chapéu preto e camisa azul, olhando por cima do ombro numa floresta com neblina e uma cerca de madeira ao fundo.
+img-2_gtaboom.com.jpg: Jason e Lucia, de GTA 6, lado a lado: ela de rabo de cavalo e argolas, séria, com a mão no peito dele, que segura uma pistola; ao fundo, prédios de Vice City, um helicóptero e um barco da polícia.
+img-3_steampowered.com.jpg: Dois pistoleiros de Red Dead Redemption 2, com lenço cobrindo o rosto e chapéu, atirando com revólveres diante de um prédio de tijolos.

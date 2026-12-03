@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Rosto de uma mulher apavorada, de olhos arregalados, com duas mãos pálidas e enormes cobrindo as laterais do rosto, numa cena escura, com o logotipo da Kojima Productions e o selo BGG. Texto na arte: "MEDO À LA KOJIMA" e "BRUBAOGG".
+Thumb.png: Versão vertical com o rosto da mulher assustada em close, o logotipo da Kojima Productions e o selo BGG. Texto na arte: "MEDO À LA KOJIMA" e "BRUBAOGG".
+img-1_xbox.com.jpg: Logotipo de OD: Knock em branco sobre uma porta de madeira vermelha num corredor amarelado, com um tapete no chão. Texto na arte: "A HIDEO KOJIMA GAME", "OD" e "KNOCK".
+img-2_windowscentral.com.jpg: Hideo Kojima, de óculos e paletó preto, num estúdio todo branco ao lado de uma estátua em tamanho real do Ludens, o mascote branco de armadura da Kojima Productions.
+img-3_techradar.com.jpg: Close de uma personagem de OD, de cabelo curto e olhos azuis arregalados, com o rosto pálido e sardento, boca entreaberta, num fundo escuro.

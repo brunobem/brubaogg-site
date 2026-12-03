@@ -1,0 +1,5 @@
+Thumb.png: Arte vertical com um anão do World of Warcraft de barba longa, martelo e raios nas mãos, o logo do jogo e o texto Hora de dormir, BRUBAOGG.
+Card.png: Arte com um anão do World of Warcraft de barba longa, martelo e raios nas mãos numa floresta nevada, o logo do jogo e o texto Hora de dormir, BRUBAOGG.
+img-1_blizzard.com.jpg: Logo do World of Warcraft: Forever sobre um mapa azul de Azeroth.
+img-2_blizzard.com.jpg: Cena do World of Warcraft: Forever com dois personagens diante de uma tenda e uma fogueira, numa vila cercada de árvores.
+img-3_blizzard.com.jpg: Cena do World of Warcraft: Forever com um xamã anão lançando raios entre dois totens num campo cercado de pinheiros.

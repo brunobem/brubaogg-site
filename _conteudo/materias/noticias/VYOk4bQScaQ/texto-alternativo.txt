@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Personagem de Fortnite com máscara preta e prateada de contornos dourados e casaco preto de ombros com penas, contra um céu alaranjado, com o logotipo de Fortnite Festival e o selo BGG. Texto na arte: "FIM DOS CAPÍTULOS" e "BRUBAOGG".
+Thumb.png: Versão vertical com o personagem mascarado de Fortnite, de braços cruzados, o logotipo de Fortnite Festival e o selo BGG. Texto na arte: "FIM DOS CAPÍTULOS" e "BRUBAOGG".
+img-1_tbreak.com.jpg: Arte oficial do evento Out of Time, de Fortnite: o Capitão X mascarado sobre um baú acorrentado, cercado por um navio pirata, carros e dois personagens correndo, dentro de um relógio. Texto na arte: "THE END HAS NEVER SOUNDED SO GOOD", "FORTNITE OUT OF TIME CHAPTER FINALE" e "DOORS OPEN 1:20PM ET / EVENT STARTS 2:00PM ET SATURDAY, DECEMBER 5".
+img-2_gfuel.com.jpg: Arte dourada de Fortnite em estilo anime: o Capitão X em ouro atrás de um baú acorrentado com caveira, cercado por personagens como um tigre, uma pirata de cabelo azul-claro e um rapaz de óculos escuros. Texto na arte: "FORTNITE" e "TREASURE HUNTERS", também em japonês.
+img-3_games.gg.webp: Arte de Fortnite com Jonesy voando com uma picareta, um boneco LEGO, o urso rosa Líder da Equipe Fofinha tocando guitarra e um carro azul do Rocket League, num redemoinho de luzes roxas e azuis.

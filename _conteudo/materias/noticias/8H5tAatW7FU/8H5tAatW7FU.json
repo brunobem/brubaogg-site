@@ -1,0 +1,52 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-03",
+  "publicar_em": "2026-12-06T15:00:00-03:00",
+  "titulo": "ARC Raiders: PvE volta de vez em 8 de dezembro",
+  "resumo": "A Embark traz o PvE de vez ao ARC Raiders com o Ceasefire, em 8/12. Para mim, é o Fortnite ao contrário: aqui a comunidade puxa para o PvE.",
+  "tags": [
+    "ARC Raiders"
+  ],
+  "assunto": "arc-raiders-pve",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/pve-is-finally-coming-back-to-arc-raiders-but-embark-still-tries-to-manage-expectations-we-probably-wont-get-everything-right-the-first-time/"
+    },
+    {
+      "nome": "ARC Raiders (Embark Studios)",
+      "url": "https://arcraiders.com/news/pve-returns-as-map-condition"
+    },
+    {
+      "nome": "KitGuru",
+      "url": "https://www.kitguru.net/gaming/matthew-wilson/arc-raiders-is-bringing-back-pve-as-a-permanent-mode/"
+    },
+    {
+      "nome": "Beebom",
+      "url": "https://beebom.com/arc-raiders-ceasefire-pve-mode-announced/"
+    },
+    {
+      "nome": "Game Rant",
+      "url": "https://gamerant.com/arc-raiders-pve-map-condition-permanent-details/"
+    }
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "As regras do cessar-fogo"
+    },
+    {
+      "antes": 4,
+      "texto": "O Fortnite ao contrário"
+    }
+  ],
+  "corpo": [
+    "O PvE volta de vez ao ARC Raiders. Em 30 de novembro de 2026, a Embark Studios anunciou o Ceasefire (cessar-fogo), que chega em 8 de dezembro. Não é um modo separado: é uma condição de mapa, que vai rodando entre os mapas do jogo. Sempre vai ter pelo menos um mapa em cessar-fogo, e não dá para escolher qual. Nele, ninguém atira em ninguém, e dá para entrar sozinho, em dupla ou em trio.",
+    "As regras mudam um pouco. Entram menos jogadores por mapa e mais inimigos ARC, e mais fortes. O loot fica um pouco pior, porque sem PvP mais gente sai viva com a mochila cheia: no exemplo da Embark, um item épico pode virar duas armas raras. A progressão vale igual à do modo normal. E, para evitar a trollagem, o golpe Bull Rush não empurra mais outros jogadores, e ninguém consegue bloquear o caminho de outro. Por enquanto, o cessar-fogo não combina com outras condições, como o Night Raid.",
+    "A volta vem do teste de outubro, que começou em 13 de outubro e durou uma semana: quase metade das partidas foi em PvE, e 86% de quem respondeu à pesquisa da Embark pediu para manter. O estúdio citou problemas do teste, como a trollagem, o equilíbrio do loot e a fila maior no modo normal em regiões menores, e trata o Ceasefire como ponto de partida, avisando que provavelmente não vai acertar tudo de primeira. Mesmo assim, a Embark diz que o PvPvE continua sendo o coração do jogo.",
+    "Isso me lembra o Fortnite, só que ao contrário. O Fortnite nasceu PvE: o Salve o Mundo, cooperativo contra monstros, saiu em julho de 2017, e o jogo virou um Battle Royale PvP, que chegou em setembro do mesmo ano, porque era assim que a galera queria jogar. No ARC Raiders a comunidade puxa para o outro lado: o jogo virou PvP, e agora a galera quer um momento de tranquilidade e de exploração. E olha que, no começo, o próprio ARC Raiders foi pensado como um jogo PvE.",
+    "Acho curioso ver o caminho de cada jogo, um indo para um lado e o outro para o oposto. E, se o cessar-fogo der certo, talvez a gente veja algo mais focado na história; é especulação minha. Não falo de uma campanha single player, mas de mais espaço para a lore, que o jogo já tem de sobra. Sem medo de tomar uma bala perdida, dá para explorar com calma. No fim, quem manda é a comunidade."
+  ]
+}

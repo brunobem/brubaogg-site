@@ -1,0 +1,38 @@
+{
+  "formato": "short",
+  "categoria": "gta6-novidades",
+  "publicado": "2026-12-03",
+  "publicar_em": "2026-12-05T15:00:00-03:00",
+  "titulo": "GTA 6 no PC: build vazada já tem até multiplayer",
+  "resumo": "Modders mostraram um multiplayer feito com a build vazada de GTA 6. Impressiona, mas para mim não dá para jogar o jogo completo por esse caminho.",
+  "tags": [
+    "GTA 6"
+  ],
+  "assunto": "gta6-no-pc",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Flow Games",
+      "url": "https://flowgames.gg/gta-6-modder-cria-modo-multiplayer-online-no-pc/"
+    },
+    {
+      "nome": "PortWatch VI",
+      "url": "https://portwatch-vi.xyz/news/2026-11-26-multiplayer-running.html"
+    },
+    {
+      "nome": "LavX News",
+      "url": "https://news.lavx.hu/article/gta-vi-xbox-build-pc-port-race-portwatch"
+    },
+    {
+      "nome": "TweakTown",
+      "url": "https://www.tweaktown.com/news/114940/209gb-gta-6-pc-version-appears-on-russian-torrent-site/index.html"
+    }
+  ],
+  "corpo": [
+    "Rodar GTA 6 no PC é uma coisa; jogar é outra. Em 26 de novembro de 2026, um desenvolvedor que assina TeK mostrou um vídeo de um multiplayer de GTA 6 rodando no computador: vários jogadores no mesmo mapa, carros sincronizados e chat de voz por proximidade, entre 25 e 30 quadros por segundo. Nada disso é oficial. O jogo saiu em 19 de novembro só para PS5 e Xbox Series, e a Rockstar não anunciou versão de PC.",
+    "Tudo vem do vazamento do CyberLeek: uma build de Xbox Series, a versão 1.0.2.1, com cerca de 209 GB e sem o executável principal, que apareceu depois, em 23 de novembro. O multiplayer foi feito sobre uma cópia privada do port CGBJ, e o código não está disponível para ninguém baixar. O post original saiu do ar no X, mas o PortWatch VI, site de fãs que acompanha esses projetos, diz que o vídeo é real.",
+    "Os ports não oficiais já passaram do prólogo da Lucia e chegaram à primeira missão do Jason, Gone Fishing. O mais avançado, o Belobug, tinha boa parte da história andando a uns 22 quadros por segundo antes de sair do ar. Só que muita coisa aparece com defeito, os carros quase nunca funcionam direito e nenhum projeto chegou ao fim do jogo.",
+    "E os donos do jogo estão de olho. A Rockstar não comentou o vazamento, mas a Take-Two pediu a retirada do Projeto Leonida em 24 de novembro, e o GitHub removeu os ports Belobug e AvatarManz em 27 de novembro. Outro cuidado: a Kaspersky contou mais de 27 mil detecções de vírus ligados a GTA 6 desde junho, e a ESET achou um instalador falso que rouba senhas.",
+    "É impressionante, não vou negar. Mas, na minha opinião, por esse caminho não vai dar para jogar GTA 6 completo e direito no PC. Uma coisa é o pessoal montar experiências em cima dessa versão, como esse multiplayer; outra, bem diferente, é ter o jogo pronto, e isso não é a mesma coisa que o oficial. Jogar a 20 e poucos quadros, com muita função desligada, e dizer que zerou GTA 6? Eu não acho legal."
+  ]
+}

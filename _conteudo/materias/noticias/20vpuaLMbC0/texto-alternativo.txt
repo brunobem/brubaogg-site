@@ -1,0 +1,5 @@
+Thumb.png: Arte vertical com o rosto da Ciri do The Witcher 4, o logo do jogo e o texto Só a 20 FPS, BRUBAOGG.
+Card.png: Arte com a Ciri do The Witcher 4 de capuz e espada nas costas, o logo do jogo e o texto Só a 20 FPS, BRUBAOGG.
+img-1_thewitcher.com.png: Papel de parede oficial do The Witcher 4: a Ciri, de costas, olha um vale de montanhas nevadas, com o logo do jogo no canto.
+img-2_pcgamer.com.jpg: Cena do GTA 6 com Jason e Lucia de boné e camiseta de Vice City diante de um painel escrito Vice City.
+img-3_steampowered.com.jpg: Cena do The Witcher 3 com Geralt de costas diante de um grande castelo de pedra entre montanhas e floresta.

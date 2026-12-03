@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Cena de GTA 6 à noite com a Mandy, de regata branca e colar, sorrindo em frente a um alambrado, com uma caminhonete e casas ao fundo; logotipo de GTA VI e o selo BGG. Texto na arte: "MANDY LOUCA?" e "BRUBAOGG".
+Thumb.png: Versão vertical com a Mandy de regata branca amarrada na cintura, à noite, em frente a um alambrado, com o logotipo de GTA VI e o selo BGG. Texto na arte: "MANDY LOUCA?" e "BRUBAOGG".
+img-1_insider-gaming.com.jpg: Cena de GTA 6 com a Mandy, de blusa curta rosa e calça clara, parada no gramado em frente a casa dela, com uma caminhonete ao fundo.
+img-2_insider-gaming.com.jpg: Close de GTA 6 de uma mão segurando um objeto escuro e sujo, parecido com um dedo, tirado do cano da pia da Mandy.
+img-3_insider-gaming.com.png: Cena de GTA 6 dentro de um carro, com o Jason segurando o celular aberto na conversa com a Mandy. Texto na tela, em inglês: mensagens dela dizendo que sabe quem ele é e que, se ele não fosse tão bonito, cortaria todos os dedos dele.

@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Cena de GTA 6 numa avenida de Vice City à noite, com prédios iluminados em neon roxo, palmeiras, o Hotel Dixon, um carro esportivo laranja e uma viatura de polícia na rua molhada; logotipo de GTA VI e o selo BGG. Texto na arte: "17 HORAS POR DIA" e "BRUBAOGG".
+Thumb.png: Versão vertical com o carro esportivo laranja numa rua molhada de Vice City à noite, diante de um hotel com luzes de neon e palmeiras, com o logotipo de GTA VI e o selo BGG. Texto na arte: "17 HORAS POR DIA" e "BRUBAOGG".
+img-1_rockstargames.com.jpg: Cena de GTA 6 com o Cal, de chapéu, óculos escuros e camisa estampada, mostrando a língua com um taco de golfe no ombro, num minigolfe com um jacaré gigante de enfeite.
+img-2_rockstargames.com.jpg: Cena de GTA 6 com uma pessoa de colete salva-vidas remando um caiaque laranja num rio, perto de uma régua de enchente e de uma ponte de ferro com um trem passando.
+img-3_rockstargames.com.jpg: Cena de GTA 6 embaixo d'água, com dois mergulhadores nadando entre corais, peixes, uma moreia e uma tartaruga marinha.
+img-4_brubaogg.com.br.png: Tela de troféus de GTA 6 no PS5, da nossa gameplay, com 7% de progresso e 5 de 55 troféus conquistados, todos de bronze. Na lista aparecem troféus ainda bloqueados, como "Sempre no corre" (vença 20 corridas diferentes), "Pega na minha vara" (derrote o Cal num desafio de pesca) e "Meia-lua e soco" (conclua um jogo de fliperama).

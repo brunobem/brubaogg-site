@@ -1,0 +1,5 @@
+Thumb.png: Arte vertical com uma personagem do ARC Raiders de chapéu e lenço no rosto segurando uma arma, o logo do jogo e o texto PvE voltou!, BRUBAOGG.
+Card.png: Arte com dois personagens do ARC Raiders armados, um de chapéu e lenço no rosto, o logo do jogo e o texto PvE voltou!, BRUBAOGG.
+img-1_arcraiders.com.jpg: Imagem oficial do Ceasefire no ARC Raiders: silhuetas de jogadores num prédio em ruínas, um deles acenando, e dois personagens numa sacada, com os logos do jogo, da Embark e da Nexon na faixa de baixo.
+img-2_steampowered.com.jpg: Cena do ARC Raiders: um jogador se esconde atrás de um carro abandonado enquanto uma máquina ARC gigante, de pernas compridas e olho vermelho, passa sobre a estrada.
+img-3_steampowered.com.jpg: Cena do ARC Raiders: um jogador de capacete e mochila observa outro ao longe numa floresta iluminada pelo sol.

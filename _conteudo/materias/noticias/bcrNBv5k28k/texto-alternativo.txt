@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Cena de GTA 6 com o Jason, de costas e de óculos escuros, diante da Mandy, de regata e short jeans, que segura aberta a porta de um apartamento; logotipo de GTA VI e o selo BGG. Texto na arte: "15 MI DE BUSCAS" e "BRUBAOGG".
+Thumb.png: Versão vertical com a Mandy de regata branca e colares, diante de uma porta, com o logotipo de GTA VI e o selo BGG. Texto na arte: "15 MI DE BUSCAS" e "BRUBAOGG".
+img-1_insider-gaming.com.png: Cena de GTA 6 num corredor de apartamento, com o Jason, de boné e camiseta verde, de costas, e a Mandy, de regata branca e short jeans, sorrindo encostada na porta.
+img-2_rockstargames.com.jpg: Cena de GTA 6 com a Lucia, de jaqueta de couro, sentada numa moto amarela à noite, em frente a um bar com letreiro de neon.
+img-3_rockstargames.com.jpg: Cena de GTA 6 com o Jason, de camisa estampada de folhas, encostado numa árvore com o celular na mão, diante de prédios iluminados de Vice City à noite.
