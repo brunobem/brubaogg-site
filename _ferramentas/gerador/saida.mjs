@@ -188,13 +188,13 @@ function montarPagina(ctx, r, original, problemas) {
   html = html.replace(/<!--site:recursos-->[\s\S]*?<!--\/site:recursos-->\n?/, '');
   html = html.replace(/<link rel="stylesheet" href="((?:[^"]*\/)?)assets\/css\/style\.css">/, (link, base) => {
     const linhas = [`<link rel="preload" href="${base}assets/fonts/lilita-one-latin.woff2" as="font" type="font/woff2" crossorigin>`, `<link rel="preload" href="${base}assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>`];
-    if (!/<meta name="robots" content="noindex">/.test(html)) linhas.unshift('<meta name="robots" content="max-image-preview:large">'); // o Google pode mostrar a imagem grande (Discover, resultados com miniatura)
-    if (!/<meta name="robots" content="noindex">/.test(html)) linhas.push(`<link rel="alternate" type="application/rss+xml" title="${FEED.titulo}: últimas matérias" href="${DOMINIO}/${FEED.arquivo}">`); // o feed (feedRss, abaixo)
+    if (!/<meta name="robots" content="noindex[,"]/.test(html)) linhas.unshift('<meta name="robots" content="max-image-preview:large">'); // o Google pode mostrar a imagem grande (Discover, resultados com miniatura)
+    if (!/<meta name="robots" content="noindex[,"]/.test(html)) linhas.push(`<link rel="alternate" type="application/rss+xml" title="${FEED.titulo}: últimas matérias" href="${DOMINIO}/${FEED.arquivo}">`); // o feed (feedRss, abaixo)
     if (html.includes('https://i.ytimg.com/')) linhas.push('<link rel="preconnect" href="https://i.ytimg.com">');
     if (html.includes('youtube-nocookie.com/embed/')) linhas.push('<link rel="preconnect" href="https://www.youtube-nocookie.com">');
     // AdSense: a meta de verificacao em toda pagina indexavel (o Google confirma que o site e da conta); com os anuncios ligados, o anuncio.js em TODA pagina
     // (ele mostra o aviso de cookies, atende o link "Preferencias de cookies" do rodape e so depois do aceite busca o script do Google)
-    if (ADS.verificacao && !/<meta name="robots" content="noindex">/.test(html)) linhas.push(metaDeVerificacao(ADS_CLIENTE));
+    if (ADS.verificacao && !/<meta name="robots" content="noindex[,"]/.test(html)) linhas.push(metaDeVerificacao(ADS_CLIENTE));
     if (ADS.anuncios) linhas.push(...scriptsDoAnuncio(ADS_CLIENTE, ADS_BLOCO, base));
     return `<!--site:recursos-->\n${linhas.join('\n')}\n<!--/site:recursos-->\n${link}`;
   });
@@ -305,7 +305,7 @@ function sitemapERobots(ctx, lastmod) {
       if (e.isDirectory()) { varrer(abs, r); continue; }
       if (!e.name.endsWith('.html') || semIndice.has(r)) continue;
       const html = fs.readFileSync(abs, 'utf8');
-      if (/content="noindex"|http-equiv="refresh"/.test(html)) continue;
+      if (/content="noindex[,"]|http-equiv="refresh"/.test(html)) continue;
       urls.push({ r, mod: lastmod[r]?.d ?? fs.statSync(abs).mtime.toISOString().slice(0, 10), imagens: imagensDaMateria(html, r) });
     }
   })(site, '');

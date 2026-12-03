@@ -111,6 +111,8 @@ export default async function () {
   // ---- paginas indexaveis: dados estruturados, previa de compartilhamento, imagem grande ----
   const paginas = paginasHtml().map((rel) => ({ rel, bruto: ler(rel) })).filter(({ bruto }) => !/http-equiv=["']refresh["']/i.test(bruto));
   const indexaveis = paginas.filter(({ bruto }) => !/<meta[^>]+name=["']robots["'][^>]+noindex/i.test(limparHtml(bruto)));
+  // paginas que o Google SEGUE (indexaveis + "noindex, follow", como tags curtas e /arquivo): entram na conta de caminho de links, mesmo fora do sitemap
+  const navegaveis = paginas.filter(({ bruto }) => !/<meta[^>]+name=["']robots["'][^>]+noindex(?!,\s*follow)/i.test(limparHtml(bruto)));
   const ehMateria = (rel) => /^(noticias|reviews|lancamentos|gta6-novidades|series)\//.test(rel);
   const registro = existe('_conteudo/enderecos.json') ? JSON.parse(ler('_conteudo/enderecos.json')) : {};
   const datasDoSitemap = existe('_conteudo/lastmod.json') ? JSON.parse(ler('_conteudo/lastmod.json')) : null;
@@ -154,7 +156,7 @@ export default async function () {
 
   // ---- links internos: nenhuma pagina indexavel pode ficar "orfa" (so no sitemap) ----
   // O Google nao clica em "Ver mais": o que conta sao links <a> no HTML. Anda a partir da home por links estaticos e mede a distancia (em cliques).
-  const nome = new Map(indexaveis.map(({ rel }) => [rel, rel]));
+  const nome = new Map(navegaveis.map(({ rel }) => [rel, rel]));
   const destinos = (rel, bruto) => {
     const out = new Set();
     for (const m of limparHtml(bruto).matchAll(/<a\s[^>]*href="([^"#?]+)(?:[#?][^"]*)?"/g)) {
@@ -166,7 +168,7 @@ export default async function () {
     }
     return out;
   };
-  const saidas = new Map(indexaveis.map(({ rel, bruto }) => [rel, destinos(rel, bruto)]));
+  const saidas = new Map(navegaveis.map(({ rel, bruto }) => [rel, destinos(rel, bruto)]));
   const distancia = new Map([['index.html', 0]]); const fila = ['index.html'];
   while (fila.length) { const atual = fila.shift(); for (const d of saidas.get(atual) ?? []) if (!distancia.has(d)) { distancia.set(d, distancia.get(atual) + 1); fila.push(d); } }
   const orfas = indexaveis.map(({ rel }) => rel).filter((rel) => !distancia.has(rel));

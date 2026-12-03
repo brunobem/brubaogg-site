@@ -176,7 +176,7 @@ ${lis(extras, '          ')}
 <title>${esc(titulo)}</title>
 <meta name="description" content="${esc(descricao)}">
 <meta name="theme-color" content="#302D33">
-${previa}${noindex ? '\n<meta name="robots" content="noindex">' : ''}${caminho ? `\n<link rel="canonical" href="${DOMINIO}/${urlDe(caminho)}">` : ''}${estruturados.map((o) => `\n${dadosEstruturados(o)}`).join('')}
+${previa}${noindex ? `\n<meta name="robots" content="${noindex === 'follow' ? 'noindex, follow' : 'noindex'}">` : ''}${caminho ? `\n<link rel="canonical" href="${DOMINIO}/${urlDe(caminho)}">` : ''}${estruturados.map((o) => `\n${dadosEstruturados(o)}`).join('')}
 <link rel="icon" type="image/png" href="${base}assets/img/logo-96.png">
 <link rel="stylesheet" href="${base}assets/css/style.css">
 </head>

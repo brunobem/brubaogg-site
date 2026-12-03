@@ -208,3 +208,8 @@ export const resumosLorem = [
 //   chat .... o endereco publico do chat unificado (e do bloco de Lives; o site so o mostra). VAZIO = player sozinho, sem chat.
 // Sem live o visitante nao ve nada; quem decide e o vigia, nao este arquivo.
 export const AO_VIVO = { vigia: 'https://brubaogg-ao-vivo.brubaogg.workers.dev/', chat: 'https://live.brubaogg.com.br/chat' };
+
+// ---- Indexacao das paginas de listagem (decidido em 03/12/2026, a partir do Search Console) ----
+// TAG_MIN_MATERIAS_INDEXAVEL: a pagina de uma tag com MENOS materias que isto leva <meta robots="noindex, follow"> e sai do sitemap.xml (o Google deixava de rastrear as curtas).
+// A conta e refeita a cada geracao: quando a tag chega a este numero de materias, ela volta sozinha ao Google e ao sitemap. A pagina continua existindo e linkada.
+export const TAG_MIN_MATERIAS_INDEXAVEL = 3;

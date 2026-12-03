@@ -1,6 +1,6 @@
 // Monta as paginas do site em memoria (nada e gravado aqui; quem grava e saida.mjs):
 // materias e listas de categoria, paginas de tag, GTA 6 (destaque), feed da home, 404, busca (pagina e listas por mes) e atalhos da busca.
-import { ADS_ATIVOS, ADS_NAS_LISTAS, AO_VIVO, AUTOR, AUTOR_FOTO, BUSCA_DA_SECAO, CARROSSEL, COBERTURA, DOMINIO, GTA6, PALAVRAS_POR_MINUTO, PLAYERS, RECOMENDACOES, SOCIAIS, VIDEOS_POR_PLAYER, WIKI, abas, categorias, lorem, paginasFixasNaBusca, resumosLorem } from './config.mjs';
+import { ADS_ATIVOS, ADS_NAS_LISTAS, AO_VIVO, AUTOR, AUTOR_FOTO, BUSCA_DA_SECAO, CARROSSEL, COBERTURA, DOMINIO, GTA6, PALAVRAS_POR_MINUTO, PLAYERS, RECOMENDACOES, SOCIAIS, TAG_MIN_MATERIAS_INDEXAVEL, VIDEOS_POR_PLAYER, WIKI, abas, categorias, lorem, paginasFixasNaBusca, resumosLorem } from './config.mjs';
 import { caminhoAntigo } from './enderecos.mjs';
 import { fonteDaImagem } from './imagens.mjs';
 import { redeDoLink, SIZES_CARROSSEL, SIZES_CARTAO, SIZES_CARTAO_GRANDE, SIZES_CARTAO_PEQUENO, cortar, dataCurta, dataLonga, duracaoIso, esc, imagemDoCartao, limparTitulo, mesDe, miniatura, miniaturaGrande, slugify, urlDe } from './util.mjs';
@@ -1051,10 +1051,10 @@ export function construirTags(ctx) {
     if (tagsCfg[tg.slug]?.pagina) continue;    // a pagina propria (ex.: gta6.html) cumpre esse papel
     const n = tg.itens.length;
     const desc = tagsCfg[tg.slug]?.descricao ?? `Notícias, reviews e vídeos sobre ${tg.nome} no BRUBAOGG.`;
-    const indexavel = true; // so chegam aqui tags com 2+ materias ou com descricao propria
+    const indexavel = n >= TAG_MIN_MATERIAS_INDEXAVEL; // menos que isso: noindex, follow e fora do sitemap (config.mjs)
     escrever(`tag/${tg.slug}.html`, pagina({
       base: '../', titulo: `${tg.nome}: notícias, reviews e vídeos | BRUBAOGG`, descricao: desc, og: null,
-      caminho: `tag/${tg.slug}.html`, noindex: !indexavel,
+      caminho: `tag/${tg.slug}.html`, noindex: indexavel ? false : 'follow',
       estruturados: dadosDeColecao(ctx, { caminho: `tag/${tg.slug}.html`, nome: `${tg.nome}: notícias, reviews e vídeos`, descricao: desc, migalhas: [{ nome: 'Início', url: `${DOMINIO}/` }, { nome: 'Tags', url: `${DOMINIO}/tags.html` }, { nome: tg.nome }] }),
       corpo: `    <main>
       <section class="cat-hero">
@@ -1225,7 +1225,7 @@ export function construirArquivo(ctx) {
   // pagina com todos os meses, agrupados por ano
   const anos = [...new Set(meses.map((k) => k.slice(0, 4)))];
   escrever('arquivo.html', pagina({
-    base: '', titulo: 'Arquivo de matérias | BRUBAOGG', descricao: `Todas as ${todas.length} matérias do BRUBAOGG, mês a mês: notícias, reviews e lançamentos de games.`, og: null, caminho: 'arquivo.html',
+    base: '', titulo: 'Arquivo de matérias | BRUBAOGG', descricao: `Todas as ${todas.length} matérias do BRUBAOGG, mês a mês: notícias, reviews e lançamentos de games.`, og: null, caminho: 'arquivo.html', noindex: 'follow',
     estruturados: [{ '@context': 'https://schema.org', '@graph': [ctx.trilha([inicio, { nome: 'Arquivo' }])] }],
     corpo: `    <main>
       <section class="cat-hero">
@@ -1245,7 +1245,7 @@ ${meses.filter((k) => k.startsWith(ano)).map((k) => `        <li><a href="${urlD
     const grupos = categorias.map((cat) => ({ cat, itens: doMes.filter((x) => x.cat === cat) })).filter((g) => g.itens.length);
     const mais_velho = meses[i + 1], mais_novo = meses[i - 1];
     escrever(`arquivo/${k}.html`, pagina({
-      base: '../', titulo: `Matérias de ${nome} | BRUBAOGG`, descricao: `${doMes.length} ${doMes.length === 1 ? 'matéria publicada' : 'matérias publicadas'} em ${nome}: notícias, reviews e lançamentos de games no BRUBAOGG.`, og: null, caminho: `arquivo/${k}.html`,
+      base: '../', titulo: `Matérias de ${nome} | BRUBAOGG`, descricao: `${doMes.length} ${doMes.length === 1 ? 'matéria publicada' : 'matérias publicadas'} em ${nome}: notícias, reviews e lançamentos de games no BRUBAOGG.`, og: null, caminho: `arquivo/${k}.html`, noindex: 'follow',
       estruturados: [{ '@context': 'https://schema.org', '@graph': [ctx.trilha([inicio, { nome: 'Arquivo', url: `${DOMINIO}/arquivo.html` }, { nome }])] }],
       corpo: `    <main>
       <a class="back" href="../arquivo.html">&larr; Arquivo</a>
