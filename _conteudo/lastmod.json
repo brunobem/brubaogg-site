@@ -4,8 +4,8 @@
   "d": "2026-10-24"
  },
  "arquivo.html": {
-  "m": "e73600535e20",
-  "d": "2026-12-03"
+  "m": "96e180903ef7",
+  "d": "2026-12-04"
  },
  "arquivo/2024-12.html": {
   "m": "e466686a9d72",
@@ -80,12 +80,12 @@
   "d": "2026-12-03"
  },
  "arquivo/2026-12.html": {
-  "m": "aba5b42071fd",
-  "d": "2026-12-03"
+  "m": "fe617b28bd7a",
+  "d": "2026-12-04"
  },
  "busca.html": {
-  "m": "fa04bbff3f97",
-  "d": "2026-12-03"
+  "m": "7f829808e11f",
+  "d": "2026-12-04"
  },
  "cortes.html": {
   "m": "2dee98c5f749",
@@ -122,6 +122,10 @@
  "gta6-novidades/gta-6-a-fama-da-mandy-virou-problema-para-a-atriz.html": {
   "m": "ffde8247c9ae",
   "d": "2026-12-02"
+ },
+ "gta6-novidades/gta-6-a-teoria-de-que-a-mandy-e-serial-killer.html": {
+  "m": "9af947696464",
+  "d": "2026-12-04"
  },
  "gta6-novidades/gta-6-anitta-vira-a-dra-nita-na-radio-the-wipe.html": {
   "m": "e5012a6c6fea",
@@ -448,12 +452,12 @@
   "d": "2026-11-18"
  },
  "gta6.html": {
-  "m": "ba39158eb511",
-  "d": "2026-12-03"
+  "m": "e9bf111b4679",
+  "d": "2026-12-04"
  },
  "index.html": {
-  "m": "1579bfde8396",
-  "d": "2026-12-03"
+  "m": "22b90ab58769",
+  "d": "2026-12-04"
  },
  "lancamentos.html": {
   "m": "8105c28230f5",
@@ -536,8 +540,8 @@
   "d": "2026-10-24"
  },
  "noticias.html": {
-  "m": "eb78ab4b0907",
-  "d": "2026-12-03"
+  "m": "f31dce1b4175",
+  "d": "2026-12-04"
  },
  "noticias/1666-amsterdam-chegou-ao-acesso-antecipado-em-25-de-agosto.html": {
   "m": "73b1fc249928",
@@ -622,6 +626,10 @@
  "noticias/assassins-creed-black-flag-resynced.html": {
   "m": "daeabe022175",
   "d": "2026-11-18"
+ },
+ "noticias/astro-bot-no-pc-emulador-port-ou-ia.html": {
+  "m": "1e4a01ea67f9",
+  "d": "2026-12-04"
  },
  "noticias/black-extraction-raiders-chega-ao-android-no-brasil.html": {
   "m": "8ffe7e034ecf",
@@ -1008,8 +1016,8 @@
   "d": "2026-11-18"
  },
  "noticias/jailbreak-de-consoles.html": {
-  "m": "1abc363ba95f",
-  "d": "2026-11-18"
+  "m": "5a74741e1e44",
+  "d": "2026-12-04"
  },
  "noticias/jensen-huang-defende-o-dlss-5-nao-e-um-filtro.html": {
   "m": "7e2628addb9c",
@@ -1535,13 +1543,17 @@
   "m": "eec81b8bcbf0",
   "d": "2026-11-18"
  },
+ "noticias/world-of-warcraft-esposa-poe-o-marido-a-premio.html": {
+  "m": "4e0b801ec2f0",
+  "d": "2026-12-04"
+ },
  "noticias/world-war-z-atualizacao-viral-state-chega-em-12-de-novembro.html": {
   "m": "10574e190532",
   "d": "2026-11-18"
  },
  "noticias/wow-forever-blizzard-recria-2004-sem-servidores-separados.html": {
-  "m": "0c6f58d1ed8c",
-  "d": "2026-11-18"
+  "m": "4a13102a7938",
+  "d": "2026-12-04"
  },
  "noticias/xbox-conquistas-miticas-sao-a-resposta-a-platina.html": {
   "m": "3a173e0c5b6a",
@@ -1584,8 +1596,8 @@
   "d": "2026-11-18"
  },
  "reviews.html": {
-  "m": "3954bbbdf3e2",
-  "d": "2026-11-27"
+  "m": "0beccb3ed08a",
+  "d": "2026-12-04"
  },
  "reviews/a-i-l-a-vale-a-pena-o-terror-brasileiro-com-ia.html": {
   "m": "232990ec088e",
@@ -1620,8 +1632,8 @@
   "d": "2026-11-18"
  },
  "reviews/astro-bot-vale-a-pena-pelo-preco-nota-6-5-do-brubao.html": {
-  "m": "a4332242c8f8",
-  "d": "2026-11-18"
+  "m": "68860e780ab9",
+  "d": "2026-12-04"
  },
  "reviews/astro-s-playroom-vale-a-pena-minha-nota-e-5.html": {
   "m": "35003b4b7256",
@@ -1823,6 +1835,10 @@
   "m": "264c23e88dc5",
   "d": "2026-10-24"
  },
+ "reviews/serve-or-die-vale-a-pena-joguei-o-terror-de-lanchonete.html": {
+  "m": "f89847f0bb09",
+  "d": "2026-12-03"
+ },
  "reviews/shift-at-midnight-o-terror-que-vira-comedia-com-amigos.html": {
   "m": "66166d7325c3",
   "d": "2026-11-18"
@@ -1966,6 +1982,10 @@
  "tag/assassin-s-creed-black-flag.html": {
   "m": "4af89f8bc345",
   "d": "2026-11-18"
+ },
+ "tag/astro-bot.html": {
+  "m": "76ce8ea058fc",
+  "d": "2026-12-04"
  },
  "tag/call-of-duty-modern-warfare-4.html": {
   "m": "8801e776e703",
@@ -2163,6 +2183,10 @@
   "m": "8142f5546354",
   "d": "2026-11-23"
  },
+ "tag/world-of-warcraft.html": {
+  "m": "9c630c5dff24",
+  "d": "2026-12-04"
+ },
  "tag/xbox-cloud-gaming.html": {
   "m": "f8e4134b1498",
   "d": "2026-11-20"
@@ -2172,8 +2196,8 @@
   "d": "2026-12-03"
  },
  "tags.html": {
-  "m": "ef1a99c66174",
-  "d": "2026-12-03"
+  "m": "ae902f129ec0",
+  "d": "2026-12-04"
  },
  "termos-tiktok.html": {
   "m": "c1a0d43dd9c1",
@@ -2188,12 +2212,12 @@
   "d": "2026-10-24"
  },
  "wiki.html": {
-  "m": "c02c184c0384",
-  "d": "2026-12-03"
+  "m": "24399ec1f1d0",
+  "d": "2026-12-04"
  },
  "wiki/gta.html": {
-  "m": "2992d0e489cb",
-  "d": "2026-12-03"
+  "m": "73204e86ee93",
+  "d": "2026-12-04"
  },
  "wiki/resident-evil.html": {
   "m": "14d4b335a447",

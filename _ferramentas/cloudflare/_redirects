@@ -1,3 +1,5 @@
 # Enderecos antigos das imagens das materias (ate 18/11/2026 elas ficavam junto das paginas): vao para o R2, de forma permanente.
 # Este arquivo e copiado para _site/_redirects na publicacao (.github/workflows/publicar.yml). Limite: 100 regras com *.
 /assets/img/m/* https://img.brubaogg.com.br/m/:splat 301
+# Endereco antigo da pagina do GTA 6 (indexacao pedida em 06/10/2026): permanente para /gta6, em vez do 307 automatico (03/12/2026, "pode" do Bruno).
+/gta6.html /gta6 301
