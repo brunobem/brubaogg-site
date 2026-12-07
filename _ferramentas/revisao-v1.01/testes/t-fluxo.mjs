@@ -184,6 +184,37 @@ export default async function () {
       if (rodar(tmp, 'gerar-site.mjs').status === 0) a.push(achado('alto', T, '[retirar --para] o arquivo voltou para _conteudo/materias e o gerador nao reclamou da materia retirada'));
     } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
   }
-  a.push(achado('info', T, '11 grupos de cenarios do fluxo de conteudo rodados em copias'));
+  // 12) "atualizado" no JSON: so a assinatura, o dateModified e a data do sitemap mudam; publicacao, endereco e ordem nas listas ficam iguais
+  {
+    const tmp = copiar();
+    try {
+      const txt = (r) => fs.readFileSync(path.join(tmp, r), 'utf8');
+      rodar(tmp, 'gerar-site.mjs');
+      const registro = txt('_conteudo/enderecos.json'), e = JSON.parse(registro)[base.id];
+      const rel = `${e.categoria}/${e.slug}.html`, endereco = new RegExp(`<loc>[^<]*/${e.categoria}/${e.slug}(?:\\.html)?</loc><lastmod>([^<]*)</lastmod>`);
+      const pasta = path.join(tmp, 'assets', 'data', 'lista');
+      const listas = () => fs.readdirSync(pasta).sort().map((f) => fs.readFileSync(path.join(pasta, f), 'utf8')).join('') + txt('feed.xml');
+      const antes = listas(), publicadoNoArtigo = txt(rel).match(/"datePublished":"([^"]+)"/)?.[1];
+      const hoje = new Date().toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
+      const f = mat(tmp, base.id); escrever(f, { ...ler(f), atualizado: hoje });
+      const g = rodar(tmp, 'gerar-site.mjs');
+      if (g.status !== 0) a.push(achado('alto', T, `[atualizado] o gerador recusou o campo: ${g.saida.slice(-200)}`));
+      else {
+        const h = txt(rel), longa = new Date(`${hoje}T12:00:00-03:00`).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Sao_Paulo' });
+        if (!h.includes(`Atualizado em <time datetime="${hoje}">${longa}</time>`) || h.includes('Publicado em <time')) a.push(achado('alto', T, '[atualizado] a assinatura devia mostrar "Atualizado em" com a data do campo', rel));
+        if (!h.includes(`data-pagefind-ignore datetime="${e.publicado}"></time>`)) a.push(achado('alto', T, '[atualizado] a busca devia continuar ordenando pela data de publicacao', rel));
+        const mod = hoje > new Date(e.publicado).toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' }) ? hoje : publicadoNoArtigo;
+        if (!h.includes(`"datePublished":"${publicadoNoArtigo}","dateModified":"${mod}"`)) a.push(achado('alto', T, `[atualizado] datePublished devia ficar ${publicadoNoArtigo} e dateModified ser ${mod}`, rel));
+        if (txt('sitemap.xml').match(endereco)?.[1] !== hoje) a.push(achado('alto', T, `[atualizado] o lastmod do sitemap devia ser ${hoje}`, rel));
+        if (txt('_conteudo/enderecos.json') !== registro) a.push(achado('alto', T, '[atualizado] o registro de enderecos mudou'));
+        if (listas() !== antes) a.push(achado('alto', T, '[atualizado] as listas por mes ou o feed mudaram (ordem e data deviam ficar iguais)'));
+        // data antiga (dia da publicacao): o sitemap segue o campo, mesmo com o texto mudando hoje
+        const diaPub = new Date(e.publicado).toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' });
+        escrever(f, { ...ler(f), atualizado: diaPub }); rodar(tmp, 'gerar-site.mjs');
+        if (txt('sitemap.xml').match(endereco)?.[1] !== diaPub) a.push(achado('alto', T, `[atualizado] o lastmod devia seguir o campo (${diaPub}), nao o dia da geracao`, rel));
+      }
+    } finally { fs.rmSync(tmp, { recursive: true, force: true }); }
+  }
+  a.push(achado('info', T, '12 grupos de cenarios do fluxo de conteudo rodados em copias'));
   return a;
 }

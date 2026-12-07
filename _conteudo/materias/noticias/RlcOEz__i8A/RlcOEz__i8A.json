@@ -3,7 +3,7 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-10-05",
   "titulo": "GTA 6: jacaré, flamingo e peixe-boi estão entre os animais",
-  "resumo": "Jacaré, flamingo e peixe-boi estão em GTA 6, e algumas espécies nativas de Leonida nunca apareceram em jogos da Rockstar. A interação ainda não foi mostrada.",
+  "resumo": "Jacaré, flamingo e peixe-boi estão em GTA 6. Acho que a variedade ajuda a vender a Flórida de Leonida, mas falta ver a interação.",
   "tags": [
     "GTA 6"
   ],
@@ -16,12 +16,40 @@
     {
       "nome": "TweakTown",
       "url": "https://www.tweaktown.com/news/113817/rockstar-confirm-10-plus-new-details-about-grand-theft-auto-6-gameplay/index.html"
+    },
+    {
+      "nome": "Game Informer",
+      "url": "https://gameinformer.com/exclusive/2026/09/29/exclusive-grand-theft-auto-vi-includes-over-170-animal-species"
+    },
+    {
+      "nome": "GTABoom",
+      "url": "https://www.gtaboom.com/everything-new-we-learned-about-gta-6-from-the-game-informer-cover-story-4d76"
     }
   ],
   "assunto": "gta6-animais",
   "corpo": [
-    "Jacaré, flamingo e peixe-boi estão em GTA 6, entre mais de 170 espécies. Algumas espécies nativas de Leonida, pelo que acompanhei, nunca apareceram em nenhum jogo da Rockstar. Faz sentido: o mapa é inspirado na Flórida, com pântano, praia e muitos nichos diferentes, e a Rockstar disse que a fauna reflete os ecossistemas urbano, rural, aquático e de áreas alagadas como as Everglades.",
-    "A Game Informer fala em mais de 170 espécies; Red Dead Redemption 2, segundo a Rockstar em 2018, tinha cerca de 200. Há também espécies invasoras que fazem parte do ecossistema da Flórida, como iguanas verdes, sapos-cururus e macacos-rhesus.",
-    "Como em Red Dead 2, parte dos animais deve entrar em categorias como rara, descobrível e lendária, mas a Rockstar mantém essas criaturas em segredo por enquanto. Acho que a variedade talvez tenha impacto positivo na jogabilidade, mas quero ver como se interage com os bichos, o que ainda nem foi mostrado."
-  ]
+    "Jacaré no pântano, flamingo na beira da água e peixe-boi nadando por perto: se tem uma coisa que me faz acreditar na Flórida de GTA 6, são esses três. Eles dão a cara de Leonida, o estado fictício do jogo, e mostram que a Rockstar quer que cada canto do mapa pareça um lugar de verdade, com os seus próprios moradores.",
+    "Os três fazem parte de uma fauna com mais de 170 espécies na terra, no ar e na água, informação revelada pela Game Informer em 29 de setembro de 2026. São mais de 60 tipos de aves, mais de 30 mamíferos terrestres, além de répteis e peixes. Segundo a revista, várias dessas espécies nunca tinham aparecido num jogo da Rockstar.",
+    "Pelicano, tatu, tartarugas, águas-vivas, raias, baleias e tubarões também foram citados. É uma mistura que vai do bicho que todo mundo espera ver numa história na Flórida até aqueles que eu não imaginava encontrar num GTA. Para um jogo lembrado por carros e tiroteios, é bastante coisa viva em volta.",
+    "Michael Kane, vice-presidente de arte dinâmica do estúdio, explicou que a intenção era incluir fielmente o ecossistema animal da Flórida em todos os ambientes: área urbana, zona rural, rios, lagos, oceano e terrenos alagados como os pântanos das Everglades. Para quem joga, isso deve significar que o bicho encontrado vai depender de onde se está. Essa última parte é leitura minha.",
+    "O mapa ajuda a imaginar isso. São seis regiões principais: Vice City, Leonida Keys, Grassrivers, Port Gellhorn, Ambrosia e o parque nacional de Mount Kalaga. Tem cidade, praia, pântano, área industrial, fazendas e interior ao norte. Cada um desses cenários pede uma fauna diferente, e é aí que a lista de espécies pode fazer diferença de verdade.",
+    "A Rockstar também não deixou de fora as espécies invasoras, que são parte da Flórida real. Iguanas verdes, sapos-cururus, gatos ferais e macacos-rhesus entram na lista. Sim, a Flórida tem macacos soltos. É o tipo de detalhe que eu gosto, porque mostra pesquisa em vez de só encher o mapa com animais famosos.",
+    "Alguns animais poderão ser rastreados, em categorias como rara, descobrível e lendária, num esquema que lembra Red Dead Redemption 2, mas o estúdio não revelou quais são. Os modelos ganharam sistemas novos de pelos e penas, e efeitos como iridescência, aquele brilho que muda de cor conforme a luz. O pelo ainda fica encharcado na chuva e embolado quando o animal está sujo.",
+    "Acho que essa variedade pode ter um impacto bom na jogabilidade e fazer a exploração valer a pena fora da cidade. Só que mostrar o animal é uma coisa e deixar o jogador interagir com ele é outra. A Rockstar ainda não mostrou direito o que vai dar para fazer perto de um jacaré, e é isso que eu quero ver antes de 19 de novembro de 2026."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Quem já está confirmado"
+    },
+    {
+      "antes": 4,
+      "texto": "Uma Flórida em vários ambientes"
+    },
+    {
+      "antes": 6,
+      "texto": "Invasores, raridades e interação"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -4,7 +4,7 @@
   "publicado": "2026-11-02",
   "publicar_em": "2026-11-09T15:00:00-03:00",
   "titulo": "GTA 6 pode passar de 100 horas com tudo o que tem",
-  "resumo": "Com 80 horas de história, medidor de casal, Perfil Criminal e atividades extras, estimo que o GTA 6 passe de 100 horas. É estimativa minha, não da Rockstar.",
+  "resumo": "Com 80 horas de história, casal, Perfil Criminal e imprevistos do mundo aberto, estimo que o GTA 6 passe de 100 horas. É conta minha, não da Rockstar.",
   "tags": [
     "GTA 6"
   ],
@@ -21,13 +21,49 @@
     {
       "nome": "IBTimes",
       "url": "https://www.ibtimes.co.uk/gta-6-playtest-developer-convenience-store-robbery-1825692"
+    },
+    {
+      "nome": "The Source",
+      "url": "https://thesource.com/2026/08/29/gta-6-lets-you-date-your-partner-ignore-their-texts-and-rob-people-together/"
+    },
+    {
+      "nome": "Beebom",
+      "url": "https://beebom.com/gta-6-fishing-and-hunting-will-be-more-detailed-but-have-a-weird-twist/"
     }
   ],
   "assunto": "gta6-moralidade-e-relacionamento",
   "corpo": [
-    "A história principal do GTA 6 já foi apontada como tendo cerca de 80 horas. O número veio de Rob Nelson, codiretor da Rockstar North, ao New York Times em 27 de agosto de 2026: foi o tempo que ele levou na história principal mais os objetivos opcionais, um relato pessoal e não uma estimativa oficial.",
-    "Agora há mais coisa para somar. Segundo a Edge, repercutida pela PC Gamer em 30 de outubro, existe um medidor de relacionamento de quatro níveis entre Jason e Lucia, que sobe com atividades de casal, como caminhar na praia e treinar na academia. Há também o Perfil Criminal, que mede que tipo de criminoso o jogador é, e atividades secundárias espalhadas por Leonida.",
-    "Pelo que parece, não será uma linha única de missões. O jogador vai querer dar uma pausa entre as missões para cuidar do casal, explorar e fazer as atividades. Não há informação de punição por ignorar o relacionamento. O jogo sai em 19 de novembro de 2026, para PS5 e Xbox Series X|S.",
-    "Para mim, quem tentar equilibrar tudo ao mesmo tempo bate fácil de 100 a 120 horas, sem nem falar em platinar ou fazer 100%. É estimativa minha, não dado da Rockstar. Meu palpite é que ignorar o casal pode ter consequências, mas nada confirma isso."
-  ]
+    "Quase duas horas jogando e nem chegar na missão: foi o que aconteceu com Phil Hooker, desenvolvedor da Rockstar, numa versão avançada do GTA 6. Uma batida de carro virou briga, depois veio assalto a uma loja de conveniência, fuga da polícia, roubo e venda de mercadoria a um receptador. O relato é da Bloomberg, repercutido pelo IBTimes, e para mim ele diz muito sobre quanto tempo esse jogo pode comer.",
+    "Já existia um número na mesa. Rob Nelson, codiretor da Rockstar North, contou ao New York Times, em 27 de agosto de 2026, que levou cerca de 80 horas para fazer a história principal mais os objetivos opcionais. É o relato pessoal dele, não uma estimativa oficial de duração.",
+    "O caso de Hooker não foi uma missão escrita: foram os sistemas do jogo puxando uma coisa na outra. Isso não garante que toda partida será assim, mas mostra como é fácil sair do caminho.",
+    "Tem mais coisa para somar. Segundo a Edge, repercutida pela PC Gamer, Jason e Lucia têm um relacionamento de quatro níveis, que sobe com atividades de casal, como caminhar na praia ou treinar juntos na academia. Também entram compras, salão de cabelo, sinuca, caiaque, troca de mensagens e pequenos assaltos em dupla.",
+    "Deixar de lado tem preço na relação: ignorar mensagens pode piorar as coisas, e passar tempo demais em clube de strip também. Só que o romance é opcional. Pelo que foi divulgado, a Rockstar não quer empurrar isso em ninguém, os dois podem seguir como parceiros e a história principal não muda muito. Meu palpite é que muita gente vai investir mesmo assim, até porque a relação mexe com os diálogos.",
+    "Existe também o Perfil Criminal, que vai de Profissional a Irredimível conforme o seu comportamento. Dá para incapacitar um inimigo em vez de matar, e quem atira antes de conversar fica com perfil violento. A Rockstar diz que isso influencia a história. Não escolho se vou ser criminoso, mas escolho que tipo de criminoso.",
+    "Escapar limpo também promete dar mais trabalho. A polícia leva em conta descrição física, roupa e até a companhia, e você precisa ficar menos reconhecível depois do crime, passando por becos, largando o carro ou fugindo do helicóptero. Cada fuga dessas leva tempo.",
+    "E ainda há o que fazer sem crime nenhum. A pesca é do tipo que devolve o peixe, com colecionáveis e desafios, a caça serve para ganhar dinheiro e o treino mexe no condicionamento dos personagens. É o tipo de distração que, somada noite após noite, engorda muito o contador de horas.",
+    "Juntando história, casal, imprevistos e as atividades espalhadas por Leonida, não vejo o GTA 6 como uma linha única de missões. Quem tentar equilibrar tudo ao mesmo tempo, para mim, bate fácil de 100 a 120 horas, sem nem falar em platinar ou fazer 100%. É estimativa minha, não dado da Rockstar. O jogo sai em 19 de novembro de 2026, para PS5 e Xbox Series X|S."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O ponto de partida"
+    },
+    {
+      "antes": 4,
+      "texto": "O tempo do casal"
+    },
+    {
+      "antes": 6,
+      "texto": "Perfil Criminal e polícia"
+    },
+    {
+      "antes": 8,
+      "texto": "Pesca, caça e treino"
+    },
+    {
+      "antes": 9,
+      "texto": "Minha estimativa"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

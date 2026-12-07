@@ -3,7 +3,7 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-10-02",
   "titulo": "GTA 6: o fundo do mar ainda é uma incógnita",
-  "resumo": "GTA 6 terá mergulho e mais de 170 espécies de animais, mas a Rockstar ainda não mostrou o que haverá no fundo do mar.",
+  "resumo": "GTA 6 terá mergulho com cilindro e vida marinha variada, mas a Rockstar ainda não mostrou o que há para fazer no fundo do mar.",
   "tags": [
     "GTA 6"
   ],
@@ -16,12 +16,36 @@
     {
       "nome": "Dexerto",
       "url": "https://www.dexerto.com/gta/gta-6-will-feature-over-170-different-animals-including-legendary-ones-3413584/"
+    },
+    {
+      "nome": "GTABoom",
+      "url": "https://www.gtaboom.com/everything-new-we-learned-about-gta-6-from-the-game-informer-cover-story-4d76"
     }
   ],
   "assunto": "gta6-animais",
   "corpo": [
-    "GTA 6 terá mais de 170 espécies de animais, e a Game Informer lista o mergulho entre as atividades confirmadas. O que quero saber é como será o fundo do mar. Em GTA V já dava para mergulhar e encontrar tubarões, golfinhos e baleias, e fico curioso para ver até onde isso vai em GTA 6.",
-    "O mapa de GTA 6 se passa em Leonida, inspirada na Flórida, de costa extensa e muitas áreas alagadas, e a Game Informer cita ainda caiaque, aerobarco e jet ski entre as atividades, o que indica a água em destaque. Os relatos divergem sobre a vida marinha: alguns falam em tubarões, baleias e raias, outros em baleias, tartarugas e águas-vivas.",
-    "A Rockstar não detalhou se haverá pesca submarina, o que dará para explorar ali nem como será o limite do mapa, e as fontes divergem sobre a vida marinha que aparecerá. Se o jogador será atacado por um tubarão, como em GTA V, também não foi dito. Para mim, seria muito interessante."
-  ]
+    "Em GTA V já dava para mergulhar, vasculhar o fundo do oceano e dar de cara com tubarões, golfinhos e baleias. Por isso, quando soube que GTA 6 terá mergulho com cilindro, a minha pergunta foi imediata: o que vai ter lá embaixo desta vez? Até agora, a Rockstar não mostrou o suficiente para responder, e o fundo do mar segue como uma das incógnitas do jogo.",
+    "O mergulho está na lista de atividades divulgada pela Game Informer em 29 de setembro de 2026. A mesma relação traz caiaque, aerobarco e jet ski, além de base jumping, bilhar, academia, minigolfe, corridas de rua e fora de estrada e zoológico. A revista fala em algumas das atividades, então a lista não é completa. A Rockstar também citou a pesca de black bass, um peixe de água doce muito procurado nos Estados Unidos.",
+    "Só pela quantidade de coisas ligadas à água, eu já imagino que ela terá bastante destaque. Faz sentido, porque Leonida é inspirada na Flórida, com praias, pântanos e muitas áreas alagadas. Entre as seis regiões principais do mapa estão as Leonida Keys, que remetem às ilhas do sul da Flórida, e Grassrivers. O mapa, segundo o desenvolvedor Aaron Garbut, tem cerca do dobro do tamanho do de GTA V.",
+    "Michael Kane, vice-presidente de arte dinâmica da Rockstar, disse que a vida aquática do interior e do oceano faz parte do ecossistema que o estúdio quis reproduzir. A fauna toda passa de 170 espécies, com muitos peixes no pacote, mas sem um número separado para o que vive no mar.",
+    "No oceano, o que já foi citado são diferentes tipos de tubarão, além de baleias, raias, tartarugas e águas-vivas, cada um com um jeito próprio de se movimentar. O peixe-boi também está confirmado. Há ainda animais que brilham no escuro, que mudam de cor conforme a luz ou que são parcialmente transparentes. A Rockstar não disse quais deles ficam debaixo d'água, mas eu adoraria encontrar algo assim num mergulho noturno.",
+    "Outro ponto é o clima. O jogo terá um sistema de vento que mexe com a superfície da água, além de tempestades tropicais e furacões. Ainda não se sabe com que frequência eles aparecem nem se mudam alguma coisa lá no fundo. Para quem gosta de explorar, um mar que muda com o tempo seria um bom motivo para voltar.",
+    "O que não foi dito é o que realmente importa para mim. Não se sabe se haverá pesca submarina, se existirá algo para encontrar no fundo ou se o mar vai ser só cenário bonito. Também não sei como será o limite do mapa dentro da água, nem se um tubarão vai atacar o jogador, como acontecia em GTA V.",
+    "Fico curioso para ver até onde a Rockstar vai levar essa ideia. Para mim, seria muito interessante ter naufrágios, animais raros escondidos nas profundezas e algum motivo para voltar ao mar depois do primeiro passeio. Nada disso está confirmado, é só o que eu gostaria de encontrar quando o jogo chegar, em 19 de novembro de 2026."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Mergulho e outras atividades na água"
+    },
+    {
+      "antes": 4,
+      "texto": "A vida marinha citada até agora"
+    },
+    {
+      "antes": 6,
+      "texto": "O que ainda quero saber"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

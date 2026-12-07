@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-04-22",
   "titulo": "Filme de Call of Duty tem data: 30 de junho de 2028",
-  "resumo": "A Paramount marcou para 30 de junho de 2028 o filme de Call of Duty, com direção de Peter Berg e roteiro de Taylor Sheridan.",
+  "resumo": "Mais um jogo vai para o cinema: Call of Duty estreia em 30 de junho de 2028, com Peter Berg e Taylor Sheridan. Da história, quase nada se sabe.",
   "tags": [
     "Call of Duty"
   ],
@@ -24,12 +24,42 @@
     {
       "nome": "Hitmarker",
       "url": "https://hitmarker.net/news/the-call-of-duty-movie-is-set-in-the-modern-warfare-universe-and-is-coming-in-2028-2667969"
+    },
+    {
+      "nome": "TheWrap",
+      "url": "https://www.thewrap.com/creative-content/movies/call-of-duty-gets-2028-release-date-from-paramount/"
     }
   ],
   "assunto": "call-of-duty-filme",
   "corpo": [
-    "A Paramount marcou para 30 de junho de 2028 a estreia do filme de Call of Duty, em apresentação no CinemaCon de abril de 2026, data confirmada pela conta oficial de Call of Duty. Peter Berg dirige, e Taylor Sheridan escreve o roteiro em colaboração; os dois são produtores, junto com David Glasser, da 101 Studios, e Rob Kostich, da Activision.",
-    "No CinemaCon, os presentes viram um teaser curto com imagens do jogo, e Berg, em vídeo, disse que ele e Sheridan são muito ligados à comunidade de operações especiais. Depois, no Fanatics Fest, os produtores confirmaram que a história se passará no universo de Modern Warfare. A data cai no aniversário de 25 anos do primeiro Call of Duty, de 2003.",
-    "Digo que mais um jogo vai ser adaptado para as telas e que ainda não se sabe muito sobre a história e o roteiro; as fontes consultadas também não trazem o elenco, e o filme segue sem título oficial."
-  ]
+    "Mais um jogo vai ser adaptado para as telas, e desta vez é um dos maiores que existem. Call of Duty ganhou dia para chegar aos cinemas: 30 de junho de 2028. É bastante tempo de espera, e por enquanto temos mais nomes e números do que história.",
+    "A data foi anunciada pela Paramount no CinemaCon, o evento em que os estúdios mostram seus próximos filmes aos donos de cinema, e confirmada pela conta oficial da franquia. O acordo com a Activision tinha sido divulgado em setembro de 2025, para um filme, com a possibilidade de a Paramount expandir a marca depois no cinema e na TV.",
+    "A direção é de Peter Berg, que tem no currículo Hancock, Battleship, Mile 22 e O Grande Herói. O roteiro tem Taylor Sheridan, criador de Yellowstone. Os dois também produzem, junto com David Glasser, da 101 Studios, e Rob Kostich, da Activision.",
+    "Para mim, a dupla indica um caminho mais voltado a soldado e missão do que a explosão sem contexto. Em vídeo, Berg disse que ele e Sheridan são muito ligados à comunidade de operações especiais, então faz sentido esperar atenção a esse lado. Quem joga sabe que as melhores campanhas funcionam quando a gente se importa com o esquadrão, e não só com o tiroteio. Se o filme entender isso, já sai na frente.",
+    "Quem estava lá viu um teaser curto, montado com imagens dos jogos ao som de Seven Nation Army. Não era cena do filme. A apresentação também lembrou o tamanho da marca: 1 bilhão de jogadores, 35 bilhões de dólares em receita e mais de 30 jogos principais desde 2003.",
+    "Esses números explicam o interesse do estúdio. Um nome que tanta gente conhece já chega ao cinema com público em potencial. A estreia ainda cai no ano em que o primeiro Call of Duty completa 25 anos.",
+    "Segundo o TheWrap, este deve ser o último grande projeto de Sheridan na Paramount: a partir de 2029, ele passa a trabalhar com a NBCUniversal, num acordo de produção de 1 bilhão de dólares. O fim de junho de 2028 também tem Dynamic Duo, animação da DC, que ainda pode mudar de lugar.",
+    "Para quem espera o filme, isso quer dizer que a data é a oficial, mas ainda falta muito chão. Em dois anos dá para o calendário de Hollywood mexer várias vezes, então eu não marcaria o ingresso na agenda com caneta.",
+    "O filme não tem título oficial, elenco nem sinopse. Também não foi dito se ele vai seguir Modern Warfare, Black Ops ou contar uma história nova. E isso muda tudo, porque cada linha da série tem personagens e clima bem diferentes.",
+    "Eu fico na curiosidade, sem empolgação antes da hora. Quero saber qual guerra vão contar e quem vai estar nela. Com essa resposta, dá para imaginar se o filme vai agradar quem joga a série há anos ou se vai mirar mais em quem só conhece o nome. Adaptação de jogo de tiro tem um desafio a mais: no controle, a graça é agir, e na poltrona a gente só assiste. A história precisa dar conta disso."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "Quem está no comando"
+    },
+    {
+      "antes": 5,
+      "texto": "O que apareceu no CinemaCon"
+    },
+    {
+      "antes": 7,
+      "texto": "O calendário em volta"
+    },
+    {
+      "antes": 9,
+      "texto": "O que ainda não sabemos"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

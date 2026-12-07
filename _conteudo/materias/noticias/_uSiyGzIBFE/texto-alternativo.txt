@@ -1,0 +1,3 @@
+img-1_nvidia.com.png: Jogador do Spurs no NBA 2K27 com o DLSS 5 ligado
+img-2_nvidia.com.png: Jogador do Pacers no NBA 2K27 com o DLSS 5 ligado
+img-3_nvidia.com.png: Jogador do Boston prepara o arremesso no NBA 2K27 com o DLSS 5 ligado

@@ -3,7 +3,7 @@
 // Aqui ficam so as conferencias extras (texto, repeticoes, coerencia entre os arquivos).
 import { achado, aprovada, urlPublica, CATEGORIAS, conteudosDaWiki, existe, existeExato, ler, materias } from './lib.mjs';
 import { LIMITE_DE_FONTES, LIMITE_DE_SHORTS } from '../../gerador/config.mjs';
-import { classificarArquivo } from '../../gerador/imagens.mjs';
+import { classificarArquivo, posicoesDasImagens } from '../../gerador/imagens.mjs';
 import { validarAssuntos, validarMateria, validarWiki } from '../../gerador/contrato.mjs';
 import { slugBase } from '../../gerador/util.mjs';
 
@@ -29,11 +29,11 @@ export default async function () {
     if (d.status != null && d.status !== 'rascunho') a.push(achado('alto', T, `status invalido: ${JSON.stringify(d.status)} (so "rascunho" ou ausente)`, onde));
 
     // regras obrigatorias (as mesmas do gerador). Rascunho incompleto e esperado: so informa.
-    let { problemas, avisos } = validarMateria(d, { id: m.id, rel: m.arq, situacao: pub ? 'publicada' : 'rascunho' });
+    let { problemas, avisos } = validarMateria(d, { id: m.id, rel: m.arq, situacao: pub ? 'publicada' : 'rascunho', publicado: registro?.[m.id]?.publicado });
     if (m.wiki) { // regras proprias da Wiki; as de texto sao as da materia, conferidas sobre o conteudo ja convertido
       const w = validarWiki(d, { id: m.id, rel: m.arq, tagsCfg });
       d = w.m;
-      const t = validarMateria(d, { id: m.id, rel: m.arq, situacao: pub ? 'publicada' : 'rascunho' });
+      const t = validarMateria(d, { id: m.id, rel: m.arq, situacao: pub ? 'publicada' : 'rascunho', publicado: registro?.[m.id]?.publicado });
       problemas = [...w.problemas, ...t.problemas]; avisos = [...w.avisos, ...t.avisos];
     }
     for (const p of problemas) a.push(achado(pub ? (/\[CONFERIR|texto de modelo/.test(p) ? 'critico' : 'alto') : 'info', T, p.replace(`${m.arq}: `, '') + (pub ? '' : ' (rascunho)'), onde));
@@ -124,6 +124,16 @@ export default async function () {
     ['publicar_em so com o dia', { publicar_em: '2026-11-05' }, 'problema', '"publicar_em" invalido'],
     ['publicar_em que nao e texto', { publicar_em: 20261104 }, 'problema', '"publicar_em" invalido'],
     ['publicar_em a mais de 4 meses', { publicar_em: `${new Date(Date.now() + 200 * 864e5).toISOString().slice(0, 10)}T07:00:00-03:00` }, 'problema', 'mais de 4 meses'],
+    ['atualizado valido', { publicado: '2026-06-01', atualizado: '2026-06-20' }, 'ok'],
+    ['atualizado no mesmo dia da publicacao', { publicado: '2026-06-01', atualizado: '2026-06-01' }, 'ok'],
+    ['atualizado sem "publicado" no arquivo (video do feed)', { atualizado: '2026-06-20' }, 'ok'],
+    ['atualizado antes da publicacao', { publicado: '2026-06-02', atualizado: '2026-06-01' }, 'problema', 'anterior a publicacao'],
+    ['atualizado antes do publicar_em', { publicar_em: '2026-06-02T07:00:00-03:00', atualizado: '2026-06-01' }, 'problema', 'anterior a publicacao'],
+    ['atualizado em dia que nao existe', { atualizado: '2026-02-30' }, 'problema', '"atualizado" invalido'],
+    ['atualizado com hora', { atualizado: '2026-06-20T10:00:00-03:00' }, 'problema', '"atualizado" invalido'],
+    ['atualizado em formato brasileiro', { atualizado: '20/06/2026' }, 'problema', '"atualizado" invalido'],
+    ['atualizado que nao e texto', { atualizado: 20260620 }, 'problema', '"atualizado" invalido'],
+    ['atualizado no futuro', { atualizado: '2062-06-20' }, 'problema', 'no futuro'],
     ['embed do X com rastreio', { embeds: [{ url: 'https://x.com/WeAreMassEffect/status/2113302258741903427?s=46&t=abc', depois: 1 }] }, 'ok'],
     ['embed do YouTube', { embeds: [{ url: 'https://youtu.be/dQw4w9WgXcQ?si=abc', depois: 1, legenda: 'Veja.' }] }, 'ok'],
     ['embed do Instagram', { embeds: [{ url: 'https://www.instagram.com/reel/Cabcdefghij/?igsh=1', depois: 1 }] }, 'ok'],
@@ -237,6 +247,25 @@ export default async function () {
   for (const [nome, esperado] of classes) { const k = classificarArquivo(nome).tipo; if (k !== esperado) a.push(achado('alto', T, `classificarArquivo("${nome}") deu "${k}" e devia dar "${esperado}"`, '_ferramentas/gerador/imagens.mjs')); }
   const fonteDoNome = classificarArquivo('IMG-2_Exemplo.COM.png');
   if (fonteDoNome.fonte !== 'exemplo.com' || fonteDoNome.n !== 2) a.push(achado('alto', T, 'a fonte e a posicao devem sair do nome do arquivo (minusculas): img-2_exemplo.com => posicao 2, fonte exemplo.com', '_ferramentas/gerador/imagens.mjs'));
+  // depois de qual paragrafo entra cada imagem: [nome, tipo, paragrafos, palavras no total, numeros dos arquivos, esperado]
+  const texto = (p, total) => Array.from({ length: p }, (_, i) => Array(Math.floor(total / p) + (i < total % p ? 1 : 0)).fill('a').join(' '));
+  const posicoes = [
+    ['noticia longa, 10 paragrafos', 'noticias', 10, 500, [1, 2, 3], [1, 4, 7]],
+    ['noticia longa, 8 paragrafos', 'noticias', 8, 480, [1, 2, 3], [1, 3, 6]],
+    ['noticia com 450 palavras ja espalha', 'noticias', 10, 450, [1, 2, 3], [1, 4, 7]],
+    ['noticia com 449 palavras segue o numero', 'noticias', 10, 449, [1, 2, 3], [1, 2, 3]],
+    ['noticia curta: a que passa do fim vai para o ultimo', 'noticias', 3, 200, [2, 5], [2, 3]],
+    ['noticia longa com numeros salteados conta pela ordem', 'noticias', 10, 500, [2, 9], [1, 6]],
+    ['noticia longa com uma imagem so', 'noticias', 7, 500, [1], [1]],
+    ['noticia longa com uma imagem a menos que paragrafos', 'noticias', 4, 500, [1, 2, 3], [1, 2, 3]],
+    ['review longa nao muda', 'reviews', 10, 900, [1, 2, 3], [2, 4, 6]],
+    ['lancamento longo nao muda', 'lancamentos', 10, 900, [1, 2, 3], [1, 2, 3]],
+    ['wiki longa nao muda', 'wiki', 10, 900, [1, 2, 3], [1, 2, 3]],
+  ];
+  for (const [nome, tipo, p, total, numeros, esperado] of posicoes) {
+    const deu = posicoesDasImagens(tipo, texto(p, total), numeros);
+    if (deu.join() !== esperado.join()) a.push(achado('alto', T, `posicao das imagens, "${nome}": devia ser depois dos paragrafos ${esperado.join(', ')} e deu ${deu.join(', ')}`, 'imagens.mjs'));
+  }
   a.push(achado('info', T, `${ms.length} arquivos de conteudo (${soMaterias.length} materias + ${daWiki.length} da Wiki; ${ms.filter(aprovada).length} aprovados, ${ms.filter((m) => m.dados && !aprovada(m)).length} rascunhos)`));
   return a;
 }

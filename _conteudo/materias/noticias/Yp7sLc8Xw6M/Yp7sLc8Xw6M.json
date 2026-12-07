@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-06-06",
   "titulo": "Control Resonant chegou em 24 de setembro com Dylan Faden",
-  "resumo": "Control Resonant, da Remedy, saiu em 24 de setembro de 2026 para PC, PS5 e Xbox Series, com Dylan Faden em uma Manhattan aberta.",
+  "resumo": "Control Resonant sai em 24 de setembro com Dylan Faden numa Manhattan aberta. Joguei o primeiro Control e quero fazer live no lançamento.",
   "tags": [
     "Control Resonant"
   ],
@@ -24,12 +24,46 @@
     {
       "nome": "MP1st",
       "url": "https://mp1st.com/?p=315344"
+    },
+    {
+      "nome": "Remedy",
+      "url": "https://remedygames.com/article/remedy-entertainment-unveils-new-gameplay-details-for-control-resonant"
+    },
+    {
+      "nome": "GamingOnLinux",
+      "url": "https://www.gamingonlinux.com/2026/06/control-resonant-from-remedy-entertainment-arrives-in-september/"
     }
   ],
   "assunto": "control-resonant",
   "corpo": [
-    "Control Resonant, da Remedy, saiu em 24 de setembro de 2026 para PC, PS5 e Xbox Series, com versão física em 15 de outubro. O jogo traz Dylan Faden, irmão da protagonista do primeiro Control, em uma Manhattan aberta, com combate corpo a corpo. A edição Standard custa US$ 59,99 e a Digital Deluxe, US$ 69,99, e a Deluxe do PlayStation inclui 48 horas de acesso antecipado.",
-    "Apresentei o jogo como a continuação do universo da Remedy, que já tem vários títulos, entre eles Alan Wake e o primeiro Control, que joguei. Explico que o jogador explora aquele lugar maluco, cheio de mudanças, e vê que Dylan teve algum impacto ali dentro, com a ação em Manhattan. Avisei também que faria uma live do lançamento.",
-    "A Remedy publica o jogo por conta própria e é dona dos direitos da franquia. Segundo as reportagens, o Control Resonant também se saiu melhor que o antecessor na Steam no lançamento."
-  ]
+    "Joguei o primeiro Control, e o que mais me interessa no próximo é sair daquele lugar maluco, cheio de mudanças, e ver o estranho solto no meio de uma cidade. É essa a proposta de Control Resonant: o jogador leva Dylan Faden para uma Manhattan aberta e descobre que ele teve algum impacto no que acontece ali.",
+    "A Remedy confirmou o lançamento para 24 de setembro de 2026, em anúncio feito durante o State of Play de 2 de junho, junto com um trailer de história. O jogo vai para PS5, Xbox Series X|S e PC, pela Steam e pela Epic Games Store, com versão para Mac prometida para mais tarde no mesmo ano.",
+    "Dylan é o irmão de Jesse, protagonista do primeiro jogo. Jesse está desaparecida, e o Departamento Federal de Controle manda Dylan para uma Manhattan deformada por uma nova ameaça, a ressonância, além do Ruído e do Mofo que quem conhece a série já viu. Zoe de Vera chega como aliada, enquanto Simon Arish e Emily Pope estão de volta.",
+    "Segundo o diretor criativo Mikael Kasurinen, a história gira em torno de identidade, poder e sacrifício. Combina com Dylan, um personagem que no primeiro jogo estava longe de ser o herói da situação. Fico curioso para ver se a Remedy vai deixar o jogador confiar nele ou se vai brincar justamente com essa dúvida.",
+    "A mudança de protagonista também aparece no combate, que dá mais espaço para o corpo a corpo. Acho uma boa escolha, porque evita que a continuação pareça só uma fase maior do jogo anterior.",
+    "Sobre o mundo, a prévia de gameplay mostrada em fevereiro já indicava zonas grandes e distintas em Manhattan, com atividades paralelas, encontros escondidos e descobertas opcionais. Dylan caça criaturas poderosas, os Resonants, e anomalias de gravidade viram o cenário e mudam o que é chão e o que é parede. Para quem gostava de se perder na Casa Antiga do primeiro Control, parece que a esquisitice continua, só que agora com muito mais espaço.",
+    "A edição Standard custa US$ 59,99. A Digital Deluxe sai por US$ 69,99 e inclui, entre outros extras, um traje para Dylan, livro de arte digital e a trilha sonora. A versão Deluxe do PlayStation ainda libera 48 horas de acesso antecipado. Quem comprar na pré-venda ganha bônus como o traje de corrupção do Ruído. Para quem gosta de mídia física, a previsão é 15 de outubro, com a Standard pelo mesmo preço e uma SteelBook por US$ 69,99, acompanhada de três gravuras e um pôster.",
+    "Para o Brasil, há um ponto importante: o jogo terá áudio, interface e legendas em português brasileiro. A Remedy diz que é o seu título com mais idiomas até hoje.",
+    "O preço base também é de € 59,99 na Europa e £ 49,99 no Reino Unido, e o jogo estará no GeForce NOW desde o lançamento, uma alternativa para quem quer jogar pela nuvem. A divulgação continua ao longo dos próximos meses, começando pelo Summer Game Fest, então ainda deve aparecer bastante coisa antes de setembro.",
+    "Este é um universo que já tem vários títulos, incluindo Alan Wake e o primeiro Control, e a Remedy publica o novo por conta própria, com cofinanciamento e coprodução da Annapurna Pictures. Eu pretendo fazer uma live no lançamento para explorar essa Manhattan junto com vocês."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Data e plataformas"
+    },
+    {
+      "antes": 3,
+      "texto": "Dylan no lugar de Jesse"
+    },
+    {
+      "antes": 5,
+      "texto": "Combate e uma Manhattan maior"
+    },
+    {
+      "antes": 7,
+      "texto": "Edições e idiomas"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

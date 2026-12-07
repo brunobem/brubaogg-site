@@ -3,7 +3,7 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-10-07",
   "titulo": "GTA 6 terá 170 espécies de animais; RDR2 tem cerca de 200",
-  "resumo": "GTA 6 terá mais de 170 espécies, número menor que as cerca de 200 de Red Dead 2. Para mim, o que importa é o que o jogador fará com elas.",
+  "resumo": "GTA 6 terá mais de 170 espécies, menos que as cerca de 200 de Red Dead 2. Para mim, o que importa é o que o jogador fará com elas.",
   "tags": [
     "GTA 6"
   ],
@@ -16,12 +16,40 @@
     {
       "nome": "TweakTown",
       "url": "https://www.tweaktown.com/news/113817/rockstar-confirm-10-plus-new-details-about-grand-theft-auto-6-gameplay/index.html"
+    },
+    {
+      "nome": "Wccftech",
+      "url": "https://wccftech.com/red-dead-redemption-2-wildlife-4k-screens/"
+    },
+    {
+      "nome": "Game Informer",
+      "url": "https://gameinformer.com/exclusive/2026/09/29/exclusive-grand-theft-auto-vi-includes-over-170-animal-species"
     }
   ],
   "assunto": "gta6-animais",
   "corpo": [
-    "GTA 6 terá mais de 170 espécies de animais, o que parece muito, mas Red Dead Redemption 2 tinha cerca de 200, segundo a própria Rockstar em 2018. De acordo com a Game Informer, GTA 6 terá mais de 60 tipos de aves, mais de 30 mamíferos terrestres e vários peixes e répteis.",
-    "Segundo o Dexerto, parte dos animais de GTA 6 deve entrar em categorias como rara, descobrível e lendária, como em Red Dead 2, mas a Rockstar mantém essas criaturas em segredo. O jogo sai em 19 de novembro de 2026.",
-    "Acho que o número não é o mais importante. Em Red Dead havia toda uma estrutura de caça e de interação com os animais, algo muito à frente para a época, e foi isso que tornou a fauna legal. Quero saber o que o jogador fará com os bichos de GTA 6, se haverá atividade ligada a eles, pet ou caça, e a Rockstar ainda não mostrou."
-  ]
+    "Número grande impressiona, mas não é ele que faz um mundo parecer vivo. Digo isso porque a conta dos animais de GTA 6, colocada ao lado da de Red Dead Redemption 2, sai menor: o jogo de faroeste tinha cerca de 200 espécies, segundo a própria Rockstar em 2018, e o novo GTA terá mais de 170. Isso não me preocupa nem um pouco.",
+    "A informação sobre GTA 6 foi publicada pela Game Informer em 29 de setembro de 2026. Dentro das mais de 170 espécies há mais de 60 tipos de aves e mais de 30 mamíferos terrestres, além de répteis e peixes sem quantidade informada. Várias nunca tinham aparecido num jogo da Rockstar. Como o \"mais de\" deixa o total em aberto, eu não trataria a comparação como um placar fechado.",
+    "Também são jogos bem diferentes. Red Dead 2 se passa num cenário de faroeste, onde a natureza ocupa boa parte da experiência. GTA 6 acontece em Leonida, uma versão da Flórida que mistura cidade grande, interior, mar e pântanos. Ter essa quantidade de animais num jogo conhecido por carros, crimes e vida urbana já me parece bastante.",
+    "O que Red Dead 2 fez com os bichos vai muito além da lista. Cada espécie reagia ao ambiente do seu jeito: veados e bisões andavam em manadas, lobos atacavam em grupo, gambás fingiam de mortos e ursos ameaçavam investir quando acuados. Havia uma cadeia alimentar, com necrófagos chegando atrás de carcaças. Dava para caçar ou simplesmente deixar o animal viver.",
+    "A caça tinha regra própria. Era preciso rastrear com paciência, prestar atenção no vento para o animal não sentir o cheiro e escolher a arma certa. O local do tiro mudava a qualidade da carne e da pele, e isso mexia no preço pago pelo comerciante. Depois, a caça virava comida no acampamento, roupa ou dinheiro. A pesca também exigia a isca certa.",
+    "Em GTA 6, há sinais de que a Rockstar aproveitou ideias do faroeste. A Game Informer diz que certos animais poderão ser rastreados, nas categorias rara, descobrível e lendária, e o estúdio guarda essas criaturas em segredo. Segundo o Dexerto, será possível estudar diferentes bichos e visitar um zoológico. Os modelos ainda receberam sistemas de pelos e penas, além de bioluminescência e transparência.",
+    "Para mim, o que tornou a fauna de Red Dead legal foi essa estrutura em volta dela, algo muito à frente para a época. O animal não estava ali só para enfeitar: ele dava motivo para sair da estrada, prestar atenção e voltar depois. Se fossem só 200 bichos passeando no fundo da tela, ninguém lembraria do número.",
+    "Por isso, o que eu quero saber é o que o jogador vai fazer com os animais de GTA 6. Vai ter atividade ligada a eles, caça de verdade, algum pet? A Rockstar ainda não mostrou. Prefiro 170 espécies com função no jogo a um catálogo maior que a gente só vê de dentro do carro. A resposta deve vir com o lançamento, em 19 de novembro de 2026, se não aparecer antes."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A conta dos dois jogos"
+    },
+    {
+      "antes": 4,
+      "texto": "Como era a fauna de Red Dead 2"
+    },
+    {
+      "antes": 6,
+      "texto": "Por que o número importa pouco"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

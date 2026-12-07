@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-05-16",
   "titulo": "Lies of P 2 sai da prototipagem e entra em produção",
-  "resumo": "A Neowiz informou em maio de 2026 que a sequência de Lies of P entrou em desenvolvimento em escala total, mas o jogo ainda não foi apresentado.",
+  "resumo": "A Neowiz colocou a sequência de Lies of P em desenvolvimento total. Acho que ainda vai demorar para vermos o jogo.",
   "tags": [
     "Lies of P 2"
   ],
@@ -16,11 +16,41 @@
     {
       "nome": "PSU",
       "url": "https://www.psu.com/news/lies-of-p-sequel-has-entered-full-scale-development/"
+    },
+    {
+      "nome": "TechRaptor (via OpenCritic)",
+      "url": "https://opencritic.com/news/28343/lies-of-p-sales-hit-4m-as-sequel-info-remains-elusive-techraptor"
     }
   ],
   "corpo": [
-    "A Neowiz informou, no balanço do primeiro trimestre de 2026, que a sequência de Lies of P entrou em desenvolvimento em escala total, ou seja, saiu da fase de prototipagem. Explico que isso significa que o projeto saiu da prancheta e começou o desenvolvimento do jogo em si, e lembro que a notícia vem quase um ano depois da DLC Overture, de 2025, época em que as empresas costumam fazer esses anúncios com os balanços fiscais.",
-    "A Neowiz também recrutou Seung-ho Jin e Kay Lee, que eram roteiristas, como diretores, aproveitando a experiência de narrativa do estúdio Round8, e o diretor do primeiro jogo, Choi Jin-won, prometeu que a sequência não vai decepcionar. Ainda não há data de lançamento nem detalhes da história.",
-    "Para mim, o jogo, que emula bastante elementos de Souls-like, ainda está longe de ser apresentado, e nos próximos anos vamos saber um pouco mais sobre ele."
-  ]
+    "Antes de alguém ficar esperando trailer, eu já adianto: para mim, a continuação de Lies of P ainda está longe de ser apresentada. O que mudou é importante, mas é um passo de bastidor. O projeto passou pelo protótipo, foi aprovado e agora começa a ser feito de verdade. Quem gostou do primeiro pode comemorar, só que com paciência.",
+    "A informação veio da própria Neowiz, no balanço do primeiro trimestre de 2026. Na prática, a fase de prototipagem serve para testar ideias e provar que elas funcionam. Entrar em desenvolvimento em escala total significa que o jogo em si passa a ser produzido. É comum as empresas soltarem esse tipo de aviso junto dos resultados fiscais. A sequência não é segredo: no fim de 2023, o diretor do primeiro jogo já dizia que a equipe fazia a DLC e trabalhava na continuação. Desde então, quase nada foi mostrado.",
+    "Os números ajudam a entender o momento. A Neowiz faturou 101,4 bilhões de wons no trimestre, 13,9% acima do mesmo período do ano anterior. A área de PC e consoles respondeu por 39,5 bilhões, puxada pela DLC de Lies of P e por Shape of Dreams. A expansão Overture, de 2025, foi lançada há quase um ano.",
+    "Do lado das vendas, o cenário é bom. Em março de 2026, a Neowiz anunciou que Lies of P passou de 4 milhões de cópias no mundo. A marca de 3 milhões tinha sido atingida em junho de 2025, depois da chegada de Overture. É um milhão a mais em menos de um ano, o que explica por que a empresa quer transformar o nome em franquia.",
+    "Aliás, expandir propriedades próprias para o mercado global está entre as estratégias apresentadas no balanço. A empresa também disse que não pretende forçar a entrada em outros gêneros: cada projeto é avaliado pela originalidade, pela diversão, pela força no mercado e pela capacidade da equipe de entregar.",
+    "O estúdio Round8, que fez o primeiro jogo, trata a narrativa como um dos seus pontos fortes. Tanto que a Neowiz recrutou como diretores Seung-ho Jin e Kay Lee, dois profissionais que vêm do roteiro. Segundo a empresa, o que se procura em um diretor é visão criativa clara e domínio dos detalhes.",
+    "Eu leio isso como um sinal de que a história deve continuar tendo peso. Já Choi Jin-won, diretor do original, havia prometido ao GamesRadar+ que não vai decepcionar os fãs. A declaração foi dada no Golden Joystick Awards. Promessa de diretor eu sempre recebo com cautela, mas o primeiro jogo dá motivo para confiar.",
+    "Lies of P saiu em setembro de 2023 para PC, PlayStation 4 e 5, Xbox One e Xbox Series, e conquistou espaço entre os Souls-like. A sequência ainda não tem data, plataformas anunciadas nem detalhes de enredo.",
+    "Para quem joga, o recado prático é que não há nada para comprar ou reservar agora. Se você ainda não encarou o primeiro, dá tempo de sobra para jogar o original e a expansão com calma antes de a continuação ganhar forma. E se já terminou, o melhor é deixar o estúdio trabalhar sem pressa.",
+    "Também circulou a notícia de que a Neowiz procurava um artista de inteligência artificial para um próximo projeto, sem dizer qual. Não dá para ligar isso à sequência. Acredito que só nos próximos anos vamos conhecer melhor o que o estúdio está preparando. Até lá, prefiro não criar expectativa em cima de boato."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que significa entrar em produção"
+    },
+    {
+      "antes": 4,
+      "texto": "Vendas e planos da Neowiz"
+    },
+    {
+      "antes": 6,
+      "texto": "Roteiristas na direção"
+    },
+    {
+      "antes": 8,
+      "texto": "O que ainda não sabemos"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

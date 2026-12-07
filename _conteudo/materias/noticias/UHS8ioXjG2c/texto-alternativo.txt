@@ -1,0 +1,3 @@
+img-1_nintendo.com.jpg: Combate entre vários personagens diante de uma torre com relógio em The Duskbloods
+img-2_nintendo.com.jpg: Atirador com rifle longo e personagem com espada em The Duskbloods
+img-3_nintendo.com.jpg: Personagem salta sobre telhados góticos ao anoitecer em The Duskbloods

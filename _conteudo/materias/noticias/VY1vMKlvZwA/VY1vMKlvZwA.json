@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-06-23",
   "titulo": "Resident Evil Veronica: o remake e a ligação com Requiem",
-  "resumo": "A Capcom anunciou Resident Evil: Veronica em 5 de junho de 2026, remake para 2027. Eu cito rumor de ligação com Requiem.",
+  "resumo": "Há rumor de que o remake de Code: Veronica vai explicar pontas de Requiem. Nada confirmado, mas pretendo dar uma chance quando sair, em 2027.",
   "tags": [
     "Resident Evil Veronica"
   ],
@@ -24,12 +24,45 @@
     {
       "nome": "GamingBolt",
       "url": "https://gamingbolt.com/resident-evil-veronica-is-being-developed-by-team-behind-resident-evil-2-and-4-remakes"
+    },
+    {
+      "nome": "GamingBolt (Claire e o título)",
+      "url": "https://gamingbolt.com/resident-evil-veronica-producer-explains-claires-character-why-code-was-dropped-from-the-title"
+    },
+    {
+      "nome": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/interview/2026-06-10/what-new-and-different-in-resident-evil-veronica/.238353"
     }
   ],
   "corpo": [
-    "A Capcom anunciou Resident Evil: Veronica no Summer Game Fest de 5 de junho de 2026, remake de Resident Evil Code: Veronica, de 2000, que perde o Code no título. O jogo está previsto para 2027, para PC, PS5, Xbox Series e Switch 2, sem data. O trailer da revelação foi em CGI, sem gameplay.",
-    "A equipe é liderada pelo diretor Yasuhiro Anpo e pelo diretor associado Kazunori Kadoi, que trabalharam nos remakes de Resident Evil 2 e de Resident Evil 4. O produtor Yoshiaki Hirabayashi disse que o jogo deve ter a sensação do remake de RE2 e que não é um RE4 com a Claire no lugar do Leon.",
-    "Nunca joguei o original, que não era muito canônico mas trazia pontos relevantes para a história, e para mim eram só os três principais.",
-    "Cito rumores de que o remake vai tapar lacunas deixadas por Resident Evil Requiem, principalmente sobre o Zeno, o sósia do Wesker; as fontes consultadas não confirmam essa ligação, e a origem do Zeno não foi explicada pela Capcom. Pretendo dar uma chance ao remake, talvez jogar o clássico para comparar, e acho que a Capcom está vindo para arregaçar."
-  ]
+    "O que me chamou atenção em Resident Evil: Veronica foi um rumor: o de que o remake vai tapar lacunas deixadas por Resident Evil Requiem, principalmente sobre o Zeno, aquele sósia do Wesker. É importante separar as coisas. As fontes que li não confirmam essa ligação, e a Capcom não explicou a origem do personagem. Por enquanto, é conversa de bastidor.",
+    "O que existe de oficial vai na direção de amarrar mais a série. O produtor Yoshiaki Hirabayashi disse que o remake terá mudanças para se encaixar melhor no universo atual e citou Village e Requiem ao falar desse encaixe. Foi por isso, segundo ele, que o Code saiu do título. Nada disso confirma o rumor, mas mostra que a história não deve ser copiada ponto por ponto.",
+    "Eu nunca joguei o original. Para mim, os jogos que contavam eram os três principais, e a impressão que eu tinha é de que Code: Veronica não era tão canônico, embora trouxesse pontos relevantes. Ele saiu em 2000, no Dreamcast, e não ganhou número no nome.",
+    "A história vem depois de Resident Evil 2. Claire Redfield, que escapou de Raccoon City, procura o irmão, Chris, e acaba descobrindo os segredos da família Ashford e os experimentos que a Umbrella continuava fazendo. Hirabayashi apresentou a ideia como o outro lado dos sobreviventes de Raccoon City, já que o caminho do Leon foi seguido em outros jogos.",
+    "A Claire do remake está cerca de três meses depois de Raccoon City. Hirabayashi lembrou que ela não é agente do governo, como o Leon virou, mas já tem algum treinamento passado pelo irmão. A ideia é uma personagem mais contida, com o visual refeito. Gosto desse caminho, porque deixa espaço para ela ainda se sentir em perigo.",
+    "O anúncio veio no Summer Game Fest, em 5 de junho, com lançamento previsto para 2027 no PC, PS5, Xbox Series e Switch 2, ainda sem dia marcado. O trailer não teve gameplay: mostrou Claire num apartamento na França, uma batida na porta e ela sendo capturada.",
+    "A direção é de Yasuhiro Anpo, com Kazunori Kadoi como diretor associado, a dupla que esteve nos remakes de Resident Evil 2 e Resident Evil 4. Segundo Hirabayashi, o desenvolvimento começou quando o trabalho no remake do 4 estava terminando. Ele também avisou que dá para jogar o novo sem conhecer o antigo, o que serve direitinho para o meu caso.",
+    "Sobre o nome, o produtor explicou que os jogos recentes usam uma palavra forte para passar o conceito, e o remake segue esse padrão. Colocar um número chegou a ser considerado e foi descartado. Ele ainda não quis dizer quais partes do original vão ficar maiores ou menores, nem detalhar as ligações com os outros jogos.",
+    "Pretendo dar uma chance ao remake, e talvez eu jogue o clássico antes para comparar. Se o rumor sobre Requiem se confirmar, a curiosidade só aumenta. De todo jeito, acho que a Capcom está vindo para arregaçar.",
+    "A minha curiosidade é ver como a Capcom resolve o equilíbrio entre quem tem carinho pelo clássico e quem, como eu, vai chegar sem memória nenhuma dele. O próprio Hirabayashi falou nesse cuidado. Se o remake contar bem a história da Claire e ainda me ajudar a entender o resto da cronologia, para mim já vale."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "Por que Code: Veronica importa"
+    },
+    {
+      "antes": 5,
+      "texto": "A Claire do remake e o anúncio"
+    },
+    {
+      "antes": 7,
+      "texto": "Quem está fazendo o remake"
+    },
+    {
+      "antes": 9,
+      "texto": "O que eu pretendo fazer"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

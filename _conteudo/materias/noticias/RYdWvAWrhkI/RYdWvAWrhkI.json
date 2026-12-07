@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-04-02",
   "titulo": "Game Pass mais barato e parceria com a Netflix: o rumor",
-  "resumo": "Em março, o The Information disse que a nova CEO do Xbox avalia um Game Pass mais barato e um pacote com a Netflix. O corte veio em abril.",
+  "resumo": "Rumor: a nova CEO do Xbox avalia um Game Pass mais barato e um pacote com a Netflix. Vejo sentido, mas nada foi confirmado.",
   "tags": [
     "Game Pass"
   ],
@@ -24,12 +24,47 @@
     {
       "nome": "Hitmarker",
       "url": "https://hitmarker.net/news/xbox-game-pass-recent-price-cut-is-working-ceo-asha-sharma-says-1724461"
+    },
+    {
+      "nome": "Windows Central",
+      "url": "https://www.windowscentral.com/gaming/xbox/xbox-and-netflix-have-kicked-around-ideas-could-a-game-pass-bundle-be-in-our-future"
+    },
+    {
+      "nome": "NME",
+      "url": "https://www.nme.com/news/gaming-news/xbox-game-pass-affordable-price-hike-netflix-bundle-3936556"
     }
   ],
   "assunto": "game-pass-preco",
   "corpo": [
-    "O jornal The Information informou em 24 de março de 2026 que Asha Sharma, que assumiu o Xbox no lugar de Phil Spencer em fevereiro, avaliava uma revisão de preços do Game Pass, com planos mais baratos para atrair novos jogadores, possivelmente com anúncios, e uma parceria com a Netflix para um pacote conjunto. O co-CEO da Netflix, Greg Peters, disse ter trocado ideias com Sharma, mas que não havia planos sólidos e que não eliminaria nenhuma possibilidade.",
-    "Trato a informação como rumor de um único veículo. Pelo que sei, a Netflix tinha uma desenvolvedora e publicadora de jogos que acabou se encerrando, e teria se aproximado do Game Pass para virar uma desenvolvedora dentro do guarda-chuva do Xbox; as fontes consultadas não confirmam esse detalhe. Ligo o movimento ao que a Nintendo faz ao baixar o preço dos seus jogos.",
-    "O rumor se confirmou em parte: em abril de 2026, a Microsoft reduziu o Game Pass Ultimate de US$ 29,99 para US$ 22,99 e o PC Game Pass de US$ 16,49 para US$ 13,99, em troca de os novos Call of Duty deixarem de chegar ao serviço no primeiro dia. A parceria com a Netflix não foi anunciada nas fontes consultadas."
-  ]
+    "Netflix e Game Pass na mesma assinatura é o tipo de combinação que me faz parar para prestar atenção. Por enquanto é só conversa, mas ela aparece junto de outra ideia que interessa muito mais a quem paga a mensalidade todo mês: baratear o serviço do Xbox.",
+    "A informação é do The Information, em reportagem de 24 de março. Segundo o site, Asha Sharma, que assumiu o lugar de Phil Spencer em fevereiro, cogita rever os preços de consoles e serviços para atrair mais gente. Entre as possibilidades estão planos mais baratos, inclusive um bancado por anúncios, em que o jogador paga menos, ou até nada, e assiste propaganda.",
+    "Dá para entender a preocupação. Em outubro de 2025, o Game Pass Ultimate subiu 50% nos Estados Unidos e foi para cerca de US$ 30 por mês. No Brasil, o aumento foi de 100%, chegando perto de R$ 120. Desde que esse plano chegou aqui, em 2019, ele já subiu quatro vezes.",
+    "Na época do aumento, a Microsoft defendeu que estava colocando mais valor nos planos e que ouvia o retorno da comunidade. A empresa não divulga quantos assinantes o Game Pass tem, mas muita gente disse que cancelou depois do reajuste, segundo a NME.",
+    "Sobre a Netflix, o próprio co-CEO da empresa, Greg Peters, disse que trocou ideias com Sharma sobre um pacote juntando os dois serviços. Não há plano fechado nem anúncio, mas ele afirmou que não descarta nenhuma possibilidade.",
+    "Peters também explicou o que precisaria acontecer: o pacote teria que funcionar para o consumidor e para as duas empresas, e ele acha que a própria Microsoft ainda está tentando entender como fazer um pacote com o Game Pass funcionar para ela. Ele elogiou a forma de Sharma pensar, que na visão dele é investir para crescer, em vez de cortar para bater meta.",
+    "A reportagem também conta que a executiva aproveitou a GDC, onde a Microsoft mostrou novidades do próximo console, o Xbox Helix, para conversar com outros nomes grandes, como os chefes da Electronic Arts e da Take-Two. Para mim, é sinal de alguém chegando e ouvindo a indústria.",
+    "E esse próximo console pode não ser barato. A NME lembra que Sarah Bond, que comandava o Xbox, disse no ano passado que o aparelho seria uma experiência premium e de ponta, o que alimentou especulações de preço de US$ 1.000 ou mais. Se o console for caro, faz ainda mais sentido ter uma porta de entrada barata pela assinatura. É a minha leitura, não um anúncio.",
+    "Eu trato tudo como rumor, porque a origem é um único veículo. Pelo que sei, a Netflix tinha uma desenvolvedora e publicadora de jogos que acabou se encerrando, e teria se aproximado do Game Pass para virar uma desenvolvedora dentro do guarda-chuva do Xbox. As fontes que usei não confirmam esse detalhe, então leve como algo que ainda precisa de prova.",
+    "Eu ligo esse movimento ao que a Nintendo faz ao baixar o preço dos seus jogos. Se o Xbox quer mais gente no serviço, mexer no valor é o passo mais direto. O pacote com a Netflix seria um bônus interessante, mas o que pesa mesmo é a mensalidade caber no bolso.",
+    "Um plano com anúncio eu entendo como opção, desde que seja escolha e não vire o novo padrão. Para quem joga pouco, pagar menos e ver propaganda pode resolver. Para quem já paga o Ultimate, o que importa é não ter o serviço piorado para o preço baixar. Fico esperando algo oficial antes de comemorar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que diz a reportagem"
+    },
+    {
+      "antes": 5,
+      "texto": "A conversa com a Netflix"
+    },
+    {
+      "antes": 7,
+      "texto": "O momento do Xbox"
+    },
+    {
+      "antes": 9,
+      "texto": "Como eu leio o rumor"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

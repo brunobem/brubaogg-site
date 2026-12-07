@@ -3,7 +3,7 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-10-01",
   "titulo": "GTA 6: com 170 animais, ainda não se sabe se terá pets",
-  "resumo": "GTA 6 terá mais de 170 espécies de animais, mas a Rockstar não disse se o jogador poderá ter um pet ou como vai interagir com eles.",
+  "resumo": "GTA 6 terá mais de 170 espécies de animais. Eu quero saber é se vou poder ter um pet, algo que a Rockstar ainda não disse.",
   "tags": [
     "GTA 6"
   ],
@@ -16,12 +16,40 @@
     {
       "nome": "TweakTown",
       "url": "https://www.tweaktown.com/news/113817/rockstar-confirm-10-plus-new-details-about-grand-theft-auto-6-gameplay/index.html"
+    },
+    {
+      "nome": "GTABoom",
+      "url": "https://www.gtaboom.com/everything-new-we-learned-about-gta-6-from-the-game-informer-cover-story-4d76"
+    },
+    {
+      "nome": "Wccftech",
+      "url": "https://wccftech.com/red-dead-redemption-2-wildlife-4k-screens/"
     }
   ],
   "assunto": "gta6-animais",
   "corpo": [
-    "A Game Informer revelou, na edição de capa de 29 de setembro de 2026, que GTA 6 terá mais de 170 espécies de animais: mais de 60 tipos de aves, mais de 30 mamíferos terrestres, peixes e répteis, como jacaré, flamingo, pelicano e peixe-boi. O que não está confirmado é se será possível interagir de verdade com eles, e não só caçar ou pescar, ou ter um pet.",
-    "A Rockstar diz que a fauna reflete o ecossistema da Flórida, de áreas urbanas e rurais a pântanos como as Everglades, e há também espécies invasoras, como iguanas verdes, sapos-cururus e macacos-rhesus.",
-    "A Rockstar já tinha feito isso em GTA V com o Chop, o cachorro, mas sempre com esse bicho. Em Red Dead 2, a interação com os animais era bem mais profunda, e fico curioso para ver se haverá uma atividade assim em GTA 6. Brinco que até a edição de colecionador veio com um jacaré e me pergunto se ele vira um pet."
-  ]
+    "Quando penso nos bichos de GTA 6, a minha primeira dúvida é bem simples: vou poder levar algum para casa? A Rockstar mostrou que a fauna vai ser enorme, mas não disse se o jogador terá um animal de estimação. Também não explicou até onde vai a interação com os bichos, e é essa parte que me deixa mais curioso do que qualquer número.",
+    "Os números vieram da Game Informer, na edição de capa sobre o jogo publicada em 29 de setembro de 2026. São mais de 170 espécies, com mais de 60 tipos de aves e mais de 30 mamíferos terrestres, além de muitos peixes e répteis. Entre os nomes que já apareceram estão jacaré, flamingo, pelicano, peixe-boi, tatu, macacos, tartarugas e até gatos soltos pela rua.",
+    "A ideia, segundo Michael Kane, vice-presidente de arte dinâmica da Rockstar, é reproduzir fielmente a fauna da Flórida nos ambientes de Leonida. Isso inclui cidade, zona rural, água doce, mar e áreas alagadas, como os pântanos das Everglades. Há espaço até para espécies invasoras, como iguanas verdes, sapos-cururus e macacos-rhesus, o que significa que nem todo bicho estranho na rua vai ser invenção do jogo.",
+    "Em GTA V, a Rockstar já deu um cachorro ao jogador: o Chop. Ele marcou o jogo, mas era sempre o mesmo bicho, sem chance de escolher outro. Em Red Dead Redemption 2, a relação ia mais longe com os cavalos. Dava para capturar e domar um animal selvagem, comprar em estábulos, escovar e alimentar, e o vínculo crescia a ponto de o cavalo ficar mais calmo e responder melhor.",
+    "É essa sensação de cuidar de um bicho que eu gostaria de ver num pet. Para mim, GTA 6 tem tudo para juntar as duas coisas: um companheiro como o Chop, só que escolhido pelo jogador, com o carinho que Red Dead 2 dava aos cavalos. Imagine passear por Vice City com ele ou deixá-lo esperando no carro. Isso é desejo meu, não é nada confirmado.",
+    "Pelo que se sabe até aqui, vai ser possível estudar diferentes animais e visitar um zoológico, que aparece entre as atividades de Jason e Lucia. Alguns bichos poderão ser rastreados, nas categorias rara, descobrível e lendária, e a Rockstar ainda guarda quais são. Caçar, até agora, não aparece como atividade confirmada, apesar de o rastreamento fazer muita gente pensar nisso.",
+    "O cuidado visual me anima. Os animais ganharam sistemas novos para pelos, penas e peles, e o pelo fica encharcado na chuva e embolado quando o bicho se suja. Num jogo que promete tempestades tropicais e até furacões, um cachorro molhado dentro de casa seria o tipo de detalhe que a Rockstar adora colocar.",
+    "Nada disso, porém, responde se dá para fazer carinho, alimentar ou adotar. Brinco que até a edição de colecionador veio com um jacaré, então fico imaginando se um deles não vira pet em Leonida. Vindo de um jogo que se passa numa versão da Flórida, eu não duvidaria. Por enquanto, sigo esperando a Rockstar mostrar essa parte antes do lançamento, marcado para 19 de novembro de 2026."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O tamanho da fauna de Leonida"
+    },
+    {
+      "antes": 4,
+      "texto": "Do Chop aos cavalos de Red Dead 2"
+    },
+    {
+      "antes": 6,
+      "texto": "O que dá para fazer com os bichos"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

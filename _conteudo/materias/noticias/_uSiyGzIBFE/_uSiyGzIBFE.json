@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-09-14",
   "titulo": "DLSS 5 não oficial em mods: o que se sabe e os riscos",
-  "resumo": "A Nvidia lançou o DLSS 5 em setembro de 2026 com suporte oficial só no NBA 2K27, e modders já o aplicam a outros jogos, com falhas visuais.",
+  "resumo": "Modders já levam o DLSS 5 a jogos sem suporte oficial, com ganhos visuais e falhas. Para quem teme pelo PC, recomendo esperar.",
   "tags": [
     "DLSS 5"
   ],
@@ -20,12 +20,42 @@
     {
       "nome": "Mezha",
       "url": "https://mezha.ua/en/news/nvidia-dlss-5-nba-2k27-control-gta-5-314621/"
+    },
+    {
+      "nome": "VideoCardz",
+      "url": "https://videocardz.com/newz/experimental-nvidia-dlss-5-mod-already-running-in-more-than-a-dozen-games-including-cyberpunk-2077-and-even-gta-v"
     }
   ],
   "assunto": "dlss-5",
   "corpo": [
-    "A Nvidia lançou o DLSS 5 no início de setembro de 2026, e o NBA 2K27 é, até agora, o único jogo com suporte oficial. A tecnologia exige uma placa GeForce RTX série 50 ou o GeForce NOW Ultimate. Modders encontraram uma biblioteca do DLSS 5 nos arquivos de acesso antecipado do NBA 2K27, e a comunidade RenoDX a adaptou para outros jogos, entre eles Control e GTA V.",
-    "Cito o mod Star Wars Genesis, de Starfield, como um dos que ganharam uma versão com DLSS 5 feita por modders; as reportagens consultadas não confirmam esse caso específico. A favor da instalação, aponto a melhoria visual em rostos e na iluminação e a vantagem de não esperar meses ou anos até um estúdio liberar o suporte oficial. Contra, a implementação não foi testada pela própria Nvidia.",
-    "Entre os efeitos colaterais, cito saturação de cor, inconsistências que exigem ajuste manual e risco de instabilidade ou bugs que uma versão oficial não teria, além da necessidade de conhecimento técnico. Reportagens relatam também cintilação e artefatos com a câmera em movimento. Para quem tem medo de arriscar o PC, recomendo esperar a versão oficial. Eu mesmo já estou testando."
-  ]
+    "Instalar o DLSS 5 por conta própria é tentador, mas é o tipo de coisa que eu só faria sabendo onde estou me metendo. A Nvidia lançou a tecnologia no começo de setembro de 2026, e o NBA 2K27 é, até agora, o único jogo com suporte oficial. Para usar, é preciso uma placa GeForce RTX da série 50 ou o plano Ultimate do GeForce NOW.",
+    "A porta se abriu pelo próprio NBA 2K27. Modders encontraram nos arquivos do acesso antecipado uma biblioteca de renderização neural do DLSS 5, com 158 MB, e em poucas horas ela já rodava em Control. Quem fez a ponte foi a turma do RenoDX, uma ferramenta de mods construída em cima do sistema de complementos do ReShade, que liga a biblioteca a jogos que nunca foram pensados para isso.",
+    "Menos de um dia depois, já apareciam testes em Cyberpunk 2077, Red Dead Redemption 2, The Last of Us Part II Remastered, Hogwarts Legacy, Black Myth: Wukong, GTA V, Starfield, Monster Hunter Wilds e Silent Hill 2, entre outros. Também ouvi falar de uma versão para o Star Wars Genesis, mod de Starfield, mas não achei confirmação desse caso nas reportagens que consultei.",
+    "A favor, pesa a melhoria visual em rostos e na iluminação. Pesa também não precisar esperar meses, ou anos, até um estúdio decidir liberar o suporte oficial, o que em jogo mais antigo é uma espera sem data para acabar.",
+    "O preço vem em desempenho. Em um teste de Cyberpunk 2077 em 1440p com uma RTX 5070, citado pelo VideoCardz, a taxa caiu de 138 para 68 quadros por segundo só de ligar o DLSS 5. Com ray tracing no ultra, foi de 111 para 55, e com path tracing, de 71 para 45. Nos dois primeiros cenários, sobra menos da metade da fluidez.",
+    "A mesma pessoa relatou que ligar e desligar o recurso várias vezes parecia somar cerca de 1 GB de memória de vídeo a cada vez, o que pode ser um bug do RenoDX, e não do DLSS 5 em si.",
+    "Contra, o principal é que essa implementação não foi testada pela própria Nvidia. Podem aparecer cores saturadas demais, inconsistências que exigem ajuste manual, instabilidade e bugs que uma versão oficial não teria. Há relatos de cintilação e de artefatos quando a câmera se movimenta, justamente o que mais incomoda no meio de uma partida.",
+    "Outro ponto é que o resultado não representa necessariamente o que o suporte oficial vai entregar. Na versão da Nvidia, quem desenvolve o jogo ajusta a intensidade, a correção de cor e as áreas onde o efeito não entra. No mod, quem faz essas escolhas é o modder, então um rosto estranho ali não quer dizer que o jogo vai ficar assim quando o estúdio fizer a implementação.",
+    "Também não é só clicar e jogar: precisa de algum conhecimento técnico para instalar, ajustar e desfazer se algo der errado. Se você não sabe voltar o jogo ao estado original, eu não começaria por aqui.",
+    "Para quem tem medo de arriscar o PC, minha recomendação é esperar a versão oficial. Eu mesmo já estou testando, porque a curiosidade falou mais alto, mas encaro como experiência, e não como o jeito definitivo de jogar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Como os modders conseguiram"
+    },
+    {
+      "antes": 4,
+      "texto": "O que melhora e o que custa"
+    },
+    {
+      "antes": 7,
+      "texto": "Os riscos"
+    },
+    {
+      "antes": 10,
+      "texto": "Vale instalar?"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-04",
   "titulo": "Fim do disco: GTA 6 com código e a Sony ouvindo críticas",
-  "resumo": "O presidente da NIS America diz que a Sony ouve muitas reclamações sobre o fim dos discos e que a decisão pode mudar. Eu defendo o físico.",
+  "resumo": "A NIS America diz que a Sony está ouvindo as críticas ao fim dos discos e que isso pode mudar. Eu defendo o físico e vejo uma luz.",
   "tags": [
     "PlayStation"
   ],
@@ -20,12 +20,42 @@
     {
       "nome": "TechRadar",
       "url": "https://techradar.com/gaming/wondering-why-gta-6-is-a-code-in-a-box-take-two-ceo-says-its-because-gaming-is-now-well-over-90-percent-digital"
+    },
+    {
+      "nome": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/video-games/playstation/sony-doubles-down-on-axing-physical-game-discs-cfo-reiterates-were-going-to-cautiously-move-this-forward"
     }
   ],
   "assunto": "fim-da-midia-fisica",
   "corpo": [
-    "O presidente da NIS America, Kenzo Saruhashi, disse ao Kotaku, na PAX West de setembro de 2026, que a Sony está recebendo muito retorno dos jogadores sobre o fim dos discos de jogos novos, previsto para janeiro de 2028, e que é possível que a decisão mude no futuro. A Sony não reverteu o plano, e Saruhashi disse que a empresa não informou suas intenções de longo prazo.",
-    "Para a NIS America, as edições físicas e de colecionador são parte importante do negócio, e a empresa pretende continuar fazendo. Saruhashi admitiu que um código na caixa poderia ser uma alternativa ao disco a partir de 2028. É o caminho que o GTA 6 vai seguir: a Rockstar confirmou que a edição física vem só com um código de download, sem disco, e o CEO da Take-Two, Strauss Zelnick, disse que o setor é bem mais de 90% digital.",
-    "Não gosto nada do fim da mídia física. Entendo o lado do negócio, já que fabricar e distribuir discos custa e a maioria já compra digital, mas lembro que ter o jogo na estante, emprestar a um amigo, revender e abrir a caixa nova faz parte da cultura gamer. Para mim, ainda há uma luz, já que a decisão pode mudar."
-  ]
+    "Ainda há uma luz para quem gosta de disco, e ela veio de uma empresa que vive de vender caixa bonita. O presidente da NIS America, Kenzo Saruhashi, contou que, nas conversas que teve, percebe a Sony ouvindo bastante o que os jogadores estão reclamando sobre o fim da mídia física.",
+    "A fala foi ao Kotaku, na PAX West. Segundo Saruhashi, o fim dos discos em janeiro de 2028 pode até ser o destino, mas é possível que a discussão mude no futuro. Ele também admitiu que não sabe mais do que o público e que a Sony não contou o que pretende no longo prazo.",
+    "Para a NIS America, dona de edições caprichadas de jogos como Disgaea, o assunto é sério. A empresa pretende continuar fazendo edições físicas e de colecionador. Saruhashi reconhece que um código na caixa pode ser uma saída a partir de 2028, mas acredita que dá para ir além disso.",
+    "Eu seguro a empolgação. A Sony não reverteu o plano, o diretor financeiro dela já tinha reafirmado a decisão neste ano, mesmo depois da reação forte e de movimentos de boicote como o PlayStation Blackout, e as caixas do PS5 passaram a trazer um aviso sobre o fim do suporte a discos em 2028. Existe ainda a alegação de um vazador de que a Sony consultou desenvolvedores sobre o tema, mas isso não é confirmação.",
+    "Vale lembrar o que a diretora financeira da Sony, Lin Tao, disse na apresentação de resultados. Segundo o Tom's Hardware, ela contou que o maior motivo é o avanço do digital em todo tipo de conteúdo, que a empresa entende o apego e as lembranças que as pessoas têm com os jogos, e que vai seguir com o plano com cautela. Ouvir, portanto, não é o mesmo que voltar atrás.",
+    "E o dinheiro pesa. No trimestre de abril a junho, a Sony faturou cerca de US$ 1,2 bilhão com jogos digitais, contra US$ 128 milhões com jogos físicos, mais de nove vezes menos.",
+    "O caminho do código na caixa é o que o GTA 6 vai seguir. A Rockstar confirmou que a edição física vem apenas com um código de download, sem disco, e isso gerou polêmica. O jogo sai em 19 de novembro para PS5 e Xbox Series X e S.",
+    "O CEO da Take-Two, Strauss Zelnick, defendeu a escolha dizendo que o negócio da empresa já é bem mais de 90% digital. A caixa com código, segundo ele, mantém a presença nas lojas, que sempre ajudaram a divulgar jogos como GTA. A Take-Two também contou que arrecadou US$ 1,39 bilhão em pré-vendas do GTA 6 em apenas cinco dias, com a edição Standard a US$ 79,99 e a Ultimate a US$ 99,99. Com números assim, o código na caixa não parece ter espantado muita gente.",
+    "E é aí que mora o meu receio. Se o maior lançamento do ano pode sair sem disco e vender desse jeito, outras publicadoras vão se sentir à vontade para fazer igual. Uma caixa com um código dentro ocupa lugar na estante, mas não dá para emprestar nem revender depois de usado. Para mim, é embalagem, não é mídia física.",
+    "Não gosto nada do fim da mídia física. Entendo o lado do negócio, porque fabricar e distribuir disco custa e a maioria já compra digital. Só que ter o jogo na estante, emprestar para um amigo, revender e abrir a caixa nova fazem parte da cultura gamer. Se a pressão de quem joga está chegando à Sony, vale continuar falando."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que disse a NIS America"
+    },
+    {
+      "antes": 4,
+      "texto": "Motivos para não comemorar ainda"
+    },
+    {
+      "antes": 7,
+      "texto": "GTA 6 e o código na caixa"
+    },
+    {
+      "antes": 10,
+      "texto": "Minha posição"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

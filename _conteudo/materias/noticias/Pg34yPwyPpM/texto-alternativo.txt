@@ -1,0 +1,3 @@
+img-1_nvidia.com.jpg: Comparação da NVIDIA em Resident Evil Requiem, com DLSS 5 desligado e ligado
+img-2_nvidia.com.jpg: Hogwarts Legacy com DLSS 5 ligado, em imagem de divulgação da NVIDIA
+img-3_nvidia.com.jpg: Starfield com DLSS 5 ligado, em imagem de divulgação da NVIDIA

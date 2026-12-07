@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-04-20",
   "titulo": "Epic ofereceu Broken Sword Reforged de graça no Android",
-  "resumo": "A Epic Games Store mobile deu Broken Sword – Shadow of the Templars: Reforged de graça no Android até 23 de abril de 2026.",
+  "resumo": "A Epic deu Broken Sword Reforged de graça no celular até 23 de abril de 2026. Para mim, vale lembrar que o brinde não é só no PC.",
   "tags": [
     "Epic Games"
   ],
@@ -24,11 +24,40 @@
     {
       "nome": "MyDealz",
       "url": "https://www.mydealz.de/deals/broken-sword-shadow-of-the-templars-reforged-kostenlos-epic-games-store-android-ios-2765711"
+    },
+    {
+      "nome": "ComicBook",
+      "url": "https://comicbook.com/gaming/deals/ps1-playstation-free-game-download/"
     }
   ],
   "corpo": [
-    "A Epic Games Store para celulares ofereceu de graça o Broken Sword – Shadow of the Templars: Reforged, um remake da aventura clássica, para Android e, na Europa, também para iPhone e iPad. Quem resgatou o jogo até 23 de abril de 2026 ficou com ele para sempre na biblioteca. No Brasil, o prazo era o meio-dia do dia 23, como informei, e em sites europeus aparece 17h.",
-    "O jogo exige Android 8.0 ou mais novo, ocupa cerca de 2 GB e pede login com a conta Epic. Era preciso instalar o aplicativo da Epic no celular, baixado pelo site oficial, e um site alemão lembrou que a versão paga na Google Play custa € 9,99.",
-    "Destaco que a Epic não dá jogos de graça só no PC: também há uma versão para Android, e quem tem um celular Android pode baixar o launcher da empresa e receber jogos gratuitamente."
-  ]
+    "Muita gente associa jogo de graça da Epic só ao computador, e é por isso que eu quero chamar atenção para o celular. A loja da empresa também existe para Android, e quem instala o aplicativo consegue resgatar títulos sem pagar nada. Quem não conhece essa versão acaba deixando passar jogo que poderia estar na própria biblioteca.",
+    "O da vez foi Broken Sword – Shadow of the Templars: Reforged, com 100% de desconto até 23 de abril de 2026. A oferta valia para Android e, na Europa, também para iPhone e iPad. Resgatando dentro do prazo, o jogo fica para sempre na conta. No Brasil, o prazo informado era o meio-dia do dia 23, enquanto sites europeus mostravam 17h. Era a oferta semanal da loja, com um título que normalmente é pago.",
+    "Estamos falando de uma aventura de apontar e clicar. Você controla George Stobbart, um americano que se vê metido em uma conspiração ao lado da jornalista Nico Collard. A história passa por cafés de Paris e sítios históricos do Oriente Médio, sempre em torno de segredos antigos e dos Cavaleiros Templários.",
+    "E não é um nome qualquer. O Broken Sword original é de 1996, foi feito pela Revolution Software, publicado pela Virgin Interactive, e completa 30 anos em 2026. A série rendeu cinco jogos até 2014, e um sexto, chamado Parzival's Stone, ainda está por vir. Quem nunca teve contato pode começar justamente pelo primeiro.",
+    "O ritmo é de investigação, não de ação. A graça está em explorar os cenários, recolher e combinar objetos, resolver quebra-cabeças e conversar com os personagens, porque é nos diálogos que a trama anda. Para quem gosta de jogar com calma, é um formato que combina bastante com a tela de toque.",
+    "Esta é a versão Reforged, com cenários redesenhados em Full HD e áudio atualizado. Quem tem apego ao original pode trocar para o visual de 1996, e a trilha sonora clássica continua lá. O jogo funciona sem internet, não tem anúncios nem compras dentro do aplicativo e conta com conquistas. Essa edição, de 2024, mantém a história e a jogabilidade e chegou a notas altas, com até 89 no Metacritic. Além do celular, ela está no PC e nos consoles, incluindo Switch 2.",
+    "A duração esperada é de umas 10 a 11 horas. No celular, isso dá para encaixar em fila, viagem ou antes de dormir, e o modo sem internet ajuda muito. Eu gosto desse tipo de aventura no portátil porque dá para parar no meio de um quebra-cabeça e voltar depois com a cabeça fresca.",
+    "Para jogar, era preciso ter Android 8.0 ou mais novo, cerca de 2 GB livres e fazer login com a conta Epic. O aplicativo da loja é baixado pelo site oficial da empresa. Para comparar, um site alemão lembrou que a versão paga na Google Play custa € 9,99, então o brinde tinha um valor real. Minha dica é simples: deixe o aplicativo instalado e dê uma olhada de vez em quando. Mesmo que não vá jogar agora, o que foi resgatado continua esperando na biblioteca.",
+    "Vale prestar atenção em um ponto: o resgate é feito pela loja da Epic, então a cópia fica ligada à sua conta de lá, e não à Google Play. Enquanto a conta existir, o jogo é seu. Por isso eu recomendaria guardar bem o login e usar a mesma conta que você já usa no PC, se tiver uma."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A oferta e o prazo"
+    },
+    {
+      "antes": 3,
+      "texto": "Que jogo é esse"
+    },
+    {
+      "antes": 6,
+      "texto": "O que a versão Reforged traz"
+    },
+    {
+      "antes": 8,
+      "texto": "O que precisa para jogar"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

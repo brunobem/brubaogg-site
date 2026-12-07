@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-07-13",
   "titulo": "Fim do disco: o que muda no preço e no PS6, para mim",
-  "resumo": "Com o fim dos discos de jogos novos em 2028, vejo risco de a Sony controlar o preço dos jogos e de o PS6 chegar sem leitor.",
+  "resumo": "Sem disco, vejo a Sony ditando o preço dos jogos depois do lançamento e um PS6 sem leitor. Aí o PC começa a fazer sentido.",
   "tags": [
     "PlayStation"
   ],
@@ -16,12 +16,41 @@
     {
       "nome": "The Next Web",
       "url": "https://thenextweb.com/news/sony-ends-physical-playstation-game-discs-2028"
+    },
+    {
+      "nome": "TechRadar (analistas)",
+      "url": "https://techradar.com/gaming/analysts-say-sonys-digital-only-plan-almost-certainly-guarantees-that-the-ps6-wont-arrive-until-2028-at-the-earliest-and-wont-have-a-disc-drive"
     }
   ],
   "assunto": "fim-da-midia-fisica",
   "corpo": [
-    "Depois do anúncio da Sony de acabar com os discos de jogos novos a partir de janeiro de 2028, aponto duas consequências que, para mim, ainda passam despercebidas. A primeira é o controle de preços: hoje, o preço de lançamento fica em uma tabela perto de US$ 60 a 70, mas o mercado de usados e as lojas físicas fazem jogos mais antigos perderem valor. Sem disco, a Sony passa a ditar o preço do jogo depois do lançamento, o que chamo de monopólio.",
-    "A segunda é a data: para mim, 2028 não é aleatório e provavelmente coincide com a chegada do PlayStation 6, que viria sem leitor de disco. É uma hipótese minha: as reportagens consultadas não citam o PS6, e a Sony não confirmou nada sobre o assunto. Os discos de jogos já lançados continuam valendo, segundo a empresa.",
-    "Se for assim, todos os jogos do PS6 serão licenças, e não do jogador. Questiono se ainda faz sentido apostar na Sony ou se vale mais montar um PC, que custaria perto do preço de um console e faria várias outras coisas além de jogar."
-  ]
+    "O preço é a parte do fim do disco que, para mim, ainda passa despercebida. Muita gente está discutindo coleção e estante, mas o que mexe no bolso é outra coisa: quem vai decidir quanto custa um jogo depois que ele sai.",
+    "Hoje o lançamento segue uma tabela, perto de US$ 60 a 70. Com o tempo, porém, o jogo antigo perde valor, porque existe loja concorrendo com loja e existe o mercado de usados. A partir de janeiro de 2028, quando os jogos novos de PlayStation deixarem de sair em disco, esses lançamentos não vão ter cópia de segunda mão. A Sony passa a ditar o preço, e eu chamo isso de monopólio.",
+    "A empresa afirma que o jogador ainda vai poder escolher onde comprar, no varejo ou na PlayStation Store. Só que o formato será digital nos dois casos. Vale lembrar que, segundo a The Next Web, a Sony fez há pouco um acordo em uma ação coletiva que a acusava de monopolizar a venda digital ao acabar, em 2019, com os códigos de download vendidos por terceiros.",
+    "A segunda consequência está no calendário. Para mim, 2028 não é uma data aleatória e provavelmente coincide com a chegada do PlayStation 6, que viria sem leitor de disco. A Sony não confirmou nada sobre o console, então isso é leitura, não anúncio.",
+    "Não sou o único pensando assim. O analista Piers Harding-Rolls, da Ampere, avalia que o plano praticamente garante que o PS6 não chega antes de 2028 e espera o lançamento no fim daquele ano. Para ele, pelo menos a versão padrão não deve ter leitor, porque a Sony vai procurar formas de baratear o aparelho, e tirar o drive é a economia mais fácil.",
+    "O terreno já está preparado. O PS5 já teve quase 94 milhões de unidades enviadas, e o modelo Digital, lançado mais barato, é o mais popular em vários mercados. Os discos de jogos já lançados continuam valendo, segundo a empresa, mas o leitor vai virando coisa de uma minoria cada vez menor. Resta saber se essa economia chega ao preço na loja ou se fica só na conta da empresa.",
+    "Quem tem uma pilha de jogos de PS4 e PS5 em disco precisa ficar de olho. Harding-Rolls diz ser possível que a Sony venda um leitor à parte para rodar essa coleção, e levanta a ideia de algum processo que transforme o disco antigo em licença digital, embora talvez seja complicado demais. Nada disso foi prometido. Se o leitor vier separado, é mais um gasto para continuar jogando o que você já pagou.",
+    "Se o PS6 vier assim, todos os jogos dele serão licenças, e não propriedade do jogador. É aí que eu questiono se ainda faz sentido apostar na Sony. O console continua sendo o caminho mais simples para jogar, mas sem disco ele perde a liberdade de trocar, revender e caçar preço.",
+    "Talvez valha mais montar um PC. Na minha conta, ele pode custar perto do preço de um console e ainda faz várias outras coisas além de jogar. Se for para viver só de digital, quero pelo menos uma máquina que me dê mais opções. O próprio chefe da PlayStation, Hideaki Nishino, falou que não quer que a próxima plataforma seja só uma alternativa ao PC, e sim entregar algo que só o PlayStation tenha. Vou esperar para ver o que é, porque sem disco essa diferença fica menor."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Quem decide o preço"
+    },
+    {
+      "antes": 4,
+      "texto": "A data e o PS6"
+    },
+    {
+      "antes": 7,
+      "texto": "O que acontece com a coleção"
+    },
+    {
+      "antes": 9,
+      "texto": "Console ou PC"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

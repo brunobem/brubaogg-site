@@ -139,7 +139,7 @@ export function carregarDados(ctx) {
   const agendadas = [];
   for (const [id, mm] of materias) {
     if (!ativa(mm) && mm.situacao !== 'agendada') continue;
-    const r = validarMateria(mm.dados, { id, rel: mm.rel, situacao: mm.situacao });
+    const r = validarMateria(mm.dados, { id, rel: mm.rel, situacao: mm.situacao, publicado: ctx.enderecos[id]?.publicado });
     ctx.problemas.push(...r.problemas);
     ctx.avisos.push(...r.avisos);
     if (r.problemas.length) continue;

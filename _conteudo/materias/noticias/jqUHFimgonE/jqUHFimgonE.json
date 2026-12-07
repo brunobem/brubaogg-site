@@ -3,7 +3,7 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-10-04",
   "titulo": "GTA 6: roubo de carros ganha app de celular e rastreadores",
-  "resumo": "Em GTA 6, carros caros terão rastreador e segurança avançada, e o app WAiNK mostra pontos fracos e o valor do veículo antes do roubo.",
+  "resumo": "Em GTA 6, carro caro terá rastreador e segurança, e o app WAiNK mostra os pontos fracos antes do roubo. Achei legal, mas temo pelo clima arcade.",
   "tags": [
     "GTA 6"
   ],
@@ -16,11 +16,50 @@
     {
       "nome": "GTAIntel",
       "url": "https://gtaintel.com/news/gta-6-phone-social-media-system"
+    },
+    {
+      "nome": "AltChar",
+      "url": "https://www.altchar.com/game-news/gta-6-will-make-driving-and-stealing-cars-more-challenging-aEm9r8r5AXUp"
+    },
+    {
+      "nome": "Console Pulse",
+      "url": "https://consolepulse.com/multiplatform/gta/news/gta-6-car-theft-security-tiers-waink-scanner-tools"
     }
   ],
   "assunto": "gta6-celular",
   "corpo": [
-    "Roubar um carro em GTA 6 não será só estourar um vidro e sair dirigindo. Atribuo à Game Informer a revelação de que o roubo de veículos volta com mais camadas: dá para roubar do jeito antigo, mas quanto mais caro o carro, maior a chance de ter rastreador e segurança avançada. Entra aí o app de celular WAiNK, que revela os recursos e os pontos fracos do carro e mostra quanto ele vale, para vender ou guardar na coleção.",
-    "A imprensa especializada repercute o app e a ideia de um scan que indica trava, alarme e rastreador, mas a Rockstar ainda não detalhou oficialmente todas as funções. Achei bem legal: GTA 6 é muito mais atual que GTA 5, e faz sentido o celular virar uma ferramenta de verdade na jogabilidade. Me pergunto se essa mecânica mais realista vai alterar o clima arcade da série e atrapalhar a gameplay."
-  ]
+    "Roubar carro sempre foi a coisa mais simples de GTA: estourar o vidro, entrar e sair acelerando. Em GTA 6, pelo que foi revelado, os veículos mais valiosos vão exigir que a gente pense antes, e eu fico dividido entre achar isso muito legal e ter medo de virar burocracia.",
+    "Rob Nelson, um dos chefes da Rockstar North, explicou em entrevista à IGN que os carros estacionados agora têm níveis diferentes de segurança. Nos mais antigos ou simples, quebrar o vidro ou usar uma Slim Jim, aquela lâmina de abrir porta, em um comando rápido no analógico, ainda dá conta.",
+    "Os mais protegidos pedem equipamento melhor, como um clonador de chave, e parte dessas ferramentas só aparece mais adiante na história. Alguns carros que você encontrar cedo vão ter de esperar. E há modelos com alarme alto e rastreador GPS que avisa a polícia. Já arrancar o motorista de um carro em movimento continua funcionando.",
+    "É aí que entra o WAiNK, um aplicativo no celular de Jason e Lucia que, segundo o AltChar, é liberado no decorrer da história. Você escaneia o veículo antes de encostar nele e descobre se está trancado, se tem alarme ou rastreador e qual ferramenta vai precisar usar.",
+    "Ele também mostra quanto o carro vale na revenda e quanto custa registrar o veículo para ficar com ele. Na prática, o app transforma o roubo em uma decisão: dá para querer só uma carona rápida, um serviço limpo sem polícia ou um alvo que renda dinheiro.",
+    "Quem quiser lucrar pode levar o carro a um receptador ou ao Pay 'n' Spray. Quem quiser guardar paga o registro, que é um custo à parte. E o rastreador faz um carro roubado continuar sendo um problema depois da fuga, o que muda bastante o jeito de pensar a coleção.",
+    "Ainda falta muita explicação. A Rockstar não disse em que ordem as ferramentas são liberadas, quanto cada receptador paga, quanto custa o registro nem como desativar um rastreador. Por isso eu trato os detalhes finos como algo a conferir quando o jogo sair, em 19 de novembro de 2026.",
+    "O que ajuda a entender a aposta é o próprio celular. Segundo o GTAIntel, em GTA 6 ele é um objeto que existe dentro do mundo, e não só um menu por cima da tela, como o site descreve o aparelho do GTA V. O passageiro pode mexer nele enquanto o outro personagem dirige.",
+    "Por isso achei a ideia bem legal. GTA 6 é muito mais atual que GTA V, e faz sentido o celular virar uma ferramenta de verdade, inclusive para o crime. Um app que avalia o alvo combina com a dupla e dá mais peso à escolha de qual carro levar, que é justamente a intenção que Nelson declarou.",
+    "Ao mesmo tempo, me pergunto se essa mecânica mais realista vai alterar o clima arcade da série. Parte da graça de GTA é a bagunça sem planejamento, e se cada carrão pedir análise, ferramenta certa e cálculo de revenda, a gameplay pode travar. Como o jeito antigo continua disponível para muita coisa, torço para que o capricho seja uma opção, e não uma obrigação."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Como o roubo muda"
+    },
+    {
+      "antes": 4,
+      "texto": "O que o WAiNK mostra"
+    },
+    {
+      "antes": 6,
+      "texto": "Vender, registrar ou largar"
+    },
+    {
+      "antes": 8,
+      "texto": "O celular vira ferramenta"
+    },
+    {
+      "antes": 10,
+      "texto": "Minha dúvida sobre a gameplay"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -1,0 +1,3 @@
+img-1_news.xbox.com.jpg: Arte oficial do anúncio do novo preço do Xbox Game Pass Ultimate, com personagens e carros de jogos do catálogo
+img-2_news.xbox.com.jpg: Quadro oficial dos jogos que chegavam ao Xbox Game Pass no começo de maio de 2026
+img-3_news.xbox.com.jpg: Quadro oficial dos jogos que chegavam ao Xbox Game Pass na segunda metade de maio de 2026

@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-03-25",
   "titulo": "DLSS 5 causa caos e memes: minha opinião",
-  "resumo": "A Nvidia apresentou o DLSS 5 no GTC 2026, em março, e a reação foi de críticas e memes. Eu me digo um pouco contra.",
+  "resumo": "A apresentação do DLSS 5 virou uma enxurrada de críticas e memes. Eu fico um pouco contra: o jogo perde um pouco da alma.",
   "tags": [
     "DLSS 5"
   ],
@@ -24,12 +24,42 @@
     {
       "nome": "DSOGaming",
       "url": "https://www.dsogaming.com/news/nvidia-dlss-5-will-be-officially-released-on-september-4th/"
+    },
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/software/ai/bethesda-weighs-in-on-negative-dlss-5-reaction-this-will-all-be-under-our-artists-control-and-totally-optional-for-players"
     }
   ],
   "assunto": "dlss-5",
   "corpo": [
-    "A Nvidia apresentou o DLSS 5 no GTC 2026, em março, como a fusão entre gráficos 3D e inteligência artificial. A reação foi rápida e barulhenta, com críticas, memes e o apelido sloptracing, uma provocação ao ray tracing; boa parte da polêmica foi sobre o novo visual de personagens como Grace e Leon, de Resident Evil Requiem. Os críticos alegaram que a tecnologia altera a intenção artística, e que reinterpretar a direção de arte não é papel de uma tecnologia de desempenho.",
-    "Há gente a favor e gente contra. Acho que a tecnologia pode baratear o desenvolvimento, principalmente para estúdios pequenos, que podem começar com ela e depois soltar patches. Mas noto que, muitas vezes, quem é a favor é quem quer ganhar dinheiro, e me digo um pouco contra, porque o jogo perde um pouco da alma. Para mim, os gráficos importam menos: o que importa é a gameplay.",
-    "O DLSS 5 só chegou oficialmente no início de setembro de 2026, e o NBA 2K27 é, até agora, o único jogo com suporte oficial."
-  ]
+    "Bastaram algumas imagens de antes e depois para a internet virar um caos. A Nvidia mostrou o DLSS 5 no GTC 2026 chamando a novidade de fusão entre gráficos 3D e inteligência artificial, e Jensen Huang falou em um momento GPT para os gráficos. A resposta veio na hora, com críticas, memes e até o apelido de sloptracing, uma provocação com o ray tracing.",
+    "O DLSS que a gente conhece serve para aumentar a resolução e melhorar o desempenho. O 5 vai além: usa IA para colocar iluminação e materiais mais realistas em cima do que o jogo já tem. É aí que mora a briga, porque os críticos dizem que isso mexe na intenção artística, e que reinterpretar a direção de arte não é papel de uma tecnologia de desempenho.",
+    "O alvo preferido foram Grace e Leon, de Resident Evil Requiem, que para muita gente ficaram com cara de influenciadores. Em Hogwarts Legacy, a reclamação foi de um visual mais cartunesco. Houve quem comparasse tudo a um filtro ruim de Instagram, com nitidez exagerada e cores saturadas. O Tom's Guide lembrou que o vídeo de demonstração mostrava o efeito no máximo, e achou o melhor resultado no FC 26, um jogo que já busca o fotorrealismo.",
+    "A Bethesda, que usou Starfield e Oblivion Remastered para mostrar a tecnologia, entrou na conversa. Todd Howard tinha elogiado o DLSS 5 no anúncio, dizendo que o estilo artístico aparece sem os limites de sempre da renderização em tempo real. Depois da repercussão, o estúdio respondeu no X que aquele era um olhar muito inicial, que as equipes de arte ainda vão ajustar a iluminação e o efeito, e que tudo será opcional para os jogadores.",
+    "A resposta também não acalmou ninguém. Segundo o PC Gamer, a publicação tinha cerca de 2.300 curtidas e quase 800 comentários, uma proporção fora do normal, com muitas das respostas mais votadas bem negativas. A bronca mistura duas coisas: a qualidade do que apareceu e a questão ética do uso de IA.",
+    "A Nvidia, por sua vez, insiste que não é um filtro. Segundo a empresa, o modelo recebe as cores e o movimento de cada quadro do jogo, então o resultado fica preso ao conteúdo 3D original, e quem desenvolve controla a intensidade, a correção de cor e as áreas em que o efeito não deve entrar.",
+    "A promessa é que o DLSS 5 chegue no outono do hemisfério norte, então ainda dá tempo de aparecerem versões mais bem acabadas. Vale lembrar que ele foi anunciado para as placas RTX da série 5000, ou seja, quem está com uma placa mais antiga vai acompanhar essa briga de fora.",
+    "Tem gente a favor e gente contra, e eu entendo o lado bom. Acho que essa tecnologia pode baratear o desenvolvimento, principalmente para estúdios pequenos, que podem começar com ela e depois ir soltando patches. Só que reparo que, muitas vezes, quem defende é quem quer ganhar dinheiro com isso.",
+    "Também gosto de saber que dá para desligar. Se o efeito for opcional de verdade, cada um joga como quiser, e quem prefere o visual que o estúdio fez na mão não perde nada. O problema é se isso virar desculpa para entregar um jogo mais fraco e deixar a IA completar.",
+    "Eu fico um pouco contra, porque o jogo perde um pouco da alma. Um personagem tem a cara que alguém desenhou para ele, e não gosto da ideia de todo mundo ficar parecido. No fim, para mim, os gráficos importam menos: o que importa mesmo é a gameplay."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que o DLSS 5 faz"
+    },
+    {
+      "antes": 3,
+      "texto": "De onde saíram os memes"
+    },
+    {
+      "antes": 6,
+      "texto": "O que a Nvidia promete"
+    },
+    {
+      "antes": 8,
+      "texto": "Onde eu fico"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -21,13 +21,45 @@
     {
       "nome": "Kotaku",
       "url": "https://kotaku.com/call-of-duty-film-is-apparently-yet-another-nuanced-story-about-the-cost-of-war-2000750167"
+    },
+    {
+      "nome": "Whiskey Riff",
+      "url": "https://www.whiskeyriff.com/2026/10/27/call-of-duty-director-says-taylor-sheridan-is-bringing-soul-to-the-highly-anticipated-war-film/"
+    },
+    {
+      "nome": "SlashFilm",
+      "url": "https://www.slashfilm.com/2159454/call-of-duty-movie-director-peter-berg-harsh-words-video-game-players/"
     }
   ],
   "assunto": "call-of-duty-filme",
   "corpo": [
-    "O diretor do filme de Call of Duty, Peter Berg, disse que o longa não será só tiro. A fala vem de uma entrevista ao Comicbook, repercutida pela PC Gamer em 26 de outubro de 2026. Berg afirmou que o filme vai tratar do custo da guerra e do custo de ser um guerreiro, com menos violência explícita do que The Mosquito Bowl, outro filme dele, mas com, nas palavras dele, uma alma muito forte.",
-    "O filme é baseado na linha Modern Warfare. Berg citou o Capitão Price, Soap, Ghost e Alex como humanos complexos, e não como personagens de desenho ou de quadrinhos. O roteiro e a produção são de Taylor Sheridan, de Sicario e Yellowstone, e a estreia está marcada para 30 de junho de 2028, pela Paramount com a Activision.",
-    "Para mim, a notícia é meio óbvia. Se fosse só tiro, bastava assistir a uma gameplay, então claro que um filme precisa de história. Também vejo um pouco de marketing: o diretor tenta criar uma conexão emocional com o público.",
-    "Meu receio é outro. Diretores de cinema, quando adaptam um jogo, gostam de inventar demais e criar algo diferente do que a gente vê nos games. Se aparecer um romance, ou tentarem humanizar demais o soldado com uma história de amor, aí não dá. Para ser justo, Berg não falou de romance em nenhum momento, e as campanhas de Modern Warfare já têm peso, com mortes de personagens queridos e o lado sujo da guerra. Se o filme for fiel a isso, pode funcionar."
-  ]
+    "Quando um diretor precisa avisar que um filme não vai ser só tiroteio, minha primeira reação é: ainda bem, mas era o mínimo. Se fosse só tiro, bastava assistir a uma gameplay. Um filme precisa de história, de personagem, de alguma coisa em jogo além de quem acerta mais. Por isso a promessa de Peter Berg sobre Call of Duty me soa meio óbvia, e também um pouco como marketing para criar conexão emocional com o público.",
+    "A fala veio em uma entrevista ao Comicbook, repercutida pela PC Gamer em 26 de outubro de 2026. Berg disse que o filme não é um convite para sair atirando em todo mundo comendo pipoca. Segundo ele, existe uma alma por baixo da ação, algo que ele e Taylor Sheridan entendem bem.",
+    "O diretor comparou o tom com The Mosquito Bowl, outro filme dele: a violência não será tão explícita, mas as consequências da guerra vão pesar. Ele reconhece que há armas, equipamento e morte, e afirma que o que está no fundo é o custo de ser um guerreiro, de alguém que escolheu ficar entre o perigo real e o resto das pessoas, e o fardo que carrega por isso.",
+    "O longa se baseia em Modern Warfare, e Berg citou o Capitão Price, Soap, Ghost e Alex como humanos complicados, e não como personagens de desenho ou de quadrinhos. A KitGuru observou que Black Ops tem histórias mais experimentais e que Modern Warfare combina com a experiência do diretor em filmes militares como O Grande Herói.",
+    "Berg e Sheridan, criador de Yellowstone e roteirista de Sicario, assinaram o projeto no fim de 2025, depois que a Paramount garantiu os direitos. Berg dirige, e os dois também produzem, ao lado de David Glasser. A estreia está marcada para 30 de junho de 2028.",
+    "Tem um detalhe que explica por que ele talvez precise caprichar no discurso. Em abril deste ano voltou a circular uma entrevista de 2013 à Esquire em que Berg chamava de patético passar horas em jogo de guerra e falava em coragem de teclado. A SlashFilm tratou isso como um elefante na sala e não soube dizer se ele mudou de opinião. Para quem joga, é difícil esquecer.",
+    "Meu receio, porém, é outro. Diretor de cinema, quando adapta um jogo, às vezes gosta de inventar demais e entrega algo diferente do que a gente conhece. Se aparecer um romance, ou se tentarem humanizar demais o soldado com uma história de amor, aí não dá.",
+    "Para ser justo, Berg não falou em romance em nenhum momento. E as campanhas de Modern Warfare já têm peso próprio, com mortes de personagens queridos e o lado sujo da guerra, então o material está pronto. Não precisa fabricar drama: ele já está nas missões que a gente jogou.",
+    "Se o filme for fiel a isso, pode funcionar muito bem. O difícil vai ser convencer o fã antigo de que aquele ator é mesmo o Price ou o Ghost. São personagens que a gente conhece pela voz, pelo jeito de dar ordem e, no caso do Ghost, pela máscara. Errar nisso custa mais caro do que qualquer cena de ação mal feita."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que Peter Berg disse"
+    },
+    {
+      "antes": 4,
+      "texto": "Personagens e equipe"
+    },
+    {
+      "antes": 6,
+      "texto": "A fala antiga sobre quem joga"
+    },
+    {
+      "antes": 7,
+      "texto": "Meu receio com a adaptação"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

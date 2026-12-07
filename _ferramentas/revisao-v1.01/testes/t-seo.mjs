@@ -1,6 +1,6 @@
 // Sitemap, robots, paginas protegidas e coerencia entre o que e indexavel e o que o sitemap diz.
 import { posix } from 'node:path';
-import { achado, arquivoDe, arquivosPublicados, conteudosDaWiki, DOMINIO, existe, existeExato, ler, limparHtml, paginasHtml, raiz } from './lib.mjs';
+import { achado, arquivoDe, arquivosPublicados, conteudosDaWiki, DOMINIO, existe, existeExato, ler, limparHtml, paginasHtml, raiz, aprovada, materias, urlPublica } from './lib.mjs';
 import { ENDERECO_DAS_IMAGENS, PASTA_NO_R2, chaveNoR2, lerEnviadas } from '../../gerador/imagens.mjs';
 
 const T = 'seo';
@@ -89,6 +89,18 @@ export default async function () {
     for (const { loc, mod } of locs) {
       const rel = loc === `${DOMINIO}/` ? 'index.html' : arquivoDe(loc.slice(DOMINIO.length + 1));
       if (store[rel]?.d !== mod) a.push(achado('medio', T, `lastmod do sitemap (${mod}) diferente do lastmod.json (${store[rel]?.d ?? 'sem registro'})`, rel));
+    }
+  }
+
+  // materia com "atualizado" no JSON: a data do sitemap e essa (o dateModified acompanha o sitemap, conferido abaixo)
+  {
+    const registroDe = existe('_conteudo/enderecos.json') ? JSON.parse(ler('_conteudo/enderecos.json')) : {};
+    const noSitemap = new Map(locs.map(({ loc, mod }) => [loc.slice(DOMINIO.length + 1), mod]));
+    for (const m of [...materias(), ...conteudosDaWiki()]) {
+      const e = registroDe[m.id];
+      if (!m.dados?.atualizado || !aprovada(m) || !e || e.retirada || new Date(e.publicado) > new Date()) continue;
+      const rel = `${e.categoria}/${e.slug}.html`, mod = noSitemap.get(urlPublica(rel));
+      if (mod !== m.dados.atualizado) a.push(achado('alto', T, `materia com "atualizado": ${m.dados.atualizado}, mas o sitemap diz ${mod ?? 'nada'} (rode npm run gerar)`, rel));
     }
   }
 

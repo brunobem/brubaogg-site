@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-06-03",
   "titulo": "CEO do Xbox diz que o corte de preço do Game Pass funcionou",
-  "resumo": "A CEO do Xbox, Asha Sharma, disse em memorando que o corte de preço do Game Pass de abril melhorou aquisição e retenção, sem divulgar números.",
+  "resumo": "Asha Sharma diz que o Game Pass mais barato trouxe assinantes e melhorou a retenção. Para mim, preço bom rende mais do que espremer cada cliente.",
   "tags": [
     "Game Pass"
   ],
@@ -24,12 +24,41 @@
     {
       "nome": "Digital Citizen",
       "url": "https://www.digitalcitizen.life/xbox-game-pass-price-cut-helped-retention-but-microsoft-says-the-recovery-will-take-time/"
+    },
+    {
+      "nome": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/video-games/xbox/microsoft-announces-surprise-xbox-game-pass-price-cuts-ends-day-one-call-of-duty-inclusion-ultimate-down-to-usd22-99-while-pc-game-pass-drops-to-usd13-99"
     }
   ],
   "assunto": "game-pass-preco",
   "corpo": [
-    "Em um memorando interno, a CEO do Xbox, Asha Sharma, disse que a redução de preço do Game Pass, feita em abril de 2026, está funcionando: desde o corte, a aquisição de assinantes cresceu e a retenção melhorou. Sharma chamou o corte de um bom primeiro passo e admitiu que o crescimento desacelerou e a perda de assinantes acelerou depois das mudanças de preço e de planos do ano anterior. Nenhum número foi divulgado.",
-    "O Game Pass Ultimate caiu de US$ 29,99 para US$ 22,99, e o PC Game Pass, de US$ 16,49 para US$ 13,99. Em troca, os novos Call of Duty deixaram de chegar ao serviço no primeiro dia e passaram a entrar cerca de um ano depois. O último número de assinantes divulgado, do quarto trimestre de 2025, era de cerca de 35 milhões.",
-    "Sharma avisou que o problema não será resolvido de uma vez e que o Xbox quer tornar o Game Pass uma assinatura mais flexível. Resumo: baixar o preço fez a maioria dos usuários voltar, e a retenção, o tempo em que a mensalidade fica ativa, também aumentou. Para mim, quem presta um bom serviço atrai muita gente e ganha mais com muitos assinantes do que tentando lucrar 100% sobre cada um, e as decisões recentes do Xbox são boas para quem gosta de videogame."
-  ]
+    "Para mim, assinatura boa é a que muita gente consegue pagar, e agora o próprio Xbox parece ter chegado a essa conclusão. Em um memorando interno obtido pelo The Verge no fim de maio, a CEO do Xbox, Asha Sharma, disse que o corte de preço do Game Pass, feito em abril, está dando resultado: a entrada de assinantes cresceu e a retenção melhorou. Ela chamou isso de um bom primeiro passo.",
+    "O mais interessante é o que veio junto. Sharma reconheceu que, depois das mudanças de preço e de planos do ano passado, o crescimento desacelerou e a perda de assinantes acelerou. Em outubro de 2025, o Game Pass Ultimate tinha subido para US$ 29,99 por mês, e na avaliação dela o serviço ficou caro demais para os jogadores. Nenhum número de assinantes foi divulgado agora; o último que apareceu, do quarto trimestre de 2025, era de cerca de 35 milhões.",
+    "Para entender o tamanho do estrago, vale lembrar o que foi 2025. O Ultimate levou um aumento de 50% sem trazer quase nada em troca, e o Tom's Hardware conta que os cancelamentos foram tantos que o site da Microsoft teria tido problemas para processar tudo. No mesmo ano, o console também ficou mais caro duas vezes, em maio e em setembro.",
+    "Com o corte, o Ultimate passou para US$ 22,99, e o PC Game Pass caiu de US$ 16,49 para US$ 13,99. Só que não veio de graça: os novos Call of Duty deixaram de chegar ao serviço no primeiro dia e passaram a entrar cerca de um ano depois. Quem assina por causa da franquia precisa fazer essa conta. Para quem usa o catálogo para jogar de tudo um pouco, a mensalidade menor pesa mais.",
+    "Repare que o Ultimate não voltou ao que era antes do aumento: continua acima daquele patamar, só que bem menos do que estava. O corte foi anunciado em 21 de abril e foi a primeira grande jogada comercial de Sharma desde que ela assumiu a divisão, vinda da área de inteligência artificial da Microsoft. Os outros lançamentos de primeiro dia continuam.",
+    "A própria Sharma avisou que o problema não será resolvido em um único momento ou com um único lançamento, e que a empresa vai ter de trabalhar muito para voltar a crescer de forma duradoura. O Game Pass também está se abrindo por outros lados: assinantes do Discord Nitro passaram a ter uma versão inicial do serviço sem pagar a mais, e houve conversas com a Netflix sobre um possível pacote, sem nada fechado.",
+    "No mesmo memorando, ela disse que está construindo um XBOX mais forte, o que significa fazer escolhas difíceis sobre o que produzir e onde investir. É daí que vem a mudança do nome para XBOX, tudo em maiúsculas, que ela explica como uma forma de ser mais cuidadosa com quem mais se importa com a marca.",
+    "Eu acho que quem entrega um bom serviço atrai muita gente e ganha mais com muitos assinantes do que tentando tirar o máximo de lucro de cada um. Um preço que cabe no bolso faz a pessoa entrar e, principalmente, ficar. Por isso, vejo essas decisões recentes do Xbox como boas para quem gosta de videogame.",
+    "Mas um bom primeiro passo ainda é só o primeiro. Sem números, não dá para saber quanta gente voltou, nem se vai continuar pagando depois da empolgação do desconto. Quero ver o serviço manter o preço justo e continuar entregando jogo bom, porque foi justamente quando pesou no bolso que o pessoal foi embora."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que o memorando admite"
+    },
+    {
+      "antes": 4,
+      "texto": "Quanto passou a custar"
+    },
+    {
+      "antes": 6,
+      "texto": "O trabalho que falta"
+    },
+    {
+      "antes": 8,
+      "texto": "Minha visão"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

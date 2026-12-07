@@ -16,12 +16,40 @@
     {
       "nome": "GamesRadar+",
       "url": "https://www.gamesradar.com/games/third-person-shooter/helldivers-2-is-getting-new-anti-cheat-targeting-modifications-that-create-unfair-advantages-but-the-community-argues-these-gameplay-mods-are-only-used-to-target-glitches-the-devs-havent-fixed/"
+    },
+    {
+      "nome": "GamingBolt",
+      "url": "https://gamingbolt.com/?p=656777"
     }
   ],
   "corpo": [
-    "O Helldivers 2 tomou mais de 10 mil avaliações negativas novas na Steam, e as avaliações recentes ficaram como majoritariamente negativas. Tudo começou em 20 de outubro de 2026, com a atualização 7.2.0, Devoid of Liberty, em que a Arrowhead Game Studios trocou o anti-cheat do jogo: saiu o GameGuard e entrou o Easy Anti-Cheat.",
-    "A ideia era fechar a porta para os cheaters. Um dos truques mais comuns usava mod para farmar Super Credits, a moeda premium, que também é vendida por dinheiro de verdade. Ou seja, não era só a experiência do jogador: mexia direto no caixa do jogo. Só que a mudança quebrou um monte de mods, trouxe bugs, e a galera do PC sentiu que o estúdio estava caçando modders em vez de arrumar o jogo. Muita gente diz que usava mod justamente para contornar bugs que nunca foram corrigidos.",
-    "Depois da enxurrada de avaliações negativas, a Arrowhead se mexeu. No blog de desenvolvimento, o estúdio disse que ajustes devem permitir que alguns mods cosméticos voltem a funcionar no próximo hotfix, ainda sem data. Os mods que mexem na jogabilidade continuam proibidos.",
-    "Para mim, essa é a força da Steam: a avaliação virou a arma da comunidade, e quando ela dispara, o estúdio escuta. Não quero passar pano para a empresa, mas é uma sinuca de bico, e eu também não gosto de cheater, mesmo quando o alvo é uma empresa milionária. Agora, se liberar só os cosméticos vai resolver de verdade, eu tenho minhas dúvidas. Talvez seja tapar o sol com a peneira."
-  ]
+    "A avaliação da Steam virou a arma mais forte da comunidade, e a de Helldivers 2 sabe usar como poucas. Quando a nota despenca, o estúdio escuta. Foi o que aconteceu outra vez: a Arrowhead voltou atrás em parte e disse que alguns mods cosméticos devem funcionar de novo no próximo hotfix, ainda sem data.",
+    "A briga começou em 20 de outubro de 2026, quando o jogo trocou o GameGuard pelo Easy Anti-Cheat. A reação passou de 10 mil avaliações negativas novas e deixou a nota recente como majoritariamente negativa. Segundo a PC Gamer, as queixas giram em torno de mods quebrados, bugs novos e antigos e a sensação de que o estúdio preferiu caçar modder a arrumar o jogo.",
+    "No blog de desenvolvimento, a Arrowhead disse que colocou o novo sistema por um motivo só, diminuir os trapaceiros que entram nas missões, e que acredita estar no caminho certo. Admitiu, porém, que jogadores de PC perderam mods feitos por fãs, que não têm suporte oficial, e que vem revisando como o código desligou os puramente visuais.",
+    "A linha não se move para os mods que mexem na jogabilidade. Segundo o estúdio, eles causam travamentos e comportamentos inesperados e, do ponto de vista técnico, não dá para separá-los de uma tentativa de trapaça. Quem for pego usando pode ser banido, então vale pensar duas vezes antes de insistir num mod desse tipo.",
+    "O assunto é espinhoso. O jogo é só contra a máquina, o que em tese combina com mod, mas também é um serviço contínuo com moeda paga. Um golpe comum é farmar ou simplesmente criar Super Credits, que deveriam ser raros. Outro é alterar armas e inimigos, prejudicando quem está no mesmo esquadrão e, às vezes, derrubando o jogo dos colegas. Do outro lado, muita gente diz que usava mod para contornar falhas que nunca foram corrigidas.",
+    "O mesmo blog reconheceu outras pendências. As melhorias na direção do hellpod e no quique dos estratagemas exigem ajustes grandes e não entram na atualização de dezembro. A empresa também admitiu que o calendário passava a ideia de uma novidade a cada seis semanas sem deixar isso claro, prometeu um cronograma melhor e pediu desculpas por ter vendido como bioma novo algo que não era bem isso.",
+    "Para dezembro, a lista prometida inclui usar mochilas de salto, voo e teleporte com armas de duas mãos, uma Hellbomb que pode ser armada ou recolhida do chão, gás que não deixa mais o soldado lento, um cinto para itens pequenos e novos desafios nos terminais. São coisas boas, mas não respondem a quem está bravo com os mods.",
+    "Não quero passar pano para a empresa, mas é uma sinuca de bico, e eu também não gosto de cheater, mesmo quando o prejuízo é de uma empresa grande. Devolver os cosméticos é o certo, porque skin diferente na minha tela não estraga a partida de ninguém.",
+    "Agora, se isso vai acalmar a galera, tenho minhas dúvidas. Quem usava mod para remendar bug continua sem a solução, e a nota na Steam só deve melhorar de verdade quando o jogo melhorar. Enquanto os problemas continuarem, pode ser só tapar o sol com a peneira."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Como a briga começou"
+    },
+    {
+      "antes": 3,
+      "texto": "A resposta da Arrowhead"
+    },
+    {
+      "antes": 6,
+      "texto": "O que ainda está pendente"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu acho"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

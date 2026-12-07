@@ -143,6 +143,20 @@ export default async function () {
       for (const f of fs.readdirSync(pasta2)) if (f !== `${caso.id}.json`) fs.rmSync(path.join(pasta2, f));
       if (gerar(tmp).status !== 0 || fs.readFileSync(path.join(tmp, pag2), 'utf8') !== antes2) a.push(achado('alto', T, `${caso.tipo}: tirando as imagens a pagina devia voltar a ser igual a original`, pag2));
     }
+    // 5b) noticia com 450 palavras ou mais: a 1a imagem depois do paragrafo 1 e as outras espalhadas
+    {
+      const arq = arquivoDaMateria(tmp, ID), texto = fs.readFileSync(arq, 'utf8'), json = JSON.parse(texto.replace(/^\uFEFF/, ''));
+      delete json.subtitulos; delete json.embeds;
+      json.corpo = Array.from({ length: 10 }, (_, i) => `Paragrafo ${i + 1}. ${Array(48).fill('texto').join(' ')}`); // 500 palavras
+      fs.writeFileSync(arq, JSON.stringify(json));
+      for (const n of [1, 2, 3]) fs.writeFileSync(path.join(pasta, `img-${n}_exemplo${n}.com.png`), png(900, 600, [30 + n * 10, 90, 150]));
+      const g = gerar(tmp), corpoL = ((g.status === 0 ? html() : '').match(/<div class="art-body">([\s\S]*?)\n      <\/div>/) ?? [])[1] ?? '';
+      const seq = [...corpoL.matchAll(/<p>|<figure class="art-foto">/g)].map((m) => (m[0] === '<p>' ? 'P' : 'F')).join('');
+      if (seq !== 'PFPPPFPPPFPPP') a.push(achado('alto', T, `noticia longa (10 paragrafos, 3 imagens): devia ser P F PPP F PPP F PPP e deu "${seq}" (gerador ${g.status === 0 ? 'ok' : `falhou: ${g.saida.slice(-150)}`})`, pagina));
+      for (const f of fs.readdirSync(pasta)) if (f !== `${ID}.json`) fs.rmSync(path.join(pasta, f));
+      fs.writeFileSync(arq, texto);
+      gerar(tmp);
+    }
     // 6) a imagem dos cartoes (carrossel, listas, previa): card.jpg; sem ele, a thumb de uma materia horizontal; num Short sem card fica a miniatura do YouTube
     {
       const lerTmp = (p) => fs.readFileSync(path.join(tmp, p), 'utf8');

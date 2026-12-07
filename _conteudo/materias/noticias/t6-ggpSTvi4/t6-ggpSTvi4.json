@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-07-16",
   "titulo": "Cyberpunk 2077 chega a 40 milhões de cópias vendidas",
-  "resumo": "A CD Projekt Red anunciou 40 milhões de cópias vendidas de Cyberpunk 2077, e o ritmo de vendas está acelerando.",
+  "resumo": "Cyberpunk 2077 bateu 40 milhões de cópias e vende cada vez mais rápido. Para mim o jogo é muito bom, apesar do começo desastroso.",
   "tags": [
     "Cyberpunk 2077"
   ],
@@ -16,11 +16,44 @@
     {
       "nome": "VGC",
       "url": "https://www.videogameschronicle.com/news/cyberpunk-2077-has-sold-40-million-copies/"
+    },
+    {
+      "nome": "Outlook Respawn",
+      "url": "https://respawn.outlookindia.com/gaming/gaming-news/cyberpunk-2077-hits-40m-sales-after-remarkable-comeback"
+    },
+    {
+      "nome": "TechRadar",
+      "url": "https://www.techradar.com/gaming/cyberpunk-2077-just-beat-the-witcher-3-wild-hunt-to-a-major-sales-milestone-and-cd-projekt-says-the-rpg-isnt-done-yet"
     }
   ],
   "corpo": [
-    "A CD Projekt Red anunciou em 3 de julho de 2026 que Cyberpunk 2077 chegou a 40 milhões de cópias vendidas, contando cópias avulsas e a Ultimate Edition, que inclui a expansão Phantom Liberty. O ritmo acelerou, como destaco: de 30 para 35 milhões levou cerca de um ano, e de 35 para 40 milhões, cerca de oito meses.",
-    "O jogo foi lançado em dezembro de 2020 com muitos problemas e chegou a ser retirado da PlayStation Store. Comprei no lançamento, deixei de lado e voltei: para mim, o jogo é muito bom, e vale dar uma chance, ainda mais porque é fácil encontrá-lo barato. Com o recorde, digo que Cyberpunk entra entre os 20 jogos mais vendidos de todos os tempos.",
-    "Me pergunto se o jogo merece mesmo o sucesso ou se foi revivido por outras mídias, como a série Edgerunners, cuja segunda temporada estreia em 20 de outubro de 2026."
-  ]
+    "Comprei Cyberpunk 2077 no lançamento, larguei e só depois voltei. Por isso olho para a nova marca da CD Projekt Red com uma pergunta na cabeça: o jogo merece mesmo tanto sucesso ou foi empurrado por tudo o que veio em volta dele? Para mim, o jogo é muito bom, mas essa história é mais curiosa do que o número sozinho mostra.",
+    "Em 3 de julho de 2026, o estúdio informou pelo Bluesky que Cyberpunk 2077 chegou a 40 milhões de cópias vendidas no mundo. A conta junta as cópias avulsas e as da Ultimate Edition, o pacote que traz o jogo base com a expansão Phantom Liberty.",
+    "O que mais me chama atenção é o ritmo. Para sair de 30 e chegar a 35 milhões, o jogo levou cerca de um ano. Dos 35 aos 40 milhões, foram cerca de oito meses. Fazendo uma conta simples, a média passou de pouco mais de 400 mil para mais de 600 mil cópias por mês, em um título lançado há mais de cinco anos. Com esse recorde, Cyberpunk já entra entre os 20 jogos mais vendidos de todos os tempos.",
+    "The Witcher 3 continua sendo o jogo mais vendido da CD Projekt, com 65 milhões de cópias. Só que, quando Cyberpunk chegou aos 35 milhões, em novembro de 2025, a empresa destacou que ele tinha batido essa marca mais rápido do que The Witcher 3 no mesmo intervalo depois do lançamento, e que já era sua principal fonte de receita.",
+    "Parte desse fôlego tem explicação prática. O jogo ganhou casas novas, com a Ultimate Edition no Switch 2 e a versão para Mac, além de ter passado pelo PlayStation Plus. A expansão Phantom Liberty, por sua vez, já tinha alcançado 10 milhões de vendas no começo de 2025. Ou seja, não é só gente nova descobrindo o jogo antigo: ele continuou chegando a mais lugares e com mais conteúdo.",
+    "Nada disso parecia possível em dezembro de 2020. O jogo saiu cheio de bugs, a ponto de a Sony tirá-lo da PlayStation Store e oferecer reembolso para quem tinha comprado. Para um dos lançamentos mais esperados daquele período, era difícil imaginar um começo pior. A CD Projekt Red passou os anos seguintes consertando o jogo e reconquistando o público, e o número de agora mostra que o trabalho deu resultado.",
+    "Também não dá para ignorar o peso de outras mídias. A série Edgerunners apresentou aquele mundo para muita gente que talvez nem pensasse em jogar, e a segunda temporada estreia em 20 de outubro de 2026. Deve vir mais jogador por aí. Só que anime nenhum segura a venda de um jogo ruim por tanto tempo. Ele pode levar a pessoa até a porta, mas quem convence a ficar é o próprio jogo.",
+    "Se você desistiu em 2020 ou nunca deu uma chance, meu conselho é tentar agora. Voltei depois de deixar de lado e gostei muito do que encontrei. E é fácil achar Cyberpunk 2077 barato, o que diminui o risco de se arrepender.",
+    "E o assunto não deve esfriar tão cedo. Cyberpunk 2 está em desenvolvimento, com 163 pessoas na equipe no fim de abril de 2026, e Mike Pondsmith, criador do universo, já falou em uma segunda cidade que parece uma Chicago que deu errado. Para mim, os 40 milhões aumentam a cobrança em cima da sequência, e a lição de 2020 precisa estar bem viva."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "40 milhões e um ritmo mais rápido"
+    },
+    {
+      "antes": 4,
+      "texto": "Perto do Witcher e em mais plataformas"
+    },
+    {
+      "antes": 6,
+      "texto": "O começo que quase afundou o jogo"
+    },
+    {
+      "antes": 9,
+      "texto": "O que vem agora"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

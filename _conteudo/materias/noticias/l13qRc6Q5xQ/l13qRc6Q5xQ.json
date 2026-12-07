@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-07-10",
   "titulo": "Sony vai acabar com discos de jogos novos em janeiro de 2028",
-  "resumo": "A Sony anunciou que, a partir de janeiro de 2028, jogos novos do PlayStation sairão só em formato digital. Para mim, o jogo deixa de ser do jogador.",
+  "resumo": "A Sony vai parar de fazer discos de jogos novos do PlayStation em janeiro de 2028. Para mim, sem o disco o jogo deixa de ser do jogador.",
   "tags": [
     "PlayStation"
   ],
@@ -16,12 +16,45 @@
     {
       "nome": "The Next Web",
       "url": "https://thenextweb.com/news/sony-ends-physical-playstation-game-discs-2028"
+    },
+    {
+      "nome": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles"
+    },
+    {
+      "nome": "Shacknews",
+      "url": "https://www.shacknews.com/article/149873/gamefly-fangamer-iam8bit-physical-media-statements"
     }
   ],
   "assunto": "fim-da-midia-fisica",
   "corpo": [
-    "A Sony anunciou em 1º de julho de 2026, em um post no PlayStation Blog, que vai parar de produzir discos físicos de todos os jogos novos dos consoles PlayStation a partir de janeiro de 2028. Os jogos lançados desde então serão vendidos só em formato digital, pela PlayStation Store e por varejistas parceiros. Os jogos já lançados, ou que saírem em disco antes de janeiro de 2028, não são afetados.",
-    "Digo que a Sony justificou a decisão pela preferência dos consumidores. Os números ajudam a explicar: segundo a The Next Web, com base nos relatórios financeiros da empresa, 78% das vendas de jogos completos do PS4 e do PS5 no último ano fiscal foram digitais, e 85% no trimestre mais recente.",
-    "O que a Sony não conta, aponto, é que sem o jogo físico o jogo deixa de ser do jogador, que compra uma licença de uso, e a empresa controla o catálogo digital. Reconheço que o digital é mais cômodo e, muitas vezes, mais barato, mas lembro que, se uma dessas empresas decidir que o jogador não é mais dono do jogo, o jogo deixa de ser dele."
-  ]
+    "Quando eu compro um jogo, quero que ele seja meu, e é por isso que o anúncio da Sony me incomoda. A empresa decidiu encerrar a produção de discos para jogos novos dos consoles PlayStation a partir de janeiro de 2028. O disco que a gente guarda, empresta e revende tem data para acabar.",
+    "A decisão foi publicada no PlayStation Blog em 1º de julho de 2026. Os jogos lançados a partir dessa virada serão vendidos só em formato digital, pela PlayStation Store e por varejistas parceiros. Ou seja, o varejo continua vendendo, mas sem disco para entregar.",
+    "Quem já tem coleção não precisa se desesperar. Os jogos que já saíram, e os que forem lançados em disco antes de janeiro de 2028, não são afetados, e continuam funcionando nos aparelhos compatíveis. No mesmo dia, saíram novidades sobre o fim das lojas digitais do PS3 e do PS Vita, com fechamento no mundo todo em julho de 2027. Para mim, isso mostra que loja digital também tem prazo de validade.",
+    "A justificativa da Sony é a preferência dos consumidores e o caminho que o entretenimento inteiro vem tomando, como aconteceu com música e filmes. Os números ajudam a explicar: segundo a The Next Web, com base nos relatórios da própria empresa, 78% das vendas de jogos completos de PS4 e PS5 no último ano fiscal foram digitais. No trimestre mais recente, foram 85%.",
+    "A Sony não está sozinha nesse movimento. O GTA 6, maior lançamento de 2026, terá uma edição física que é só um código dentro da caixa. Do lado das lojas, a GameStop fechou mais de 1.300 unidades em dois anos fiscais, um retrato de como o varejo que vive de disco novo e usado vem encolhendo.",
+    "A reação veio no mesmo dia. A GameFly, que aluga jogos em disco pelo correio desde 2002, disse estar decepcionada e que segue alugando enquanto existir disco. A iam8bit, que faz edições físicas especiais, afirmou que o jogo físico é essencial para a preservação, a propriedade e a liberdade de escolha do consumidor.",
+    "A Fangamer, outra empresa de edições físicas, lembrou que muita gente joga no digital e mesmo assim compra a caixa para ter algo de verdade do jogo que ama, uma cópia que dá para guardar, emprestar ou dar de presente. É bem isso que eu sinto. A capa, o encarte e a lombada na prateleira também fazem parte da lembrança.",
+    "O que o anúncio não destaca é que, sem o jogo físico, a gente compra uma licença de uso, e quem controla o catálogo é a empresa. A Sony disse que os jogos digitais já comprados seguem disponíveis para baixar no futuro previsível. Futuro previsível não é para sempre, e a empresa não assumiu uma garantia permanente.",
+    "Reconheço que o digital é mais cômodo e, muitas vezes, mais barato. Eu entendo quem prefere assim. Mas, se uma dessas empresas decidir que o jogador não é mais dono do jogo, o jogo deixa de ser dele, e não vai ter disco na estante para provar o contrário. Colecionadores e quem sofre com internet ruim são os primeiros a sentir. O prazo é de cerca de um ano e meio."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a Sony anunciou"
+    },
+    {
+      "antes": 4,
+      "texto": "Os números por trás da decisão"
+    },
+    {
+      "antes": 6,
+      "texto": "Quem trabalha com disco reagiu"
+    },
+    {
+      "antes": 8,
+      "texto": "De quem é o jogo"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

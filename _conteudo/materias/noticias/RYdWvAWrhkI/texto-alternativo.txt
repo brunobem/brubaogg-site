@@ -1,0 +1,3 @@
+img-1_news.xbox.com.jpg: Arte do Xbox sobre a atualização de preço do Game Pass Ultimate
+img-2_news.xbox.com.jpg: Arte do Xbox sobre jogar por streaming os próprios jogos com o Game Pass
+img-3_news.xbox.com.jpg: Arte do Xbox com a lista de jogos que estão chegando ao Game Pass

@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-04-19",
   "titulo": "FalleN anuncia aposentadoria no fim de 2026",
-  "resumo": "Gabriel FalleN Toledo anunciou em 17 de abril de 2026, na IEM Rio, que encerra a carreira como jogador de CS2 no fim da temporada.",
+  "resumo": "FalleN anunciou na IEM Rio que se aposenta do CS no fim de 2026. Uma cena de partir o coração para quem acompanhou o Professor.",
   "tags": [
     "FalleN"
   ],
@@ -24,11 +24,45 @@
     {
       "nome": "Olhar Digital",
       "url": "https://olhardigital.com.br/2026/06/22/games-e-consoles/furia-fica-com-vice-em-iem-cologne-major-2026/"
+    },
+    {
+      "nome": "Jornal de Brasília",
+      "url": "https://jornaldebrasilia.com.br/torcida/fallen-anuncia-aposentadoria-e-confirma-fim-de-carreira-como-jogador-em-2026/"
+    },
+    {
+      "nome": "Insider Gaming (aposentadoria)",
+      "url": "https://insider-gaming.com/fallen-is-retiring-this-year-after-legendary-cs-career/"
     }
   ],
   "corpo": [
-    "Gabriel FalleN Toledo, o maior nome brasileiro do Counter-Strike, anunciou em 17 de abril de 2026, no palco da IEM Rio, que vai encerrar a carreira como jogador profissional no fim da temporada de 2026, aos 34 anos. Em entrevista ao Globo Esporte, disse que está em um momento da vida em que busca viver outras coisas, com a família e a esposa.",
-    "A despedida seguiu pelos campeonatos do ano: a FURIA, equipe de FalleN, chegou à final do IEM Cologne Major 2026 e perdeu para a Falcons por 3 a 0, em 21 de junho, em um evento visto como a despedida dele do palco de Colônia.",
-    "Tenho vários vídeos de CS e gosto muito do FalleN, campeão e multicampeão da modalidade, e a cena do anúncio é de partir o coração: quem não se emocionou não é um ser humano normal. A notícia é um pouco bad, e encerro com um F no chat."
-  ]
+    "Quem não se emocionou com a cena do FalleN no palco da IEM Rio não é um ser humano normal. Eu tenho vários vídeos de CS aqui no canal, gosto muito dele, e ver o Professor avisar que vai parar, diante da torcida brasileira e com tanta gente chorando na Farmasi Arena, foi de partir o coração.",
+    "O anúncio veio em 17 de abril de 2026: Gabriel \"FalleN\" Toledo, aos 34 anos, vai encerrar a carreira de jogador profissional no fim desta temporada. Não é um adeus imediato. Ele segue na FURIA pelo resto do ano, mas a edição de agora da IEM Rio é o seu último campeonato no Brasil.",
+    "Em entrevista ao Globo Esporte, ele contou que está em um momento da vida em que quer viver outras coisas, com a esposa e a família. Disse também que a decisão vinha amadurecendo havia alguns anos e que terminar na FURIA, em um time forte, tem gosto de missão cumprida.",
+    "A boa notícia é que ele não vai sumir. FalleN avisou que continua dentro do Counter-Strike depois deste ano, e o plano inclui ajudar jogadores e organizações e produzir conteúdo, principalmente ensinando o jogo. Ainda não está claro qual será exatamente o papel dele, mas faz todo sentido vindo de quem ganhou o apelido de Professor. Em 2012, muito antes da despedida, ele já tinha criado a Games Academy, voltada justamente ao ensino.",
+    "É difícil medir o tamanho dessa carreira. Ele começou aos 14 anos no CS 1.6, disputa torneios desde 2005 e passou por mais de 20 anos de jogo. Em 2016, já no CS:GO, liderou os brasileiros a dois Majors seguidos: o MLG Columbus, pela Luminosity, e o ESL One Cologne, pela SK Gaming. Em 2017 ainda vieram o EPICENTER e outra ESL One Cologne.",
+    "De 2015 a 2019, FalleN não ficou fora dos playoffs de nenhum Major. Depois vieram fases mais difíceis na MIBR, a passagem pela Liquid e o projeto Last Dance, na Imperial, que reuniu veteranos brasileiros.",
+    "Eu acho que essa é a parte que explica por que a cena brasileira sente tanto. Não é só um jogador com troféu na estante. É alguém que atravessou várias gerações do jogo, do 1.6 ao CS2, passou também pelo CrossFire e continuou relevante quando muita gente da mesma época já tinha parado. Para quem torce, foram mais de duas décadas vendo o mesmo nome puxando o Brasil para os grandes palcos.",
+    "Para mim, o capítulo mais bonito é o fim. Em julho de 2023 ele chegou à FURIA, ajudou a reconstruir o time e voltou à elite. Com ele, a equipe conquistou títulos como o FISSURE Playground 2, o Thunderpick World Championship, a IEM Chengdu e a BLAST Rivals de outono. Sair assim, ainda competindo em alto nível, é para poucos.",
+    "O anúncio ainda pegou o campeonato no meio. A FURIA estava classificada para as semifinais da IEM Rio, com o Vitality pela frente em 18 de abril. Imagino o peso de entrar no servidor logo depois de contar para a torcida da sua casa que aquela é a última vez competindo ali.",
+    "Ainda tem temporada pela frente, e eu vou torcer para a despedida render mais uma taça. A notícia é um pouco bad, não tem jeito, porque estamos falando do maior nome brasileiro do Counter-Strike. F no chat."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que ele anunciou"
+    },
+    {
+      "antes": 4,
+      "texto": "Depois do mouse"
+    },
+    {
+      "antes": 5,
+      "texto": "Vinte anos de CS"
+    },
+    {
+      "antes": 8,
+      "texto": "O fim com a FURIA"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

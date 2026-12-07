@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-09-19",
   "titulo": "Diablo 5 é anunciado para a primavera de 2029",
-  "resumo": "A Blizzard anunciou Diablo 5 na BlizzCon 2026, para a primavera de 2029, com um teaser em que o mal já venceu e o Santuário caiu.",
+  "resumo": "Diablo 5 foi anunciado para a primavera de 2029, num mundo em que o mal já venceu. Para mim, é uma virada sombria e arriscada.",
   "tags": [
     "Diablo 5"
   ],
@@ -24,11 +24,45 @@
     {
       "nome": "Digg",
       "url": "https://digg.com/gaming/uccvs7jh"
+    },
+    {
+      "nome": "Shacknews",
+      "url": "https://www.shacknews.com/article/150714/diablo-5-blizzcon-2026-panel-recap"
     }
   ],
   "corpo": [
-    "A Blizzard anunciou Diablo 5 em 12 de setembro de 2026, na cerimônia de abertura da BlizzCon, com lançamento previsto para a primavera de 2029. Alguns veículos descrevem o jogo como ainda em estágio inicial, então a data pode mudar. As fontes consultadas não trazem as plataformas.",
-    "O teaser mostra uma paisagem devastada e revela que a grande batalha foi perdida: o Santuário caiu, e o próprio Diablo controla o mundo, em um tom mais sombrio do que a franquia costuma entregar de início. Segundo a IGN, a história se passa 100 anos depois dos eventos de Diablo 4, que foi lançado em 6 de junho de 2023.",
-    "Para mim, o teaser entrega bastante do que o jogo vai contar, e a virada mais sombria é uma aposta arriscada. Noto que ainda falta bastante tempo até 2029, mas que já dá para sentir para onde a Blizzard quer levar essa nova fase da história."
-  ]
+    "Normalmente a gente passa um Diablo inteiro tentando impedir o pior. O primeiro aviso de Diablo 5 é que o pior já aconteceu: o Santuário caiu e o próprio Diablo manda no mundo. Para mim, é uma virada muito mais sombria do que a franquia costuma entregar de início, e também uma aposta arriscada, porque o teaser já conta bastante do ponto de partida da história.",
+    "A Blizzard revelou o jogo em 12 de setembro de 2026, na cerimônia de abertura da BlizzCon, em Anaheim. O anúncio veio escondido no final do trailer da nova temporada de Diablo 4: aparece uma paisagem arrasada, com demônios e humanos caçando anjos, uma figura que tudo indica ser o próprio Diablo e, então, o logo de Diablo 5 com a previsão de primavera de 2029.",
+    "Vale lembrar que se trata da primavera do hemisfério norte, ou seja, algo entre março e junho, quando aqui no Brasil estamos no outono. E há veículos dizendo que o desenvolvimento ainda está bem no começo, então eu não colocaria essa janela como certa. As fontes que li também não informam plataformas nem preço.",
+    "Sobre a história, a informação que mais me chamou atenção vem da IGN, repercutida pelo Digg: o novo jogo se passaria 100 anos depois dos eventos de Diablo 4. Se for isso mesmo, é tempo suficiente para o mundo ser outro e para a Blizzard começar quase do zero, sem precisar manter tudo como o jogador conhece.",
+    "No painel dedicado ao jogo, no mesmo dia, deu para entender melhor o cenário. Diablo conquistou o Santuário e está sentado no trono de Westmarch, e o jogador assume o papel de Herdeiro de Westmarch, alguém que tem uma ligação com o próprio Diablo. Gosto dessa ideia, porque o vilão deixa de ser só o chefe esperando no fim do caminho e passa a fazer parte de quem a gente é.",
+    "A Blizzard também mostrou três classes. Demon Hunter e Monk estão de volta, e a novidade é o Plague Knight, um cavaleiro de armadura pesada que espalha doenças e depois as consome para ganhar força. Segundo o diretor Joe Shely, Diablo 5 vai sair com mais classes do que qualquer outro jogo da série, e as demais serão apresentadas depois.",
+    "Quem gosta de caçar equipamento também ganhou uma prévia. A proposta é que os itens comecem simples e cresçam junto com o jogador, em um caminho comparado ao de Diablo 2. Os conjuntos de equipamento retornam, e a equipe testa itens que exigem certos atributos, algo que ainda pode mudar. O estúdio promete atualizações regulares sobre o desenvolvimento a partir de 2027.",
+    "Fico curioso para saber como isso vira jogo. Um mundo já dominado pode render um clima de resistência e desespero que combina muito com a série. Ao mesmo tempo, depois de mostrar a derrota logo de cara, a Blizzard vai ter que guardar boas surpresas para o resto do caminho.",
+    "Enquanto 2029 não chega, Diablo 4 continua recebendo suporte. O jogo saiu em 6 de junho de 2023, já ganhou as expansões Vessel of Hatred e Lord of Hatred e agora tem a temporada Legacy of Hell, que traz Deckard Cain de volta e coloca Baal, Mephisto e Diablo no caminho do jogador. A versão para Switch 2 chega em 15 de setembro, junto com a temporada.",
+    "Ainda falta bastante tempo, mas já dá para sentir para onde a Blizzard quer levar essa nova fase."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O anúncio na BlizzCon"
+    },
+    {
+      "antes": 4,
+      "texto": "Um século depois de Diablo 4"
+    },
+    {
+      "antes": 6,
+      "texto": "Classes e equipamentos"
+    },
+    {
+      "antes": 8,
+      "texto": "A minha leitura"
+    },
+    {
+      "antes": 9,
+      "texto": "O que joga até lá"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

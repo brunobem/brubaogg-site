@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-04-28",
   "titulo": "Call of Duty: filme ganha teaser no CinemaCon",
-  "resumo": "No CinemaCon de abril de 2026, o filme de Call of Duty ganhou teaser e a data de 30 de junho de 2028.",
+  "resumo": "O filme de Call of Duty ganhou teaser no CinemaCon e estreia em 30 de junho de 2028. Eu quero saber é em que época da franquia a história vai se passar.",
   "tags": [
     "Call of Duty"
   ],
@@ -24,12 +24,37 @@
     {
       "nome": "Hitmarker",
       "url": "https://hitmarker.net/news/the-call-of-duty-movie-is-set-in-the-modern-warfare-universe-and-is-coming-in-2028-2667969"
+    },
+    {
+      "nome": "Variety",
+      "url": "https://au.variety.com/2026/film/news/call-of-duty-movie-release-date-june-2028-35513/"
     }
   ],
   "assunto": "call-of-duty-filme",
   "corpo": [
-    "O filme de Call of Duty, que eu tinha trazido como rumor para 2028, foi confirmado: a Paramount apresentou no CinemaCon, em abril de 2026, um teaser curto e marcou a estreia para 30 de junho de 2028. As fontes divergem sobre o teaser: uma diz que mostrou o novo logotipo do filme ao som de Seven Nation Army, dos White Stripes, e outras falam em imagens do jogo.",
-    "O filme segue sem título oficial e sem elenco. Peter Berg dirige e Taylor Sheridan escreve com ele; Berg disse que ele e Sheridan são muito ligados à comunidade de operações especiais e quer trazer autenticidade e escala. O projeto foi anunciado oficialmente em setembro de 2025, dois meses antes de Black Ops 7, e a produção teria começado no fim de 2025.",
-    "Digo que ainda não há informações sobre o roteiro e me pergunto se virá algo mais moderno, como Modern Warfare, ou algo mais atual. Depois, a produção confirmou que o filme se passa no universo de Modern Warfare."
-  ]
+    "O que mais quero saber sobre o filme de Call of Duty ainda não foi contado: que guerra ele vai mostrar. Será algo na linha de Modern Warfare ou uma história ainda mais atual? Até agora não há nada sobre o enredo nem sobre o pedaço da franquia que vai para a tela. O que existe é uma data, e ela deixou de ser o rumor de 2028 que eu tinha trazido para virar anúncio oficial.",
+    "A Paramount apresentou o projeto no CinemaCon, em abril de 2026, o evento em que os estúdios mostram os próximos lançamentos aos donos de cinema. Com a presença do diretor Peter Berg e do presidente da Activision, Rob Kostich, a estreia foi marcada para 30 de junho de 2028, com lançamento mundial nas salas.",
+    "Houve também um teaser curto, ao som de Seven Nation Army, dos White Stripes. As fontes divergem sobre o que apareceu: uma fala no novo logotipo do filme, outra em imagens do jogo. A Variety destacou ainda uma frase do vídeo de apresentação, a de que existe um soldado em cada um de nós.",
+    "Peter Berg dirige, e Taylor Sheridan, de Yellowstone e Sicario, está no roteiro. No currículo de Berg estão O Grande Herói, Hancock, Battleship e 22 Milhas, ou seja, ele já passeou bastante por ação e por história militar. Em vídeo para os exibidores, o diretor disse que ele e Sheridan são muito ligados à comunidade de operações especiais e que a prioridade é a autenticidade.",
+    "A ideia, nas palavras dele, é mostrar a realidade do soldado no lado humano, sem abrir mão da escala grande. Para mim, essa fala é a pista mais interessante. Quem conhece Call of Duty sabe que a série vai da Segunda Guerra à ficção científica, e cada fase tem um clima completamente diferente.",
+    "Falar em operações especiais me puxa para algo contemporâneo, mas é leitura minha, não confirmação. Se for na Segunda Guerra, vira mais um filme de época num gênero que já tem muito clássico. Se for futurista demais, perde o pé no chão que o discurso de autenticidade promete. Por isso acho que o meio do caminho é o mais provável.",
+    "Muita coisa segue em branco. O filme não tem título oficial, não tem elenco anunciado e não tem sinopse. O projeto foi anunciado em setembro de 2025, dois meses antes de Black Ops 7, e a produção teria começado no fim daquele ano. Segundo a Variety, o acordo fechado com a Activision, que hoje é da Microsoft, abre a possibilidade de expandir esse universo em filmes e séries.",
+    "A promessa oficial é entregar as marcas que os fãs amam e, ao mesmo tempo, levar a franquia a um público novo. Dá para entender o tamanho da aposta pelos números divulgados na apresentação: são mais de 35 bilhões de dólares em receita e mais de 1 bilhão de jogadores em duas décadas.",
+    "Depois de o filme do Super Mario mostrar que adaptação de jogo pode funcionar muito bem nos cinemas, não surpreende ver Call of Duty na fila. A diferença é que o Mario já chega com personagem e mundo que todo mundo reconhece na hora. Em Call of Duty, o que une os fãs é mais a sensação de jogar do que um herói único. Agora quero ver se a história acompanha o tamanho da marca."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Teaser e data no CinemaCon"
+    },
+    {
+      "antes": 4,
+      "texto": "Quem está por trás do filme"
+    },
+    {
+      "antes": 7,
+      "texto": "O que ainda falta saber"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

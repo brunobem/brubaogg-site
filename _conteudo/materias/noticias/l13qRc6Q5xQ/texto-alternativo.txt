@@ -1,0 +1,3 @@
+img-1_playstation.com.jpg: PlayStation 5 deitado, visto de frente, com a entrada de disco
+img-2_playstation.com.jpg: PlayStation 5 deitado, em ângulo, com a entrada de disco à esquerda
+img-3_playstation.com.jpg: PlayStation 5 com leitor de disco visto de outro ângulo

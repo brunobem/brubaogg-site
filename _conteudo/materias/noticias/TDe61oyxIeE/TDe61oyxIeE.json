@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-21",
   "titulo": "League of Legends Classic acaba em 6 de janeiro de 2027",
-  "resumo": "A Riot encerra o League Classic em 6 de janeiro de 2027, três meses após a estreia, porque a maioria voltou ao LoL atual. Bateu nostalgia, mas passou.",
+  "resumo": "A Riot encerra o League Classic em 6 de janeiro de 2027, poucos meses após a estreia, porque a maioria voltou ao LoL atual. Bateu nostalgia, mas passou.",
   "tags": [
     "League of Legends"
   ],
@@ -20,12 +20,36 @@
     {
       "nome": "Riot Games",
       "url": "https://www.leagueoflegends.com/de-de/news/dev/dev-league-classic/"
+    },
+    {
+      "nome": "Games Press (Riot Games)",
+      "url": "https://www.gamespress.com/LEAGUE-OF-LEGENDS-CLASSIC-RELEASES-IN-PATCH-2615"
     }
   ],
   "corpo": [
-    "A Riot anunciou em 14 de outubro de 2026 que o League of Legends Classic acaba depois da Temporada 3 de 2026, às 23h59 de 6 de janeiro de 2027. O modo chegou em 29 de julho, dentro do próprio cliente, recriando principalmente o LoL da Season 3, de 2013, com o Summoner's Rift antigo, itens e runas clássicos, combate mais lento e campeões da época. No total, vai durar pouco mais de cinco meses.",
-    "O motivo oficial é que a maioria dos jogadores voltou para outras partes do League. Em algumas regiões, isso deixou as filas longas e com grande diferença de nível, e a Riot passou a limitar os horários de fila onde há menos gente. Antes do fim ainda chegam campeões como Mordekaiser, Yorick, Hecarim, Lucian, Volibear, Urgot e Udyr, e quem gastou RP em conteúdo do modo recebe reembolso.",
-    "A Riot diz que vai guardar o Classic na caixa por enquanto, com o objetivo de trazê-lo de volta, provavelmente como modo de evento, com ajustes e novidades. Acho legal a ideia, como acontece com o URF.",
-    "Bateu nostalgia em mim também: LoL é um dos jogos que mais joguei na vida, fácil mais de 3 mil horas, embora eu tenha começado só na Season 6. Para mim, o fim é o ciclo natural: a nostalgia faz voltar, mas, quando a saudade passa, a gente quer jogar o jogo que conhece hoje, que ficou muito mais rápido e competitivo."
-  ]
+    "Nostalgia faz a gente voltar, mas raramente faz ficar. LoL é um dos jogos que mais joguei na vida, fácil mais de 3 mil horas, embora eu só tenha começado na Season 6, e a ideia de reviver o jogo antigo mexeu comigo também. Só que, quando a saudade passa, a gente quer jogar o que conhece hoje, muito mais rápido e competitivo. A Riot chegou à mesma conclusão olhando as filas.",
+    "Em 14 de outubro de 2026, a empresa anunciou que o League of Legends Classic acaba junto com a Temporada 3 de 2026, às 23h59 de 6 de janeiro de 2027. O modo estreou em 29 de julho, no patch 26.15, dentro do próprio cliente.",
+    "A proposta era recriar principalmente o LoL de 2013, com o Summoner's Rift antigo, runas e maestrias, itens e feitiços da época e um combate mais lento. Começou com 60 campeões, os 40 originais e outros 20 lançados entre 2009 e 2013, além de fila com escolha alternada, partidas contra a máquina e salas personalizadas.",
+    "Tinha ainda progressão própria, passes por temporada e o Conselho, um sistema de votação em que a comunidade ajudava a decidir quais campeões e visuais viriam primeiro. Ou seja, não era um modo jogado de qualquer jeito: a Riot montou quase um jogo paralelo ao lado do principal.",
+    "O motivo oficial do fim é direto: muita gente se divertiu revisitando os velhos tempos, mas a maioria já voltou para outras partes do League. Em algumas regiões isso gerou esperas longas e grandes diferenças de nível. Nesses servidores, incluindo os da América Latina Norte e Sul, a fila passa a ter horário: das 16h à meia-noite de segunda a sexta e das 10h à 1h no fim de semana. O treino livre segue aberto o tempo todo.",
+    "O modo não vai morrer parado. Mordekaiser, Yorick, Hecarim e Lucian chegam no patch 26.21, e Volibear, Urgot e Udyr vêm até o 26.23. O passe do segundo ato passa a ter só a trilha gratuita, a loja fica restrita a campeões e runas, e o conteúdo do Classic que perder o uso será reembolsado.",
+    "A Riot diz que vai guardar o Classic na caixa por enquanto, com o objetivo de trazê-lo de volta, provavelmente como modo de evento, com ajustes e novidades. Também promete contar o que aprendeu: onde acertou, onde poderia ter sido mais clássica e onde se prender demais ao passado pode ter atrapalhado.",
+    "A PC Gamer resgatou uma fala do ex-profissional Xpecial, de agosto, que resume bem: cada um tem o seu LoL clássico, e para quem começou depois aquela versão é só um jogo velho. Eu me encaixo nisso. O meu clássico é o da Season 6, não o de 2013.",
+    "Para mim, o formato de evento faz mais sentido, como acontece com o URF. Aparece por um tempo, mata a saudade, junta os amigos antigos e vai embora antes de a fila esvaziar. É o ciclo natural de uma coisa que vive de lembrança. Quem curtiu tem até o começo de janeiro para aproveitar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A data do fim"
+    },
+    {
+      "antes": 5,
+      "texto": "Por que está acabando"
+    },
+    {
+      "antes": 8,
+      "texto": "Cada um tem o seu clássico"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

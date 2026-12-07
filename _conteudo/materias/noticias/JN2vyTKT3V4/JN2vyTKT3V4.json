@@ -20,12 +20,40 @@
     {
       "nome": "GamingBolt",
       "url": "https://gamingbolt.com/?p=655281"
+    },
+    {
+      "nome": "FRVR",
+      "url": "https://frvr.com/blog/news/helldivers-2-gets-hit-by-yet-another-review-bomb-as-easy-anti-cheat-breaks-the-games-most-ambitious-mods/"
     }
   ],
   "corpo": [
-    "A atualização 7.2.0, Devoid of Liberty, lançada em 20 de outubro de 2026, trocou o GameGuard pelo Easy Anti-Cheat no Helldivers 2. A Arrowhead disse que o sistema antigo não era tão eficaz quanto poderia e citou um aumento recente de mods de trapaça. Antes, os cheats serviam principalmente para gerar moeda premium, as Super Credits, e itens, e agora já aparecem aimbot e wallhack.",
-    "Os mods foram atingidos. O jogo não tem suporte oficial a mods, e agora ele nem abre se detectar um mod que mexa em scripts. O mais afetado foi o Custom Galactic War, que criava batalhas com várias facções e mapas customizados e, segundo a equipe do mod, está fora do ar sem previsão. Mods só cosméticos, sem script, devem funcionar ou precisar de atualização dos criadores.",
-    "A Arrowhead disse saber que mods fazem parte do DNA dos jogos de PC e que precisa melhorar a proteção contra modificações que dão vantagem injusta. O estúdio avisa que usar mod é por conta e risco de quem usa. No Steam, as avaliações recentes caíram para Mistas, com 57% positivas em 21 de outubro, mas as críticas também citam bugs antigos, grind e a propaganda do novo warbond, e não só o anti-cheat.",
-    "O Helldivers 2 é cooperativo, sem PvP, mas cheat atrapalha do mesmo jeito: estraga partidas em grupo e mexe com a moeda premium, que é o modelo de negócio do jogo. Para mim, é sempre assim: quando um jogo online fica famoso, aparece alguém trapaceando e a empresa vive nessa luta, mexendo no jogo e criando anti-cheat. É frustrante ver a comunidade de mods pagando pelos trapaceiros."
-  ]
+    "Quem usa mod no Helldivers 2 só para trocar visual ou som, ou para jogar algo diferente com os amigos, acabou entrando na mesma rede feita para pegar trapaceiro. É essa parte que me incomoda na troca de anti-cheat. O jogo não tem suporte oficial a mods, mas uma comunidade cresceu em volta deles mesmo assim, e boa parte dela acordou com coisa quebrada.",
+    "A mudança chegou em 20 de outubro de 2026, na atualização 7.2.0, Devoid of Liberty: saiu o GameGuard e entrou o Easy Anti-Cheat, que roda no nível mais profundo do sistema, com ferramentas de segurança extras. A Arrowhead disse que o sistema antigo não era tão eficaz quanto poderia e citou um aumento recente de mods de trapaça.",
+    "Antes, os cheats serviam principalmente para gerar Super Credits, a moeda premium, e itens. Agora já aparecem aimbot, que mira sozinho, e wallhack, que deixa ver através das paredes. O estúdio afirma que gosta da criatividade dos mods cosméticos, mas que precisa proteger quem joga ao lado contra modificações que dão vantagem injusta.",
+    "Na prática, o jogo nem abre se detectar um mod que adicione ou altere scripts. Mods que mudam a interface ou dependem desses scripts pararam. Alguns puramente visuais continuam funcionando, como um pacote que coloca orelhas de gato nos personagens, e outros dependem de atualização dos criadores.",
+    "O caso mais sentido é o Custom Galactic War, que criava batalhas com várias facções, mapas e missões próprias. A equipe do mod disse que ele está fora do ar sem previsão e que estuda saídas, como manter uma versão antiga ou contornar o bloqueio a cada atualização. Nenhuma das duas parece confortável para quem só quer sentar e jogar.",
+    "A reação veio rápido. No dia do anúncio, a PC Gamer contou mais de 1.500 respostas no tópico da Steam e 846 avaliações negativas contra 146 positivas. Em 21 de outubro, as avaliações recentes estavam em Mistas, com 57% positivas.",
+    "Nem toda crítica é sobre anti-cheat. Tem gente reclamando de bugs antigos, do grind, que já tinha rendido outra onda de notas negativas neste ano, e da propaganda do novo warbond. O trailer mostra o rifle R-40 Sightline derrubando um Hulk com um tiro no olho, coisa que não acontece no jogo.",
+    "A atualização também trouxe correções de travamento, cerca de 40 outros consertos, balanceamento de armas e melhorias de desempenho, com menos engasgos em combates pesados. Para quem joga no Linux ou no Steam Deck, a Arrowhead disse que a compatibilidade não muda, e o GamingOnLinux testou sem problemas.",
+    "Helldivers 2 é cooperativo, sem PvP, mas cheat atrapalha do mesmo jeito: estraga partidas em grupo e mexe com a moeda premium, que sustenta o modelo de negócio. Para mim, é sempre assim: jogo online fica famoso, aparece trapaceiro e a empresa passa a viver nessa briga. É frustrante ver a comunidade de mods pagando a conta."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A troca de anti-cheat"
+    },
+    {
+      "antes": 4,
+      "texto": "O que acontece com os mods"
+    },
+    {
+      "antes": 6,
+      "texto": "A reação na Steam"
+    },
+    {
+      "antes": 8,
+      "texto": "O resto da atualização"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

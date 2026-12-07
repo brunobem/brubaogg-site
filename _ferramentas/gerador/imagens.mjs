@@ -35,6 +35,19 @@ export function lerEnviadas(site) { try { return new Set(JSON.parse(fs.readFileS
 // review: 2 (uma imagem a cada dois paragrafos: a 1 depois do 2o, a 2 depois do 4o...). Tipo que nao esta aqui usa 1.
 export const PARAGRAFOS_POR_IMAGEM = { reviews: 2 };
 export const paragrafosPorImagem = (tipo) => PARAGRAFOS_POR_IMAGEM[tipo] ?? 1;
+// NOTICIA LONGA (07/12/2026): noticia com 450 palavras ou mais no "corpo" nao usa a regra do numero: a 1a imagem fica depois do paragrafo 1 e as outras se espalham em
+// partes iguais pelo resto do texto (a k-esima de K, contando de 0, depois do paragrafo 1 + arredondado(k x (P-1) / K), com P paragrafos). Assim nenhuma cai depois do
+// ultimo, a nao ser que haja tantas imagens quanto paragrafos. Noticia menor, review, lancamento e wiki seguem a regra do numero.
+export const PALAVRAS_DA_NOTICIA_LONGA = 450;
+/** Depois de qual paragrafo (1 a P) entra cada imagem. `numeros` = os N dos arquivos img-N, em ordem; devolve uma lista do mesmo tamanho. */
+export function posicoesDasImagens(tipo, corpo, numeros) {
+  const P = corpo.length, K = numeros.length;
+  if (tipo === 'noticias' && corpo.join(' ').split(/\s+/).filter(Boolean).length >= PALAVRAS_DA_NOTICIA_LONGA) {
+    let anterior = 0;
+    return numeros.map((_, k) => (anterior = Math.min(P, Math.max(anterior + 1, 1 + Math.round((k * (P - 1)) / K)))));
+  }
+  return numeros.map((n) => Math.min(P, n * paragrafosPorImagem(tipo))); // a que passaria do fim vai depois do ultimo
+}
 // pasta publicada da materia: o ID em minusculas (a regra do site e arquivo publicado todo em minusculas; o ID do YouTube tem maiusculas)
 const pastaPublicada = (id) => id.toLowerCase();
 export const chaveNoR2 = (id, base, w) => `${PASTA_NO_R2}/${pastaPublicada(id)}/${base}-${w}.webp`;
@@ -142,7 +155,7 @@ export function prepararImagens(site, conteudos) {
     const alts = lerTextosAlternativos(c), usados = new Set();
     const outro = [...porId.keys()].find((x) => pastaPublicada(x) === pastaPublicada(c.id));
     if (outro) { problemas.push(`imagens: as materias ${outro} e ${c.id} so diferem na caixa; as imagens publicadas dividiriam a mesma pasta (img.brubaogg.com.br/m/${pastaPublicada(c.id)}).`); continue; }
-    const registro = { thumb: null, card: null, cartao: null, fotos: new Map(), aCada: paragrafosPorImagem(c.tipo) };
+    const registro = { thumb: null, card: null, cartao: null, fotos: new Map(), tipo: c.tipo };
     for (const it of itens) {
       const h = it.registro ? it.registro.h : hashDe(it.arquivo, it.larguras), base = `${it.prefixo}-${h}`, dir = path.join(site, PASTA_DE_ENVIO, PASTA_NO_R2, pastaPublicada(c.id));
       const velho = cache[c.id]?.[it.chave];

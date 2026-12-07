@@ -2,7 +2,7 @@
 // materias e listas de categoria, paginas de tag, GTA 6 (destaque), feed da home, 404, busca (pagina e listas por mes) e atalhos da busca.
 import { ADS_ATIVOS, ADS_NAS_LISTAS, AO_VIVO, AUTOR, AUTOR_FOTO, BUSCA_DA_SECAO, CARROSSEL, COBERTURA, DOMINIO, GTA6, PALAVRAS_POR_MINUTO, PLAYERS, RECOMENDACOES, SOCIAIS, TAG_MIN_MATERIAS_INDEXAVEL, VIDEOS_POR_PLAYER, WIKI, abas, categorias, lorem, paginasFixasNaBusca, resumosLorem } from './config.mjs';
 import { caminhoAntigo } from './enderecos.mjs';
-import { fonteDaImagem } from './imagens.mjs';
+import { posicoesDasImagens, fonteDaImagem } from './imagens.mjs';
 import { redeDoLink, SIZES_CARROSSEL, SIZES_CARTAO, SIZES_CARTAO_GRANDE, SIZES_CARTAO_PEQUENO, cortar, dataCurta, dataLonga, duracaoIso, esc, imagemDoCartao, limparTitulo, mesDe, miniatura, miniaturaGrande, slugify, urlDe } from './util.mjs';
 
 // ---- "Ver mais" das listas ----
@@ -263,6 +263,7 @@ export function construirMaterias(ctx) {
       const semTexto = !real && !RASCUNHO; // pagina so com o video
       itens.push({
         id: v.id, titulo, slug, publicado: v.published,
+        atualizado: real?.atualizado, // "AAAA-MM-DD" (opcional): texto refeito. So muda a assinatura, o dateModified e a data do sitemap; listas e ordem usam "publicado"
         resumo: real?.resumo ?? (semTexto ? '' : resumosLorem[i % resumosLorem.length]),
         corpo: real?.corpo ?? (semTexto ? [] : [lorem[i % 5], lorem[(i + 1) % 5], lorem[(i + 2) % 5], lorem[(i + 3) % 5]]),
         subtitulos: Array.isArray(real?.subtitulos) ? real.subtitulos : [], // [{ antes: 4, texto: '...' }]: um <h2> antes do paragrafo 4 (subtituloAntes, abaixo)
@@ -362,7 +363,7 @@ ${outras.map((o) => cartao(o, catDe.get(o), '../')).join('\n')}
       ${m.spoiler ? `<p class="aviso-spoiler"${ign} role="note">${icone('triangle-alert')} <span><b>Contém spoilers.</b> Esta matéria revela partes da história.</span></p>` : ''}
       ${dividido ? `<a class="ir-video"${ign} href="#video">&darr; Ir para o vídeo</a>` : ''}
       ${miolo}${blocoFecho ? `\n      ${blocoFecho}` : ''}
-      ${autoriaHtml({ publicado: m.publicado, indexavel, ign })}
+      ${autoriaHtml({ publicado: m.publicado, atualizado: m.atualizado, indexavel, ign })}
       </article>
       <div class="links"${ign}>
         ${m.video ? `<a class="btn primary" href="https://www.youtube.com/watch?v=${m.video}" target="_blank" rel="noopener">Assistir no YouTube</a>
@@ -385,6 +386,7 @@ ${relacionadasHtml}
           ctx.trilha([{ nome: 'Início', url: `${DOMINIO}/` }, ...(cat.aba ? [{ nome: abas.find((a) => a.href === cat.aba)?.nome ?? cat.aba, url: `${DOMINIO}/${cat.aba}` }] : []), ...(comLista ? [{ nome: cat.nomeCurto ?? cat.nome, url: `${DOMINIO}/${cat.lista ?? `${cat.pasta}.html`}` }] : []), { nome: m.titulo }]),
         ],
       }] : [];
+      if (m.atualizado) (ctx.atualizadas ??= new Map()).set(`${cat.pasta}/${m.slug}.html`, m.atualizado); // saida.mjs usa no sitemap e no dateModified
       escrever(`${cat.pasta}/${m.slug}.html`, pagina({
         base: '../', titulo: `${m.titulo} | BRUBAOGG`, descricao: m.resumo || (m.video ? `Assista: ${m.titulo}. Vídeo do canal BRUBAOGG.` : m.titulo), og: miniaturaGrande(m.id), corpo, caminho: `${cat.pasta}/${m.slug}.html`,
         noindex: m.ficticio || m.semTexto || m.rascunho, // exemplo, so video ou rascunho: fora do Google
@@ -623,8 +625,13 @@ function leituraHtml({ icone }, palavras, ign) {
 // "Por Bruno Bem · Publicado em <data> · Texto com apoio de IA": a data fica aqui (nao mais no alto) e a ordenacao da busca le este <time>; o link do apoio de IA leva a Sobre
 // o circulo do autor: a foto (AUTOR_FOTO em config.mjs; decorativa, o nome vem escrito ao lado) ou, sem foto, a inicial do nome
 export const avatarHtml = () => `<span class="avatar" aria-hidden="true">${AUTOR_FOTO ? `<img src="../${AUTOR_FOTO}" alt="" width="32" height="32">` : AUTOR[0]}</span>`;
-function autoriaHtml({ publicado, indexavel, ign, rotulo = 'Publicado em' }) {
-  return `<p class="autoria"${ign}>${avatarHtml()}<span>Por <b>${AUTOR}</b> &middot; ${rotulo} <time${indexavel ? ' data-pagefind-sort="data[datetime]" data-pagefind-meta="data[datetime]" data-pagefind-ignore' : ''} datetime="${publicado}">${dataLonga(publicado)}</time></span><a class="autoria-ia" href="../sobre.html">Texto com apoio de IA</a></p>`;
+// Com "atualizado" (AAAA-MM-DD) a assinatura mostra "Atualizado em" e a busca continua ordenando pela PUBLICACAO, num <time> escondido e vazio.
+function autoriaHtml({ publicado, atualizado, indexavel, ign }) {
+  const busca = indexavel ? ' data-pagefind-sort="data[datetime]" data-pagefind-meta="data[datetime]" data-pagefind-ignore' : '';
+  const data = atualizado
+    ? `Atualizado em <time datetime="${atualizado}">${dataLonga(`${atualizado}T12:00:00-03:00`)}</time>${indexavel ? `<time hidden${busca} datetime="${publicado}"></time>` : ''}` // meio-dia: so o dia viraria a vespera em Brasilia
+    : `Publicado em <time${busca} datetime="${publicado}">${dataLonga(publicado)}</time>`;
+  return `<p class="autoria"${ign}>${avatarHtml()}<span>Por <b>${AUTOR}</b> &middot; ${data}</span><a class="autoria-ia" href="../sobre.html">Texto com apoio de IA</a></p>`;
 }
 
 // sufixo e nivel: na pagina de assunto cada bloco tem as proprias fontes (ids unicos, titulo h3)
@@ -682,13 +689,14 @@ function capaDoPlayer(ctx, m) {
 // deles, entao a posicao das imagens e dos embeds (contada por paragrafo) continua a mesma. Regra de 18/11/2026: so materia com 400 palavras ou 6 paragrafos ou mais leva subtitulos;
 // o subtitulo so nomeia o que os paragrafos seguintes ja dizem. O contrato (contrato.mjs) confere o formato.
 const subtituloAntes = (m, n) => { const s = (m.subtitulos ?? []).find((x) => x?.antes === n); return s ? `        <h2 class="art-sub">${esc(s.texto)}</h2>` : null; };
-// Os paragrafos do texto, com a imagem N (img-N_<site da fonte>.jpg) logo depois do paragrafo N x (paragrafos por imagem do tipo: 1 na noticia e no lancamento, 2 na review; imagens.mjs);
-// imagem que cairia depois do ultimo paragrafo vai depois dele. Sem arquivo, nao aparece nada.
+// Os paragrafos do texto, com as imagens (img-N_<site da fonte>.jpg) entre eles. Depois de qual paragrafo entra cada uma: posicoesDasImagens (imagens.mjs): em geral a img-N
+// depois do paragrafo N (2N na review); na noticia longa elas se espalham pelo texto. Sem arquivo, nao aparece nada.
 function corpoComImagens(ctx, m, pasta, anuncioNoMeio = false) {
-  const reg = ctx.imagens?.get(m.id), aCada = reg?.aCada ?? 1;
+  const reg = ctx.imagens?.get(m.id);
   const fotos = [...(reg?.fotos ?? [])].sort((a, b) => a[0] - b[0]);
   const ign = m.ficticio || m.semTexto || m.rascunho ? '' : ' data-pagefind-ignore';
   if (emJogos(pasta, fotos)) return corpoEmJogos(m, fotos, ign);
+  const depois = posicoesDasImagens(reg?.tipo, m.corpo, fotos.map(([n]) => n));
   // o anuncio do meio entra antes do subtitulo do meio (o 2o de 2, o 3o de 3 ou de 4...), e so se a materia tem 2 subtitulos ou mais
   const comSub = m.corpo.map((_, i) => i + 1).filter((n) => subtituloAntes(m, n));
   const alvo = anuncioNoMeio && comSub.length >= 2 ? comSub[Math.ceil(comSub.length / 2)] : 0;
@@ -699,7 +707,7 @@ function corpoComImagens(ctx, m, pasta, anuncioNoMeio = false) {
     if (sub) linhas.push(sub);
     linhas.push(`        <p>${esc(p)}</p>`);
     for (const x of m.embeds ?? []) if (x.depois === i + 1) linhas.push(embedHtml(ctx, x, ign));
-    for (const [n, f] of fotos) if (n * aCada === i + 1 || (i === m.corpo.length - 1 && n * aCada > i + 1)) linhas.push(figuraDaMateria(m, f, ign));
+    fotos.forEach(([, f], k) => { if (depois[k] === i + 1) linhas.push(figuraDaMateria(m, f, ign)); });
   });
   return linhas.join('\n');
 }
@@ -1006,7 +1014,8 @@ export function feedHtml(ctx) {
   const catDoItem = new Map(Object.values(ctx.itensPorCategoria).flatMap(({ cat, itens }) => itens.map((m) => [m.id, cat])));
   const naCobertura = new Set(COBERTURA.ativa && ctx.itensPorCategoria[COBERTURA.categoria] ? listaDoHub(ctx).slice(0, COBERTURA.qtd).map(({ m }) => ctx.publicadas.get(m.id) ?? m) : []); // itens (nao ids): uma pagina de assunto cobre varios videos
   return secoes.map(({ cat, titulo, lado, ads }) => {
-    const candidatas = [...videosDe(cat), ...categorias.filter((c) => c.tambemEm === cat.pasta).flatMap((c) => videosDe(c).filter((v) => !naCobertura.has(ctx.publicadas.get(v.id))))];
+    // vale para as da propria categoria tambem: a cobertura pega noticia de outra pasta que tem a tag GTA 6
+    const candidatas = [...videosDe(cat), ...categorias.filter((c) => c.tambemEm === cat.pasta).flatMap((c) => videosDe(c))].filter((v) => !naCobertura.has(ctx.publicadas.get(v.id)));
     const vistos = new Set(); // varios videos do mesmo assunto sao um cartao so (o do video mais novo)
     const recentes = candidatas.sort((a, b) => b.published.localeCompare(a.published)).filter((v) => ctx.publicadas.has(v.id)).filter((v) => { const it = ctx.publicadas.get(v.id); if (vistos.has(it)) return false; vistos.add(it); return true; }).slice(0, QTD);
     if (!recentes.length) return '';

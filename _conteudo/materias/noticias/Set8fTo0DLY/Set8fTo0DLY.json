@@ -3,7 +3,7 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-09-13",
   "titulo": "GTA 6: lista de atividades já supera a de GTA 5",
-  "resumo": "Comparação rápida: o que a Rockstar já mostrou de atividades secundárias em GTA 6 supera o que havia em GTA 5 e se aproxima da pesca e da caça de Red Dead 2.",
+  "resumo": "O que a Rockstar já mostrou de atividades no GTA 6 me parece superar o GTA 5 e chegar perto da pesca e da caça de Red Dead 2.",
   "tags": [
     "GTA 6"
   ],
@@ -16,12 +16,50 @@
     {
       "nome": "Gfinity",
       "url": "https://www.gfinityesports.com/article/gta-6-activities-guide-all-confirmed-mini-games-and-sports"
+    },
+    {
+      "nome": "Beebom",
+      "url": "https://beebom.com/gta-6-fishing-and-hunting-will-be-more-detailed-but-have-a-weird-twist/"
+    },
+    {
+      "nome": "The Source",
+      "url": "https://thesource.com/2026/08/29/gta-6-lets-you-date-your-partner-ignore-their-texts-and-rob-people-together/"
     }
   ],
   "assunto": "gta6-atividades-secundarias",
   "corpo": [
-    "GTA V tinha golfe, tênis, dardo, ioga, algumas corridas e um punhado de atividades secundárias legais. Red Dead Redemption 2 subiu o nível com pesca detalhada e caça mais realista. Olhando o que a Rockstar já mostrou de GTA 6, listo academia com peso dinâmico, pesca no nível de Red Dead 2, caça, boxe, wrestling, sinuca, paraquedismo, minigame de tiro, mergulho em naufrágio, caiaque, restauração de carro clássico e quatro tipos de corrida.",
-    "Segundo o Gfinity, GTA V foi lançado com tênis, golfe, dardo e triatlo, e a série ganhou mais atividades com o tempo. Em GTA 6, a Game Informer cita ainda academias, mergulho, caiaque, minigolfe, aerobarco e jet ski.",
-    "Para mim, essa lista confirmada já é maior que a soma dos dois jogos anteriores. A Rockstar ainda não divulgou a relação completa de atividades, e alguns itens citados por fãs, como o basquete, não foram confirmados. Estou ansioso para o lançamento, em 19 de novembro de 2026."
-  ]
+    "Atividade secundária é o que decide quanto tempo um mundo aberto me segura fora da história, então fui comparar o que o GTA 6 já mostrou com o que a Rockstar entregou antes. A minha impressão é que a lista nova já passou a do GTA 5 com folga, e isso antes de o jogo sair e sem a relação completa na mesa.",
+    "O GTA 5 foi lançado com tênis, golfe, dardo e triatlo, e a série ganhou mais coisa com o tempo. Eu ainda lembro da ioga e das corridas. Era um punhado de passatempos legais, que ajudavam a dar vida a Los Santos entre um golpe e outro. Depois, o Red Dead Redemption 2 subiu bastante o nível, com uma pesca detalhada e uma caça mais realista, daquelas que prendem por horas.",
+    "No GTA 6, a minha lista tem academia, com o corpo do personagem mudando, pesca, caça, boxe, wrestling, sinuca, paraquedismo, estande de tiro, mergulho em naufrágio, caiaque, restauração de carro clássico e quatro tipos de corrida. Do material do Extended Look, o Beebom também cita basquete, minigolfe, tênis e kickboxing.",
+    "O que me chama atenção é a variedade. Tem coisa de água, como mergulho e caiaque, coisa de rua, como as corridas, esporte para disputar e coisa para fazer com calma, como pescar ou cuidar de um carro antigo. Para quem joga, isso muda o ritmo: dá para ligar o console, não tocar na história e ainda assim ter o que fazer naquela noite.",
+    "A pesca é o que mais me anima. Segundo um vídeo do canal TGG, citando Rob Nelson, da Rockstar, ela chega à profundidade do Red Dead 2, com uma diferença curiosa: é pesca esportiva, o peixe volta para a água e não dá para guardar. Mesmo assim, ela estaria ligada a momentos da história, colecionáveis e desafios.",
+    "A caça tem outro papel. Ela aparece ligada a um conhecido de Jason e serve para ganhar dinheiro fora da economia do crime. Eu gosto disso, porque dá um motivo para voltar à atividade além de completar uma lista. Já a alimentação, o sono e o treino mexeriam no condicionamento dos personagens.",
+    "Tem ainda o que fazer em casal. Jason e Lucia podem fazer compras, ir ao salão de cabelo, jogar sinuca, andar de caiaque ou praticar pequenos assaltos juntos, e esse tempo conta para a relação dos dois, que é opcional. Para mim, isso é um jeito esperto de dar sentido aos passatempos: a partida de sinuca deixa de ser só um minigame solto.",
+    "No GTA 5 eu via essas atividades como um intervalo. Aqui, pelo que foi contado, várias delas conversam com o dinheiro, com o corpo do personagem ou com a companhia, e é essa ligação que faz um passatempo durar mais do que a primeira tentativa.",
+    "A Rockstar ainda não divulgou a relação completa, e boa parte desses detalhes vem de vídeo e imprensa, não de um comunicado dela. Ver algo em trailer também não diz o quão fundo aquela atividade vai. Isso só vou saber com o controle na mão.",
+    "Mesmo com essa ressalva, para mim o que já apareceu supera a soma do que os dois jogos anteriores ofereciam de diferente, e é o tipo de coisa que segura um mundo aberto por muito tempo. Estou ansioso para o lançamento, em 19 de novembro de 2026, e já sei que vou me perder no mapa."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "De onde a série vem"
+    },
+    {
+      "antes": 3,
+      "texto": "O que já apareceu"
+    },
+    {
+      "antes": 5,
+      "texto": "Pesca e caça"
+    },
+    {
+      "antes": 7,
+      "texto": "Atividades a dois"
+    },
+    {
+      "antes": 9,
+      "texto": "O que ainda falta saber"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

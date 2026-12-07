@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-14",
   "titulo": "Phantom Blade Zero deve ficar sem mídia física no PS5",
-  "resumo": "A Play-Asia retirou a edição física de Phantom Blade Zero do PS5, e a S-Game não confirmou o formato. O jogo sai em 29 de outubro de 2026, para PS5 e PC.",
+  "resumo": "A Play-Asia retirou a edição física de Phantom Blade Zero do PS5, e a S-Game não confirmou o formato. Sem disco, para mim o preço precisa ser baixo.",
   "tags": [
     "Phantom Blade Zero"
   ],
@@ -24,13 +24,42 @@
     {
       "nome": "Fox Business",
       "url": "https://www.foxbusiness.com/lifestyle/sony-end-physical-playstation-game-discs-new-releases-starting-2028"
+    },
+    {
+      "nome": "Wccftech",
+      "url": "https://wccftech.com/phantom-blade-zero-playstation-5-pulled-listings-no-physical-edition/"
     }
   ],
   "assunto": "phantom-blade-zero",
   "corpo": [
-    "Phantom Blade Zero deve chegar sem edição física no PS5. O relato nasceu de um usuário do Reddit que contou que a loja Play-Asia disse ter retirado o jogo das listagens porque não há edição física prevista. A S-Game, desenvolvedora chinesa, não confirmou em momento algum que haverá disco, e também não confirmou que o jogo ficará só no digital: é um relato de segunda mão, não uma confirmação oficial.",
-    "Outras lojas ainda não abriram pré-venda, mesmo com o lançamento a poucas semanas, em 29 de outubro de 2026, para PS5 e PC. A reportagem liga o caso ao anúncio da Sony de que, a partir de janeiro de 2028, os jogos novos do PlayStation sairão só em formato digital, o que gerou críticas dos jogadores, e diz que este seria mais um título do console só em digital, mas isso ainda não foi confirmado.",
-    "O que me chama atenção é a divisão entre o mercado oriental e o ocidental. Nós gostamos muito da cultura oriental, mas, quando o jogo vem de um estúdio sem muita bagagem por aqui, a mídia física faz diferença na hora de decidir.",
-    "Para mim, sem ela o risco fica todo nas mãos do jogador, que investiria um valor de lançamento num jogo hypado pelos trailers sem poder revender depois. Se ficar só no digital, acho que o preço precisa ser baixo e as promoções, frequentes, para o jogo ter uma boa entrada por aqui."
-  ]
+    "Comprar no lançamento um jogo de um estúdio que eu ainda não conheço já é uma aposta. Sem disco, ela fica mais cara, porque não tem como revender se eu não gostar. É o que pode acontecer com Phantom Blade Zero no PS5.",
+    "O alerta partiu de um usuário do Reddit. Ao notar que a página do produto tinha sumido da loja Play-Asia, ele procurou o suporte e ouviu que o item foi retirado porque a loja foi informada de que não haverá edição física. A resposta veio a menos de três semanas do lançamento, marcado para 29 de outubro de 2026, no PS5 e no PC.",
+    "Segundo o Vandal, a Play-Asia chegou a listar uma versão em caixa e a dizer a alguns clientes que ela teria disco, e não apenas um código de download. Nas grandes lojas, a edição física não apareceu, nem quando as reservas abriram, em agosto. A Wccftech notou que o disco também não está na Amazon. Oficialmente, só as versões digitais podem ser reservadas.",
+    "É bom separar as coisas: a S-Game, desenvolvedora chinesa, nunca confirmou que haveria disco e também não anunciou que o jogo será só digital. O que existe é o relato de uma loja. O Vandal pondera que uma edição física ainda pode sair mais tarde, como já aconteceu com outros jogos.",
+    "A reação foi de muita crítica, principalmente entre colecionadores, e teve quem dissesse que não vai comprar sem disco. Dá para entender: quem monta estante quer a caixa, e quem controla o orçamento quer poder vender depois de terminar.",
+    "O assunto está sensível por causa da Sony. Em 1º de julho, a empresa avisou que, a partir de janeiro de 2028, vai parar de produzir discos para os jogos novos do PlayStation, que passam a ser vendidos em formato digital, na PlayStation Store e nas lojas parceiras. A justificativa é a mudança no hábito de compra do público.",
+    "A regra não atinge o que já foi lançado nem os jogos marcados para sair em disco antes de 2028. Ou seja, Phantom Blade Zero, em 2026, ainda poderia ter disco normalmente. Se ficar sem, não será por obrigação desse anúncio.",
+    "E não é um jogo qualquer. Trata-se de um RPG de ação feito em Unreal Engine 5, que chamou muita atenção pelos trailers. A Wccftech chega a tratá-lo como possível candidato a jogo do ano e destaca que ele não é um souls-like.",
+    "O que me chama atenção é a distância entre o mercado oriental e o ocidental. A gente gosta muito da cultura oriental, mas, quando o jogo vem de um estúdio sem muita bagagem por aqui, ter a mídia física pesa na hora de decidir.",
+    "Para mim, sem ela o risco fica todo com o jogador, que paga preço de lançamento por um título que os trailers deixaram hypado e depois não consegue passar adiante. Se ficar só no digital, acho que o preço precisa ser baixo e as promoções, frequentes, para o jogo ter uma boa entrada no Brasil."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A loja que tirou o disco do catálogo"
+    },
+    {
+      "antes": 4,
+      "texto": "O que não está confirmado"
+    },
+    {
+      "antes": 6,
+      "texto": "O fim dos discos no PlayStation"
+    },
+    {
+      "antes": 8,
+      "texto": "Por que o disco pesa para mim"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

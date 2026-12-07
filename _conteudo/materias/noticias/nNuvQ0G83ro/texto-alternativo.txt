@@ -1,0 +1,3 @@
+img-1_news.xbox.com.jpg: Encontro da equipe do Xbox num átrio, com apresentadores num palco redondo e o público em volta
+img-2_news.xbox.com.jpg: Arte oficial do anúncio do novo preço do Xbox Game Pass Ultimate
+img-3_news.xbox.com.jpg: Quadro oficial dos jogos que chegavam ao Xbox Game Pass em junho de 2026

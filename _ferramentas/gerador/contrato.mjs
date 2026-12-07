@@ -25,8 +25,9 @@ export function instanteDePublicacao(m) {
 /**
  * situacao: 'publicada' (aprovada) ou 'rascunho' (so validado nos modos de previa).
  * Regras: resumo, corpo, titulo e formato sao obrigatorios na materia aprovada; a data de publicacao, se informada, precisa ser real.
+ * publicado (opcional): a data do registro de enderecos, quando a materia ja tem uma; sem ela vale a do arquivo (publicar_em ou publicado). Serve para conferir o "atualizado".
  */
-export function validarMateria(m, { id, rel, situacao }) {
+export function validarMateria(m, { id, rel, situacao, publicado }) {
   const problemas = [], avisos = [];
   const P = (msg) => problemas.push(`${rel}: ${msg}`), A = (msg) => avisos.push(`${rel}: ${msg}`);
   const aprovada = situacao === 'publicada';
@@ -139,6 +140,16 @@ export function validarMateria(m, { id, rel, situacao }) {
     else if (d > new Date(Date.now() + 36 * 3600 * 1000)) P(`"publicado" ${JSON.stringify(m.publicado)} esta no futuro (confira o ano).`);
   }
 
+  // "atualizado" (opcional): o dia em que o texto foi refeito. Troca a assinatura para "Atualizado em" e vira o dateModified e a data do sitemap; a publicacao nao muda.
+  if (m.atualizado != null) {
+    const dia = (d) => d.toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' }); // AAAA-MM-DD em Brasilia
+    const d = typeof m.atualizado === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(m.atualizado) ? dataDePublicacao(m.atualizado) : null;
+    const pub = publicado != null ? dataDePublicacao(publicado) : m.publicar_em != null ? instanteDePublicacao(m) : dataDePublicacao(m.publicado);
+    if (!d || dia(d) !== m.atualizado) P(`"atualizado" invalido: ${JSON.stringify(m.atualizado)} (use AAAA-MM-DD, um dia que exista).`);
+    else if (m.atualizado > dia(new Date())) P(`"atualizado" ${JSON.stringify(m.atualizado)} esta no futuro (use o dia em que o texto foi refeito).`);
+    else if (pub && pub.getTime() > 0 && m.atualizado < dia(pub)) P(`"atualizado" ${JSON.stringify(m.atualizado)} e anterior a publicacao (${dia(pub)}).`);
+  }
+
   // avisos editoriais (nao param o gerador)
   if (texto(m.titulo) && m.titulo.length > 60) A(`titulo com ${m.titulo.length} caracteres (o Google corta perto de 60)`);
   if (texto(m.resumo) && m.resumo.length > 160) A(`resumo com ${m.resumo.length} caracteres (a descricao do Google e cortada em 160)`);
@@ -192,7 +203,7 @@ export function validarAssuntos(assuntos, grupos, enderecos = new Set()) {
 // ---- Conteudo da Wiki: _conteudo/materias/wiki/<nome>/<nome>.json ----
 // Diferente da materia: nao precisa de video (pode ser so texto), nao depende do feed do YouTube e e sempre de um jogo da Wiki. Aqui ficam as regras PROPRIAS dele e a conversao para
 // o formato de materia que o resto do gerador ja entende (categoria series, formato horizontal); as regras de texto (resumo, corpo, titulo...) sao as de validarMateria.
-const CAMPOS_DA_WIKI = new Set(['jogo', 'tipo', 'titulo', 'resumo', 'corpo', 'subtitulos', 'publicado', 'video', 'imagem', 'tags', 'spoiler', 'fontes', 'shorts', 'assunto', 'status', 'formato', 'categoria']);
+const CAMPOS_DA_WIKI = new Set(['jogo', 'tipo', 'titulo', 'resumo', 'corpo', 'subtitulos', 'publicado', 'atualizado', 'video', 'imagem', 'tags', 'spoiler', 'fontes', 'shorts', 'assunto', 'status', 'formato', 'categoria']);
 
 /** Os jogos que a Wiki conhece: slug da tag -> nome. A franquia (j.tag), os jogos da `serie` (config) e as tags "filhas" (`pai` no tags.json). */
 export function jogosDaWikiConfig(tagsCfg = {}) {

@@ -1,0 +1,3 @@
+img-1_nvidia.com.jpg: Cena de Resident Evil Requiem com o DLSS 5 desligado
+img-2_nvidia.com.jpg: A mesma cena de Resident Evil Requiem com o DLSS 5 ligado
+img-3_nvidia.com.jpg: Jogador de EA Sports FC 26 dominando a bola com o DLSS 5 ligado

@@ -4,7 +4,7 @@
   "publicado": "2026-11-02",
   "publicar_em": "2026-11-06T15:00:00-03:00",
   "titulo": "Pedidos de folga no lançamento do GTA 6 sobem até 17%",
-  "resumo": "Dados da BambooHR mostram pedidos de folga para 19 de novembro de 9% a 17% acima do normal nos EUA. Eu mesmo tirei folga, mas não sei se entro na conta.",
+  "resumo": "Pedidos de folga para o dia do GTA 6 estão até 17% acima do normal nos EUA. Tirei um day off e acho que posso estar nessa conta.",
   "tags": [
     "GTA 6"
   ],
@@ -21,12 +21,40 @@
     {
       "nome": "IBTimes",
       "url": "https://www.ibtimes.co.uk/gta-6-launch-sparks-uk-sick-leave-fears-survey-reveals-workers-plans-1827574"
+    },
+    {
+      "nome": "BambooHR",
+      "url": "https://www.bamboohr.com/resources/data-at-work/data-stories/gta-pto"
     }
   ],
   "corpo": [
-    "Os pedidos de folga para 19 de novembro de 2026, dia do lançamento do GTA 6, estão de 9% a 17% acima do normal para uma terceira quinta-feira de novembro nos Estados Unidos. O dado é da BambooHR, empresa de software de RH, e foi divulgado pela Money. As manchetes usam o maior número, 17%. Outros veículos citam cerca de 13%, e a BambooHR também viu alta de quase 11% para a sexta, 20 de novembro.",
-    "A cobertura faz ressalvas: o levantamento conta pedidos de folga e não pergunta o motivo, então os números não provam que todo mundo que pediu folga vai jogar GTA 6. Não há informação sobre o tamanho da amostra, e só entram empresas que usam a BambooHR. Economistas falam em até US$ 1 bilhão em produtividade perdida nos EUA, mas é estimativa. Nos lançamentos de GTA V, em 2013, e de Red Dead 2, em 2018, folga para jogar era só história de internet, sem dado de empresa de RH.",
-    "No Brasil, não existe dado equivalente. A data ajuda: 19 de novembro é quinta-feira, e 20 de novembro, sexta, é feriado nacional do Dia da Consciência Negra. Quem tirar o dia 19 emenda quinta, sexta e fim de semana.",
-    "Para mim, é possível que eu esteja nessa estatística. Não pedi férias para o dia 19: pedi um day off, por banco de horas. O dia 20 é feriado, e na semana seguinte entro de férias. Não sei se a empresa em que trabalho tem alguma ligação com a que fez o levantamento, mas ela também usa um sistema de software, então talvez eu tenha entrado nesse dado. Aqui no Brasil, com o feriado no dia 20, imagino que a maioria nem precise pedir folga para jogar tranquilamente."
-  ]
+    "É bem possível que eu faça parte dessa estatística. Para o dia 19 de novembro não pedi férias: pedi um day off, usando banco de horas. O dia 20 é feriado e na semana seguinte já entro de férias. A empresa em que trabalho também usa um sistema de software para isso, então, quando vi um levantamento de RH sobre folgas no lançamento do GTA 6, pensei na hora que o meu pedido podia estar ali no meio.",
+    "O levantamento é da BambooHR, empresa de software de RH dos Estados Unidos, publicado em 22 de outubro. O relatório fala em cerca de 13% a mais de pedidos de folga para 19 de novembro na comparação com a terceira quinta-feira de novembro de anos anteriores. A Money apresenta uma faixa de 9% a 17%, e as manchetes ficaram com o número maior.",
+    "A base é grande: dados de mais de 3,4 milhões de funcionários nos Estados Unidos. A própria empresa lembra que os pedidos de folga em geral subiram só de 2% a 4% nos últimos dois anos, então o salto do dia 19 fica bem acima da tendência. A sexta, dia 20, aparece cerca de 11% acima, e o fim de semana seguinte, cerca de 9%. Tem gente querendo mais do que um dia só.",
+    "Além dos registros, a BambooHR ouviu cerca de 1.500 trabalhadores assalariados. Nela, 18% disseram que planejam tirar o dia do lançamento. Entre os mais novos o número cresce: 32% na geração Z e 27% entre os millennials. Eu entendo bem. Muita gente que esperou anos por esse jogo hoje trabalha, e planejar a folga virou parte do hype.",
+    "Um dado me chamou mais atenção: metade dos jogadores que tiram tempo para um lançamento pretende dizer que está doente em vez de pedir folga. Eu prefiro o caminho do banco de horas, combinado antes, sem história para inventar no dia seguinte.",
+    "Mesmo assim, olho tudo isso com calma. O registro mostra o pedido, não o motivo, então não dá para provar que o GTA 6 causou cada folga a mais. Também só entram empresas que usam a BambooHR, que é parte interessada em divulgar o próprio sistema. E a conta de até US$ 1 bilhão em produtividade perdida, feita por economistas, é estimativa.",
+    "Para comparar, antes do GTA 5, em 2013, uma enquete da IGN com 10.995 leitores já apontava 46% com o dia reservado e 19% pensando em faltar alegando doença. Só que era o público de um site de games respondendo, não um retrato do mercado de trabalho. Agora existe registro de pedido, e isso pesa mais para mim.",
+    "O efeito não fica só nos Estados Unidos. A BambooHR vê alta de 8,3% no Reino Unido e de 6,6% no Canadá. Uma pesquisa britânica com 1.000 pessoas, feita pela plataforma da YouGov a pedido da One Day Agency, achou 7% pretendendo tirar o dia e 15% dizendo que provavelmente alegariam doença se não conseguissem folga. Por outro lado, 75% não marcaram nenhuma mudança na rotina. É intenção declarada, não falta registrada.",
+    "Aqui no Brasil não achei dado equivalente, mas o calendário ajuda muito. O GTA 6 sai numa quinta, e a sexta, 20 de novembro, é feriado nacional do Dia da Consciência Negra. Quem resolver o dia 19 emenda quatro dias com o fim de semana. Com esse feriado, imagino que muita gente nem precise pedir folga para jogar tranquilo."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que os números mostram"
+    },
+    {
+      "antes": 4,
+      "texto": "Quem pretende parar"
+    },
+    {
+      "antes": 6,
+      "texto": "O que o dado não prova"
+    },
+    {
+      "antes": 8,
+      "texto": "No Reino Unido e no Brasil"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

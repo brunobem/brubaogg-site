@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-06-24",
   "titulo": "Resident Evil Veronica será em terceira pessoa",
-  "resumo": "O produtor Yoshiaki Hirabayashi confirmou que Resident Evil: Veronica é totalmente em terceira pessoa, apesar do trailer em primeira pessoa.",
+  "resumo": "Apesar do trailer em primeira pessoa, Resident Evil: Veronica é em terceira. Acho certo: com a Claire, eu quero ver a personagem.",
   "tags": [
     "Resident Evil Veronica"
   ],
@@ -24,11 +24,41 @@
     {
       "nome": "One More Game",
       "url": "https://onemoregame.ph/?p=148170"
+    },
+    {
+      "nome": "GamingBolt (Claire e o título)",
+      "url": "https://gamingbolt.com/resident-evil-veronica-producer-explains-claires-character-why-code-was-dropped-from-the-title"
     }
   ],
   "corpo": [
-    "O trailer de revelação de Resident Evil: Veronica foi apresentado com visão em primeira pessoa, e muita gente se perguntou se o jogo alternaria entre primeira e terceira pessoa, como Resident Evil Requiem. O produtor Yoshiaki Hirabayashi esclareceu em entrevista que o jogo será em terceira pessoa do início ao fim, sem trechos em primeira, e a cobertura trata a visão do trailer como uma pista falsa proposital.",
-    "Hirabayashi disse à Polygon que o jogo terá uma sensação próxima à do remake de Resident Evil 2, e que o Code Veronica original compartilhava muito do DNA do RE2 original, com gerenciamento de recursos. Ele também afirmou que não é simplesmente um RE4 com a Claire, e sim uma história e uma experiência separadas.",
-    "Acho que a terceira pessoa é o que faz sentido: o jogador joga com Claire, uma das protagonistas principais da franquia, e quer ver o personagem. Para mim, não faria sentido jogar com Leon em primeira pessoa: com Leon e com Claire o jogador quer ver o personagem e estar na pele do protagonista de que gosta, diferente de Ethan, que o jogador ainda estava aprendendo a conhecer. Lembro que Resident Evil também não é só um jogo de sobrevivência contra zumbis."
-  ]
+    "Quando jogo um Resident Evil com Leon ou Claire, eu quero ver quem estou controlando. São protagonistas que a gente conhece há anos e gosta de acompanhar na tela. Com o Ethan era diferente: a gente ainda estava aprendendo quem ele era, e enxergar pelos olhos dele fazia sentido.",
+    "Por isso gostei de saber que Resident Evil: Veronica vai ser em terceira pessoa. Para mim, jogar com a Claire sem ver a Claire não faria sentido, assim como não faria com o Leon. A câmera atrás do ombro deixa a reação dela aparecer: o jeito de andar com medo, de mirar e de levar um susto.",
+    "A dúvida existiu porque o trailer de revelação foi apresentado em primeira pessoa. Muita gente se perguntou se o jogo alternaria entre as duas câmeras, como acontece em Resident Evil Requiem. O produtor Yoshiaki Hirabayashi respondeu em entrevistas depois do Summer Game Fest: é um jogo em terceira pessoa.",
+    "Segundo ele, a visão do trailer foi uma escolha proposital para criar suspense. A GamingBolt ainda levanta a possibilidade de haver um ou outro trecho curto em primeira pessoa, como a abertura do remake de Resident Evil 3, mas sem a troca livre de câmera. Acho que funcionou como isca, porque rendeu conversa. Só que muita gente criou expectativa em cima de uma coisa que o jogo não pretende entregar.",
+    "Hirabayashi também disse que a sensação de jogo deve seguir a linha do remake de Resident Evil 2. A explicação é que o Code: Veronica original dividia muito do DNA do segundo jogo, com controle de recursos e terror de sobrevivência.",
+    "Ao mesmo tempo, ele deixou claro que não é um Resident Evil 4 com a Claire no lugar do Leon. É uma história e uma experiência próprias. Na prática, eu entendo isso como menos ação o tempo todo e mais cuidado com munição e cura, com a tensão de decidir quando vale a pena atirar.",
+    "E faz sentido ver essa diferença na própria personagem. O jogo se passa cerca de três meses depois de Raccoon City, e Hirabayashi lembrou que a Claire não é uma agente do governo, só tem algum treinamento passado pelo irmão, Chris. A proposta é uma Claire mais contida, com o modelo refeito.",
+    "Essa é a parte que mais me agrada. Se ela lutasse como o Leon do Resident Evil 4, o medo ia embora. Com alguém que ainda não é especialista, a câmera em terceira pessoa serve para mostrar o aperto dela, e a gente torce junto em vez de só limpar a sala.",
+    "Faltam várias coisas. Ainda não vimos gameplay, e o lançamento está marcado apenas para 2027, no PS5, Xbox Series, Switch 2 e PC. Sobre duração, o produtor disse que a ideia não é só esticar o jogo, mas entregar um volume bem satisfatório de conteúdo.",
+    "Vale lembrar que Resident Evil não é só um jogo de sobreviver a zumbis. Os personagens pesam muito, e a câmera atrás deles ajuda a gente a se sentir na pele de quem está ali passando sufoco. É o que eu espero da Claire neste remake."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "O que o produtor esclareceu"
+    },
+    {
+      "antes": 5,
+      "texto": "Mais perto do RE2 que do RE4"
+    },
+    {
+      "antes": 7,
+      "texto": "A Claire que vamos ver"
+    },
+    {
+      "antes": 9,
+      "texto": "O que ainda fica em aberto"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

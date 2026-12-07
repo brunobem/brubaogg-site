@@ -23,12 +23,45 @@
     {
       "nome": "GamingBolt",
       "url": "https://gamingbolt.com/gta-6-is-officially-eligible-for-the-game-awards-2026-barely-making-the-cutoff-date"
+    },
+    {
+      "nome": "Shane the Gamer",
+      "url": "https://www.shanethegamer.com/news/golden-joystick-awards-2026-winners/"
+    },
+    {
+      "nome": "25 Years Later",
+      "url": "https://25yearslatersite.com/gaming/news/golden-joystick-awards-2026-resident-evil-requiem-takes-the-crown/"
     }
   ],
   "corpo": [
-    "Sem GTA 6 e sem Zelda, quem ganharia o jogo do ano? A gente meio que já tem a resposta: o Resident Evil Requiem. Foi ele que levou o prêmio principal do Golden Joystick Awards 2026, entregue em 11 de novembro de 2026, em Londres. E eu achei justo, porque o Requiem é um jogão.",
-    "O Golden Joystick só considerou jogos lançados entre 8 de novembro de 2025 e 25 de outubro de 2026. Ou seja, o GTA 6, que saiu em 19 de novembro, e o remake de Zelda: Ocarina of Time, lançado no começo de novembro, ficaram de fora. O Requiem venceu concorrendo com 007 First Light, Control Resonant, Crimson Desert, Dispatch, Phantom Blade Zero, Pragmata e outros. Os indicados foram escolhidos por um painel de jurados, e os vencedores, pelo voto do público.",
-    "No The Game Awards, a história é outra. Lá, o GTA 6 foi confirmado como elegível, entrando bem no limite da data de corte da premiação. Então a pergunta muda: o Requiem aguenta um GTA 6 do lado? De um lado, um jogo que saiu em fevereiro e que muita gente já jogou e gostou. Do outro, o lançamento mais esperado da história, que mal chegou às lojas.",
-    "Para mim, essa é a disputa mais interessante do ano. E ainda tem o Zelda, que muita gente é apaixonada e que pode embolar tudo. Eu sinceramente não sei quem leva. Mas, para mim, o Zelda fica de fora dessa conta, porque eu não gosto de Zelda: a briga que eu quero ver é Requiem contra GTA 6."
-  ]
+    "Sem GTA 6 e sem Zelda, quem ganharia o jogo do ano? A gente meio que já tem a resposta: Resident Evil Requiem. Ele levou o prêmio principal do Golden Joystick Awards 2026, e eu achei justo, porque é um jogão. O que quero ver é se ele repete isso com um gigante do lado.",
+    "A entrega foi em 11 de novembro, em Londres, na casa de shows Troxy, na 44ª edição da premiação, com apresentação de Alix Wilton Regan. Só valiam jogos lançados entre 8 de novembro de 2025 e 25 de outubro de 2026. Com isso, o GTA 6, que saiu em 19 de novembro, e o remake de Zelda: Ocarina of Time, do começo de novembro, ficaram de fora.",
+    "E foi apertado. O Requiem ficou com 17% dos votos, contra 16% de Phantom Blade Zero e 15% de Crimson Desert. Control Resonant e The Blood of Dawnwalker completaram os cinco primeiros, numa lista de 12 finalistas que ainda tinha 007 First Light, Big Walk, Dispatch, Forza Horizon 6, Pokémon Pokopia, Pragmata e Star Wars: Galactic Racer.",
+    "O Requiem não levou só o prêmio principal. Foram quatro troféus: também jogo do ano de console, melhor trailer e melhor atuação principal, para Angela Sant'Albano como Grace Ashcroft. Somando outras vitórias, como a de estúdio do ano, a Capcom saiu da noite com sete.",
+    "Quem empatou com ele em quantidade foi Meccha Chameleon, um indie multiplayer, também com quatro. Dispatch ficou com roteiro e trilha, Crimson Desert com o jogo do ano de PC, Control Resonant com o visual e The Witcher 4 com o de jogo mais esperado.",
+    "Os finalistas foram escolhidos por um painel com editores do GamesRadar e de veículos irmãos, como PC Gamer e Edge, além de especialistas da indústria. O vencedor principal saiu do voto do público. No ano anterior, a premiação somou mais de 21 milhões de votos, e Clair Obscur: Expedition 33 levou sete troféus, incluindo o maior.",
+    "No The Game Awards, a história é outra. O corte era 20 de novembro, às 21h no horário do Pacífico, e o GTA 6 entrou com um dia de sobra. Como lembra o GamingBolt, estar elegível não garante indicação, mas eu me espantaria muito se ele não aparecesse ali.",
+    "Aí a pergunta muda: o Requiem aguenta? De um lado, um jogo que saiu em fevereiro, que muita gente já jogou, terminou e aprovou. Do outro, o lançamento mais esperado da história, que mal chegou às lojas e ainda está sendo descoberto.",
+    "Se ele quase foi alcançado por Phantom Blade Zero sem o GTA 6 na sala, com o GTA 6 a conta fica bem mais dura. Por outro lado, quatro troféus numa noite mostram que o carinho pelo Requiem não é só de momento.",
+    "Para mim, essa é a disputa mais interessante do ano. O Zelda tem uma legião de apaixonados e pode embolar tudo, mas eu deixo ele fora da minha conta, porque não gosto de Zelda. Sinceramente, não sei quem leva. A briga que eu quero ver é Requiem contra GTA 6."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O Golden Joystick 2026"
+    },
+    {
+      "antes": 4,
+      "texto": "Os troféus da noite"
+    },
+    {
+      "antes": 7,
+      "texto": "No The Game Awards é outra briga"
+    },
+    {
+      "antes": 9,
+      "texto": "O que o resultado me diz"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

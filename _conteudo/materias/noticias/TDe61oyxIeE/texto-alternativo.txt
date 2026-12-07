@@ -1,0 +1,3 @@
+img-1_leagueoflegends.com.jpg: Três campeões com os modelos antigos, na arte do League of Legends Classic
+img-2_leagueoflegends.com.jpg: Campeão lutando contra tropas no mapa clássico de League of Legends
+img-3_leagueoflegends.com.jpg: Telas de carregamento antigas de Annie, Dr. Mundo, Ezreal e outros campeões

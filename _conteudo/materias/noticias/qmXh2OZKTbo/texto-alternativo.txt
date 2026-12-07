@@ -1,0 +1,3 @@
+img-1_playstation.com.jpg: PS5 Pro, que sai de fábrica sem leitor de disco, visto de frente em fundo preto
+img-2_playstation.com.jpg: PS5 Pro visto em ângulo, em fundo preto
+img-3_playstation.com.jpg: PlayStation 5 com leitor de disco, para comparar, visto de frente em fundo branco

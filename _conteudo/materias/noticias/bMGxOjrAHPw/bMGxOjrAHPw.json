@@ -4,7 +4,7 @@
   "publicado": "2026-11-14",
   "publicar_em": "2026-11-14T07:00:00-03:00",
   "titulo": "Ex-Rockstar: IA pode apressar o GTA 6 no PC",
-  "resumo": "O ex-diretor técnico da Rockstar Obbe Vermeij diz que ports feitos com IA podem apressar o GTA 6 no PC. Para mim, a Rockstar não vai esperar tanto.",
+  "resumo": "Ex-diretor técnico da Rockstar diz que ports feitos com IA podem apressar o GTA 6 no PC. Para mim, a Rockstar não vai esperar tanto quanto no GTA 5.",
   "tags": [
     "GTA 6",
     "Rockstar"
@@ -22,13 +22,41 @@
     {
       "nome": "Flow Games",
       "url": "https://flowgames.gg/gta-6-deveria-chegar-pc-antes-ports-ia-diz-ex-dev/"
+    },
+    {
+      "nome": "Dexerto",
+      "url": "https://dexerto.com/gta/former-rockstar-dev-says-threat-of-unofficial-ai-ports-could-force-gta-6-onto-pc-sooner-3425613"
     }
   ],
   "assunto": "gta6-no-pc",
   "corpo": [
-    "Obbe Vermeij, ex-diretor técnico da Rockstar, disse ao Rock Paper Shotgun que o estúdio pode lançar o GTA 6 no PC mais cedo do que se espera. O motivo seria a IA: com tantas recompilações e ports não oficiais aparecendo, ele diz que ficaria preocupado, se fosse a Rockstar, de alguém pegar a versão de PS5 e usar IA para convertê-la ao PC. A fala foi repercutida pelo GamesRadar e pelo Flow Games em 6 de novembro de 2026.",
-    "Ele reconhece que uma versão assim não teria a qualidade de uma oficial, mas acha que até uma base pequena de jogadores poderia prejudicar as vendas. Não dá data: diz só que não se surpreenderia se houvesse um esforço para aproximar os lançamentos, e lembra que saiu da Rockstar em 2009, então não sabe os planos atuais. A Rockstar não anunciou versão de PC, e o GTA 6 sai em 19 de novembro para PS5 e Xbox Series. O GamesRadar cita um boato de PC até o fim de março de 2027, que ninguém confirmou.",
-    "O Flow Games explica que a ameaça existe, mas ainda é imatura: há um projeto de código aberto, feito com ajuda de IA, que tenta rodar jogos de PS5 no PC, e poucos jogos estão realmente jogáveis. Eu não ensino nem indico nada disso.",
-    "Para mim, faz sentido. A Rockstar segurou o GTA 5 no console por quase 19 meses, de setembro de 2013 a abril de 2015, e acho que agora não vai conseguir esperar tanto: com a IA ajudando em engenharia reversa, ela tem muito a perder, e não dá para faturar só no console como faturou com o GTA 5. Eu discordo um pouquinho de que uma versão não oficial seja tão pior, mas o problema é que ela existiria antes da oficial. Isso é leitura minha."
-  ]
+    "Quem joga no PC lembra bem da espera do GTA 5: a Rockstar segurou o jogo no console de setembro de 2013 a abril de 2015, quase 19 meses. Acho que desta vez ela não vai conseguir esticar tanto, e um ex-funcionário do estúdio acaba de levantar um motivo que há uns anos nem estaria na mesa: a inteligência artificial.",
+    "Obbe Vermeij, ex-diretor técnico da Rockstar, falou sobre o assunto ao Rock Paper Shotgun, em conversa repercutida pelo GamesRadar e pelo Flow Games em 6 de novembro de 2026. Segundo ele, com tantas recompilações e ports não oficiais aparecendo, ele ficaria preocupado, no lugar do estúdio, com alguém pegando a versão de PS5 e usando IA para levá-la ao PC.",
+    "Vermeij lembra que a Rockstar já chegou a priorizar o computador, até antes dos consoles, e que isso mudou. Ele também entende a escolha atual, porque desenvolver para uma plataforma só é bem mais fácil e rápido. E admite que um port não oficial não teria a mesma qualidade. Ainda assim, acredita que até um público pequeno jogando dessa forma poderia atrapalhar as vendas.",
+    "Não seria um trabalho de uma tarde. Pela estimativa dele, um port desses pediria horas e mais horas e dezenas de milhares de dólares em tokens, que é o que se paga para usar esses modelos de IA em grande volume. Mesmo com essa conta, ele acha que vai ter gente tentando.",
+    "Faz diferença quem está pagando. Para uma pessoa curiosa, esse valor é absurdo. Para um grupo motivado, com o jogo mais esperado do ano como alvo, eu já não descarto. E a própria ideia de que alguém vai tentar basta para o assunto entrar numa reunião de planejamento.",
+    "O Flow Games mostra que o risco existe, mas ainda é imaturo: há um projeto de código aberto, feito com ajuda de IA, que tenta rodar jogos de PS5 no PC, e poucos estão realmente jogáveis. Não ensino nem indico nada disso. De oficial, o que temos é o GTA 6 saindo em 19 de novembro para PS5 e Xbox Series, sem versão de PC anunciada.",
+    "Sobre data, Vermeij não crava nada. Diz que não se surpreenderia com um esforço para aproximar os lançamentos e avisa que saiu da Rockstar em 2009, ou seja, não conhece os planos de hoje. O GamesRadar cita um boato de versão para PC até o fim de março de 2027, que ninguém confirmou. Para comparar, o Red Dead Redemption 2 chegou ao PC cerca de um ano depois dos consoles.",
+    "Para mim, o raciocínio faz sentido. Com a IA ajudando na engenharia reversa, a Rockstar tem muito a perder e não dá para contar em faturar só no console por tanto tempo, como fez com o GTA 5. Quanto mais tempo o computador fica sem versão oficial, maior o espaço para alguém ocupar.",
+    "Discordo um pouquinho da ideia de que uma versão não oficial seria tão pior assim, mas o maior problema para o estúdio é outro: ela poderia existir antes da oficial. Quem joga no PC ganharia com uma data mais cedo, e feita por quem fez o jogo. Isso é opinião minha, não informação de bastidor."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que disse o ex-Rockstar"
+    },
+    {
+      "antes": 4,
+      "texto": "Quanto custaria tentar"
+    },
+    {
+      "antes": 6,
+      "texto": "Quão real é a ameaça"
+    },
+    {
+      "antes": 8,
+      "texto": "Minha leitura"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

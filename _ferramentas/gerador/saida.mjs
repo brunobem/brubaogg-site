@@ -244,6 +244,7 @@ function mioloDaPagina(html) {
 // Regra: se a pagina mudou num dia DEPOIS do dia da publicacao (dias de Sao Paulo), dateModified = esse dia (AAAA-MM-DD, sem hora: o site nao guarda a hora da
 // mudanca e nao inventa uma); senao, fica igual ao datePublished. A data de PUBLICACAO nunca muda. Os dados ficam no <head>, fora do miolo: esta troca nao
 // mexe na conta da data do sitemap.
+// Com o campo "atualizado" no JSON da materia (06/12/2026), a data do lastmod.json e ele (atualizarLastmod), e o dateModified vai junto pela mesma regra.
 const DATAS_DO_ARTIGO = /("datePublished":"([^"]+)","dateModified":")[^"]+(")/;
 export function comDataDeModificacao(html, dia) {
   if (!dia || !/<main class="article /.test(html)) return html;
@@ -267,7 +268,9 @@ function atualizarLastmod(ctx, finais) {
     const dataDoArquivo = () => { const p = path.join(site, r); return fs.existsSync(p) ? fs.statSync(p).mtime.toISOString().slice(0, 10) : hoje; };
     const dataDaMateria = () => { const d = html.match(/<time\b[^>]*\bdatetime="(\d{4}-\d{2}-\d{2})/)?.[1]; return d && d <= hoje ? d : null; };
     let d;
-    if (ant?.m) d = ant.m === m ? ant.d : hoje; // mudou o miolo: a data e a de hoje
+    const declarada = ctx.atualizadas?.get(r); // materia com "atualizado" no JSON: vale a data declarada (a mesma que a pagina mostra)
+    if (declarada) d = declarada;
+    else if (ant?.m) d = ant.m === m ? ant.d : hoje; // mudou o miolo: a data e a de hoje
     else if (ant) d = ant.d; // registro do formato antigo: mantem a data
     else d = antigo ? (dataDaMateria() ?? hoje) : dataDoArquivo();
     novo[r] = { m, d };

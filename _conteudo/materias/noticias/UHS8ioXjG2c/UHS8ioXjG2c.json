@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-05-18",
   "titulo": "The Duskbloods mantém 2026 e continua sem data",
-  "resumo": "A Kadokawa manteve The Duskbloods, da FromSoftware, para 2026 no Switch 2. O teste de rede foi de 21 a 24 de agosto, e ainda não há data.",
+  "resumo": "Com o GTA 6 empurrando datas, eu via chance de The Duskbloods escapar para 2027. A Kadokawa manteve 2026 no Switch 2, mas sem dia marcado.",
   "tags": [
     "The Duskbloods"
   ],
@@ -24,11 +24,44 @@
     {
       "nome": "Siliconera",
       "url": "https://www.siliconera.com/the-duskbloods-closed-network-test-confirmed/"
+    },
+    {
+      "nome": "RPG Site",
+      "url": "https://www.rpgsite.net/news/17155-the-duskbloods-gameplay-loop-setting-and-more-revealed-by-director-hidetaka-miyazaki"
+    },
+    {
+      "nome": "Shacknews (entrevista de Miyazaki)",
+      "url": "https://shacknews.com/article/143789/fromsoftware-miyazaki-duskbloods-single-player"
     }
   ],
   "corpo": [
-    "A Kadokawa, dona da FromSoftware, confirmou em seu relatório financeiro que The Duskbloods será lançado em 2026 no Switch 2, sem adiamento para 2027, e o listou entre os títulos mais aguardados. Até 10 de outubro de 2026, as fontes consultadas não trazem data de lançamento.",
-    "O jogo é da FromSoftware, dirigido por Hidetaka Miyazaki, e exclusivo do Switch 2; a Nintendo e a FromSoftware dividem a publicação por região. É um jogo de ação multiplayer, com PvP e PvE para até oito jogadores e mais de uma dúzia de personagens chamados Bloodsworn, e um teste de rede foi realizado de 21 a 24 de agosto de 2026. Eu o descrevo como um souls-like.",
-    "Observo que muitas janelas de lançamento estão sendo afetadas pelo GTA 6, em novembro, e que muita gente especulava que o Duskbloods pudesse fugir do GTA, já que nada tinha sido visto do jogo. As empresas estão fechando o caixa e reportando aos acionistas, e mesmo nesse relatório o jogo continuou confirmado para 2026."
-  ]
+    "Com o GTA 6 marcado para novembro, muita janela de lançamento está sendo afetada, e muita gente especulava que The Duskbloods fosse um dos jogos a fugir. Fazia algum sentido: desde o anúncio, quase nada tinha sido mostrado. Um jogo sem data e sem novidade é o candidato natural a escorregar para o ano seguinte.",
+    "Não foi o que aconteceu. As empresas estão fechando o caixa e prestando contas aos acionistas, e é nessa hora que um adiamento costuma aparecer. Mesmo assim, o jogo continuou no calendário de 2026.",
+    "A Kadokawa, dona da FromSoftware, listou The Duskbloods nos resultados do ano fiscal encerrado em março como um título de 2026 para o Switch 2, ao lado de Elden Ring Tarnished Edition. Em fevereiro, a empresa já tinha repetido que o jogo saía neste ano e seguia exclusivo do console. A venda será dividida entre Nintendo e FromSoftware, conforme a região. Dia e mês continuam sem anúncio.",
+    "O projeto foi revelado em abril de 2025 e tem direção de Hidetaka Miyazaki. Ele começou a ser feito para o primeiro Switch e passou para o Switch 2 depois que a Nintendo apresentou o novo aparelho ao estúdio, o que permitiu dar mais atenção ao online.",
+    "É um jogo de ação multiplayer para até oito pessoas, que enfrentam umas às outras e também inimigos controlados pelo jogo. Cada um escolhe um Bloodsworn, personagem com cara de vampiro, armas próprias, incluindo armas de fogo, e habilidades diferentes. São mais de uma dúzia deles. A história se passa no chamado crepúsculo da humanidade, sem época nem lugar fixo, com mapas que vão do gótico e vitoriano a cenários de tempos mais recentes, incluindo um trem.",
+    "Entre uma partida e outra, o jogador volta para uma área central, onde escolhe e personaliza o personagem. A recompensa vem ganhando ou perdendo e serve para essa personalização, que também mexe com habilidades, aparência e pedaços da história. Gosto disso, porque uma derrota não vira tempo jogado fora.",
+    "A maior parte das partidas premia quem sobrevive por último, mas algumas pedem para derrotar um chefe forte, e há eventos que mudam o rumo no meio da disputa. Existem pontos de vitória, que dá para ganhar na porrada ou sendo oportunista, e cada personagem pode invocar uma criatura para ajudar. Também há papéis, como o de caçar um rival específico ou se aliar a um companheiro.",
+    "Eu chamo de souls-like, mas com um peso de competição bem maior do que a gente costuma ver. Quem se assustou com o foco online pode guardar o recado que Miyazaki deu quando o jogo foi anunciado: a FromSoftware não decidiu virar um estúdio de multiplayer e segue querendo fazer jogos para um jogador só.",
+    "A grande pergunta agora é quando, dentro de 2026, ele sai. Antes de novembro ou depois do furacão GTA, a escolha vai dizer bastante sobre a confiança da FromSoftware e da Nintendo. Também falta ver o jogo em ação por mais tempo, porque um multiplayer vive de combate equilibrado e de gente jogando. Por enquanto, eu fico curioso e esperando a próxima apresentação."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "O que a Kadokawa confirmou"
+    },
+    {
+      "antes": 5,
+      "texto": "Como o jogo funciona"
+    },
+    {
+      "antes": 7,
+      "texto": "O que acontece nas partidas"
+    },
+    {
+      "antes": 9,
+      "texto": "O que falta saber"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

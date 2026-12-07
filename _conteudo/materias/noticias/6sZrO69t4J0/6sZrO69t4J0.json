@@ -3,7 +3,7 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-05-14",
   "titulo": "GTA 6: funcionários da Rockstar na Índia relatam crunch",
-  "resumo": "Avaliações anônimas no Glassdoor relatam jornadas pesadas no estúdio da Rockstar na Índia na reta final de GTA 6. Os relatos não foram verificados.",
+  "resumo": "Relato anônimo no Glassdoor fala em trabalho até 3h na Rockstar India na reta final de GTA 6. Não verificado, mas merece atenção.",
   "tags": [
     "GTA 6"
   ],
@@ -16,11 +16,45 @@
     {
       "nome": "Journal du Geek",
       "url": "https://www.journaldugeek.com/2026/05/05/gta-6-la-situation-serait-chaotique-dans-un-des-studios-de-rockstar-games/"
+    },
+    {
+      "nome": "Digital Trends",
+      "url": "https://www.digitaltrends.com/gaming/gta-6-release-deadline-has-a-human-cost-which-isnt-unusual-for-the-gaming-industry/"
+    },
+    {
+      "nome": "80.lv",
+      "url": "https://80.lv/articles/rockstar-employees-report-intense-crunch-to-finish-gta-6"
     }
   ],
   "corpo": [
-    "Funcionários da Rockstar Games vêm relatando, em avaliações anônimas no Glassdoor, jornadas pesadas na reta final de GTA 6. Em uma das avaliações, publicada entre o fim de abril e o início de maio de 2026, um analista de QA do estúdio na Índia deu nota 2 de 5 à empresa e escreveu que é empolgante fazer parte do projeto, mas que o expediente chega a ir até as 3 da manhã.",
-    "A Rockstar não comentou, e as avaliações são anônimas e não foram verificadas de forma independente. Destaco que o perfil mais atacado é o do estúdio na Índia, onde já é comum trabalhar até mais tarde, mas que mesmo assim os funcionários consideram a carga pesada. Um youtuber com ligação com o estúdio de Bengaluru afirmou que isso é rotina no país.",
-    "A Take-Two segue com o lançamento de GTA 6 marcado para 19 de novembro de 2026. Vou fazer cobertura total do jogo."
-  ]
+    "Eu quero muito jogar GTA 6, mas não gosto de imaginar alguém virando a madrugada para isso. É o que descreve uma avaliação anônima no Glassdoor sobre a Rockstar India, o estúdio da empresa em Bengaluru: gente que começou o turno de manhã e seguiu trabalhando até as 3 horas da manhã seguinte.",
+    "O texto foi publicado em 1º de maio de 2026 por alguém que se identifica como analista de QA do estúdio, a área que testa o jogo atrás de problemas. A nota foi 2 de 5, com um título que resume tudo: projetos empolgantes, mas carga de trabalho e expectativas fora da realidade.",
+    "Segundo o relato, tarefas que costumam levar de cinco a seis meses estão sendo cobradas em dois ou três. A pessoa diz que o ritmo apertou no mês anterior, que há hora extra sem pagamento, que a saúde mental sente e que reclamar com a chefia do departamento não adianta. Do lado positivo, cita a comida de graça e o orgulho de trabalhar em um projeto tão esperado.",
+    "Antes de tirar conclusão, é preciso cuidado. A avaliação é anônima, ninguém verificou o conteúdo de forma independente, e a Rockstar e a Take-Two não comentaram. Reece Reilly, do canal Kiwi Talkz, que tem ligação com o estúdio de Bengaluru, afirmou que jornadas assim são rotina na Índia e não uma exclusividade da Rockstar.",
+    "Também há sinais em outras direções. Existem avaliações de funcionários elogiando o equilíbrio entre trabalho e vida pessoal, e uma outra, publicada no Indeed em março, a partir de Nova York, reclama de uma cultura de microgerenciamento e jornadas de nove a dez horas, sem deixar claro se a equipe tem ligação com GTA 6. Ou seja, um relato isolado não permite dizer como está a empresa inteira.",
+    "O jornalista Jason Schreier, da Bloomberg, afirmou em 2025 que o crunch em GTA 6 era bem menor do que em projetos anteriores da Rockstar. Funcionários ouvidos por ele disseram que a diferença era da água para o vinho, ainda que a hora extra não tivesse acabado. Torço para que isso continue valendo, mas o relato de agora é de um período mais apertado, perto do lançamento.",
+    "Eu entendo o argumento, e trabalhar até mais tarde pode até ser comum por lá. Mas, se os próprios funcionários consideram a carga pesada, o fato de ser costume não resolve o problema de quem está na cadeira de madrugada.",
+    "O histórico também pesa. Em 2010, uma carta aberta de companheiras de funcionários denunciou semanas de mais de 80 horas durante a produção de Red Dead Redemption. Em 2018, Dan Houser falou em semanas de 100 horas em Red Dead Redemption 2 e depois explicou que se referia a um pequeno grupo de roteiristas. Vieram outros relatos de hora extra obrigatória, e a empresa prometeu mudar.",
+    "Esse tipo de pressão não é exclusividade da Rockstar: a indústria de games tem um histórico de apertar o ritmo antes de grandes lançamentos. Só que o tamanho de GTA 6 e a expectativa em cima dele deixam tudo mais intenso. Na minha visão, quando o cronograma muda, o custo não pode cair inteiro em cima de quem testa e finaliza o jogo, muito menos sem pagamento pelas horas a mais.",
+    "Hoje GTA 6 segue marcado para 19 de novembro de 2026, depois de dois adiamentos, e segundo a Take-Two há mais de 12 estúdios e milhares de pessoas no projeto. Vou fazer cobertura total do jogo, e torço para que a reta final não seja paga com a saúde de quem está fazendo."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que diz o relato"
+    },
+    {
+      "antes": 4,
+      "texto": "O que ainda não dá para afirmar"
+    },
+    {
+      "antes": 6,
+      "texto": "O outro lado"
+    },
+    {
+      "antes": 8,
+      "texto": "Um assunto antigo na Rockstar"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

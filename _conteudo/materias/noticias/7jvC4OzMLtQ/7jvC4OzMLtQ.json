@@ -4,7 +4,7 @@
   "publicado": "2026-11-02",
   "publicar_em": "2026-11-08T15:00:00-03:00",
   "titulo": "The Duskbloods é adiado para 2027",
-  "resumo": "A FromSoftware adiou The Duskbloods, exclusivo do Switch 2, para 2027, para ajustar regras e balanceamento após o teste de rede. Para mim, é ruim, mas é bom.",
+  "resumo": "Eu quase compraria um Switch 2 só por The Duskbloods, agora adiado para 2027. É ruim esperar, mas é bom se o jogo chegar completo.",
   "tags": [
     "The Duskbloods"
   ],
@@ -21,13 +21,50 @@
     {
       "nome": "Shacknews",
       "url": "https://shacknews.com/article/151190/the-duskbloods-delayed-2027"
+    },
+    {
+      "nome": "tbreak",
+      "url": "https://tbreak.com/the-duskbloods-delayed-2027/"
+    },
+    {
+      "nome": "KitGuru",
+      "url": "https://www.kitguru.net/gaming/mustafa-mahmoud/fromsoftwares-the-duskbloods-has-been-delayed-to-2027/"
     }
   ],
   "corpo": [
-    "A FromSoftware adiou The Duskbloods para 2027, sem data definida, em post no X em 29 de outubro de 2026. O jogo é exclusivo do Switch 2 e estava prometido para 2026; a Kadokawa, dona da FromSoftware, chegou a reafirmar esse prazo nos resultados financeiros.",
-    "O motivo oficial é o teste de rede. A FromSoftware disse que o jogo está na fase final de ajustes e que o teste mostrou forte interesse no combate, na profundidade estratégica e na expressão do jogador, então decidiu usar o tempo para os ajustes finais nas regras e no balanceamento. O jogo é dirigido por Hidetaka Miyazaki, é multiplayer em essência e coloca oito jogadores num PvPvE, disputando entre si e contra inimigos difíceis.",
-    "O Switch 2 segue com grandes lançamentos: o remake de The Legend of Zelda: Ocarina of Time chega em 5 de novembro de 2026. Já o GTA 6, que sai em 19 de novembro, não vem para o Switch 2, só para o PS5 e o Xbox Series.",
-    "Eu estava muito ansioso para ver o jogo da FromSoftware, e confesso que até compraria um Switch 2 só para jogá-lo. Para mim, o adiamento é ruim, mas é bom: adiar é sempre melhor do que lançar incompleto, porque a gente gosta de jogar jogo completo. Talvez seja só mais tempo para terminar e polir.",
-    "Também acho que a FromSoftware é meio parecida com a Nintendo: não liga muito para o que as outras empresas estão fazendo e faz o que acredita, e é disso que a comunidade gosta. Essa é leitura minha, já que o motivo oficial não cita concorrência."
-  ]
+    "Confesso: eu até compraria um Switch 2 só para jogar The Duskbloods. Estava muito ansioso para ver o que a FromSoftware ia fazer ali, então a notícia desta vez me pegou. Vai ser preciso esperar mais.",
+    "Para mim, o adiamento é ruim, mas é bom. Ruim porque a vontade era jogar logo. Bom porque adiar é sempre melhor do que lançar incompleto, e a gente gosta de jogar jogo completo.",
+    "O estúdio avisou no X, em 29 de outubro, que o exclusivo do Switch 2 passou de 2026 para 2027, sem mês nem dia. A explicação é que o jogo está na fase final e que o teste de rede, feito em agosto, mostrou muito interesse no combate, na profundidade estratégica e na liberdade de cada jogador se expressar. No mesmo recado, a empresa pediu desculpas a quem estava esperando.",
+    "A equipe decidiu então usar o tempo extra para os últimos ajustes de regras e de balanceamento. Poucos meses antes, a Kadokawa, dona da FromSoftware, ainda mantinha o lançamento neste ano em seu relatório financeiro. O estúdio não disse quais sistemas vão mudar, e também não anunciou preço nem outro teste.",
+    "O teste de rede rodou de 21 a 24 de agosto. Segundo a VGC, citada pelo tbreak, a primeira sessão teve erro de login, mas a procura foi grande: mais gente se inscreveu do que no teste de Elden Ring Nightreign. As primeiras impressões, de acordo com o KitGuru, foram positivas.",
+    "Eu leio isso como um bom sinal. Tem gente querendo jogar, e o estúdio ainda tem tempo de arrumar o que apareceu antes de cobrar por isso. Para um jogo online, a primeira semana costuma decidir se o público fica ou não.",
+    "Dirigido por Hidetaka Miyazaki, The Duskbloods é multiplayer em essência: até oito jogadores disputam entre si enquanto enfrentam inimigos difíceis. Cada um controla um Bloodsworn, com armas e habilidades próprias. A maioria das partidas premia o último sobrevivente, e algumas pedem para derrotar um chefe forte.",
+    "Num formato assim, balanceamento pesa muito. Se um personagem ou uma arma passa por cima do resto, a partida perde a graça rápido e o público vai embora. Por isso o motivo faz sentido para mim: é o tipo de problema que se resolve melhor antes do lançamento do que com o jogo já na mão de todo mundo.",
+    "O console não fica de mãos vazias: o remake de The Legend of Zelda: Ocarina of Time chega em 5 de novembro. Já o GTA 6, no dia 19, sai só no PS5 e no Xbox Series, fora do Switch 2.",
+    "Para quem estava juntando dinheiro para o console pensando neste jogo, a dica que dou a mim mesmo é segurar a compra se o motivo for só ele. Se o Zelda já te convence, aí a história muda.",
+    "Acho que a FromSoftware é meio parecida com a Nintendo: não liga muito para o que as outras empresas estão fazendo e faz o que acredita, e é disso que a comunidade gosta. Essa é uma leitura minha, já que o motivo oficial não fala em concorrência. Talvez seja só mais tempo para terminar e polir."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "O que a FromSoftware anunciou"
+    },
+    {
+      "antes": 5,
+      "texto": "O que o teste deixou"
+    },
+    {
+      "antes": 7,
+      "texto": "Que jogo é esse"
+    },
+    {
+      "antes": 9,
+      "texto": "O calendário do Switch 2"
+    },
+    {
+      "antes": 11,
+      "texto": "Por que não me assusta"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

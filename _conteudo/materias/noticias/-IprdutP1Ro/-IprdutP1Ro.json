@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-06-08",
   "titulo": "Phantom Blade Zero é adiado para 29 de outubro",
-  "resumo": "A S-Game adiou Phantom Blade Zero de 9 de setembro para 29 de outubro de 2026, para polir o jogo. O anúncio veio em 2 de junho.",
+  "resumo": "Phantom Blade Zero saiu de 9 de setembro para 29 de outubro de 2026, para ganhar polimento. Prefiro esperar: para mim, o jogo promete ser um jogaço.",
   "tags": [
     "Phantom Blade Zero"
   ],
@@ -24,12 +24,41 @@
     {
       "nome": "GosuGamers",
       "url": "https://www.gosugamers.net/entertainment/news/78529-phantom-blade-zero-delayed-to-october-2026-as-pre-orders-open-this-summer"
+    },
+    {
+      "nome": "RPGFan",
+      "url": "https://www.rpgfan.com/2026/06/06/phantom-blade-zero-delayed-late-october/"
+    },
+    {
+      "nome": "PC Gamer",
+      "url": "https://pcgamer.com/games/action/the-action-rpg-our-editor-was-excited-enough-to-fly-to-china-for-just-got-a-50-day-delay"
     }
   ],
   "assunto": "phantom-blade-zero",
   "corpo": [
-    "A S-Game adiou Phantom Blade Zero de 9 de setembro para 29 de outubro de 2026, um atraso de cerca de 50 dias, em anúncio feito depois do State of Play de 2 de junho. O jogo, de ação, do estúdio chinês S-Game, sai para PS5 e PC, na Steam e na Epic Games Store. Em 11 de outubro, faltam 18 dias para o lançamento.",
-    "Eu disse que os motivos não eram conhecidos. A S-Game explicou que o CEO, Soulframe Liang, pediu desculpas e que o tempo extra serve para polir o jogo, com modelos de personagens melhorados e vários ambientes refeitos.",
-    "O jogo passou por eventos presenciais no Brasil, com alguns trailers que cobri. A S-Game disse que as pré-vendas abririam no verão, e que um State of Play dedicado mostraria depois a jogabilidade e a história. Digo que o jogo promete ser um jogaço."
-  ]
+    "Cinquenta dias a mais é um preço que eu pago tranquilo se o jogo chegar redondo. Phantom Blade Zero promete ser um jogaço, e é justamente por isso que prefiro esperar a receber uma versão que só fica boa depois de várias atualizações. A S-Game trocou a estreia de 9 de setembro para 29 de outubro de 2026, em anúncio feito logo depois do State of Play de 2 de junho, onde o jogo apareceu com um teaser.",
+    "Quem assina o recado é o criador e CEO, Soulframe Liang, que pediu desculpas a quem acompanha o projeto e disse que a decisão não foi fácil. A ideia central é simples: o estúdio não quer lançar sabendo que ainda existe a chance de levar o jogo um passo além.",
+    "Ele também foi realista ao dizer que 50 dias não resolvem tudo, mas bastam para fechar um conjunto de melhorias definidas e importantes, que o jogador vai sentir logo ao entrar naquele mundo. E, segundo o estúdio, quem comprar no primeiro dia merece receber a melhor versão desde o começo, em vez de esperar correções depois.",
+    "O tempo extra vai para polimento, com modelos de personagens atualizados e vários ambientes refeitos. A equipe também diz que quer manter o visual, a atmosfera e a intensidade fortes para o maior número possível de jogadores, mesmo sem ray tracing. Pelo que li, é acabamento, não mudança de rumo.",
+    "O jogo é um RPG de ação chinês em um mundo que o estúdio chama de kung fu punk, mistura de artes marciais com fantasia sombria. O protagonista, Soul, é incriminado pela morte do mestre e tem 66 dias de vida para descobrir a verdade. O combate com espadas é rápido, usa várias armas e dispensa barra de fôlego.",
+    "Quem já pôs a mão saiu animado. Um editor da PC Gamer, que viajou até a China para testar em agosto do ano passado, escreveu que nunca tinha visto um jogo chegar tão perto das lutas coreografadas de O Tigre e o Dragão. É o tipo de elogio que aumenta a expectativa e também a cobrança.",
+    "Ele sai para PS5 e PC, na Steam e na Epic Games Store, e no console fica exclusivo da Sony por um período. Eu venho acompanhando: o jogo passou por eventos presenciais no Brasil e cobri alguns trailers. A caminhada é longa, desde a revelação em 2023 e a primeira demo presencial em 2024.",
+    "Agora, a pré-venda abre no verão do hemisfério norte, com um trailer novo, e ainda haverá um State of Play só dele, de 15 a 20 minutos, sobre mundo, combate, exploração e progressão, quase todo com material inédito. As datas desses dois ainda não foram divulgadas.",
+    "A Gfinity lembra que a mudança também tira o jogo de um setembro lotado, com Marvel's Wolverine, Silent Hill: Townfall e Control Resonant, e a nova data ainda fica antes da janela de GTA 6. Para um estúdio buscando espaço, acho que fugir dessa briga só ajuda. Fim de outubro dá mais chance de o público olhar com calma para ele."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O motivo do adiamento"
+    },
+    {
+      "antes": 5,
+      "texto": "Que jogo é esse"
+    },
+    {
+      "antes": 7,
+      "texto": "O que vem antes da estreia"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

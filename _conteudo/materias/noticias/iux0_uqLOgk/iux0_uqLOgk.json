@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-05-04",
   "titulo": "Game Pass fica mais barato no Brasil: Ultimate a R$ 76,90",
-  "resumo": "Em 21 de abril de 2026, o Game Pass Ultimate caiu de R$ 119,90 para R$ 76,90 no Brasil, e o PC Game Pass, de R$ 69,90 para R$ 59,99.",
+  "resumo": "O Game Pass Ultimate caiu de R$ 119,90 para R$ 76,90 no Brasil. Não é uma queda enorme, mas é queda, e vejo a nova CEO no caminho certo.",
   "tags": [
     "Game Pass"
   ],
@@ -24,12 +24,42 @@
     {
       "nome": "Omelete",
       "url": "https://www.omelete.com.br/games/xbox-game-pass-ultimate-reducao-preco"
+    },
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/gaming-industry/xbox-game-pass-prices-are-going-down-but-future-call-of-duty-games-wont-be-added-until-about-a-year-after-they-launch/"
     }
   ],
   "assunto": "game-pass-preco",
   "corpo": [
-    "A Microsoft reduziu o preço do Xbox Game Pass no Brasil em 21 de abril de 2026. O Game Pass Ultimate passou de R$ 119,90 para R$ 76,90 por mês, uma queda de cerca de 36%, e o PC Game Pass, de R$ 69,90 para R$ 59,99. Os planos Essential, a R$ 43,90, e Premium, a R$ 59,90, não mudaram. A mudança entrou em vigor no dia do anúncio.",
-    "O preço do Ultimate tinha dobrado em outubro de 2025, de R$ 59,99 para R$ 119,90. Depois, a nova CEO do Xbox, Asha Sharma, afirmou que o serviço ficou caro demais e precisava de uma proposta de valor mais competitiva. Há uma contrapartida: os próximos Call of Duty deixaram de entrar no Game Pass no lançamento e passam a ser adicionados cerca de um ano depois.",
-    "Chamo de notícia maravilhosa e digo que a redução não é tão grande, mas é uma redução de preço. Conto que a CEO tem dito que o Xbox não precisa cobrar tanto pelos serviços e que parece que a Microsoft não está pressionando tanto o Xbox para ter lucro, dando um pouco mais de tempo ao trabalho. Para mim, essa CEO provavelmente vai fazer o Xbox ir em frente."
-  ]
+    "Preço de assinatura descendo é coisa rara, por isso chamo essa de notícia maravilhosa. O Xbox Game Pass ficou mais barato no Brasil, e justamente no plano que mais tinha assustado a gente. A redução não é tão grande assim, mas é uma redução de preço.",
+    "Desde 21 de abril de 2026, o Game Pass Ultimate custa R$ 76,90 por mês, contra R$ 119,90 de antes, uma queda de cerca de 36%. O PC Game Pass foi de R$ 69,90 para R$ 59,99. Os planos Essential, a R$ 43,90, e Premium, a R$ 59,90, continuam como estavam.",
+    "Para colocar em perspectiva, em outubro de 2025 o Ultimate tinha praticamente dobrado, saltando de R$ 59,99 para R$ 119,90. Ou seja, o valor novo ainda fica acima do que se pagava antes daquele aumento. A própria CEO do Xbox, Asha Sharma, reconheceu que o serviço tinha ficado caro demais para muitos jogadores.",
+    "Lá fora o desenho é o mesmo. Nos Estados Unidos, o Ultimate foi de US$ 29,99 para US$ 22,99 e o PC Game Pass, de US$ 16,49 para US$ 13,99. Segundo a PC Gamer, antes do reajuste o Ultimate saía por US$ 19,99, então ainda sobrou um aumento de US$ 3, bem mais fácil de engolir do que os 50% de antes. A Microsoft disse que a mudança responde a muito do que ouviu e que vai continuar ouvindo.",
+    "Tem uma contrapartida. Os próximos Call of Duty não entram mais no Ultimate nem no PC Game Pass no dia do lançamento. Eles passam a chegar cerca de um ano depois, geralmente na época de fim de ano. Os jogos da série que já estão no catálogo continuam lá.",
+    "O motivo da troca parece passar pelo dinheiro das vendas. A PC Gamer lembra que, pelo que foi noticiado, a Microsoft teria deixado de faturar cerca de US$ 300 milhões em vendas de Black Ops 6 por colocar o jogo no serviço no lançamento. É uma estimativa, não um número oficial, mas ajuda a entender: precisa vender muita assinatura para cobrir isso. Para a revista, pode ser um sinal de que a Microsoft começa a aceitar que o serviço bateu num teto.",
+    "Na prática, quem assina por causa de Call of Duty precisa decidir se compra o jogo na estreia ou se espera. Quem joga outras coisas sai ganhando: paga menos e segue com centenas de jogos, multiplayer online e outros lançamentos no primeiro dia. Analistas ouvidos pelo GamesIndustry avaliam que Call of Duty não trouxe tantos assinantes quanto a marca esperava e que o preço menor deve aumentar a base.",
+    "Eu faria a conta antes de assinar. Doze meses de Ultimate no preço novo dão R$ 922,80, contra R$ 1.438,80 no preço antigo, uma diferença de R$ 516 no ano. Dá para comprar jogo com isso. Para quem só joga no computador, o PC Game Pass a R$ 59,99 fica bem perto do Premium, e vale olhar o que cada plano entrega antes de escolher.",
+    "Sharma tem dito que o Xbox não precisa cobrar tanto pelos serviços e fala em um Game Pass mais flexível no longo prazo, algo que ainda vai levar tempo para testar. A minha impressão é que a Microsoft não está pressionando tanto o Xbox por lucro e está dando um pouco mais de tempo para o trabalho acontecer.",
+    "Para mim, essa CEO provavelmente vai fazer o Xbox ir em frente. É um começo bom, ouvindo uma reclamação que todo mundo estava fazendo. Quero ver se os próximos passos seguem a mesma linha e deixam o serviço valendo a pena de novo para quem joga."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Os novos preços"
+    },
+    {
+      "antes": 5,
+      "texto": "O que ficou de fora"
+    },
+    {
+      "antes": 7,
+      "texto": "O que muda para quem joga"
+    },
+    {
+      "antes": 9,
+      "texto": "Minha opinião"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

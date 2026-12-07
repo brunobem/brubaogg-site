@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-04-18",
   "titulo": "Control Resonant terá dublagem e legendas em português",
-  "resumo": "A Remedy confirmou em abril de 2026 localização completa de Control Resonant em português brasileiro, com áudio, legendas e interface.",
+  "resumo": "Control Resonant terá áudio, legendas e interface em português. Comemoro: em jogo de história, ouvir na nossa língua faz diferença.",
   "tags": [
     "Control Resonant"
   ],
@@ -20,12 +20,45 @@
     {
       "nome": "Canaltech",
       "url": "https://canaltech.com.br/games/preview-control-resonant/"
+    },
+    {
+      "nome": "O Vício",
+      "url": "https://ovicio.com.br/control-resonant-tera-dublagem-em-portugues-do-brasil/"
+    },
+    {
+      "nome": "Remedy",
+      "url": "https://remedygames.com/article/remedy-entertainment-unveils-new-gameplay-details-for-control-resonant"
     }
   ],
   "assunto": "control-resonant",
   "corpo": [
-    "A Remedy confirmou em abril de 2026 que Control Resonant teria localização completa para o português brasileiro, com áudio, legendas e interface já no lançamento, que aconteceu em 24 de setembro. A informação apareceu na atualização da página do jogo na Steam, e a Insider Gaming também cita um documento para acionistas. O diretor Mikael Kasurinen comentou o assunto em entrevista na gamescom latam 2026, dizendo que o time tem orgulho da novidade. As fontes consultadas não citam o elenco da dublagem.",
-    "Celebro: é mais um jogo sendo localizado no Brasil, e a Remedy já trouxe jogos regionalizados antes. Em jogos de história como o novo Control, é muito importante ouvir na língua materna, mesmo que o jogador entenda inglês, porque está concentrado na gameplay.",
-    "Eu disse que ia jogar o Control Resonant quando saísse: já tinha jogado Alan Wake 1, jogaria o 2 e o restante para imergir na franquia, e ainda ouviria o jogo dublado."
-  ]
+    "Em jogo de história, ouvir na própria língua faz muita diferença, mesmo para quem entende inglês. No meio da ação o olho está na gameplay, e ler legenda ao mesmo tempo é pedir para perder alguma coisa. Por isso comemoro a confirmação de que Control Resonant vai chegar ao Brasil falando português.",
+    "Em 9 de abril de 2026, a Remedy anunciou que o jogo terá localização completa em português brasileiro já no lançamento. Isso significa o pacote inteiro: áudio, legendas e interface. Ninguém vai precisar esperar uma atualização futura para jogar dublado, e quem prefere o som original com texto traduzido também fica atendido.",
+    "A data exata ainda não saiu. O que o estúdio informou é que o jogo chega em 2026, para PlayStation 5, Xbox Series X|S e PC, e já dá para colocar na lista de desejos. As informações que li também não revelam quem faz parte do elenco de dublagem, um detalhe que fico curioso para conhecer.",
+    "O anúncio combina com a presença da Remedy na gamescom latam 2026. Control Resonant é um dos destaques do evento, com painel, sessões de encontro com o diretor Mikael Kasurinen e um espaço temático para fotos. Gosto de ver um estúdio tratando o público brasileiro como parte do lançamento, e não como um extra que pode ficar para depois.",
+    "Para quem está chegando agora, este é o segundo Control e troca de protagonista. Quem assume é Dylan Faden, que no primeiro jogo está quase no papel de vilão. Anunciado no The Game Awards 2025, o novo título coloca Dylan para investigar por que Nova York foi tomada por entidades paranormais. É o tipo de trama estranha, cheia de detalhe, em que entender cada fala ajuda muito.",
+    "A Remedy já mostrou um pouco de como isso funciona. Em fevereiro, durante um State of Play, o estúdio exibiu Dylan caçando um inimigo poderoso na zona de incursão oeste de Manhattan. A ação acontece em áreas grandes e diferentes entre si, com atividades paralelas, encontros escondidos e descobertas opcionais. Há ainda anomalias de gravidade que mudam a orientação do cenário, o que promete deixar a tela bem movimentada.",
+    "O jogo é apresentado como um RPG de ação, com um mundo mais aberto para explorar, poucos civis restando e segredos espalhados pela cidade. Aí a dublagem ganha ainda mais valor para mim. Enquanto estou desviando de ataque ou procurando um caminho com o chão virando de lado, não quero ter que baixar o olho para o canto da tela só para entender o que um personagem acabou de falar.",
+    "A Remedy já trouxe jogos regionalizados antes, e é muito bom ver o Brasil aparecendo de novo nessa lista. Cada jogo grande que chega dublado também facilita a vida de quem quer apresentar a franquia para um amigo que não encara inglês.",
+    "Do meu lado, o plano está feito. Já joguei o Alan Wake 1, quero jogar o 2 e o restante para mergulhar nesse universo da Remedy e, quando o Control Resonant sair, vou jogar ouvindo em português."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que vem traduzido"
+    },
+    {
+      "antes": 4,
+      "texto": "A Remedy de olho no Brasil"
+    },
+    {
+      "antes": 5,
+      "texto": "O novo protagonista e a cidade"
+    },
+    {
+      "antes": 8,
+      "texto": "Por que isso importa para mim"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

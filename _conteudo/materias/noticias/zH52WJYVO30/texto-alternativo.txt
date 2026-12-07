@@ -1,0 +1,3 @@
+img-1_worldofwarcraft.blizzard.com.jpg: Arte conceitual de Diablo V: ruínas com estátuas e estandartes sob céu escuro
+img-2_worldofwarcraft.blizzard.com.jpg: Arte de Diablo V: figura de manto ergue as mãos diante de uma caravana
+img-3_worldofwarcraft.blizzard.com.jpg: Arte de Diablo V: caravana de carroças atravessa uma terra árida

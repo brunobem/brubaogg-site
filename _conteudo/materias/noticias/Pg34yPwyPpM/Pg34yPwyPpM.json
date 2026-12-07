@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-03-26",
   "titulo": "Jensen Huang defende o DLSS 5: não é um filtro",
-  "resumo": "O CEO da Nvidia disse que o DLSS 5 é controle generativo no nível da geometria, e não pós-processamento. Para mim, o jogo fica sem alma.",
+  "resumo": "Jensen Huang diz que o DLSS 5 não é filtro e que os críticos estão completamente errados. Para mim, o jogo continua ficando sem alma.",
   "tags": [
     "DLSS 5"
   ],
@@ -24,12 +24,42 @@
     {
       "nome": "T-Break",
       "url": "https://tbreak.com/jensen-huang-dlss-5-critics-wrong/"
+    },
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/hardware/graphics-cards/capcom-and-ubisoft-developers-surprised-by-dlss-5-announcement-we-found-out-at-the-same-time-as-the-public"
     }
   ],
   "assunto": "dlss-5",
   "corpo": [
-    "Em entrevista coletiva do GTC 2026, o CEO da Nvidia, Jensen Huang, respondeu às críticas ao DLSS 5 dizendo que quem reclama está completamente errado. Segundo ele, o DLSS 5 não é pós-processamento no nível de frames, e sim controle generativo no nível da geometria: combina a controlabilidade da geometria e das texturas do jogo com IA generativa, que os desenvolvedores podem calibrar ao estilo do jogo, mantendo o controle artístico.",
-    "Huang rejeitou o rótulo de filtro e chamou a abordagem de IA generativa com controle de conteúdo, o que a Nvidia chama de renderização neural. A resposta foi vista por muitos críticos como uma não resposta, e alguns argumentaram que IA generativa e IA generativa controlada são, na prática, a mesma coisa.",
-    "Afirmo que todo esse desenvolvimento nem foi consultado pelas publicadoras, e que dá para ver nas imagens que circulam na internet todo mundo ficando quadrado e bonitão, o que deixa o jogo meio sem alma."
-  ]
+    "Chamar o público de completamente errado é um jeito arriscado de acalmar os ânimos, e foi o que Jensen Huang fez. Em uma sessão de perguntas com a imprensa no GTC 2026, o editor-chefe do Tom's Hardware quis saber o que o CEO da Nvidia achava de quem via o DLSS 5 deixando os jogos piores e todos com a mesma cara. A resposta começou exatamente por aí.",
+    "O argumento dele é que o DLSS 5 junta o controle sobre a geometria, as texturas e todo o resto do jogo com IA generativa. Huang disse que não se trata de pós-processamento aplicado em cima de cada quadro, e sim de controle generativo no nível da geometria. Ou seja: na visão dele, não é um filtro.",
+    "Segundo Huang, os desenvolvedores podem ajustar o modelo para combinar com o estilo do jogo, inclusive para testar um visual de desenho animado ou de vidro, e o controle artístico não muda. Ele chamou isso de IA generativa com controle de conteúdo, diferente da IA generativa comum, e por isso a Nvidia usa o nome renderização neural. A empresa também afirmou que o kit para desenvolvedores permite regular a intensidade, ajustar as cores e bloquear o efeito em partes específicas.",
+    "Para dar a dimensão do que a Nvidia está prometendo, o próprio Huang apresentou o DLSS 5 como o momento GPT dos gráficos, misturando a renderização feita à mão com IA generativa para dar um salto de realismo sem tirar o controle dos artistas.",
+    "Muita gente não comprou a explicação. O TechRadar achou que bater de frente joga gasolina no incêndio e que a diferença entre as duas IAs soa como jogo de palavras. Já Steve Karolewics, engenheiro de renderização da Respawn, escreveu que o resultado parece um filtro exagerado de contraste, nitidez e retoque de pele, e que prefere ficar com a intenção artística original.",
+    "O Tom's Guide apontou outro problema: o vídeo de demonstração mostrava os controles no máximo, o que não ajuda a defender a ideia de sutileza. O TechRadar, mesmo aceitando que ainda é um trabalho muito inicial, notou que não foi isso que Huang disse na resposta: ele simplesmente chamou os críticos de errados.",
+    "E tem a parte que mais me chama atenção. Segundo o Insider Gaming, citado pelo PC Gamer, um desenvolvedor da Ubisoft contou que soube de tudo ao mesmo tempo que o público, e gente da Capcom teria ficado chocada, já que a empresa sempre foi contra IA. São relatos anônimos e não dá para saber até onde vai esse desconhecimento, mas Assassin's Creed Shadows e Resident Evil Requiem estavam na vitrine do anúncio.",
+    "Nem todo mundo das empresas está contra: Todd Howard, da Bethesda, e Jun Takeuchi, da Capcom, aparecem apoiando a tecnologia. A dúvida do PC Gamer, que eu também tenho, é quem decide de verdade se o estúdio vai usar: o artista que desenhou o personagem ou quem assina o contrato lá em cima.",
+    "Eu continuo desconfiado. A minha impressão é que muita gente que faz esses jogos nem foi consultada, e nas imagens que circulam na internet dá para ver todo mundo ficando quadrado e bonitão. Para mim, isso deixa o jogo meio sem alma.",
+    "Pode ser que, com o controle na mão de cada estúdio, o resultado final fique bem mais discreto do que o das demonstrações. O lançamento está previsto só para o outono do hemisfério norte, e até lá quero ver jogos de verdade usando a tecnologia com a mão dos artistas por trás, porque explicação de palco não muda o que eu vi."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Por que ele diz que não é filtro"
+    },
+    {
+      "antes": 5,
+      "texto": "A explicação não colou"
+    },
+    {
+      "antes": 7,
+      "texto": "E quem faz os jogos?"
+    },
+    {
+      "antes": 9,
+      "texto": "O que eu penso"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }
