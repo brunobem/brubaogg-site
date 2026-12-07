@@ -1,0 +1,9 @@
+img-2_store.steampowered.com.jpg: Plataformas em um mundo verde no Echo Weaver
+img-3_store.steampowered.com.jpg: Jogadores em volta de um tabuleiro amaldiçoado no Invokyr
+img-4_store.steampowered.com.jpg: Tiroteio em primeira pessoa com inimigos de papel no Paperhead
+img-5_store.steampowered.com.jpg: Retratos da bruxa Lune em um quarto em The Witch's Bakery
+img-6_store.steampowered.com.jpg: Veículo 4x4 carregado em um campo com montanhas em Over the Hill
+img-7_store.steampowered.com.jpg: Gladiadores acorrentados lutam em uma arena no Chained Beasts
+img-8_store.steampowered.com.jpg: Cena em live action de uma mulher fantasmagórica na porta em Tenebris Somnia
+img-9_store.steampowered.com.jpg: Rua de uma cidade deserta em primeira pessoa no Online: 404
+img-10_store.steampowered.com.jpg: Astronauta em uma sala de controle retrofuturista em We Were Here Tomorrow

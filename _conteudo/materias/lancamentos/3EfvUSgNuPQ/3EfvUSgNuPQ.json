@@ -3,7 +3,7 @@
   "categoria": "lancamentos",
   "publicado": "2026-09-28",
   "titulo": "Lançamentos de outubro de 2026: Modern Warfare 4 e mais",
-  "resumo": "Outubro de 2026 tem Modern Warfare 4, Phantom Blade Zero, Gears of War: E-Day, Final Fantasy Resonance e mais, com datas conferidas.",
+  "resumo": "Gears, Castlevania, Final Fantasy, Phantom Blade Zero e mais 4 jogos de outubro de 2026. Para mim, o Modern Warfare 4 é o mais difícil de enfrentar.",
   "tags": [
     "Call of Duty: Modern Warfare 4",
     "Phantom Blade Zero",
@@ -12,27 +12,83 @@
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Flow Games",
-      "url": "https://flowgames.gg/lancamentos-de-outubro-de-2026-lista-de-jogos-todos/"
+      "nome": "Steam: Gears of War: E-Day",
+      "url": "https://store.steampowered.com/app/3010850/"
     },
     {
-      "nome": "PC Gamer",
-      "url": "https://www.pcgamer.com/games/pc-game-release-dates-october-2026/"
+      "nome": "Anime News Network: Harvest Moon adiado para 15 de outubro",
+      "url": "https://www.animenewsnetwork.com/news/2026-08-12/harvest-moon-echoes-of-teradea-game-delays-release-to-october-15/.240524"
+    },
+    {
+      "nome": "Xbox: Harvest Moon: Echoes of Teradea",
+      "url": "https://www.xbox.com/en-US/games/store/_/9N7JXZ3NRGV3"
+    },
+    {
+      "nome": "Steam: Enshrouded",
+      "url": "https://store.steampowered.com/app/1203620/"
+    },
+    {
+      "nome": "Steam: Castlevania: Belmont's Curse",
+      "url": "https://store.steampowered.com/app/4231820/"
+    },
+    {
+      "nome": "RPG Site: detalhes de Final Fantasy Resonance",
+      "url": "https://rpgsite.net/news/20682-square-enix-details-characters-gameplay-systems-purchase-editions-more-for-final-fantasy-resonance"
+    },
+    {
+      "nome": "Steam: Final Fantasy Resonance",
+      "url": "https://store.steampowered.com/app/3259780/"
+    },
+    {
+      "nome": "Nintendo: anúncio de Nintendo Switch Sports Resort",
+      "url": "https://www.nintendo.com/sg/news/article/GsML99OJ6fLEhpbD3jmM8"
+    },
+    {
+      "nome": "Nintendo: novidades de Nintendo Switch Sports Resort",
+      "url": "https://www.nintendo.com/sg/news/article/4AWyjYU61ObMrsm01IzKML"
+    },
+    {
+      "nome": "PlayStation Blog: Call of Duty: Modern Warfare 4",
+      "url": "https://blog.playstation.com/2026/05/28/call-of-duty-modern-warfare-4-campaign-multiplayer-and-dmz-launches-october-23/"
+    },
+    {
+      "nome": "Steam: Call of Duty",
+      "url": "https://store.steampowered.com/app/1938090/"
+    },
+    {
+      "nome": "Steam: Phantom Blade Zero",
+      "url": "https://store.steampowered.com/app/4115450/"
     }
   ],
   "subtitulos": [
-    { "antes": 2, "texto": "Começo do mês" },
-    { "antes": 3, "texto": "Dia 15 de outubro" },
-    { "antes": 5, "texto": "Dias 22 e 23 de outubro" },
-    { "antes": 7, "texto": "Fechando o mês" }
+    {
+      "antes": 2,
+      "texto": "Dia 6 de outubro"
+    },
+    {
+      "antes": 3,
+      "texto": "Dia 15 de outubro"
+    },
+    {
+      "antes": 6,
+      "texto": "Dia 22 de outubro"
+    },
+    {
+      "antes": 8,
+      "texto": "Fechando o mês: dias 23 e 29"
+    }
   ],
   "corpo": [
-    "Outubro de 2026 tem uma das levas mais fortes do ano: reboot de franquia clássica, terror pesado, ação no estilo wuxia e um gigante do tiro em primeira pessoa no fim do mês. As datas abaixo foram conferidas em 10 de outubro de 2026 e podem mudar, como acontece com lançamentos marcados com antecedência.",
-    "Gears of War: E-Day tem lançamento marcado para 6 de outubro, para Xbox Series e PC, já no Game Pass. Conta o dia em que a superfície de Sera racha e os Locust emergem, de forma mais pessoal, em uma cidade fictícia ao longo de três dias, com Marcus Fenix e Dominic Santiago ao lado de uma ex-Gear e de um jovem oficial de comunicações. Tem campanha jogável sozinho ou em split screen, modo de sobrevivência por ondas e um 4 contra 4. A franquia completa 20 anos.",
-    "Em 15 de outubro, Harvest Moon: Echoes of Teradea chega ao Switch 2, Switch, PS5, Xbox Series e PC: uma simulação de fazenda com exploração, em que o jogador cuida de plantações e animais, faz amizade com espíritos guardiões para reviver três vilas e tem sistema de romance com 10 personagens. A franquia tem quase 30 anos. No mesmo dia, Enshrouded chega à versão 1.0, para PC, PS5 e Xbox.",
-    "Enshrouded, jogo de sobrevivência e RPG de ação em mundo aberto, com construção em voxel e coop online para até 16 jogadores, estava em acesso antecipado desde janeiro de 2024, chegou a 1 milhão de jogadores em quatro dias e passou de 4 milhões durante o desenvolvimento. Também em 15 de outubro sai Castlevania: Belmont's Curse, metroidvania 2D em que Rose Belmont enfrenta uma Paris medieval sitiada, no aniversário de 40 anos da franquia, para PC, PS5, Xbox e Switch.",
-    "Em 22 de outubro sai Final Fantasy Resonance, primeiro Final Fantasy principal em estilo HD-2D, de combate tático por turnos com invocação de visions, com um grupo liderado por Rain e cinco antagonistas elementais, os Veritas, que querem destruir os cristais do mundo. Sai para PC, PS5, Xbox Series, Switch e Switch 2, com português confirmado. No mesmo dia, Switch Sports Resort volta à Ilha Wuhu, exclusivo do Switch 2, com 12 esportes usando os Joy-Con 2.",
-    "Em 23 de outubro chega Call of Duty: Modern Warfare 4, para PC, PS5, Xbox e Switch 2, com português confirmado. A guerra estoura na península da Coreia, depois de uma invasão da Coreia do Norte, e a campanha segue um esquadrão de soldados sul-coreanos, reforçado por dois fuzileiros americanos, e o capitão Price, em uma caçada pessoal ao vilão Vladimir. O multiplayer traz 12 mapas 6 contra 6 inéditos e o modo de extração DMZ.",
-    "Fechando o mês, em 29 de outubro, sai Phantom Blade Zero, para PC e PS5, com português confirmado. É um jogo de ação no estilo soulslike, em um universo de kung fu chinês, steampunk e artes ocultas, em que o jogador é um assassino de elite incriminado pela morte do líder da própria ordem e tem 66 dias de vida para descobrir a verdade; o ator Donnie Yen foi consultor criativo. Foi anunciado em 2022 e passou por anos de atraso."
-  ]
+    "Para mim, outubro de 2026 tem uma das levas mais fortes do ano: a origem de uma guerra clássica do Xbox, fazendinha, sobrevivência, um castelo em cima de Paris, ação wuxia e um gigante do tiro em primeira pessoa. Separei 8 lançamentos, em ordem de data, com plataformas, idioma e o que cada um é. Datas de lançamento marcadas com antecedência ainda podem mudar.",
+    "Em 6 de outubro sai Gears of War: E-Day, para Xbox Series e PC, já no Game Pass no lançamento. É o começo de tudo: a história se passa 14 anos antes do primeiro Gears, no dia em que o chão do planeta Sera racha e a horda Locust sobe de lá. A The Coalition conta esse desastre de perto, em uma cidade fictícia, Kalona, ao longo de três dias. O esquadrão tem Marcus Fenix e Dom Santiago, ainda de luto por Carlos, irmão de Dom, além de Mags Carter, uma ex-Gear, e Lucas Reyes, um jovem oficial de comunicações. É o tiro com cobertura de sempre, com campanha sozinho, em tela dividida no console ou online com até 4 pessoas. Tem também o Horde Siege, de segurar ondas em quatro, com classes como Médico e Atirador, e o Versus 4 contra 4. Vem em português do Brasil, com dublagem. Para mim, o peso está no momento: a franquia completa 20 anos, e Gears nunca tinha fechado a apresentação principal do Xbox como fechou desta vez. Steam: https://store.steampowered.com/app/3010850/",
+    "Em 15 de outubro chega Harvest Moon: Echoes of Teradea, que era para setembro e foi adiado. Sai para Switch 2, Switch, PS5, Xbox Series e PC. Quem joga cresceu na vila de Bloomfield, até que uma névoa começa a sair da Floresta dos Ecos, os lobos passam a rondar de noite e desastres estranhos atingem a região. A saída é fazer amizade com os Espíritos Guardiões e reerguer três vilas: Tidewind, um porto, Quarrytop, de mineração, e Maplehill, um centro cultural. Dá para plantar, colher, criar bicho, pular e escalar, e seguir cartas náuticas atrás de ilhas e tesouros. Os animais viram companheiros e ajudam a quebrar obstáculos, e quem é pego por um bicho selvagem perde o que coletou e volta para a fazenda. O romance tem 10 pretendentes, 5 homens e 5 mulheres. Português ainda não foi anunciado. Para mim, é o respiro do mês depois de tanta ação. A franquia tem quase 30 anos: a Natsume conta que em 1997 levou aos Estados Unidos um jogo de fazenda quando o gênero nem existia por lá, e isso explica a base de fãs tão fiel.",
+    "No mesmo dia 15, Enshrouded sai do acesso antecipado e chega à versão 1.0, no PC, PS5 e Xbox Series. É sobrevivência com ação e RPG em mundo aberto. O reino de Embervale caiu e está coberto pela Névoa, uma força que corrompe lugares e criaturas, e o jogador é o Flameborn, a última esperança de reacender o reino. O que chama a atenção é a construção em voxel: dá para levantar a própria base peça por peça e mexer no terreno. Também há caça, plantação, pesca, gancho para se pendurar, planador e sobreviventes para resgatar, que vão montando um povoado. A árvore de habilidades permite ser um guerreiro de armadura pesada, um arqueiro ou um mago de batalha, e o co-op online junta até 16 pessoas. Tem português do Brasil na interface. O jogo estava em acesso antecipado desde janeiro de 2024, bateu 1 milhão de jogadores em 4 dias e passou de 4 milhões durante o desenvolvimento. Para mim, é a hora certa de entrar para quem esperou o jogo ficar pronto. Steam: https://store.steampowered.com/app/1203620/",
+    "Também em 15 de outubro sai Castlevania: Belmont's Curse, para PC, PS5, Xbox Series e Switch, feito pela Konami com a Evil Empire. O ano é 1499, 23 anos depois de Castlevania III: Dracula's Curse, e Paris está em chamas, tomada por monstros, com um castelo pairando sobre a cidade. A protagonista é Rose Belmont, filha de Trevor Belmont, que usa o chicote Vampire Killer para bater e também para se balançar pelo cenário. É metroidvania em 2D: um mapa que liga Paris ao castelo, onde a gente explora, trava em um canto e volta depois com a habilidade certa. Na lista de chefes tem Morte, Medusa, Carmilla e até Joana d'Arc, e quem cai vira uma carta de tarô que libera magias e ações especiais. As armas são divididas em sete categorias, e ainda há relíquias. É para um jogador, com legendas e menus em português do Brasil. A série faz 40 anos em 2026, e é a primeira vez que leva a história para Paris. Para mim, ter uma mulher da linhagem Belmont na frente é uma novidade boa para a franquia. Steam: https://store.steampowered.com/app/4231820/",
+    "Em 22 de outubro sai Final Fantasy Resonance, para PC, PS5, Xbox Series, Switch 2 e Switch. É o primeiro Final Fantasy em HD-2D, aquele visual que mistura pixel art com cenário 3D. A base é a primeira temporada de Final Fantasy Brave Exvius, o jogo de celular, refeita como um RPG completo. Rain, um cavaleiro de Grandshelt, parte com o amigo de infância Lasswell e com Fina, uma garota sem memória que saiu de um cristal. O grupo ainda tem Lid, engenheira de aeronaves, o rebelde Jake e a maga Sakura, contra os Veritas, que querem destruir os cristais do mundo. O combate é por turnos, com uma barra para quebrar a defesa do inimigo, espers que entram na luta e as Visions, que trazem heróis antigos da série. É para um jogador só. Atenção ao idioma: a página da Steam não lista português, só inglês, japonês e outras seis opções. Para mim, é uma pena, porque a franquia passa de 212 milhões de cópias vendidas e muito brasileiro cresceu com ela. Steam: https://store.steampowered.com/app/3259780/",
+    "No mesmo dia 22 chega Nintendo Switch Sports Resort, exclusivo do Switch 2. Não tem história: é uma coletânea de esportes na Ilha Wuhu, a mesma de Wii Sports Resort, com o Joy-Con 2 fazendo o papel de raquete, arco e o que mais o esporte pedir. São 12 modalidades: boxe, tênis de mesa, arco e flecha, tênis, vôlei, boliche, basquete, golfe, luta de polegares, skate, moto aquática e avião, além de pular corda como aquecimento. A novidade é explorar a ilha à vontade, atrás de flores escondidas e de fotos para o álbum. Para quem joga sozinho, o modo Island Crown funciona sem internet: a gente sobe de nível em cada esporte para desafiar os campeões e as lendas da ilha. Os pontos Spocco viram itens para o Mii. Dá para jogar com a família em casa ou online, e o online pede Nintendo Switch Online. O português ainda não está confirmado. Wii Sports Resort vendeu mais de 16 milhões de cópias, e para mim a Nintendo está apostando, com razão, na saudade de quem jogava aquilo na sala.",
+    "Em 23 de outubro é a vez de Call of Duty: Modern Warfare 4, da Infinity Ward, para PC, PS5, Xbox Series e Switch 2. A Coreia do Norte lança uma invasão em larga escala, e a campanha segue o soldado Park em um esquadrão de jovens sul-coreanos, reforçado por dois fuzileiros americanos, numa linha de frente que desmorona. Em paralelo, o Capitão Price age por fora, em uma caçada pessoal a Vladimir Makarov. As missões passam por trincheiras na Coreia, Nova York, Paris e Mumbai. No multiplayer são 12 mapas 6 contra 6 no lançamento, mapas de Gunfight, mapas grandes com veículos e um modo novo, o Kill Block, em que a arena muda entre as rodadas. E o DMZ, de extração, dá para jogar sozinho ou em esquadrão: entrar, saquear e decidir a hora de sair. Vem em português do Brasil, com dublagem. Modern Warfare II passou de 1 bilhão de dólares em vendas em 10 dias, o que dá o tamanho da coisa. Para mim, é implacável para qualquer outro lançamento do mês competir. Steam: https://store.steampowered.com/app/1938090/",
+    "Fechando o mês, em 29 de outubro sai Phantom Blade Zero, da S-GAME, para PS5 e PC. Soul é um assassino de elite de uma organização chamada A Ordem, é incriminado pela morte do próprio mestre e sai muito ferido da caçada. Uma curandeira o salva, mas só por 66 dias, o tempo que ele tem para descobrir quem armou a conspiração. É ação corpo a corpo no estilo soulslike, com combos e aparos, num mundo que a desenvolvedora chama de kungfupunk: kung fu chinês, máquinas a vapor e artes ocultas. São mais de 30 armas principais e mais de 20 secundárias, as Phantom Edges, e há dificuldades que vão de um modo voltado à história até outro chamado justamente 66 Dias. O astro de artes marciais Donnie Yen foi consultor criativo e emprestou rosto e movimentos a um dos personagens. É para um jogador, com legendas e menus em português do Brasil. O jogo é esperado desde o anúncio, em 2022, e passou por atrasos. Para mim, é o tipo de expectativa que não se constrói do dia para a noite. Steam: https://store.steampowered.com/app/4115450/",
+    "Esses são os 8 lançamentos que separei para outubro. Se o orçamento só der para um, vale olhar primeiro para o que você mais joga, porque a lista vai da fazenda ao campo de batalha."
+  ],
+  "atualizado": "2026-12-07"
 }

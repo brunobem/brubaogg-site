@@ -196,6 +196,9 @@ input, button, select, textarea { font-family: inherit; }
   transform: translateY(-2px);
 }
 .social-bar .ico { width: 18px; height: 18px; }
+/* Logo de empresa fica na cor dela: verde da Kick; no hover o fundo e preto (o verde some sobre o amarelo) */
+.social-bar a[aria-label="Kick"] { color: #53fc18; }
+.social-bar a[aria-label="Kick"]:hover { color: #53fc18; background: #000; border-color: #53fc18; }
 /* Alvo de toque de 44px (UX-08): o icone nao muda de tamanho; a area clicavel cresce por fora (::before) e o espaco entre os icones segue o tamanho do icone para as areas nao se sobreporem */
 @media (max-width: 480px), (pointer: coarse) {
   .social-bar a { position: relative; }
@@ -1088,6 +1091,12 @@ body:has(.menu-painel[open]) { overflow: hidden; }
 .doc .btn { max-width: 100%; overflow-wrap: anywhere; text-align: center; }
 .doc ul { margin: 0 0 8px; padding-left: var(--space-3); color: var(--text-soft); }
 .doc li { margin: 0 0 4px; }
+/* Foto do autor na pagina Sobre: em cima do texto no celular, ao lado dele a partir de 700px; o subtitulo seguinte comeca abaixo dela */
+.doc-foto { display: block; width: 100%; max-width: 240px; height: auto; margin: var(--space-2) auto var(--space-3); border: 3px solid var(--border); border-radius: 16px; box-shadow: 6px 6px 0 var(--accent-2); }
+@media (min-width: 700px) {
+  .doc-foto { float: right; max-width: 220px; margin: 8px 8px var(--space-2) var(--space-3); }
+  .doc-foto ~ h2 { clear: right; }
+}
 
 /* ===== 14. Tags ===== */
 .tag-list { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0 0 16px; }

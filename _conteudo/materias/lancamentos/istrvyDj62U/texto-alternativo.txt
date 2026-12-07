@@ -1,0 +1,11 @@
+img-2_store.steampowered.com.jpg: Tabuleiro de xadrez do Gambonanza, com peças em fundo roxo
+img-3_store.steampowered.com.jpg: Luta em arena tomada de fogo no Dead as Disco
+img-4_store.steampowered.com.jpg: Jovens descem de skate uma estrada cercada de árvores de outono no Mixtape
+img-5_store.steampowered.com.jpg: Rosto de astronauta com capacete em Directive 8020
+img-6_store.steampowered.com.jpg: Base submarina no fundo do mar em Subnautica 2
+img-7_store.steampowered.com.jpg: Carro esportivo em rua de Tóquio iluminada de neon em Forza Horizon 6
+img-8_store.steampowered.com.jpg: Tiroteio contra criaturas em uma caverna no Deep Rock Galactic: Rogue Core
+img-9_nintendo.com.jpg: Yoshi em cenário colorido com visual de livro em Yoshi and the Mysterious Book
+img-10_store.steampowered.com.jpg: Batman de LEGO diante da lua cheia
+img-11_store.steampowered.com.jpg: James Bond luta corpo a corpo com um homem mascarado em 007 First Light
+img-12_store.steampowered.com.jpg: Indiana Jones de chapéu em uma sala com objetos antigos

@@ -3,7 +3,7 @@
   "categoria": "lancamentos",
   "publicado": "2026-06-28",
   "titulo": "Lançamentos de julho de 2026: Black Flag Resynced e mais",
-  "resumo": "Julho de 2026 teve Black Flag Resynced, D-topia, Splatoon Raiders e um dia 23 lotado, com Avatar Legends, High Times e Gurei. Datas conferidas.",
+  "resumo": "De Black Flag Resynced a Gurei, 10 jogos de julho de 2026 com datas, plataformas e minha opinião. Para mim, o dia 23 é covardia: quatro de uma vez.",
   "tags": [
     "Assassin's Creed Black Flag Resynced",
     "Splatoon Raiders",
@@ -12,38 +12,125 @@
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Flow Games",
-      "url": "https://flowgames.gg/lancamentos-de-julho-2026-lista-todos-os-jogos/"
+      "nome": "Xbox Wire: Black Flag Resynced",
+      "url": "https://news.xbox.com/en-us/2026/04/23/whats-new-in-assassins-creed-black-flag-resynced/"
     },
     {
-      "nome": "Gematsu",
-      "url": "https://www.gematsu.com/2026/04/d-topia-launches-july-14"
+      "nome": "Ubisoft News: Black Flag Resynced",
+      "url": "https://news.ubisoft.com/en-us/article/4WSO7FBW76v05UxZSqG5L8"
     },
     {
-      "nome": "Gematsu",
-      "url": "https://www.gematsu.com/2026/05/high-times-launches-july-23"
+      "nome": "PlayStation Blog: Endless Ragnarok",
+      "url": "https://blog.playstation.com/2026/06/18/granblue-fantasy-relink-endless-ragnarok-hands-on-report-demo-available-today/"
     },
     {
-      "nome": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/03/patapons-gorgeous-spiritual-successor-marches-onto-ps5-ps4-in-july"
+      "nome": "Anime News Network: comunicado da Cygames",
+      "url": "https://www.animenewsnetwork.com/press-release/2026-02-06/granblue-fantasy-relink-endless-ragnarok-launching-july-9-2026/.233885"
     },
     {
-      "nome": "Insider Gaming",
-      "url": "https://insider-gaming.com/avatar-legends-the-fighting-game-delayed-on-xbox-hours-before-release/"
+      "nome": "Bandai Namco: Echoes of Aincrad",
+      "url": "https://en.bandainamcoent.eu/sword-art-online/news/face-the-challenges-of-the-floating-castle-echoes-of-aincrad-launching-july"
+    },
+    {
+      "nome": "RPG Site: Death Game Mode",
+      "url": "https://www.rpgsite.net/news/19793-echoes-of-aincrads-death-game-mode-will-actually-delete-your-save-file-when-you-die"
+    },
+    {
+      "nome": "Bandai Namco: Digimon Story Time Stranger",
+      "url": "https://en.bandainamcoent.eu/digimon/news/digimon-story-time-stranger-arrives-nintendo-switch-and-nintendo-switch-2-10-july"
+    },
+    {
+      "nome": "Inven Global: D-topia",
+      "url": "https://www.invenglobal.com/articles/21184/annapurnas-new-title-d-topia-officially-launches-july-14"
+    },
+    {
+      "nome": "Steam: D-topia",
+      "url": "https://store.steampowered.com/app/1895460/"
+    },
+    {
+      "nome": "FullCleared: adiamento de Ratatan",
+      "url": "https://fullcleared.com/news/ratatan-delayed-to-october-15-preorders-get-bonus-dlc/"
+    },
+    {
+      "nome": "Steam: Ratatan",
+      "url": "https://store.steampowered.com/app/2949320/"
+    },
+    {
+      "nome": "Shacknews: adiamento de Avatar Legends",
+      "url": "https://www.shacknews.com/article/149433/avatar-legends-the-fighting-game-delay-closed-beta"
+    },
+    {
+      "nome": "VGChartz: Avatar Legends",
+      "url": "https://www.vgchartz.com/article/468036/avatar-legends-the-fighting-game-delayed-to-july-23/"
+    },
+    {
+      "nome": "Steam: Avatar Legends",
+      "url": "https://store.steampowered.com/app/2424420/"
+    },
+    {
+      "nome": "Digitally Downloaded: High Times",
+      "url": "https://www.digitallydownloaded.net/?p=71382"
+    },
+    {
+      "nome": "Steam: High Times",
+      "url": "https://store.steampowered.com/app/2251220/"
+    },
+    {
+      "nome": "Engadget: Splatoon Raiders",
+      "url": "https://engadget.com/gaming/nintendo/splatoon-raiders-lands-on-nintendo-switch-2-on-july-23-140447901.html"
+    },
+    {
+      "nome": "Nintendo: anúncio de Splatoon Raiders",
+      "url": "https://splatoon.nintendo.com/ca/news/splatoon-raiders-the-first-ever-splatoon-spinoff-game-is-coming-to-nintendo-switch-2"
+    },
+    {
+      "nome": "Games Press: Gurei",
+      "url": "https://www.gamespress.com/Face-the-Kami-Gurei-Arrives-on-Steam-July-23-2026"
+    },
+    {
+      "nome": "Games Press: Gurei nos consoles",
+      "url": "https://www.gamespress.com/The-Kami-Awaits-on-Every-Platform"
+    },
+    {
+      "nome": "Steam: Gurei",
+      "url": "https://store.steampowered.com/app/2191280/"
     }
   ],
   "subtitulos": [
-    { "antes": 2, "texto": "Começo do mês" },
-    { "antes": 4, "texto": "Meados de julho" },
-    { "antes": 6, "texto": "Dia 23 de julho" }
+    {
+      "antes": 2,
+      "texto": "Dia 9 de julho"
+    },
+    {
+      "antes": 4,
+      "texto": "Dia 10 de julho"
+    },
+    {
+      "antes": 6,
+      "texto": "Meados de julho"
+    },
+    {
+      "antes": 8,
+      "texto": "Dia 23 de julho"
+    },
+    {
+      "antes": 10,
+      "texto": "Splatoon e Gurei também no dia 23"
+    }
   ],
   "corpo": [
-    "Julho de 2026 misturou nostalgia, JRPGs, indies e jogos da Nintendo que mudaram de gênero. Estes são os destaques do mês, em ordem de data, com as datas conferidas em 10 de outubro de 2026 nas listas do Flow Games.",
-    "Em 9 de julho, Assassin's Creed Black Flag Resynced deu um visual de nova geração ao jogo de pirataria da Ubisoft, para PC, PS5 e Xbox Series. No mesmo dia, Granblue Fantasy Relink: Endless Ragnarok, uma expansão colossal do JRPG de ação, trouxe mais história, combos absurdos e novas raides, para PC, Switch 2, PS5 e PS4.",
-    "Em 10 de julho chegou Echoes of Aincrad, novo jogo de Sword Art Online da Bandai, em que o jogador não é o Kirito: cria o próprio avatar para sobreviver ao castelo flutuante, com combate em tempo real, uma IA parceira e um modo death game em que um vacilo custa o save inteiro. No mesmo dia, Digimon Story: Time Stranger chegou ao Switch e ao Switch 2, com campanha narrativa densa e viagem no tempo.",
-    "Em 14 de julho, a Annapurna lançou D-topia, do estúdio Marumittu Games, para Switch, Switch 2, PS5, Xbox Series e PC. O jogador é o facilitador de uma utopia futurista, em que uma inteligência artificial controla a vida de todos para mantê-los felizes, e resolve puzzles pela cidade. É possível transitar entre a cidade perfeita e o lado obscuro do sistema, o Block Side, para consertar glitches, e a história leva a questionar as próprias escolhas.",
-    "Em 16 de julho, Ratatan, sucessor espiritual de Patapon feito pelos criadores do original e bancado em um Kickstarter, deixou o acesso antecipado e chegou ao PC, Switch 2, PS5 e Xbox Series. É um roguelite de ação e ritmo colorido, em que o jogador comanda um exército inteiro no embalo da música.",
-    "O dia 23 concentrou lançamentos. Avatar Legends: The Fighting Game, adiado de 2 de julho, chegou ao PC, PS5 e Switch com pancadaria competitiva, todas as dobras e foco em esports; a versão para Xbox foi adiada na véspera, para até 3 de setembro. High Times é uma simulação em que o jogador é terapeuta de donuts: gerencia um café e usa ingredientes para mudar o humor dos clientes, com dublagem completa e ex-namorados que voltam à loja.",
-    "Splatoon Raiders é um spin-off single-player do Switch 2, em que o jogador, como mecânico, explora masmorras nas ilhas Spirhalite e rouba tesouros do Salmon para ganhar poderes, com um robô explorador autônomo ao lado. Gurei é um jogo de ação 2D de estética desenhada à mão, inspirada em filmes de samurai: o jogador escolhe a ordem dos chefes, e o último fica ridiculamente forte; ao derrotar um chefe, absorve sua personalidade, que passa a atrapalhar suas jogadas."
-  ]
+    "Julho de 2026 mistura nostalgia, JRPG, indie de fazer pensar e a Nintendo mudando o jeito de jogar Splatoon. Separei 10 jogos, em ordem de data, com plataformas e a minha opinião sobre cada um. O dia 9 já abre com dois pesos pesados e o dia 23 junta quatro lançamentos de uma vez, então vale preparar o calendário e a carteira.",
+    "Em 9 de julho sai Assassin's Creed Black Flag Resynced, o remake do jogo de pirata de 2013, feito pela Ubisoft Singapore na versão mais nova do motor Anvil, para PC, PS5 e Xbox Series. Edward Kenway volta com a voz de Matt Ryan, com falas e cenas novas, e Barba Negra e Stede Bonnet ganham histórias próprias. O combate foi refeito, dá para agachar em qualquer lugar e as missões de seguir alguém não acabam mais só porque fui visto. No mar entram três oficiais recrutados em missões secundárias, armas novas, 10 canções de marinheiro inéditas e até bicho de estimação no navio. Nos consoles há opção de 60 quadros por segundo, e o preço anunciado é de US$ 59,99. Para mim, é a chance perfeita de reviver a era de ouro da pirataria cantando junto com a tripulação. Steam: https://store.steampowered.com/app/3751950/",
+    "No mesmo dia 9 chega Granblue Fantasy: Relink – Endless Ragnarok, a versão ampliada do JRPG de ação da Cygames, para PC, Switch 2, PS5 e PS4. Tem um arco de história novo, seis personagens jogáveis a mais (Gallanza, Maglielle, Beatrix, Eustace, Fraux e Fediel) e chefes como Beelzebub. A novidade que mais muda a luta são as invocações: dá para assumir o controle da criatura equipada e ficar invencível enquanto ela age. Entram ainda a dificuldade Chaos e o Conflux, um modo solo em que cada área oferece um poder temporário entre três. As missões continuam em grupo de até quatro, com crossplay entre as plataformas. Sai por US$ 59,99, e quem já tem o Relink pode pagar US$ 29,99 pelo upgrade, na mesma plataforma. Eu acho que esse é o tipo de pacote que faz a turma sumir do mapa: combo pipocando na tela e madrugada de farm garantida.",
+    "Em 10 de julho a Bandai Namco lança Echoes of Aincrad, o novo RPG de ação de Sword Art Online, para PC, PS5 e Xbox Series. Em vez de controlar o Kirito, o jogador cria o próprio avatar e tenta sobreviver no castelo flutuante de Aincrad. O combate é em tempo real, com esquiva, aparo e ataque no tempo certo, e um parceiro luta junto: dá para deixá-lo mais agressivo ou mais no apoio, e o laço entre os dois libera habilidades. O jogo é para um jogador, offline, com vozes em inglês e japonês e legendas em português do Brasil. O detalhe pesado é o Death Game Mode: se a vida zerar, o save é apagado. Ele abre depois de zerar a história, ou antes para quem comprar a edição Deluxe ou a Ultimate. Para mim é a ideia mais fiel ao anime e também a mais cruel: um vacilo e lá se vão horas de jogo. Steam: https://store.steampowered.com/app/2244210/",
+    "Também em 10 de julho, Digimon Story Time Stranger, que saiu em 2025 no PC, PS5 e Xbox Series e passou de 1 milhão de cópias, chega ao Switch e ao Switch 2. É um RPG por turnos com mais de 450 Digimon para colecionar, criar e levar para a luta. O jogador é um agente da ADAMAS que precisa viajar entre o mundo humano e o digital, e voltar no tempo, para impedir o colapso dos dois. No Switch 2 há dois modos: o de qualidade vai a 4K com HDR e até 30 quadros na TV, e o de desempenho roda em Full HD a até 60. As edições digitais mais caras trazem o passe de temporada, com três pacotes de conteúdo. Para quem gosta de colecionar monstro, eu vejo aqui o vício completo: farmar até montar o time mais apelão possível, agora podendo levar para qualquer lugar.",
+    "Em 14 de julho sai D-topia, do estúdio japonês Marumittu Games, publicado pela Annapurna, para PC, PS5, Xbox Series, Switch e Switch 2. É uma aventura de puzzles em ritmo calmo, num futuro em que uma inteligência artificial administra a felicidade de todo mundo. O jogador é o novo facilitador, uma espécie de faz-tudo da manutenção, que resolve problemas de lógica e conhece a história de cada morador. As escolhas pesam: o resultado pode ir da felicidade ao exílio ou à morte. E existe o Block Side, uma área que só o facilitador acessa, onde os puzzles consertam os defeitos que aparecem na cidade perfeita. Tem textos em português do Brasil, e a demo na Steam dura de 15 a 20 minutos. É o indie do mês que, na minha opinião, mais vai bugar a cabeça: bonitinho por fora, e depois me deixa questionando as próprias escolhas. Steam: https://store.steampowered.com/app/1895460/",
+    "Ratatan estava marcado para 16 de julho, mas em 25 de junho a equipe adiou a versão 1.0 para 15 de outubro, para corrigir bugs e deixar o multiplayer mais estável. Deixo ele na lista porque quem joga no PC já pode entrar no acesso antecipado, aberto na Steam desde setembro de 2025. É o sucessor espiritual de Patapon, da Ratata Arts, com gente do time original, como o criador Hiroyuki Kotani, e passou a meta no Kickstarter em menos de uma hora. A ideia é um roguelite de ritmo: o jogador toca no compasso para comandar um exército de bichinhos, com mais de 100 personagens na pancadaria e co-op online de até 4 pessoas. A versão completa está prevista para PC, PS5, Xbox Series e Switch 2. Prefiro esperar três meses a receber um jogo de ritmo travando, porque nele um engasgo estraga a batida inteira. Steam: https://store.steampowered.com/app/2949320/",
+    "O dia 23 é covardia, e começa com Avatar Legends: The Fighting Game, que saía em 2 de julho e foi adiado para a equipe polir mais e colocar conteúdo que não estava nos planos. É luta 1 contra 1 em 2D, com animação desenhada à mão, 12 personagens e três opções de apoio para cada lutador. O modo história foi escrito com Michael Dante DiMartino, um dos criadores do desenho, e Tim Hedrick. Para quem quer competir, tem ranqueada, rollback no online, crossplay e um treino que mostra os dados de cada golpe. Sai para PC, PS5, Xbox Series, Switch e Switch 2, com textos em português do Brasil e vozes em inglês. Esquece joguinho de aventura genérico: eu vejo aqui pancadaria competitiva, com as dobras na tela e cara de quem quer lugar em campeonato. Steam: https://store.steampowered.com/app/2424420/",
+    "No mesmo dia 23 sai High Times, da Yangyang Mobile, a coisa mais bizarra e genial da lista. É uma mistura de simulador de cozinha e namoro em que o jogador vira terapeuta de donuts: trabalha na The Hotbox e escolhe os ingredientes, no momento certo, para mudar o humor dos clientes. São mais de 30 clientes, seis deles para romance, mais de 100 itens para decorar a loja e vozes em inglês para os personagens, menos o protagonista. Os ex também aparecem na loja, atrás de um acerto de contas. Chega ao PC, PS5, Xbox Series e Switch, e a página da Steam não lista português, então é bom saber disso antes de comprar. Para mim, é puro suco de caos: já é difícil atender cliente com o coração partido, imagine quando quem entra pela porta é o próprio passado. Steam: https://store.steampowered.com/app/2251220/",
+    "Também em 23 de julho, a Nintendo lança Splatoon Raiders, exclusivo do Switch 2 e o primeiro spin-off da série. Em vez do online de pintar o chão no centro de tudo, o foco agora é a aventura para um jogador. O personagem é um mecânico que sai atrás de tesouros nas ilhas Spirhalite ao lado do trio Deep Cut, formado por Shiver, Frye e Big Man, e dá até para montar no Big Man durante a batalha. Quem quiser companhia pode encarar as incursões com até três amigos, no mesmo local ou pela internet. A Nintendo também prepara um pacote de amiibo com os três do Deep Cut. O jogo foi revelado em junho de 2025 e só ganhou data em abril deste ano. Eu gosto quando a Nintendo resolve mexer no que já funciona: é uma porta de entrada para quem nunca quis disputar partida online, mas sempre achou o universo de Splatoon divertido.",
+    "Fechando o dia 23 e o mês, chega Gurei, um jogo de ação 2D desenhado à mão e inspirado nos filmes de samurai, feito pelo Lobo Sagaz, um estúdio brasileiro, e publicado pela Astrolabe Games. O jogador controla Rei, um espírito humano que precisa derrotar os Kami, entidades da natureza da mitologia japonesa. A graça está em escolher a ordem dos chefes, porque a força de cada um depende do caminho tomado: quem fica por último pode virar um pesadelo. Cada Kami vencido dá uma habilidade nova, como um avanço mais forte ou cura, e passa a acompanhar Rei, soltando comentários que nem sempre ajudam. Sai para PC, PS5 e Switch, com português do Brasil, e já tem demo para testar. Na minha opinião, é o que mais merece atenção de quem gosta de desafio, e saber que é brasileiro me deixa com ainda mais vontade de dar uma chance. Steam: https://store.steampowered.com/app/2191280/",
+    "Julho vai do remake grandão ao simulador de donut, e o dia 23 é o mais apertado de todos. Se o dinheiro não der para tudo, eu escolheria pelo tipo de jogo que cabe no meu tempo livre."
+  ],
+  "atualizado": "2026-12-07"
 }

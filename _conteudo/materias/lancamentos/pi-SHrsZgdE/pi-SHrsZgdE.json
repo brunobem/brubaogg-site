@@ -3,7 +3,7 @@
   "categoria": "lancamentos",
   "publicado": "2026-06-03",
   "titulo": "Lançamentos de junho de 2026: Gothic Remake, Star Fox e mais",
-  "resumo": "Junho de 2026 trouxe Gothic 1 Remake, Star Fox no Switch 2, EA Sports UFC 6 e uma leva de indies depois da Summer Game Fest. Datas conferidas.",
+  "resumo": "Gothic 1 Remake, Star Fox, UFC 6 e mais 11 nomes de junho de 2026. Para mim, Gothic e Star Fox puxam o mês, e Denshattack! pode surpreender.",
   "tags": [
     "Gothic 1 Remake",
     "Star Fox",
@@ -12,31 +12,133 @@
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Flow Games",
-      "url": "https://flowgames.gg/todos-os-lancamentos-de-jogos-de-junho-de-2026/"
+      "nome": "Konami: data de eFootball Kick-Off!",
+      "url": "https://www.konami.com/games/eu/en/topics/19027/"
     },
     {
-      "nome": "Flow Games",
-      "url": "https://flowgames.gg/os-lancamentos-de-jogos-desta-semana-15-a-21-06/"
+      "nome": "Square Enix: Final Fantasy VII Rebirth no Switch 2 e Xbox",
+      "url": "https://www.square-enix.com/asia/newsportal/en/topics/ffvii-rebirth/post25.html"
     },
     {
-      "nome": "Flow Games",
-      "url": "https://flowgames.gg/os-lancamentos-de-jogos-desta-semana-22-a-28-06/"
+      "nome": "Steam: Final Fantasy VII Rebirth",
+      "url": "https://store.steampowered.com/app/2909400/"
+    },
+    {
+      "nome": "Steam: The 7th Guest Remake",
+      "url": "https://store.steampowered.com/app/4491360/"
+    },
+    {
+      "nome": "Steam: CALX",
+      "url": "https://store.steampowered.com/app/2022640/"
+    },
+    {
+      "nome": "CALX, comunicado do adiamento",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1833968530888256"
+    },
+    {
+      "nome": "Steam: Gothic 1 Remake",
+      "url": "https://store.steampowered.com/app/1297900/"
+    },
+    {
+      "nome": "Gothic 1 Remake, comunicado das plataformas",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1806698490747381"
+    },
+    {
+      "nome": "Steam: Solarpunk",
+      "url": "https://store.steampowered.com/app/1805110/"
+    },
+    {
+      "nome": "Solarpunk, comunicado da data",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1829528821307539"
+    },
+    {
+      "nome": "Steam: Voidling Bound",
+      "url": "https://store.steampowered.com/app/2004680/"
+    },
+    {
+      "nome": "Steam: Tome of the Damned",
+      "url": "https://store.steampowered.com/app/3424930/"
+    },
+    {
+      "nome": "Steam: Denshattack!",
+      "url": "https://store.steampowered.com/app/2524850/"
+    },
+    {
+      "nome": "Denshattack!, comunicado da data",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1825727806720424"
+    },
+    {
+      "nome": "UFC: anúncio do EA Sports UFC 6",
+      "url": "https://www.ufc.com/news/fight-your-fight-ea-sports-ufc-6-arrives-june-19-delivering-next-level-fighter-individuality"
+    },
+    {
+      "nome": "UFC: modos de jogo do UFC 6",
+      "url": "https://www.ufc.com/news/ea-sports-ufc-6-reveals-career-mode-overhaul-new-modes-and-ongoing-content-updates"
+    },
+    {
+      "nome": "Game Informer: Star Fox no Switch 2",
+      "url": "https://gameinformer.com/nintendo-direct/2026/05/06/star-fox-remakes-star-fox-64-on-switch-2-this-june"
+    },
+    {
+      "nome": "Steam: #DRIVE Rally",
+      "url": "https://store.steampowered.com/app/2494780/"
+    },
+    {
+      "nome": "#DRIVE Rally, comunicado dos consoles",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1826362059919121"
+    },
+    {
+      "nome": "Xbox Wire: Dave the Diver In the Jungle",
+      "url": "https://news.xbox.com/en-us/2026/03/12/dave-the-diver-jungle-dlc"
+    },
+    {
+      "nome": "Steam: Dave the Diver In the Jungle",
+      "url": "https://store.steampowered.com/app/4394810/"
+    },
+    {
+      "nome": "Steam: Frostpunk 2 Breach of Trust",
+      "url": "https://store.steampowered.com/app/4124750/"
+    },
+    {
+      "nome": "Frostpunk 2, comunicado da expansão",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1828894815565683"
     }
   ],
   "subtitulos": [
-    { "antes": 2, "texto": "Começo do mês" },
-    { "antes": 4, "texto": "Meados de junho" },
-    { "antes": 7, "texto": "Fim do mês" }
+    {
+      "antes": 2,
+      "texto": "De 3 a 5 de junho"
+    },
+    {
+      "antes": 7,
+      "texto": "De 8 a 12 de junho"
+    },
+    {
+      "antes": 10,
+      "texto": "Meados e fim do mês"
+    },
+    {
+      "antes": 13,
+      "texto": "Rali e expansões"
+    }
   ],
   "corpo": [
-    "Junho de 2026 chegou logo depois da Summer Game Fest, com 12 lançamentos de destaque, da estreia da Konami no Switch 2 ao retorno de clássicos. As datas foram conferidas em 10 de outubro de 2026 nas listas do Flow Games.",
-    "Em 3 de junho, eFootball Kick-Off! marcou a estreia da Konami no Switch 2, com a promessa de uma experiência portátil fluida, gráficos otimizados, física aprimorada e modo online. No mesmo dia, Final Fantasy 7 Rebirth chegou ao Switch 2 e ao Xbox Series. Em 4 de junho saiu The 7th Guest Remake, que refez do zero o clássico do terror em FMV dos anos 90, com os quebra-cabeças da mansão de Henry Stauf em ambiente totalmente 3D.",
-    "No começo do mês, CalX, um puzzle de ação tático em estética cyberpunk para PC, pediu raciocínio rápido e lógica para hackear sistemas e criar reações em cadeia antes que o tempo acabe. Em 5 de junho chegou Gothic 1 Remake, para PC, PS5 e Xbox Series: o jogador é um prisioneiro jogado no Vale das Minas, o combate foi repaginado para os padrões modernos, mas a essência é a mesma, e até o monstro mais básico do mapa dá trabalho no início.",
-    "Em 8 de junho, Solarpunk, jogo de sobrevivência e crafting cozy, em ilhas flutuantes, apostou em energia renovável: o jogador, sozinho ou em coop, constrói a base, automatiza fazendas com energia eólica e solar e monta o próprio dirigível. Em 9 de junho, Voidling Bound levou aos fãs de metroidvania combate dinâmico e visual de terror cósmico desenhado à mão, com builds focadas em mobilidade extrema, no PC.",
-    "Em junho também chegou Tome of the Damned, RPG de ação focado em magias pesadas, em que cada feitiço proibido do tomo causa mutações visuais no personagem e altera o rumo da história. Em 17 de junho saiu Denshattack!, arcade caótico japonês em que o jogador defende um trem em alta velocidade contra kaijus gigantes, com explosões, combos aéreos e cores saturadas, para PC, Switch 2, PS5 e Xbox Series.",
-    "Em 19 de junho, EA Sports UFC 6 chegou ao PS5 e ao Xbox Series como o primeiro jogo da franquia pensado para a geração atual, com um sistema de dano procedural, em que cortes e hematomas afetam o desempenho do lutador em tempo real, e um modo carreira ampliado, das academias pequenas ao cinturão.",
-    "Em 25 de junho, Star Fox voltou, exclusivo do Switch 2: Fox McCloud e a equipe retornam com as missões on rails e áreas espaciais massivas para batalhas táticas em 360 graus, com muitos barrel rolls. Em junho saiu ainda #DRIVE Rally, jogo de rali arcade de estética retrô, com derrapagens exageradas, muita lama e um copiloto que reclama no ouvido do jogador.",
-    "Entre as menções honrosas estão Final Fantasy 7 Rebirth no Switch 2, Dave the Diver: In the Jungle, lançado em 18 de junho, e Frostpunk 2: Breach of Trust, em 23 de junho."
-  ]
+    "Junho de 2026 mistura futebol, remakes de um terror dos anos 90 e de um RPG de 2001, o octógono do UFC, a volta de Fox McCloud e um monte de indie curioso. Separei 14 nomes do mês, entre jogos novos, versões para outras plataformas e duas expansões, com data, onde sai, o que é cada um e o que eu acho. Um deles já foi adiado, e eu aviso quando chegar a vez.",
+    "Em 3 de junho a Konami lança eFootball Kick-Off!, exclusivo do Nintendo Switch 2, em versão digital, por 19,99 dólares. É a primeira vez que essa linha, que nasceu do PES, chega a um videogame da Nintendo. O jogo reúne seleções e clubes, craques atuais e lendas, e tem o modo World Tour, em que se cria um time e se contrata jogador dos adversários vencidos ou com as moedas ganhas jogando. Há também futebol de 6 contra 6 para quem está começando, partidas locais sem fio e online. O modo International Cup, no clima da competição de seleções, chega depois, numa atualização sem custo. Quem compra cedo leva o Messi para o World Tour. Para mim, a ideia certa aqui é não tentar ser simulador pesado: futebol rápido, no portátil, para jogar com um amigo do lado, tem espaço. O que eu quero ver é se o elenco e os modos seguram depois da primeira semana.",
+    "Também em 3 de junho, Final Fantasy VII Rebirth chega ao Switch 2, ao Xbox Series e ao Xbox no PC. Não é jogo novo: saiu no PS5 em fevereiro de 2024 e no PC em janeiro de 2025. É a segunda parte da trilogia que refaz Final Fantasy VII. Cloud, Tifa, Barret, Aerith e Red XIII deixam Midgar e atravessam o planeta atrás de Sephiroth, com chocobo para montar, mundo aberto grande e combate que mistura ação com comando. A Yuffie e o Cait Sith entram para o grupo. A versão nova traz a opção de progressão facilitada, com HP e MP sem fim, barras de ataque sempre disponíveis e dano de 9.999, para quem quer só acompanhar a história. Para mim, essa opção é uma boa: Rebirth é enorme, e muita gente não tem tempo para tudo. Steam: https://store.steampowered.com/app/2909400/",
+    "Em 4 de junho sai no PC The 7th Guest Remake, da Vertigo Games com a Exkee, por 19,99 dólares. O original é um clássico do terror dos anos 90, famoso pelo uso de vídeo com atores. A história continua a mesma: seis convidados chegam à mansão do fabricante de brinquedos Henry Stauf, um sujeito rico e recluso, e alguma coisa sombria toma conta da casa. Quem é o sétimo convidado? Para descobrir, é explorar cômodo por cômodo e resolver quebra-cabeças, que foram refeitos do zero, com acenos ao original. As cenas agora usam vídeo volumétrico, ou seja, atores de verdade digitalizados em 3D que aparecem dentro do próprio cenário. Tem legendas em português do Brasil. Um detalhe bem legal: quem compra o remake na Steam ganha também The 7th Guest VR. Para mim, é o tipo de remake que faz sentido, porque o vídeo com atores era a marca do jogo e aqui ele foi atualizado, não jogado fora. Steam: https://store.steampowered.com/app/4491360/",
+    "Aqui vai o aviso: CALX estava marcado para 4 de junho no PC, mas não sai mais neste mês. No fim de maio, o estúdio True Colors, de oito pessoas, adiou o jogo para 8 de outubro de 2026, dizendo que ele está completo, mas precisa de mais polimento. Mesmo assim, quero deixar no radar. É uma aventura de ação em 3D no planeta Syro, cheio de cristais e tecnologia antiga, devastado por um fenômeno chamado WARP. O movimento é o centro de tudo: salto duplo, investida no ar, levitação e gancho abrem caminhos novos, e voltar a lugares já visitados revela segredos. O combate junta golpe de perto e tiro do companheiro AFX, com vantagem para quem esquiva na hora certa. A duração prometida é de 10 a 15 horas, com texto em português do Brasil. Para mim, adiar quatro anos de trabalho por mais alguns meses é decisão certa. Prefiro esperar a pegar jogo quebrado. Steam: https://store.steampowered.com/app/2022640/",
+    "Em 5 de junho chega Gothic 1 Remake, para PC, PS5 e Xbox Series, feito pela Alkimia Interactive e publicado com a THQ Nordic. O original é de 2001 e marcou o RPG de mundo aberto. O rei precisa de minério mágico para a guerra contra os orcs e manda os prisioneiros para as minas, cercadas por uma barreira mágica. A magia sai do controle, prende todo mundo lá dentro, e os presos tomam o lugar. Eu entro como o Herói sem Nome, mais um condenado no Vale das Minas, e escolho entre três facções, o que muda habilidades e o rumo da aventura. Os personagens trabalham, comem e dormem por conta própria, o combate foi refeito para os padrões de hoje e a promessa é de mais de 50 horas. Tem texto em português do Brasil. Para mim, é um dos grandes do mês: Gothic é daqueles RPGs que não pegam na mão do jogador, e espero que o remake não perca isso. Steam: https://store.steampowered.com/app/1297900/",
+    "Em 8 de junho sai Solarpunk, no PC, no PlayStation, no Xbox e no Switch 2. É um jogo de sobrevivência e criação em ilhas flutuantes, num clima bem mais tranquilo do que o normal do gênero. Dá para jogar sozinho ou com amigos, construir a casa, plantar comida, cuidar de animais e montar o próprio dirigível para visitar outras ilhas atrás de recursos. A graça está na energia: sol, vento e água alimentam a base, o clima muda a produção, as baterias guardam o que sobra e drones fazem a coleta para sobrar tempo de construir. Tem português do Brasil. O jogo foi adiado mais de uma vez e, na maior parte dos quatro anos, foi feito por só duas pessoas. Para mim, isso já merece respeito. Se você curte montar base e automatizar tudo sem monstro batendo na porta a cada minuto, é um dos que eu olharia primeiro neste mês. Steam: https://store.steampowered.com/app/1805110/",
+    "Em 9 de junho chega ao PC Voidling Bound, do estúdio Hatchery Games. A ideia é misturar captura de monstros com tiro em terceira pessoa: em vez de mandar o bicho lutar por mim, eu controlo a própria criatura, o Voidling. Como Domador Espacial, o trabalho é limpar planetas tomados por uma praga, atirando, esquivando, bloqueando e soltando habilidades supremas contra enxames e chefes. Cada Voidling evolui por caminhos diferentes, que mudam elemento, aparência e jeito de lutar. Dá para resgatar ovos, chocar criaturas novas, cruzar para juntar características e ainda descer pelo Abismo, um desafio em que se escolhe arriscar mais ou voltar com o que já ganhou. É para um jogador e tem português do Brasil, inclusive nas vozes. O estúdio adiou um pouco para polir. Para mim, é a proposta mais diferente da lista de indies: quem cresceu colecionando monstrinho e queria mais ação tem aqui um motivo para testar. Steam: https://store.steampowered.com/app/2004680/",
+    "Em 12 de junho, também no PC, sai Tome of the Damned, da Redtower Games. É um roguelike sombrio visto de cima. O protagonista era um mago poderoso, fez experiência com magia proibida, deu tudo errado e agora é um morto-vivo preso num ciclo sem fim, tomando o corpo de outros mortos a cada derrota. A fuga começa no fundo das masmorras do castelo e vai subindo, contra guardas, guerreiros, magos e antigos aliados que querem manter a magia dele trancada. No caminho, altares antigos servem para melhorar armas, liberar feitiços e subir atributos. São cinco armas encantadas e quatro grimórios para combinar, então cada tentativa pode sair de um jeito. Segundo a loja, tem português do Brasil no texto e no áudio. Para mim, o gênero está lotado e o desafio é se destacar, mas virar o vilão fugindo do próprio cativeiro é uma boa desculpa para morrer várias vezes. Steam: https://store.steampowered.com/app/3424930/",
+    "Em 17 de junho está marcado Denshattack!, da Undercoders, com Fireshine Games, para PC, PlayStation, Xbox e Switch 2. Esse é o mais maluco do mês: eu piloto um trem e faço manobra de skate com ele. Ollie, kickflip, grind nos trilhos, salto e volta para o trilho, tudo valendo pontos. A aventura cruza um Japão distópico, de Kyushu a Osaka, Tóquio e a neve de Hokkaido, com as cidades debaixo de domos de uma corporação chamada Miraido. No caminho tem gangues rivais, que podem virar aliadas, e chefes como garotas mágicas com robôs gigantes, castelo que anda e minhoca robótica. O trem é personalizável, há texto em português do Brasil e uma demo já está disponível. Para mim, é o indie com a ideia mais fácil de vender em dez segundos. Se o controle for gostoso, vira vício; com a demo aí, dá para tirar a dúvida antes. Steam: https://store.steampowered.com/app/2524850/",
+    "Em 19 de junho chega EA Sports UFC 6, para PS5 e Xbox Series. Quem compra a Ultimate Edition começa a jogar antes, em 12 de junho. A capa da edição padrão é do brasileiro Alex Pereira, o Poatan, e a da Ultimate é do Max Holloway. A promessa da EA é cada lutador se mexer e bater como na vida real, com golpes característicos e uma física nova de contato. O modo carreira foi refeito, com caminho mais rápido até o UFC, escolhas de treino, forma física e redes sociais, e os eventos de história passam de 40 para mais de 150. Há um prólogo novo, The Legacy, e o Hall of Legends, com lutas ligadas a Holloway, Pereira e Zhang Weili. Para mim, ter o Poatan na capa já chama atenção por aqui, mas o que decide é o chão e o peso da pancada, e isso só jogando. Quem já tem o UFC 5 pode esperar as primeiras impressões.",
+    "Em 25 de junho, Star Fox volta, exclusivo do Switch 2. É um remake de Star Fox 64, de 1997: o desenho das fases segue o original, mas gráficos, visual dos personagens e diálogos foram refeitos, com cenas novas. Estão lá as missões de nave, os trechos de Landmaster e Blue Marine e o All-Range Mode, de batalha em área aberta. Cada missão ganhou desafios extras, nos modos Normal e Expert. Dá para mirar com o controle de mouse do Joy-Con e jogar em dupla na mesma nave, um pilotando e o outro atirando. O Battle Mode volta, com Star Fox contra Star Wolf, inclusive online, e quem tiver o controle de Nintendo 64 do Switch pode usar. Para mim, é o lançamento mais nostálgico do mês. Eu gostaria de um Star Fox inteiramente novo, mas, para apresentar a série a quem não viveu o 64, refazer o melhor começo é um caminho seguro.",
+    "Em 18 de junho, #DRIVE Rally, que já existia no PC desde abril de 2025, chega ao PS5, ao Xbox Series e ao Switch. É um rali arcade da Pixel Perfect Dude com cara dos anos 90: poeira, lama, neve e carro derrapando, fácil de aprender e difícil de dominar. São 25 carros para personalizar, em três classes, mais de 600 quilômetros de trechos em seis lugares, da Finlândia nevada aos desertos dos Estados Unidos, e seis copilotos, cada um com o próprio campeonato, que comemoram quando vai bem e reclamam quando vai mal. Tem um modo festa local em que até 12 pessoas se revezam, ranking com fantasmas, exploração com colecionáveis e modo foto. A loja lista os textos em português de Portugal. Para mim, o modo de revezar o controle é o melhor argumento: é jogo para botar na sala com a galera e disputar tempo. Steam: https://store.steampowered.com/app/2494780/",
+    "Também em 18 de junho sai a expansão Dave the Diver: In the Jungle, da Mintrocket, confirmada para PC, Xbox One e Xbox Series. Atenção: é conteúdo extra, não um jogo separado. Desta vez o Dave troca o Poço Azul pela selva, para investigar um fenômeno estranho na vila de Utara. Em vez do mar, o mergulho é num grande lago de água doce, com peixes que se movem e atacam de outro jeito. O restaurante também muda: no Bancho Grill dá para andar livre entre as áreas servindo os clientes, decorar o lugar e, ganhando a confiança dos moradores, recebê-los para comer. Tem campanha nova, minigames, chefes e mais de 10 horas de jogo, segundo a loja, com texto em português do Brasil. Para mim, Dave the Diver sempre foi bom em me puxar para só mais um dia, e levar essa rotina para outro cenário é o jeito certo de dar motivo para voltar. Steam: https://store.steampowered.com/app/4394810/",
+    "Fechando, em 23 de junho chega Breach of Trust, o segundo conteúdo adicional de Frostpunk 2, da 11 bit studios. É preciso ter o jogo base. A história se passa em Nova Edimburgo, uma cidade erguida ao lado de um vulcão que ficou instável porque abusaram da energia geotérmica para alimentar o gerador. Com o Velho Capitão deposto, eu assumo como Primeiro Cidadão, mas um voto de confiança de tempos em tempos mede a aprovação. Quando o céu se cobre de cinzas, a saída é uma colônia sobre um lago congelado, que dá para tratar com comércio, extorsão ou conquista. Chegam cinco comunidades e facções, tremores e noite vulcânica, dois mapas de cenário, leis e construções novas, com texto em português do Brasil. Para mim, Frostpunk funciona quando obriga a escolher entre o certo e o possível, e juntar frio, vulcão e eleição é pressão do jeito que a série gosta. Steam: https://store.steampowered.com/app/4124750/",
+    "Esses são os nomes de junho. Se eu tivesse que escolher, ficaria de olho em Gothic 1 Remake e Star Fox, com Denshattack! como a surpresa possível."
+  ],
+  "atualizado": "2026-12-07"
 }

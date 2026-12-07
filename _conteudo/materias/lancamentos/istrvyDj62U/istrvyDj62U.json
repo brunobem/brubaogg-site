@@ -3,7 +3,7 @@
   "categoria": "lancamentos",
   "publicado": "2026-05-10",
   "titulo": "Lançamentos de maio de 2026: Forza Horizon 6 e mais",
-  "resumo": "Maio de 2026 teve Forza Horizon 6, 007 First Light, Subnautica 2 em acesso antecipado e indies que prometiam viciar. Datas conferidas.",
+  "resumo": "Forza Horizon 6, 007 First Light, LEGO Batman, Subnautica 2 e mais jogos de maio de 2026. Para mim, o grande do mês é o Forza no Japão.",
   "tags": [
     "Forza Horizon 6",
     "007 First Light",
@@ -12,35 +12,150 @@
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Flow Games",
-      "url": "https://flowgames.gg/lancamentos-de-jogos-de-maio-de-2026-lista-completa/"
+      "nome": "Gambonanza, comunicado de lançamento",
+      "url": "https://www.gamespress.com/GAMBONANZA-OUT-NOW-on-Steam-and-Mobile"
     },
     {
-      "nome": "Flow Games",
-      "url": "https://flowgames.gg/007-first-light-vendeu-mais-de-4-milhoes-de-copias/"
+      "nome": "Steam: Gambonanza",
+      "url": "https://store.steampowered.com/app/3509230/"
     },
     {
-      "nome": "PC Gamer",
-      "url": "https://pcgamer.com/games/fps/deep-rock-galactic-rogue-core-launch-times-release-date/"
+      "nome": "Dead as Disco, comunicado de lançamento",
+      "url": "https://www.gamespress.com/Dead-As-Disco-Is-Out-Now---Viral-Rhythm-Brawler-Launches-Into-Early-Ac"
     },
     {
-      "nome": "Insider Gaming",
-      "url": "https://insider-gaming.com/dead-as-disco-early-access-release-date-revealed/"
+      "nome": "Steam: Dead as Disco",
+      "url": "https://store.steampowered.com/app/3404260/"
+    },
+    {
+      "nome": "Annapurna Interactive: Mixtape",
+      "url": "https://annapurnainteractive.com/en/games/mixtape"
+    },
+    {
+      "nome": "Xbox: Mixtape",
+      "url": "https://www.xbox.com/en-US/games/store/mixtape/9NH0MSG29X6L"
+    },
+    {
+      "nome": "Bandai Namco: data do Directive 8020",
+      "url": "https://en.bandainamcoent.eu/the-dark-pictures/news/directive-8020-launches-12th-may-playstation-5-xbox-series-xs-and-pc-steam"
+    },
+    {
+      "nome": "Xbox Wire: Directive 8020",
+      "url": "https://news.xbox.com/en-us/2026/04/17/directive-8020/"
+    },
+    {
+      "nome": "PlayStation: Directive 8020",
+      "url": "https://www.playstation.com/en-sg/games/directive-8020/"
+    },
+    {
+      "nome": "Steam: Subnautica 2",
+      "url": "https://store.steampowered.com/app/1962700/"
+    },
+    {
+      "nome": "Xbox: Subnautica 2",
+      "url": "https://www.xbox.com/en-US/games/store/subnautica-2-game-preview/9PJPCB188SVG"
+    },
+    {
+      "nome": "Xbox Wire: o Japão de Forza Horizon 6",
+      "url": "https://news.xbox.com/en-us/2026/01/22/forza-horizon-6-developer-direct-breakdown-interview/"
+    },
+    {
+      "nome": "Xbox Wire: prévia de Forza Horizon 6",
+      "url": "https://news.xbox.com/en-us/2026/04/08/forza-horizon-6-preview-japan-collectibles-seamless-races-open-world-design/"
+    },
+    {
+      "nome": "Deep Rock Galactic: Rogue Core, comunicado da data",
+      "url": "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/deep-rock-galactic-rogue-core-drills-into-early-access-may-20th-3436994"
+    },
+    {
+      "nome": "Steam: Deep Rock Galactic: Rogue Core",
+      "url": "https://store.steampowered.com/app/2605790/"
+    },
+    {
+      "nome": "Nintendo: Yoshi and the Mysterious Book",
+      "url": "https://www.nintendo.com/pt-br/store/products/yoshi-and-the-mysterious-book-switch-2/"
+    },
+    {
+      "nome": "PlayStation Blog: LEGO Batman",
+      "url": "https://blog.playstation.com/2026/05/05/lego-batman-legacy-of-the-dark-knight-hands-on-report/"
+    },
+    {
+      "nome": "PlayStation Blog: anúncio do LEGO Batman",
+      "url": "https://blog.playstation.com/?p=412924"
+    },
+    {
+      "nome": "Steam: LEGO Batman",
+      "url": "https://store.steampowered.com/app/2215200/"
+    },
+    {
+      "nome": "LEGO Batman, site oficial",
+      "url": "https://legobatmangame.com"
+    },
+    {
+      "nome": "PlayStation Blog: 007 First Light",
+      "url": "https://blog.playstation.com/2026/04/30/007-first-light-hands-on-report-using-stealth-action-and-charm-to-become-a-legendary-spy/"
+    },
+    {
+      "nome": "PlayStation Blog: elenco do 007 First Light",
+      "url": "https://blog.playstation.com/2025/09/03/watch-over-30-minutes-of-007-first-light-gameplay-launching-march-27-2026/"
+    },
+    {
+      "nome": "Engadget: 007 First Light no Switch 2",
+      "url": "https://engadget.com/gaming/nintendo/the-nintendo-switch-2-version-of-007-first-light-is-delayed-until-later-this-summer-151524487.html"
+    },
+    {
+      "nome": "Steam: 007 First Light",
+      "url": "https://store.steampowered.com/app/3768760/"
+    },
+    {
+      "nome": "Nintendo: Indiana Jones and the Great Circle",
+      "url": "https://www.nintendo.com/us/store/products/indiana-jones-and-the-great-circle-switch-2/"
+    },
+    {
+      "nome": "Steam: Indiana Jones and the Great Circle",
+      "url": "https://store.steampowered.com/app/2677660/"
+    },
+    {
+      "nome": "Engadget: Indiana Jones no Switch 2",
+      "url": "https://www.engadget.com/gaming/nintendo/indiana-jones-and-the-great-circle-is-coming-to-the-switch-2-203419271.html"
     }
   ],
   "subtitulos": [
-    { "antes": 2, "texto": "Começo de maio" },
-    { "antes": 4, "texto": "Meados do mês" },
-    { "antes": 6, "texto": "Fim do mês" }
+    {
+      "antes": 2,
+      "texto": "Começo de maio"
+    },
+    {
+      "antes": 5,
+      "texto": "De 12 a 14 de maio"
+    },
+    {
+      "antes": 7,
+      "texto": "De 19 a 22 de maio"
+    },
+    {
+      "antes": 11,
+      "texto": "Fim do mês"
+    },
+    {
+      "antes": 12,
+      "texto": "Menção honrosa"
+    }
   ],
   "corpo": [
-    "Maio de 2026 reuniu jogos de peso e indies para viciar, de Forza Horizon 6 a 007 First Light. Estes são os destaques do mês, em ordem de data, com as datas conferidas em 10 de outubro de 2026 nas listas do Flow Games.",
-    "No início do mês, Gambonanza mistura xadrez com a vibe de Balatro: um roguelike de tabuleiro em ritmo acelerado, em que o jogador monta um deck de gambitos que funcionam como trapaças e modificadores de xadrez, em partidas de cerca de 30 minutos para PC e celular. Em 5 de maio, Dead as Disco chegou em acesso antecipado no PC: um beat 'em up rítmico, que mistura a pancadaria de Hi-Fi Rush com o estilo de Sifu e adapta os combates às músicas que o jogador colocar.",
-    "Em 7 de maio chegou Mixtape, da Annapurna Interactive, com a pegada dos filmes adolescentes dos anos 90: três jovens a caminho da formatura, com memórias jogáveis de skate, stealth e voo, ao som de Smashing Pumpkins e Joy Division. Em 12 de maio, Directive 8020, da Supermassive Games, levou a antologia The Dark Pictures ao terror espacial, na Unreal Engine 5, com combate furtivo em tempo real e controle total da câmera.",
-    "Em 14 de maio, Subnautica 2 entrou em acesso antecipado no PC e no Xbox Series, por US$ 29,99. Na Unreal Engine 5, traz novos biomas oceânicos, construção de base aprimorada e o modo cooperativo para até quatro jogadores. Em 19 de maio saiu Forza Horizon 6, para PC e Xbox Series, em que a Playground Games levou o festival ao Japão, com uma Tóquio densa e iluminada de neon, o Monte Fuji ao fundo e montanhas de cerejeiras para o drift.",
-    "Em 20 de maio, Deep Rock Galactic: Rogue Core entrou em acesso antecipado no PC: um spin-off roguelite cooperativo em que o jogador começa sem nada e evolui o equipamento entre sobrevivência, combate frenético e trabalho em equipe. Em 21 de maio chegou Yoshi and the Mysterious Book, no Switch 2, em que Yoshi explora um livro mágico em branco para ajudar o professor N. Igma, com gráficos de stop motion e de livro infantil, e totalmente em português.",
-    "Em 22 de maio, LEGO Batman: Legacy of the Dark Knight, da TT Games, levou o herói a uma Gotham refeita do zero, em mundo aberto vertical, com combate inspirado na série Arkham e passagem por todas as eras do Batman, do clássico ao de Pattinson. Saiu para PC, PS5 e Xbox Series.",
-    "Em 27 de maio, a IO Interactive, de Hitman, trouxe a volta de James Bond com 007 First Light: furtividade e gadgets de Hitman com ação cinematográfica na linha de Uncharted, em uma história de origem sombria de um jovem agente recém-recrutado pelo MI6. Segundo o Flow Games, o jogo vendeu mais de 4 milhões de cópias em três meses.",
-    "Entre as menções honrosas do mês está a versão para Switch 2 de Indiana Jones and the Great Circle, lançada em 12 de maio."
-  ]
+    "Estamos chegando ao meio do ano e maio de 2026 promete esvaziar a carteira. Tem corrida no Japão, James Bond novo, Batman de Lego, terror no espaço, mergulho em planeta alienígena e indie daqueles que viciam. Separei dez jogos, em ordem de data, e mais uma menção honrosa no fim. Os três primeiros já saíram; os outros estão a caminho.",
+    "O mês abriu em 1º de maio com Gambonanza, que é xadrez com a vibe viciante de Balatro. É um roguelike de tabuleiro, feito pela Blukulélé, em que a vitória não é dar xeque-mate: é capturar todas as peças do outro lado, e quem desperdiça lances vê o tabuleiro desmoronar. A graça está nos gambitos, mais de 150 modificadores que funcionam como trapaças e mudam as regras da partida. Também dá para melhorar casas do tabuleiro, guardar peças na reserva para soltar depois, encarar chefes e tentar a sorte em minijogos inspirados em pachinko e caça-níquel. Pelo que vi, são partidas de uns 30 minutos, do tamanho certo para jogar no intervalo. Saiu para PC, iOS e Android, com textos em português do Brasil. No lançamento, custava US$ 6,99 no celular e US$ 14,99 na Steam, com 35% de desconto nas duas primeiras semanas. Para mim, é o indie com mais cara de “só mais uma” da lista. Steam: https://store.steampowered.com/app/3509230/",
+    "Em 5 de maio, Dead as Disco chegou em acesso antecipado no PC, pela Steam e pela Epic. É um beat 'em up de ritmo que junta a pancadaria musical de Hi-Fi Rush com o estilo de Sifu: ataque, esquiva e combo entram na batida. O protagonista é Charlie Disco, um baterista lendário que volta dos mortos para acertar as contas com os antigos companheiros de banda, agora chamados de Ídolos, e descobrir quem o matou. Nesta primeira versão há quatro dos sete Ídolos, o primeiro arco da história, mais de 30 músicas e mais de 30 habilidades, além de placares para disputar com os amigos. O que eu acho mais legal é poder colocar as próprias músicas e ver o combate se adaptar a elas. O preço de lançamento era de US$ 24,99, com 20% de desconto por duas semanas, e há textos em português do Brasil. Cooperativo está nos planos para a versão completa. Steam: https://store.steampowered.com/app/3404260/",
+    "Em 7 de maio saiu Mixtape, publicado pela Annapurna Interactive e feito pela Beethoven & Dinosaur, de The Artful Escape. A pegada é de filme adolescente dos anos 90: três amigos na última noite juntos antes de cada um seguir o seu caminho, e uma fita que puxa memórias transformadas em fases. Numa hora se anda de skate, noutra se voa, se foge da polícia, se tiram fotos num parque abandonado ou se solta um show de fogos do banco de trás do carro. A trilha é o outro personagem: tem The Smashing Pumpkins, Joy Division, The Cure, Iggy Pop, Devo, Roxy Music e Siouxsie and the Banshees. Está no PC, PS5, Xbox Series e Switch 2, por US$ 19,99 na loja do Xbox, e entrou no Game Pass já no primeiro dia, no Ultimate e no PC Game Pass. Para mim, é o jogo para quem quer história e música boa em vez de dificuldade. Steam: https://store.steampowered.com/app/2582320/",
+    "Hora do terror. Em 12 de maio chega Directive 8020, o novo jogo da antologia The Dark Pictures, da Supermassive Games, que deixa o sobrenatural e vai para o espaço. A Terra está morrendo, a nave Cassiopeia cai em Tau Ceti f, a 12 anos-luz, e a tripulação descobre um organismo que copia as suas presas, então nem o colega ao lado é garantia. São cinco tripulantes jogáveis, entre eles a piloto Young, vivida por Lashana Lynch. Pela primeira vez na série há furtividade em tempo real: as criaturas reagem a som e luz. As escolhas continuam pesando, e o recurso Turning Points deixa voltar a decisões importantes; quem preferir joga no modo sem volta. Dá para jogar sozinho ou passar o controle entre até cinco pessoas no sofá, e o online vem depois, de graça. Sai para PC, PS5 e Xbox Series, com legendas em português do Brasil. Eu gosto dessa mudança de cenário, que lembra O Enigma de Outro Mundo. Steam: https://store.steampowered.com/app/2255370/",
+    "Em 14 de maio, o aguardadíssimo Subnautica 2 entra em acesso antecipado, no PC e no Xbox Series, também pelo Game Pass Ultimate e pelo PC Game Pass. A Unknown Worlds leva a sobrevivência submarina para um novo mundo alienígena: a nave colonizadora CICADA insiste que a missão tem de continuar, e quem ficou preso ali precisa se virar. É coletar recursos, fabricar equipamento, montar base, pilotar o submersível Tadpole e torcer para não cruzar com um leviatã. Feito na Unreal Engine 5, traz novos biomas oceânicos, construção de base aprimorada e o tão sonhado cooperativo para até quatro jogadores, que é opcional: dá para encarar tudo sozinho. O preço é de US$ 29,99, com textos em português do Brasil. Vale lembrar que é jogo em construção, e o estúdio estima ficar de dois a três anos em acesso antecipado, somando criaturas, áreas e história. Para mim, o cooperativo é a grande virada da série. Steam: https://store.steampowered.com/app/1962700/",
+    "Chegou o momento que todo mundo esperava: em 19 de maio sai Forza Horizon 6, e a Playground Games finalmente atendeu os fãs e levou o festival para o Japão. Tóquio é a maior área urbana que a série já teve, com bairros diferentes, neon, cruzamento de Shibuya e Torre de Tóquio, e fora dela há o Monte Fuji, estradas de montanha e cerejeiras para fazer muito drift. São cerca de 550 carros no lançamento, disputas de touge, encontros de carros, oito casas com garagem e um terreno grande para montar do seu jeito. Pela primeira vez, o mapa começa encoberto e vai se revelando conforme se dirige. Sai no Xbox Series e no PC, pela loja do Xbox e pela Steam, direto no Game Pass Ultimate, e quem comprar a edição Premium começa em 15 de maio. A versão de PS5 fica para depois, ainda em 2026. Na minha opinião, é o grande jogo do mês. Steam: https://store.steampowered.com/app/2483190/",
+    "No dia 20 é a vez do acesso antecipado de Deep Rock Galactic: Rogue Core, no PC, pela Steam. É um spin-off da Ghost Ship Games com o foco todo no roguelite: cada descida começa com o equipamento básico, e armas e habilidades vão ficando mais fortes ao longo da partida. Os anões agora são os Reclaimers, a tropa de elite mandada ao planeta Hoxxes IV para retomar minas que ficaram isoladas. Dá para jogar de um a quatro, com cinco classes: Guardian, Spotter, Falconer, Slicer e Retcon, esta última capaz de voltar no tempo para recuperar vida e munição. As cavernas são geradas a cada partida e o terreno é todo destrutível, com mais de 20 tipos de inimigo e três chefes. Há textos em português do Brasil, e o estúdio espera ficar de 18 a 24 meses em acesso antecipado. Para mim, é jogo para chamar os amigos, porque o forte é o trabalho em equipe. Steam: https://store.steampowered.com/app/2605790/",
+    "A grande aposta do primeiro semestre para o Switch 2 chega em 21 de maio: Yoshi and the Mysterious Book. O Professor N. Igma, um livro falante, cai na ilha dos Yoshis sem lembrar o que há nas próprias páginas, e o Yoshi entra nele para ajudar, enquanto Bowser Jr. e Kamek procuram alguma coisa ali dentro. O jogo é de plataforma, com um jeito de pesquisador: em cada habitat dá para observar as criaturas, engolir, arremessar ovos, carregar bichos com o rabo e descobrir como cada um reage. O visual lembra livro infantil e animação em stop motion, e é lindo. É exclusivo do Switch 2, para um jogador, e tem português do Brasil, o que faz diferença para criança jogar. Eu vejo esse Yoshi como uma vitrine do que o console novo consegue fazer, e é o tipo de jogo para curtir com calma, sem pressa de chegar ao fim.",
+    "Em 22 de maio sai LEGO Batman: Legacy of the Dark Knight, que quem foi à Gamescom pôde experimentar. A data era 29 e foi antecipada. A TT Games promete o maior jogo do Batman já feito, com Gotham refeita do zero em um mundo aberto vertical, para planar, usar o gancho e rodar de Batmóvel. A história passeia por várias eras do morcego, do clássico ao de Robert Pattinson, com Coringa, Pinguim, Duas-Caras, Hera Venenosa, Sr. Frio e Bane. São sete personagens jogáveis, entre eles Gordon, Robin, Mulher-Gato, Asa Noturna e Batgirl, e 100 trajes para colecionar. O combate bebe da série Arkham, e dá para jogar em dupla no mesmo sofá. Sai para PC, PS5 e Xbox Series, e na Steam aparece com dublagem em português do Brasil. Para mim, é o melhor pedido do mês para jogar em família. Steam: https://store.steampowered.com/app/2215200/",
+    "Em 27 de maio, a IO Interactive, famosa por Hitman, traz a ambiciosa volta de James Bond aos games com 007 First Light. É uma história de origem sombria: Bond ainda é um jovem tripulante da Marinha britânica que, depois de um ato de coragem, é recrutado pelo MI6. Patrick Gibson vive o agente, e Lennie James é Greenway, o mentor. A mistura é de furtividade e engenhocas à la Hitman com ação cinematográfica e narrativa no estilo de Uncharted: dá para ouvir conversas, blefar, hackear, cortar coisas com o laser do relógio, sair no soco, atirar e dirigir em perseguições. Sai para PC, PS5 e Xbox Series, com legendas em português do Brasil e vozes em inglês. A versão de Switch 2 ficou para depois, prometida para o verão do hemisfério norte. É um dos que eu mais quero ver, pela mão do estúdio em fases com vários caminhos. Steam: https://store.steampowered.com/app/3768760/",
+    "A menção honrosa vai para Indiana Jones and the Great Circle, que chega ao Switch 2 em 12 de maio. O jogo saiu em dezembro de 2024 no PC e no Xbox e em abril de 2025 no PS5, e agora é o primeiro publicado pelo Xbox feito para o console novo da Nintendo. Desenvolvido pela MachineGames, ele se passa em 1937, entre Os Caçadores da Arca Perdida e A Última Cruzada. A visão é em primeira pessoa, e o chicote serve para tudo: distrair, desarmar, brigar e atravessar lugares. Tem furtividade, pancadaria, tiro quando a coisa aperta e muito quebra-cabeça, alternando áreas abertas e trechos mais guiados. A versão de Switch 2 dá para jogar na TV ou no modo portátil e tem português do Brasil. Para quem só tem o Nintendo e ficou olhando de longe, é uma ótima chance de pegar uma aventura de peso.",
+    "Muito jogo bom para um mês só, né? Dá para escolher entre acelerar no Japão, virar espião, montar base no fundo do mar ou passar a noite no xadrez trapaceiro. Qual desses você está mais ansioso para jogar?"
+  ],
+  "atualizado": "2026-12-07"
 }

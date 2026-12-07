@@ -3,7 +3,7 @@
   "categoria": "lancamentos",
   "publicado": "2026-08-31",
   "titulo": "Lançamentos de setembro de 2026: Wolverine e Dawnwalker",
-  "resumo": "Setembro de 2026 teve Marvel's Wolverine, The Blood of Dawnwalker, Silent Hill Townfall, Control Resonant e Onimusha. Datas conferidas.",
+  "resumo": "Wolverine, Dawnwalker, Onimusha, Silent Hill e mais 10 jogos de setembro de 2026, com datas e plataformas. O que mais é a minha cara é Silent Hill.",
   "tags": [
     "Marvel's Wolverine",
     "The Blood of Dawnwalker",
@@ -12,36 +12,169 @@
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Flow Games",
-      "url": "https://flowgames.gg/lancamentos-de-jogos-de-setembro-de-2026-lista/"
+      "nome": "Steam: Crimson Moon",
+      "url": "https://store.steampowered.com/app/4317690/"
     },
     {
-      "nome": "Flow Games",
-      "url": "https://flowgames.gg/onimusha-way-of-the-sword-finalmente-ganha-data-demo/"
+      "nome": "Steam: The Blood of Dawnwalker",
+      "url": "https://store.steampowered.com/app/3751260/"
     },
     {
-      "nome": "Flow Games",
-      "url": "https://flowgames.gg/que-horas-silent-hill-townfall-sera-liberado-brasil/"
+      "nome": "Steam: Onimusha: Way of the Sword",
+      "url": "https://store.steampowered.com/app/2638890/"
     },
     {
-      "nome": "Gematsu",
-      "url": "https://www.gematsu.com/2026/06/nivalis-nights-launches-september-29"
+      "nome": "Steam: NBA 2K27",
+      "url": "https://store.steampowered.com/app/4356430/"
+    },
+    {
+      "nome": "Steam: Halloween: The Game",
+      "url": "https://store.steampowered.com/app/3219630/"
+    },
+    {
+      "nome": "Steam: Aniimo",
+      "url": "https://store.steampowered.com/app/4126040/"
+    },
+    {
+      "nome": "Steam: ENDLESS Legend 2",
+      "url": "https://store.steampowered.com/app/3407390/"
+    },
+    {
+      "nome": "Steam: The Grinch 2: Saving Christmas",
+      "url": "https://store.steampowered.com/app/3470930/"
+    },
+    {
+      "nome": "Steam: Dune: Awakening",
+      "url": "https://store.steampowered.com/app/1172710/"
+    },
+    {
+      "nome": "Steam: CONTROL Resonant",
+      "url": "https://store.steampowered.com/app/3669870/"
+    },
+    {
+      "nome": "Steam: SILENT HILL: Townfall",
+      "url": "https://store.steampowered.com/app/1636440/"
+    },
+    {
+      "nome": "Steam: EA SPORTS FC 27",
+      "url": "https://store.steampowered.com/app/4080220/"
+    },
+    {
+      "nome": "Steam: Nivalis Nights",
+      "url": "https://store.steampowered.com/app/1488490/"
+    },
+    {
+      "nome": "PlayStation Blog: Marvel's Wolverine",
+      "url": "https://blog.playstation.com/2026/06/02/marvels-wolverine-new-gameplay-story-details-from-state-of-play/"
+    },
+    {
+      "nome": "PlayStation Blog: história de Wolverine",
+      "url": "https://blog.playstation.com/2026/07/23/marvels-wolverine-story-trailer-new-art-composer-details-and-more/"
+    },
+    {
+      "nome": "Game Informer: Crimson Moon",
+      "url": "https://gameinformer.com/2026/08/04/action-rpg-crimson-moon-joins-busy-september-release-calendar"
+    },
+    {
+      "nome": "Bandai Namco: The Blood of Dawnwalker",
+      "url": "https://en.bandainamcoent.eu/dawnwalker/news/the-blood-of-dawnwalker-will-launch-september-3-rebel-wolves-revealed-key-details"
+    },
+    {
+      "nome": "Game Informer: Rebel Wolves",
+      "url": "https://gameinformer.com/2022/02/16/ex-witcher-3-cyberpunk-2077-developers-form-new-studio-rebel-wolves-to-develop-next-gen"
+    },
+    {
+      "nome": "Comunicado da Capcom (Antara)",
+      "url": "https://en.antaranews.com/amp/news/417977/onimusha-way-of-the-sword-set-to-release-on-september-25-2026"
+    },
+    {
+      "nome": "Game Informer: nova data de Onimusha",
+      "url": "https://gameinformer.com/2026/07/02/onimusha-way-of-the-sword-will-now-launch-three-weeks-early"
+    },
+    {
+      "nome": "Game Informer: capas de NBA 2K27",
+      "url": "https://gameinformer.com/2026/07/22/nba-2k27-cover-athletes-revealed-alongside-roadmap-to-launch"
+    },
+    {
+      "nome": "PlayStation Blog: Halloween",
+      "url": "https://blog.playstation.com/?p=409883"
+    },
+    {
+      "nome": "GamingTrend: anúncio de Halloween",
+      "url": "https://gamingtrend.com/news/new-halloween-game-coming-from-illfonic/"
+    },
+    {
+      "nome": "Game Informer: data de Aniimo",
+      "url": "https://gameinformer.com/gamescom-2026/2026/08/25/aniimo-a-pokemon-inspired-creature-collector-gets-a-september-release-date"
+    },
+    {
+      "nome": "Bandai Namco: The Grinch 2",
+      "url": "https://en.bandainamcoent.eu/the-grinch/news/the-grinch-returns-new-3d-adventure-filled-humour-adventure-and-christmas-cheer"
+    },
+    {
+      "nome": "PlayStation Blog: Dune: Awakening",
+      "url": "https://blog.playstation.com/2026/07/02/what-dune-awakening-brings-to-playstation-5-sept-22/"
+    },
+    {
+      "nome": "Dune: Awakening, data nos consoles",
+      "url": "https://duneawakening.com/news/console-date-and-single-player-announced/"
+    },
+    {
+      "nome": "Remedy: data de Control Resonant",
+      "url": "https://www.remedygames.com/article/control-resonant-launches-worldwide-on-september-24"
+    },
+    {
+      "nome": "PlayStation Blog: Control Resonant",
+      "url": "https://blog.playstation.com/2025/12/11/control-resonant-brings-a-new-paranatural-crisis-to-ps5-out-2026/"
+    },
+    {
+      "nome": "Konami: Silent Hill: Townfall",
+      "url": "https://www.konami.com/games/us/en/topics/3265/"
+    },
+    {
+      "nome": "EA: edições e data do FC 27",
+      "url": "https://www.ea.com/games/ea-sports-fc/fc-27/news/fc-27-editions-and-release-dates"
+    },
+    {
+      "nome": "Wccftech: Nivalis Nights",
+      "url": "https://wccftech.com/nivalis-nights-release-date-ion-lands-505-games/"
     }
   ],
   "subtitulos": [
-    { "antes": 2, "texto": "Começo de setembro" },
-    { "antes": 5, "texto": "Meados do mês" },
-    { "antes": 7, "texto": "Fim do mês" }
+    {
+      "antes": 2,
+      "texto": "De 1º a 4 de setembro"
+    },
+    {
+      "antes": 6,
+      "texto": "De 8 a 17 de setembro"
+    },
+    {
+      "antes": 10,
+      "texto": "De 18 a 22 de setembro"
+    },
+    {
+      "antes": 12,
+      "texto": "De 24 a 29 de setembro"
+    }
   ],
   "corpo": [
-    "Setembro de 2026 teve um calendário cheio, de Marvel's Wolverine a Control Resonant, passando por um RPG de vampiro e um simulador de vida cyberpunk. Estas são as principais datas, em ordem, conferidas em 10 de outubro de 2026 nas listas do Flow Games.",
-    "Em 1º de setembro saiu Crimson Moon, RPG de ação em clima sombrio, para jogar sozinho ou com um amigo, com preço bem mais em conta que o resto da lista. Em 3 de setembro chegou The Blood of Dawnwalker, da Rebel Wolves, estúdio novo fundado pelo diretor de The Witcher 3, que também trabalhou em Cyberpunk 2077: o jogador é humano de dia e vampiro à noite, e tem que lidar com as duas vidas. Saiu para PC, PS5 e Xbox Series.",
-    "Em 4 de setembro chegou Onimusha: Way of the Sword, da Capcom, para PC, PS5, Xbox Series e Switch 2. A data original era 25 de setembro, e a Capcom antecipou o lançamento em três semanas, em 2 de julho de 2026. Um guerreiro do Japão feudal enfrenta demônios chamados Oni, com uma espada na mão e golpes de animações dinâmicas. A franquia passou de 9 milhões de cópias, mas ficou anos sem jogo novo.",
-    "No mesmo dia chegou NBA 2K27, para PC, PS5, Xbox Series e Switch 2, sem versões para PS4 e Xbox One, com Victor Wembanyama, Derrick Rose e Caitlin Clark na capa. Em 8 de setembro, Halloween The Game, terror multiplayer assimétrico em que um jogador controla Michael Myers e os outros tentam fugir, feito pelo mesmo estúdio do jogo de Sexta-Feira 13.",
-    "Em 15 de setembro saiu Marvel's Wolverine, exclusivo do PS5, feito pelo mesmo estúdio do Homem-Aranha, mas bem diferente: tem classificação para maiores de 18 anos, com muito sangue e uso da garra. O jogo foi anunciado em 2021. No dia seguinte, Aniimo, um RPG de ação em mundo aberto em que o jogador captura e coleciona criaturas, como um Pokémon de combate em ação, chegou a quase todas as plataformas, inclusive ao celular.",
-    "Em 17 de setembro saiu Endless Legend 2, sequência do jogo de estratégia de 2014, direto do acesso antecipado, e em 18 de setembro, The Grinch 2: Saving Christmas, um jogo do Grinch de Natal em pleno setembro. Em 22 de setembro, Dune: Awakening, jogo de sobrevivência multiplayer ambientado no universo de Duna, com o deserto, os vermes gigantes e a especiaria, chegou ao PS5, depois de sair no PC.",
-    "Em 24 de setembro saiu Control Resonant, sequência de Control, em que o jogador controla Dylan, irmão de Jesse, enquanto investiga fenômenos paranormais em uma organização secreta. Faz parte do Remedy Connected Universe, o universo compartilhado dos jogos da Remedy, mas não exige ter jogado os outros. No mesmo dia chegou Silent Hill Townfall, para PC e PS5, que muda a série para a primeira pessoa, o que divide os fãs.",
-    "Em 25 de setembro saiu EA Sports FC 27, o antigo FIFA, com o modo Ultimate Team, em que se monta o time com cartas compradas com dinheiro de verdade. É uma das franquias mais vendidas da história e, em ano de Copa do Mundo, um dos lançamentos mais aguardados do ano, mesmo para quem não é gamer.",
-    "Em 29 de setembro chegou Nivalis Nights, da 505 Games e da Ion Lands, o estúdio de Cloudpunk, na Steam: um simulador de vida em uma cidade cyberpunk, com negócios que vão de barracas de macarrão a casas noturnas, bem mais calmo e sem muito neon. É o jogo mais cozy da lista, para quem gosta de Stardew Valley, The Sims e Supermarket Simulator."
-  ]
+    "Setembro de 2026 é daqueles meses em que a carteira pede socorro. Tem Wolverine só para maiores no PS5, um RPG de vampiro feito por gente que veio de The Witcher 3, a volta de Onimusha, terror em primeira pessoa em Silent Hill e os dois esportes de todo ano, basquete e futebol. Separei 14 lançamentos, em ordem de data, com plataformas, o que é cada um e o que eu espero deles.",
+    "Quem abre o mês, em 1º de setembro, é Crimson Moon, um RPG de ação de clima gótico da ProbablyMonsters. O jogador é um nefilim, metade humano e metade anjo, mandado para retomar Gildenarch, uma cidade tomada por demônios, mortos-vivos e vampiros. O combate é corpo a corpo e pesado, e a estrutura é de partidas: preparar o equipamento na base, entrar numa das áreas da cidade, enfrentar o chefe no fim e voltar mais forte. Não existe classe fixa; a combinação de armas, armaduras e bônus é que define o estilo. Dá para jogar sozinho ou com mais uma pessoa online. Sai para PS5, Xbox Series e PC, com português do Brasil na tela. O que mais me chama atenção é o preço: 19,99 dólares na edição básica, bem mais em conta que o resto da lista. Para mim, é um para deixar no radar. Steam: https://store.steampowered.com/app/4317690/",
+    "Em 3 de setembro chega The Blood of Dawnwalker, o primeiro jogo da Rebel Wolves. O estúdio é novo, mas foi fundado por Konrad Tomaszkiewicz, diretor de The Witcher 3, um dos RPGs mais elogiados da história, que também trabalhou em Cyberpunk 2077. A história se passa na Europa do século XIV, em plena peste. Coen é humano de dia e vampiro de noite, e precisa salvar a família das mãos do senhor vampiro que domina o vale. De dia vale a espada e a magia; de noite entram os poderes sobrenaturais. E o tempo é recurso: cada missão faz o relógio andar, então não dá para ajudar todo mundo. É um RPG de mundo aberto para um jogador, no PC, PS5 e Xbox Series, com legendas em português do Brasil. Para quem é fã de The Witcher, tem tudo para agradar, e a minha expectativa está lá no alto. Steam: https://store.steampowered.com/app/3751260/",
+    "Em 4 de setembro volta Onimusha, com Way of the Sword, da Capcom, a mesma casa de Resident Evil. A série começou em 2001, passou de 9,1 milhões de cópias e fazia mais de 20 anos que não ganhava um capítulo novo. A data original era 25 de setembro, e a empresa antecipou em três semanas. O protagonista é o samurai Miyamoto Musashi, numa Quioto do período Edo tomada por monstros chamados Genma, e o que dá força a ele é a Manopla Oni. O Oni, aliás, não é invenção do jogo: é uma figura clássica do folclore japonês, uma espécie de demônio ou ogro. O rosto de Musashi vem de Toshiro Mifune, o grande ator dos filmes de samurai. Sai para PC, PS5, Xbox Series e Switch 2, com dublagem em português do Brasil, e já tem demo para testar. Eu quero muito ver como ficou essa espada. Steam: https://store.steampowered.com/app/2638890/",
+    "Também em 4 de setembro sai NBA 2K27, o simulador de basquete que todo ano domina o gênero. A capa tem três nomes, um por edição: Victor Wembanyama, o fenômeno francês do San Antonio Spurs, na edição padrão; Caitlin Clark, estrela do Indiana Fever, na Deluxe; e Derrick Rose, o MVP mais jovem da história da liga, na Ultra. No modo de carreira, pela primeira vez dá para atravessar a história da NBA e encarar lendas de cinco eras. Voltam também o MyTEAM, de montar o time com cartas de jogadores da NBA e da WNBA, e o MyNBA, de administrar a franquia. Sai para PC, PS5, Xbox Series e Switch 2, com texto em português do Brasil; PS4 e Xbox One ficam de fora. Para mim, ver Clark com uma capa só dela mostra o quanto o basquete feminino cresceu. Steam: https://store.steampowered.com/app/4356430/",
+    "Em 8 de setembro chega Halloween: The Game, terror multiplayer assimétrico inspirado no filme de 1978. Um jogador veste a máscara de Michael Myers e sai caçando os moradores de Haddonfield; até quatro outros fazem os heróis da cidade, que precisam avisar os vizinhos, chamar a polícia, juntar armas improvisadas e tirar todo mundo de lá. Dá para derrubar o Michael e ganhar tempo, mas matar, não. Com polícia suficiente, ele pode ser detido. Quem prefere jogar sozinho tem um modo história que mostra a noite do filme pelos olhos do assassino. Sai para PC, PS5 e Xbox Series, com texto em português do Brasil. O estúdio é a IllFonic, a mesma do jogo de Sexta-Feira 13, então tem receita testada por trás. Se a polícia e os vizinhos reagirem bem como prometem, cada partida pode virar um filme diferente. Steam: https://store.steampowered.com/app/3219630/",
+    "Em 15 de setembro sai o jogo que muita gente espera desde 2021, quando foi anunciado: Marvel's Wolverine, exclusivo do PS5. É da Insomniac, o mesmo estúdio do Homem-Aranha, mas não vá achando que são parecidos. Este é para maiores de 18 anos, e o próprio estúdio descreve a aventura como brutal e violenta: muito sangue e muita garra. É um jogo para um jogador, com história original. Logan está atrás de mutantes capturados por mercenários cibernéticos, cruza o caminho de Jean Grey, que luta ao lado dele com telecinese, e ainda tem pela frente o Tentáculo e a Lady Letal. Cada golpe e cada aparada enchem a barra de fúria, que libera ataques mais fortes ou aciona o fator de cura. Tem até perseguição de moto na estrada. O preço lá fora é de 69,99 dólares. Para mim, vai ser matança pura, como o personagem pede.",
+    "Em 16 de setembro chega Aniimo, um RPG de mundo aberto da Pawprint Studio em que se capturam e colecionam criaturas. Pensa num Pokémon em mundo aberto e com combate em ação. Os bichos aparecem conforme o ambiente, o clima e a hora do dia, a maioria pode evoluir, e o grande diferencial é que dá para se conectar a um deles e assumir o controle: voar, mergulhar, cavar, resolver quebra-cabeças e lutar na pele da própria criatura. Também há um trailer pessoal, um cantinho para plantar e decorar com os Aniimos, e um modo de disputa por ovos em equipes de três. É de graça, com compras dentro do jogo, e tem português do Brasil. Sai no dia 16 para PC, PS5 e Xbox Series, e em 23 de setembro para Android e iOS. Chegar até ao celular deve puxar muita gente nova. Steam: https://store.steampowered.com/app/4126040/",
+    "Em 17 de setembro, Endless Legend 2 sai do acesso antecipado e chega à versão 1.0. É a sequência de um jogo de estratégia de 2014 muito respeitado no gênero, feita pela Amplitude. Cada povo ergue cidades, cuida da economia, negocia e vai à guerra, com batalhas em turnos, num mundo coberto de oceano que vai mudando com o tempo e revelando terra nova para explorar. As facções jogam de formas bem diferentes, e dá até para montar a própria, misturando características. A versão completa traz os Sandshapers, a sexta facção principal, que querem transformar o planeta de volta num deserto, além de duas variações rebeldes e uma facção menor criada junto com a comunidade. É para PC, com português do Brasil, e já existe demo na Steam. É gênero de nicho, mas com fãs fiéis, e lançar a versão final mostra confiança do estúdio. Steam: https://store.steampowered.com/app/3407390/",
+    "Em 18 de setembro chega The Grinch 2: Saving Christmas, que na Steam brasileira aparece como O Grinch 2: Salvando o Natal. É um jogo de plataforma em 3D da Outright Games. Agora com o coração três vezes maior, o Grinch quer provar para os Quem que mudou, montando a árvore de Natal mais espetacular que a cidade já viu. Para isso é pular pela caverna dele, pela montanha gelada e por Quem-Lândia atrás de enfeites, usando engenhocas como patins-foguete, mochila a jato e um fazedor de bolas de neve. Dá para jogar sozinho ou em dupla no sofá, com a segunda pessoa no papel do cachorro Max. Sai para PC, PS4, PS5, Xbox Series e Switch, com texto em português do Brasil. Eu não apostaria tanto nele, e entra mais pela curiosidade: um jogo de Natal chegando em pleno setembro. Para jogar com criança, pode funcionar. Steam: https://store.steampowered.com/app/3470930/",
+    "Em 22 de setembro, Dune: Awakening chega ao PS5 e ao Xbox Series, mais de um ano depois de estrear no PC, em junho de 2025. É um jogo de sobrevivência em mundo aberto no planeta de Duna: procurar sombra, arrumar água, construir base, juntar especiaria, fabricar o próprio ornitóptero e fugir do verme da areia. A história parte de uma pergunta ótima: e se Paul Atreides nunca tivesse nascido? No mesmo dia entram, em todas as plataformas, o modo para um jogador, muito pedido, e o último ato da história. Quem preferir continua jogando online. Nos consoles vem tudo o que o PC ganhou nesse primeiro ano, o jogo entra no Xbox Game Pass e há texto em português do Brasil; o crossplay entre PC e consoles fica para depois. Com o terceiro filme nos cinemas em dezembro, para mim é um daqueles casos em que o cinema traz gente nova para os games. Steam: https://store.steampowered.com/app/1172710/",
+    "Em 24 de setembro sai Control Resonant, da Remedy, sequência de Control, de 2019, famoso pela arquitetura esquisita do prédio e pelos poderes de telecinese. Antes o jogo era da Jesse; agora quem joga é Dylan, o irmão dela, solto depois de anos preso pela agência secreta que investiga o paranormal. A crise saiu do prédio e tomou Manhattan, com a cidade se dobrando e a gravidade mudando de lado, e ele ainda procura a irmã. Virou um RPG de ação, com um sistema fundo de evolução e uma arma de combate corpo a corpo que muda de forma, de martelo a duas lâminas. Faz parte do universo compartilhado dos jogos da Remedy, quase como os filmes da Marvel, mas calma: não precisa ter jogado nada antes. Quem já jogou só vai pegar mais referências. Sai para PC, PS5 e Xbox Series, com dublagem em português do Brasil. Steam: https://store.steampowered.com/app/3669870/",
+    "No mesmo dia 24 chega Silent Hill: Townfall, para PS5 e PC, feito pelo estúdio escocês Screen Burn e publicado pela Konami com a Annapurna. Simon Ordell volta à ilha de St. Amelia, na Escócia de 1996, para consertar alguma coisa, e encontra uma cidade vazia debaixo da névoa. O rádio clássico da série virou uma televisãozinha de bolso, que capta sinais de perigo e pedaços da história. Dá para lutar, fugir ou se esconder, e há mais de um final. O ponto polêmico é a câmera: é o primeiro jogo completo da série em primeira pessoa, e isso divide os fãs. Pela gameplay mostrada, dá muito medo, porque fica tudo colado no rosto. Depois do remake de Silent Hill 2, muito bem recebido, acho bom ver a série tentando inovar. Se tem um jogo desta lista que é a minha cara, é este. Tem legendas em português do Brasil. Steam: https://store.steampowered.com/app/1636440/",
+    "Em 25 de setembro sai EA Sports FC 27, o antigo FIFA, que trocou de nome em 2023, quando a EA deixou de usar a marca. É daqueles que quase todo mundo já jogou pelo menos uma vez, sendo gamer ou não, e uma das franquias mais vendidas dos videogames. O modo mais famoso é o Ultimate Team, um álbum de figurinhas virtual em que se monta o time dos sonhos com cartas de jogadores. E aqui mora a polêmica: dá para gastar dinheiro de verdade em pacotes, sem saber o que vem dentro. Este ano há também o The Grounds, um ponto de encontro para jogar futebol online. Sai para PC, PS5, PS4, Xbox Series, Xbox One, Switch e Switch 2, com narração em português do Brasil, e terá uma versão Lite gratuita, para experimentar. Em ano de Copa, a procura tende a ser ainda maior. Steam: https://store.steampowered.com/app/4080220/",
+    "Fechando o mês, em 29 de setembro, chega Nivalis Nights, da ION LANDS, o estúdio de Cloudpunk, publicado pela 505 Games. É um simulador de vida numa cidade cyberpunk que vai do oceano até as nuvens. A pessoa começa com uma barraca de macarrão e pode crescer até ter restaurantes e casas noturnas, comprando ou cultivando os próprios ingredientes. Fora do trabalho dá para decorar apartamento, sair de barco para pescar, fazer amizades, namorar e disputar torneio de xadrez. Quem quiser jogar sujo pode sabotar a concorrência durante o toque de recolher, mas o troco vem. Sai para PC, com texto em português do Brasil. É o jogo mais relaxante da lista, bom para descansar da loucura dos vampiros e do Wolverine, e para quem gosta de Stardew Valley, The Sims e Supermarket Simulator. O nome antigo era só Nivalis. Steam: https://store.steampowered.com/app/1488490/",
+    "É muita variedade para um mês só: dá para ir de samurai a Grinch, de Michael Myers a barraca de macarrão. Meu conselho é escolher um ou dois com calma, porque a última semana, com Dune logo antes, Control, Silent Hill e EA FC quase juntos, vai apertar o tempo e o bolso."
+  ],
+  "atualizado": "2026-12-07"
 }
