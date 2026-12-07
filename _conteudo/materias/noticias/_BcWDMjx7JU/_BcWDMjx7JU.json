@@ -19,15 +19,40 @@
       "url": "https://gamedeveloper.com/business/valve-warns-of-slower-steam-approval-process-due-to-flood-of-new-games"
     },
     {
-      "nome": "God Is a Geek",
-      "url": "https://godisageek.com/2026/11/steam-game-review-12-business-days/"
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/software/platforms/epic-games-chief-tim-sweeney-claims-valve-has-held-gaming-back-for-years/"
     }
   ],
   "assunto": "steam-clones-e-ia",
   "corpo": [
-    "A Valve admitiu, numa atualização do Steamworks de 3 de novembro de 2026, que está atrasada na aprovação de jogos na Steam. Ela diz que costuma testar cada versão de jogo em 3 a 5 dias, mas que agora está levando até 12 dias úteis. Segundo a empresa, boa parte do atraso vem de ter que revisar jogos de novo: a versão chega com problema, volta para o desenvolvedor e precisa ser revisada outra vez.",
-    "A Valve também contou uma curiosidade: às vezes revisa versões que nunca foram jogadas pela Steam. Por isso criou novas listas de verificação, como testar o jogo pela Steam por pelo menos cinco minutos, confirmar que o salvamento na nuvem e as conquistas funcionam e ter ao menos cinco imagens de gameplay na página da loja. A empresa diz que vêm mais mudanças no processo.",
-    "Nem todo mundo está tranquilo: desenvolvedores relatam esperas de até 20 dias, e alguns dizem que não conseguem falar com a Valve. A empresa cita um aumento significativo de envios nos últimos meses, sem dar números. O PC Gamer acha que a causa é a enxurrada de jogos feitos às pressas com IA, mas a Valve não confirmou isso.",
-    "Para mim, a Valve veio com transparência depois da crítica recente do CEO da Epic, Tim Sweeney, de que a Steam atrasou os games. A ligação é leitura minha: ele falou de inovação, não da fila de aprovação. Não acho o atraso ruim: é um sistema de qualidade em que o desenvolvedor precisa testar o jogo. Pelo que entendi, a revisão é técnica e não julga se o jogo é bom, e suspeito que, com tanta IA no desenvolvimento, muita gente nem testa o jogo manualmente."
-  ]
+    "Tem jogo pronto perdendo a data de lançamento porque está parado na fila da Steam. E o que me chamou atenção é que a Valve não fingiu que estava tudo bem: numa atualização para desenvolvedores, publicada em 3 de novembro de 2026, ela admitiu o atraso e explicou parte do motivo.",
+    "Normalmente, a empresa testa cada versão de jogo em 3 a 5 dias. Agora, diz que está um pouco atrasada e pode levar até 12 dias úteis. Boa parte disso, segundo a Valve, vem de ter que revisar o mesmo jogo de novo: a versão chega com problema, volta para o desenvolvedor e entra outra vez na fila.",
+    "A resposta foi uma série de listas de verificação para o jogo passar de primeira. Entre os pedidos estão rodar o jogo pela Steam por pelo menos cinco minutos, conferir salvamento na nuvem e conquistas e colocar no mínimo cinco imagens de gameplay na página da loja.",
+    "E veio uma revelação curiosa: às vezes a Valve recebe versões que nunca foram jogadas pela própria Steam. O jogo até roda quando o desenvolvedor abre o executável direto, mas pode falhar para quem instala pela loja. A empresa diz que mais mudanças no processo estão a caminho.",
+    "Para quem está esperando, a história é menos tranquila. O PC Gamer ouviu relatos de pedidos sem resposta depois de até 20 dias. Um desses desenvolvedores, de Cubic Earth, contou que tinha mais de 6 mil listas de desejos, não conseguia falar com a Valve e perdeu todo o embalo.",
+    "Já o Game Developer cita o caso de Wheel Make It, reprovado porque os testadores não descobriram como ativar o modo local para duas pessoas, que usa o mesmo teclado.",
+    "Sobre a causa, a Valve fala apenas em um aumento significativo de envios nos últimos meses, sem culpar ninguém. Tanto o PC Gamer quanto o Game Developer desconfiam da enxurrada de jogos feitos às pressas com inteligência artificial. É uma suspeita razoável, mas a empresa não confirmou isso.",
+    "A transparência vem pouco depois de o CEO da Epic, Tim Sweeney, afirmar que a Valve atrasou os games por anos. A ligação é leitura minha: a crítica dele era sobre o Steamworks prender os jogadores num ambiente fechado, sem conversar com outras plataformas, e não sobre a fila de aprovação.",
+    "Eu não acho esse atraso necessariamente ruim. Um sistema que obriga o desenvolvedor a testar o próprio jogo protege quem compra. Pelo que entendi, a revisão é técnica e não julga se o jogo é bom, e suspeito que, com tanta IA no desenvolvimento, muita gente nem testa manualmente o que está enviando.",
+    "Dito isso, esperar semanas sem resposta é pesado para um estúdio pequeno que já anunciou a data. Cobrar mais cuidado de quem envia está certo; a Valve só precisa fazer a parte dela e avisar em que pé cada pedido está."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Quanto tempo está levando"
+    },
+    {
+      "antes": 5,
+      "texto": "Quem está na fila"
+    },
+    {
+      "antes": 7,
+      "texto": "IA e a crítica da Epic"
+    },
+    {
+      "antes": 9,
+      "texto": "O que eu penso"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -1,0 +1,3 @@
+img-1_news.xbox.com.jpg: Logo do Xbox 360
+img-2_news.xbox.com.jpg: Arte oficial do Xbox com várias capas de jogos de Xbox 360 retrocompatíveis
+img-3_store.steampowered.com.jpg: Marcus Fenix com a Lancer em Gears of War: Reloaded, remasterização do clássico do Xbox 360

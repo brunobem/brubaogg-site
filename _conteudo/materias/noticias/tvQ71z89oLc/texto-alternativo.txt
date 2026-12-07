@@ -4,3 +4,6 @@
 
 Card.png: Carro esportivo azul-claro diante de uma orla com prédios ao fundo, com a logo de GTA 6. Texto na arte: "CARROS".
 Thumb.png: Carro esportivo azul-claro diante de uma orla com prédios ao fundo, com a logo de GTA 6. Texto na arte: "CARROS".
+img-1_rockstargames.com.jpg: Grotti Cheetah branco de GTA 6, com faixas vermelhas e faróis acesos, estacionado num piso de tijolos ao entardecer.
+img-2_rockstargames.com.jpg: Traseira do Grotti Cheetah branco em GTA 6, com lanternas redondas, rodas prateadas e placa de Leonida.
+img-3_rockstargames.com.jpg: Personagem de GTA 6 num pátio de oficina, falando ao telefone, cercado de carros esportivos clássicos.

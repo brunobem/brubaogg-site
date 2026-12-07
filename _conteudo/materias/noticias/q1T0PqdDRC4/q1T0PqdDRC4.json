@@ -3,32 +3,49 @@
   "categoria": "noticias",
   "publicado": "2026-09-25",
   "titulo": "Produtor de Resident Evil prepara um novo Silent Hill",
-  "resumo": "Roy Lee, produtor do novo Resident Evil, desenvolve um projeto de Silent Hill, ainda sem diretor, elenco ou formato definido, segundo o WSJ.",
+  "resumo": "Roy Lee, produtor do novo Resident Evil, prepara um projeto de Silent Hill. Não gosto muito de adaptação que se afasta demais do jogo.",
   "tags": [
     "Silent Hill"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/the-producer-of-zach-creggers-resident-evil-and-weapons-is-reportedly-working-on-a-new-silent-hill-film/"
-    },
-    {
-      "nome": "Hypebeast",
-      "url": "https://hypebeast.com/2026/9/silent-hill-film-reboot-in-development-roy-lee-resident-evil-producer"
-    },
-    {
-      "nome": "Dark Horizons",
-      "url": "https://www.darkhorizons.com/?p=194699"
-    },
-    {
       "nome": "Dexerto",
       "url": "https://www.dexerto.com/resident-evil/silent-hill-revival-in-the-works-from-resident-evil-producer-3412424/"
+    },
+    {
+      "nome": "Film Stories",
+      "url": "https://filmstories.co.uk/news/resident-evil-producer-roy-lee-is-planning-a-new-silent-hill-movie/"
     }
   ],
   "corpo": [
-    "Roy Lee, produtor do novo filme de Resident Evil, dirigido por Zach Cregger, está desenvolvendo um projeto de Silent Hill, segundo um perfil do produtor publicado pelo Wall Street Journal. O projeto está no começo: não há diretor nem elenco, e as reportagens divergem sobre se será um filme ou uma série. Lee disse pouco sobre os planos.",
-    "Segundo o perfil, Lee tem cerca de 20 adaptações de jogos em desenvolvimento ou produção, entre elas Silent Hill, God of War e Battlefield. Resident Evil teve abertura de US$ 108,3 milhões no mundo, com US$ 60 milhões nos Estados Unidos e no Canadá. O Silent Hill mais recente, Return to Silent Hill, de janeiro de 2026, arrecadou US$ 47,9 milhões com orçamento de US$ 23 milhões, e Lee não teve envolvimento.",
-    "Se Lee fizer com Silent Hill o que fez com Resident Evil, os fãs vão ficar tristes, mas será um ótimo filme de terror, digo. A minha opinião, porém, é que não gosto muito: adaptações que fogem bastante da história do jogo e ainda assim fazem sucesso abrem um pretexto para a produção de mais filmes assim."
-  ]
+    "Se o novo Resident Evil fez sucesso mesmo andando por um caminho próprio, o que impede Hollywood de repetir a receita com Silent Hill? Essa é a minha preocupação com a notícia: Roy Lee, um dos produtores do filme de Zach Cregger, está trabalhando num novo projeto de Silent Hill. Quem contou foi o próprio Lee ao Wall Street Journal, num perfil sobre a carreira dele.",
+    "Antes que alguém imagine um trailer chegando, calma. O projeto está bem no começo. Lee não quis dizer quem vai dirigir nem deu detalhes, e não há elenco, história ou data. Nem o formato está claro: pode ser um filme ou uma série. Também não há confirmação de que Cregger esteja envolvido.",
+    "O que dá peso à notícia é o momento. Resident Evil estreou em 18 de setembro e, pelas estimativas, abriu com US$ 108,3 milhões no mundo no primeiro fim de semana, sendo US$ 60 milhões nos Estados Unidos e no Canadá. É a maior estreia da franquia nesse mercado. Quando um filme de jogo começa assim, o telefone do produtor não para.",
+    "E Lee não está parado. Ele teria cerca de 20 adaptações de jogos entre desenvolvimento e produção, para cinema e TV, incluindo God of War e Battlefield. No terror, o currículo dele é forte, com trabalhos como Weapons, Barbarian e Hokum. Ou seja, de filme de susto o homem entende.",
+    "Silent Hill já tentou a sorte nas telas três vezes. O primeiro filme saiu em 2006, dividiu a crítica, mas ganhou um público fiel. A continuação, Silent Hill: Revelation, veio em 2012. Em janeiro deste ano chegou Return to Silent Hill, que também dividiu opiniões e arrecadou US$ 47,9 milhões no mundo, com orçamento de US$ 23 milhões. Lee não teve nada a ver com esse último.",
+    "Do lado dos jogos, a marca está viva. A série começou em 1999, já soma oito jogos principais, e Silent Hill: Townfall acabou de sair, levando o personagem Simon para uma ilha na Escócia. É um bom momento para a Konami ter o nome circulando em várias frentes, e um projeto para as telas entra bem nisso.",
+    "Se Lee fizer com Silent Hill o que fez com Resident Evil, acho que os fãs vão ficar tristes, mas vai sair um ótimo filme de terror. As duas coisas podem ser verdade ao mesmo tempo. Dá para sentar no cinema, tomar susto, sair satisfeito e ainda assim sentir que aquilo não era a história que você jogou.",
+    "A minha opinião é que não gosto muito desse caminho. Quando uma adaptação foge bastante da história do jogo e mesmo assim faz sucesso, ela vira pretexto para produzir mais filmes desse jeito. O estúdio olha a bilheteria e conclui que o nome na capa basta, que o resto pode ser inventado.",
+    "E Silent Hill é uma franquia delicada para isso. O terror dela não está só no monstro que aparece no corredor, está na neblina, no incômodo e no que a cidade revela sobre quem entra nela. Trocar isso por correria seria perder a alma. Vou acompanhar, principalmente para saber quem vai dirigir, porque é essa escolha que deve mostrar o tamanho do respeito pelo material original."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que se sabe até agora"
+    },
+    {
+      "antes": 3,
+      "texto": "O peso de Resident Evil"
+    },
+    {
+      "antes": 5,
+      "texto": "O histórico de Silent Hill nas telas"
+    },
+    {
+      "antes": 7,
+      "texto": "O que eu espero disso"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

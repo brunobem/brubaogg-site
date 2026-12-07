@@ -4,30 +4,51 @@
   "publicado": "2026-11-02",
   "publicar_em": "2026-11-07T15:00:00-03:00",
   "titulo": "Death Stranding Isolations: anime ganha primeiro teaser",
-  "resumo": "Death Stranding Isolations, anime do universo de Kojima, ganhou teaser e chega ao Disney+ em 2027. Fiquei animado e provavelmente vou assinar.",
+  "resumo": "Death Stranding Isolations, anime no universo de Kojima, ganhou teaser e chega ao Disney+ em 2027. Fiquei animado e provavelmente vou assinar.",
   "tags": [
     "Death Stranding Isolations"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "IGN Brasil",
-      "url": "https://br.ign.com/death-stranding-isolations/157179/death-stranding-isolations-primeiro-anime-do-game-de-hideo-kojima-ganha-teaser"
-    },
-    {
       "nome": "Inven Global",
       "url": "https://www.invenglobal.com/articles/27940/death-stranding-anime-to-stream-exclusively-on-disney-in-2027"
     },
     {
-      "nome": "Dot Esports",
-      "url": "https://dotesports.com/death-stranding/news/death-stranding-isolations-anime-2027"
+      "nome": "Kojima Productions",
+      "url": "https://www.kojimaproductions.jp/en/node/306"
+    },
+    {
+      "nome": "Engadget",
+      "url": "https://www.engadget.com/2302296/the-death-stranding-animes-first-teaser-trailer-arrives-ahead-of-its-disney-debut/"
     }
   ],
   "corpo": [
-    "A Kojima Productions revelou o primeiro teaser de Death Stranding Isolations, anime do universo de Death Stranding, na festa de 10 anos do estúdio, em Tóquio. A série chega em 2027, exclusivamente ao Disney+ ou a outros serviços da Disney, sem data exata. O teaser mostra elementos do jogo e a protagonista, uma garota loira que vive isolada desde o Death Stranding e prefere continuar assim. A frase do teaser já pesa: minha mãe virou uma cratera.",
-    "O anime é uma história nova no mesmo universo, passada na América do Norte logo depois de o Sam reconectar o continente pela Rede Quiral. A comunicação volta, mas traz novos problemas para quem tenta reconstruir a vida. Além da garota, o elenco inclui um idoso que conecta pessoas de formas pouco comuns, uma soldado presa em conflitos que se repetem e um menino com seus próprios problemas.",
-    "Takayuki Sano dirige, Tow Ubukata assina o roteiro, a animação é da E&H Production e o design dos personagens é de Ilya Kuvshinov. Hideo Kojima é produtor executivo. A série foi anunciada em novembro de 2025.",
-    "Fiquei super animado, porque eu nem sabia que Death Stranding ia ganhar um anime. Pelo que entendi, ele não tem relação direta com a história do jogo, mas se passa no mesmo universo, e quero ver como vão explorá-lo. O lado triste é que sai no Disney+, que eu não assino, mas provavelmente vou assinar por causa do universo.",
-    "Tenho uma teoria, sem nenhuma confirmação: pelo título, Isolations, talvez a história se passe dentro daquelas bases fechadas do mundo de Death Stranding. O que se sabe é só que a protagonista vive isolada e prefere assim."
-  ]
+    "Eu nem sabia que Death Stranding ia ganhar um anime, então esse teaser me pegou de surpresa, e do melhor jeito. O que mais me anima é a chance de ver aquele mundo por outros olhos, longe das entregas do Sam. A série se chama Death Stranding Isolations e está prevista para 2027, no Disney+, ainda sem dia marcado. A parceria com a Disney já tinha sido anunciada no ano passado, e agora o projeto ganhou nome definitivo e imagens.",
+    "A Kojima Productions mostrou o vídeo em 30 de outubro, na comemoração dos 10 anos do estúdio, em Tóquio. São cerca de 45 segundos, com um carregador olhando para uma cratera gigante, marcas de mãos pretas e uma garota loira que acorda assustada de um pesadelo com as EPs, as criaturas hostis do jogo. A frase que acompanha já pesa: minha mãe virou uma cratera.",
+    "Segundo o estúdio, é uma história totalmente nova, separada da dos jogos, mas no mesmo universo. Ela se passa na América do Norte, logo depois de o Sam reconectar o continente pela Rede Quiral. As conexões voltam, só que trazem consequências que ninguém previa, e a série acompanha gente que segue um caminho diferente do escolhido por Sam e pela Bridges.",
+    "No centro está a garota, que cresceu isolada, passou a preferir a solidão e cortou os laços com o mundo de fora, até o destino empurrá-la para um lugar que ela não reconhece. Também aparecem um velho sábio que conecta pessoas por um método fora do comum, uma soldado presa num ciclo de guerra e um menino revoltado com a própria vida. O estúdio fala ainda em um rapaz e uma moça que partem numa aventura.",
+    "A direção é de Takayuki Sano, o roteiro é de Tow Ubukata, o design original dos personagens é de Ilya Kuvshinov e Hideo Kojima é o produtor executivo. A animação, em 2D desenhado à mão, é da E&H Production, de Ninja Kamui. Não é o único projeto da franquia fora dos jogos: há também o filme animado Death Stranding Mosquito e um longa com atores ligado à A24.",
+    "Fiquei super animado. Gosto da ideia de não ser um resumo do jogo, porque Death Stranding tem um mundo estranho o bastante para render muitas histórias. Acompanhar pessoas comuns, que não são o herói da reconexão, pode mostrar o que esse isolamento fez com quem ficou do lado de dentro.",
+    "O lado chato é que sai no Disney+, que eu não assino. Provavelmente vou assinar por causa desse universo. E tenho uma teoria, sem nenhuma confirmação: pelo nome, Isolations, talvez boa parte da história comece dentro daquelas bases e abrigos fechados do mundo de Death Stranding. Por enquanto, o que se sabe é que a protagonista vive isolada e prefere assim."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que o teaser mostra"
+    },
+    {
+      "antes": 3,
+      "texto": "A história"
+    },
+    {
+      "antes": 5,
+      "texto": "Quem está fazendo"
+    },
+    {
+      "antes": 6,
+      "texto": "O que eu espero"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -4,7 +4,7 @@
   "publicado": "2026-11-02",
   "publicar_em": "2026-11-04T15:00:00-03:00",
   "titulo": "GTA 6 teria 210 GB no PS5, segundo vazamento",
-  "resumo": "Um perfil que costuma acertar tamanhos de jogos diz que o GTA 6 terá 210 GB no PS5. Não é oficial. Para mim, é grande, mas menos do que eu imaginava.",
+  "resumo": "Um vazamento diz que GTA 6 terá 210 GB no PS5. Não é oficial. É muito espaço, mas menos do que eu imaginava que o jogo ocuparia.",
   "tags": [
     "GTA 6"
   ],
@@ -15,18 +15,37 @@
       "url": "https://flowgames.gg/vazou-gta-6-deve-ter-210-gb-de-tamanho-download-ps5/"
     },
     {
-      "nome": "KeenGamer",
-      "url": "https://www.keengamer.com/articles/news/gta-6-file-size-is-reportedly-210-gb-on-ps5/"
-    },
-    {
       "nome": "TweakTown",
       "url": "https://www.tweaktown.com/news/114053/prepare-your-storage-gta-6-leaker-reveals-full-development-build-size/index.html"
     }
   ],
   "corpo": [
-    "O GTA 6 teria 210 GB de download no PS5, segundo o perfil PlayStation Game Size, no X, em 27 de outubro de 2026. O perfil costuma acertar o tamanho de jogos do console, mas não revelou a origem da informação, e nem a Rockstar nem a Sony confirmaram. O mesmo post cita pré-download em 12 de novembro e preço de US$ 79,99 na edição padrão. O lançamento é em 19 de novembro, no PS5 e no Xbox Series, e a versão de PC é esperada para o primeiro semestre de 2027.",
-    "O número é só do PS5. O tamanho no Xbox Series X e, principalmente, no Series S ainda não é conhecido. Para comparar, o Red Dead Redemption 2 tem cerca de 150 GB, então o GTA 6 teria uns 60 GB a mais. O PS5 base tem cerca de 667 GB livres, o que deixaria quase um terço do espaço ocupado.",
-    "Há uma ressalva: o post fala em tamanho de download, que nem sempre é igual ao espaço ocupado no SSD. Antes, o leaker Cyberleek tinha dito que a build de desenvolvimento passava de 200 GB, o que pode ter alimentado a expectativa por um número maior.",
-    "Para mim, quem achava que o GTA 6 viria gigante, como eu achava, se enganou. Isso não quer dizer que seja pequeno: 210 GB no SSD do PlayStation é muito. É um jogo grande, só não tão grande quanto eu imaginava."
-  ]
+    "Eu esperava um monstro. Quando pensava no espaço que GTA 6 ia pedir, imaginava um número assustador, daqueles que obrigam a apagar metade da biblioteca. Pelo vazamento que circulou agora, ele é grande, sim, mas não tanto quanto eu tinha na cabeça: seriam 210 GB de download no PS5.",
+    "A informação foi publicada em 27 de outubro de 2026 pelo perfil PlayStation Game Size, no X. É um perfil que costuma acertar com bastante precisão o tamanho dos jogos de PlayStation 5, o que dá peso ao número. Mas ele não revelou como conseguiu o dado, e a Rockstar não confirmou nada.",
+    "Então trato como rumor. Pode ser exatamente isso, pode mudar até o lançamento ou pode estar errado. O número também vale só para o PS5. Sobre o Xbox Series X e o Series S, ainda não se sabe se o arquivo terá o mesmo tamanho ou não.",
+    "Para ter uma ideia, Red Dead Redemption 2 pede cerca de 150 GB, então GTA 6 passaria dele em uns 60 GB. Já o GTA 5 ocupa por volta de 95 GB no PS5, menos da metade. O PS5 original tem cerca de 667 GB livres, o que significa que um único jogo levaria quase um terço de tudo. No Slim, com 842 GB livres, fica em um quarto.",
+    "Quem tem PS5 Pro, com 1,86 TB disponível, sente bem menos. O caso delicado é o Xbox Series S, com aproximadamente 364 GB livres. Se a versão dele tivesse o mesmo tamanho, mais da metade do espaço iria embora só com GTA 6. Repito que esse número do Xbox não existe ainda, é uma conta para mostrar o aperto.",
+    "Parte da expectativa por algo maior veio de outro boato, de que a versão de desenvolvimento usada pelo vazador CyberLeek passava de 200 GB. Esse tipo de versão costuma carregar ferramentas e arquivos que não vão para o jogo final. E a própria Rockstar já disse que o mapa tem cerca de duas vezes o tamanho do de GTA 5, então um salto grande era mais do que esperado.",
+    "Um aviso importante: há arquivos falsos circulando em sites de torrent com o nome do CyberLeek, alguns ligados a vírus. Não vale o risco, ainda mais a poucas semanas do lançamento, marcado para 19 de novembro no PS5 e no Xbox Series. A versão de PC é prevista para o primeiro semestre de 2027.",
+    "O pré-download começa em 12 de novembro, e até a edição em caixa vem com código para baixar, ou seja, todo mundo vai precisar do espaço e de internet. Eu abriria folga no SSD antes dessa data, com uma margem acima dos 210 GB, porque o tamanho do download nem sempre é igual ao que o jogo ocupa depois de instalado. Para mim, o resumo é esse: quem achava que GTA 6 viria gigantesco, como eu achava, exagerou um pouco, mas 210 GB continua sendo muita coisa."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "De onde vem o número"
+    },
+    {
+      "antes": 4,
+      "texto": "Quanto isso ocupa no console"
+    },
+    {
+      "antes": 6,
+      "texto": "Por que muita gente esperava mais"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu faria agora"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

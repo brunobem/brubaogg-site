@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-11-13",
   "titulo": "Overwatch: Widowmaker vira Eve, de Stellar Blade",
-  "resumo": "O evento Protocolo Eve leva cinco skins de Stellar Blade ao Overwatch até 17 de novembro. Para mim, esse visual no jogo é apelação.",
+  "resumo": "Cinco skins de Stellar Blade chegam ao Overwatch até 17 de novembro. Para mim, levar o visual da Eve para a Widowmaker é apelação.",
   "tags": [
     "Overwatch",
     "Stellar Blade"
@@ -15,18 +15,44 @@
       "url": "https://flowgames.gg/overwatch-stellar-blade-protocolo-eve-evento-no-ar/"
     },
     {
-      "nome": "Dot Esports",
-      "url": "https://dotesports.com/overwatch/news/overwatch-stellar-blade-skins"
+      "nome": "Inven Global",
+      "url": "https://www.invenglobal.com/articles/28081/lily-becomes-dva-eve-protocol-collab-concept-art-revealed"
+    },
+    {
+      "nome": "Strafe",
+      "url": "https://www.strafe.com/news/read/overwatch-x-stellar-blade-collab-skins-challenges-and-more/"
     },
     {
       "nome": "Inven Global",
-      "url": "https://www.invenglobal.com/articles/28081/lily-becomes-dva-eve-protocol-collab-concept-art-revealed"
+      "url": "https://www.invenglobal.com/articles/28223/with-eve-anywhere-stellar-blade-launches-on-nintendo-switch-2"
     }
   ],
   "corpo": [
-    "O Overwatch está com o evento Protocolo Eve, um crossover com Stellar Blade que começou em 4 de novembro de 2026 e vai até 17 de novembro. Ele faz parte da atualização de meio de temporada, a da temporada \"Reinado da Talon\". Ou seja, quem quiser as skins precisa correr.",
-    "São cinco skins: Widowmaker como Eve, D.Va como Lily, Freja como Raven, Vendetta como Tachy e Soldado: 76 como Adam. Segundo o Dot Esports, a da Lily é Ultra e as outras são Lendárias, e o pacote com todas custa 6.900 moedas do Overwatch. Os desafios do evento dão banners e falas temáticas de Stellar Blade.",
-    "O crossover saiu perto do lançamento de Stellar Blade no Switch 2, em 5 de novembro, então também é marketing. E a Widowmaker já tinha um estilo mais provocante no Overwatch, o que, para muita gente, fez dela a escolha óbvia para a Eve.",
-    "Para mim, Stellar Blade é um jogo muito bom, eu zerei em live. Mas é um jogo de visual bem sensual, pensado para maiores de 18 anos, e a Eve sempre teve polêmica por causa disso. Levar isso para o Overwatch é, na minha opinião, apelação, muita apelação. Essa discussão sobre sexualização não aparece nas coberturas que li; é leitura minha."
-  ]
+    "Eu zerei Stellar Blade em live e acho um jogo muito bom, então não é má vontade com ele. Mas quando vi a Widowmaker vestida de Eve no Overwatch, a primeira palavra que me veio foi apelação. A Blizzard sabe muito bem o que está vendendo aqui: duas personagens conhecidas pelo visual provocante, juntas na mesma skin.",
+    "O evento se chama Protocolo Eve, começou em 4 de novembro de 2026 e vai até o dia 17. São cinco skins: Widowmaker como Eve, D.Va como Lily, Freja como Raven, Vendetta como Tachy e Soldado: 76 como Adam. A da D.Va é de raridade Ultra, com o MECA entrando na brincadeira, e as outras quatro são Lendárias. As artes conceituais foram mostradas pela Shift Up e pela Blizzard nos dias 2 e 3, logo antes da estreia.",
+    "Além das skins, tem conteúdo para quem não quer gastar. São oito desafios em sequência, que dão duas falas, cinco banners de nome, um pingente de arma e 25 mil pontos de experiência no Passe de Batalha. Tudo isso vem na atualização de meio de temporada do Reinado da Talon, que ainda trouxe uma skin Mítica nova para o Roadhog.",
+    "Na loja, entraram 36 itens cosméticos. Dá para comprar o pacote de cada herói ou levar o megapacote com os cinco por 6.900 moedas. Comprando um por um, a conta chegaria a 20.200 moedas, então o desconto é grande, mas o valor continua salgado para quem só queria uma roupa. E tem prazo: passou o dia 17, as skins saem da loja e os desafios acabam. Quem joga só um desses heróis faz melhor negócio pegando o pacote dele.",
+    "O momento não é coincidência. Stellar Blade acabou de chegar ao Nintendo Switch 2, em uma edição completa com os DLCs de NieR: Automata e Nikke, e ainda ganhou trajes gratuitos de Bayonetta para a Eve, também no PS5 e no PC. Colocar a protagonista dentro de um dos jogos de tiro mais populares do mundo é marketing para os dois lados.",
+    "Muita gente vai dizer que a Widowmaker era a escolha óbvia, porque ela já tinha um estilo mais provocante no Overwatch. Concordo que combina. O meu problema é outro. Stellar Blade é um jogo adulto, de visual bem sensual, e a Eve sempre gerou polêmica por isso. Dentro do jogo dela, faz parte da proposta, e quem compra sabe o que está levando.",
+    "No Overwatch, a história é diferente. É um jogo competitivo, colorido, que muita gente nova joga, e importar esse visual para vender skin me parece muita apelação. Funciona, vai vender, e a qualidade das roupas deve agradar quem é fã. Só não consigo tratar como uma homenagem inocente. Para mim, a Blizzard escolheu o caminho mais fácil para chamar atenção e fazer o jogador abrir a carteira."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que tem no Protocolo Eve"
+    },
+    {
+      "antes": 4,
+      "texto": "Quanto custa"
+    },
+    {
+      "antes": 5,
+      "texto": "A hora do crossover"
+    },
+    {
+      "antes": 6,
+      "texto": "Por que acho apelação"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

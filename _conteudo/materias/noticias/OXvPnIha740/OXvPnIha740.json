@@ -3,32 +3,40 @@
   "categoria": "noticias",
   "publicado": "2026-07-22",
   "titulo": "TFT: Draven, Ivern e Lux voltam no set Enchanted Wilds",
-  "resumo": "O set 18 do Teamfight Tactics, Enchanted Wilds, trouxe Draven, Ivern e Lux de volta e fez o carrossel voltar com campeões mais fortes.",
+  "resumo": "Draven, Ivern e Lux voltam no set Enchanted Wilds do TFT, e o carrossel retorna mais forte. Com motor novo, espero novidade e alguns bugs.",
   "tags": [
     "Teamfight Tactics"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Esports.gg",
-      "url": "https://esports.gg/news/teamfight-tactics/tft-set-18-enchanted-wilds-is-full-of-wisps-and-whimsy/"
-    },
-    {
-      "nome": "Esports.gg",
-      "url": "https://esports.gg/news/teamfight-tactics/tft-set-18-patch-notes-welcome-to-the-enchanted-wilds/"
-    },
-    {
-      "nome": "Liquipedia",
-      "url": "https://liquipedia.net/tft/Patch_TFT18.1"
-    },
-    {
-      "nome": "Gamewave",
-      "url": "https://gamewave.fr/tft/tft-maj-18-1-les-details-de-la-mise-a-jour-du-lancement-d-enchanted-wilds/"
+      "nome": "Riot Games (Teamfight Tactics)",
+      "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/faq-tft-unreal-migration/"
     }
   ],
   "corpo": [
-    "O set 18 do Teamfight Tactics, Enchanted Wilds (que chamo de Selvas Encantadas), entrou no ar com o patch 18.1 no fim de agosto de 2026: a Riot informou 25 de agosto como data global, e algumas fontes citam 26. Antes, o set passou por quatro semanas de testes no servidor PBE, a partir de 28 de julho. Eu previa a chegada em 8 de agosto; as fontes consultadas apontam o fim do mês.",
-    "Entre os campeões que voltam, destaco que Draven chega com um sistema de recompensa exclusivo. As reportagens o descrevem como um quadro de recompensas que paga o jogador por cumprir objetivos em combate. Já o Ivern traz uma ferramenta diferente de montagem do tabuleiro, que chamo de Pai do Verde, e que as reportagens descrevem como um quebra-cabeça de biomas que faz crescer hexágonos que fortalecem quem está sobre eles.",
-    "A Lux volta como campeã lendária, com flexibilidade de posição entre os grupos de campeões da composição, como expliquei, e as reportagens a tratam como o Avatar do set. O carrossel também voltou, com mais chance de trazer itens ou campeões mais caros, o que ajuda a fechar a composição desejada. O patch 18.1 marcou ainda a troca do motor do jogo, da Hextech para a Unreal, e a Riot avisou que podia haver mais bugs que o normal."
-  ]
+    "Quem joga TFT sabe que a graça de um set novo é descobrir qual campeão vai virar o seu vício. No Enchanted Wilds, que eu chamo de Selvas Encantadas, três nomes conhecidos já entraram no meu radar porque cada um mexe com a partida de um jeito: Draven, Ivern e Lux.",
+    "O Draven é o que mais me chama para o risco. Ele chega com um sistema de recompensa exclusivo, ou seja, não é só colocar na mesa e esperar ele bater: tem um prêmio para perseguir enquanto a luta acontece. Para quem gosta de jogar apertando a própria sorte, é um convite. E quem já viu o Draven em ação sabe que o ego dele pede exatamente isso.",
+    "O Ivern, que eu chamo de Pai do Verde, traz uma ferramenta diferente de montagem do tabuleiro. Isso me interessa muito, porque posicionamento é a parte do TFT que muita gente faz no automático. Quando um campeão muda o jeito de arrumar o campo, a partida deixa de ser só copiar a composição do momento e passa a pedir que você pense.",
+    "A Lux volta como lendária, com flexibilidade para se encaixar em diferentes grupos de campeões da composição. Uma peça assim é ouro no fim de jogo: ela pode completar aquele bônus que está faltando sem você desmontar o time inteiro. Meu receio é o de sempre com campeão coringa, de ela virar obrigatória em tudo.",
+    "O carrossel também está de volta, com mais chance de trazer itens ou campeões mais caros, o que ajuda a fechar a composição que você quer. Eu gosto, porque aquela disputa na roda sempre dá uma emoção, principalmente para quem está atrás na vida. A estreia oficial do set está marcada para 26 de agosto, depois de um período de testes de quatro semanas no PBE, mais longo que o normal.",
+    "E o motivo do teste esticado é grande: o TFT vai sair do motor Hextech, que divide com o League of Legends, e passar para a Unreal. A Riot diz que não é um TFT 2 e que o jogo deve continuar com a mesma cara, com os ganhos aparecendo mais no longo prazo. A empresa também já avisa que espera mais bugs nesse primeiro set no motor novo.",
+    "Na prática, vem um download inicial maior, e quem joga no celular terá o aplicativo trocado automaticamente pela versão nova. No PC, o minimapa sai, e alguns cosméticos não estarão disponíveis logo de cara. Um cliente próprio do TFT para computador fica para algumas atualizações depois. O set atual, Space Gods, ainda segue jogável por um tempo no PC.",
+    "Minha torcida é para a mudança de motor não estragar a estreia, porque o conteúdo parece divertido. Draven para apostar, Ivern para quebrar a cabeça e Lux para completar time já me dão três motivos para voltar à fila ranqueada, mesmo sabendo que vou tomar uma surra nas primeiras partidas."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Draven, Ivern e Lux de volta"
+    },
+    {
+      "antes": 5,
+      "texto": "Carrossel e data de estreia"
+    },
+    {
+      "antes": 6,
+      "texto": "Motor novo no TFT"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

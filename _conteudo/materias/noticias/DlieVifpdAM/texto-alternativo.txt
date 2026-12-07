@@ -4,3 +4,6 @@
 
 Card.png: Paisagem de Minecraft com personagens numa ilha de árvores rosas, montanhas, rio e vilarejo ao fundo, e a logo do jogo. Texto na arte: "THE SIFT".
 Thumb.png: Paisagem de Minecraft com personagens numa ilha de árvores rosas, montanhas, rio e vilarejo ao fundo, e a logo do jogo. Texto na arte: "THE SIFT".
+img-1_news.xbox.com.jpg: Heróis de Minecraft Dungeons II diante de um portal no The Sift
+img-2_news.xbox.com.jpg: Cenário do The Sift visto de cima em Minecraft Dungeons II
+img-3_news.xbox.com.jpg: Heróis enfrentando inimigos em um terreno de cores furta-cor em Minecraft Dungeons II

@@ -3,20 +3,12 @@
   "categoria": "noticias",
   "publicado": "2026-06-07",
   "titulo": "God of War Laufey é revelado no State of Play de 2 de junho",
-  "resumo": "O State of Play de 2 de junho de 2026 revelou God of War Laufey, jogo em que Faye, esposa de Kratos, é a protagonista. Eu aprovei.",
+  "resumo": "God of War Laufey foi revelado no State of Play de 2 de junho com Faye como protagonista. Prefiro mil vezes um jogo dela a um do Atreus.",
   "tags": [
     "God of War Laufey"
   ],
   "spoiler": false,
   "fontes": [
-    {
-      "nome": "VGC",
-      "url": "https://videogameschronicle.com/news/playstation-unveils-god-of-war-laufey-a-new-ps5-entry-starring-kratoss-dead-wife-faye/"
-    },
-    {
-      "nome": "Icy Veins",
-      "url": "https://www.icy-veins.com/other-games/news/20-minutes-of-god-of-war-laufey-gameplay-revealed-at-state-of-play/"
-    },
     {
       "nome": "CGMagazine",
       "url": "https://www.cgmagonline.com/news/god-of-war-laufey-faye-prequel-trailer/"
@@ -24,12 +16,35 @@
     {
       "nome": "Respawn",
       "url": "https://respawn.outlookindia.com/gaming/gaming-news/god-of-war-laufey-could-explain-the-norse-sagas-mysteries"
+    },
+    {
+      "nome": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/06/02/first-look-at-god-of-war-laufey/"
     }
   ],
   "assunto": "god-of-war-laufey",
   "corpo": [
-    "A Sony revelou God of War Laufey no State of Play de 2 de junho de 2026, com cerca de 20 minutos de gameplay, segundo o Icy Veins. A protagonista é Faye, também chamada Laufey, a falecida esposa de Kratos, dublada por Deborah Ann Woll, em um God of War principal pela primeira vez em 21 anos de franquia. Ela luta pelo pós-vida dos deuses, o Everwhen, onde divindades de várias mitologias disputam poder, e a história acontece em paralelo aos eventos de God of War, de 2018.",
-    "O jogo fechou o State of Play, na época sem data. A data de 16 de fevereiro de 2027, exclusiva para PS5 e PS5 Pro, veio depois, com a abertura da pré-venda, em 29 de setembro.",
-    "Gostei da estratégia da Santa Monica de lançar um jogo focado na Laufey e não no Atreus, e prefiro mil vezes um jogo da Laufey a um do Atreus. Para mim, o jogo talvez cumpra lacunas dos God of War de 2018 e de Ragnarök e explique o que aconteceu e como Laufey pode voltar. Imagino a Laufey voltando aos braços do Cleitão e digo que é um momento incrível para gostar de videogame."
-  ]
+    "Prefiro mil vezes um jogo da Laufey a um jogo do Atreus, e foi exatamente isso que a Santa Monica Studio entregou. Gostei muito da estratégia. A mulher que a gente só conheceu pela ausência, e cuja morte deu início à saga nórdica, agora ganha o próprio jogo e o controle da história. Para mim, é a escolha mais interessante que o estúdio poderia ter feito depois de God of War de 2018 e de Ragnarök.",
+    "O anúncio de God of War Laufey fechou o State of Play de 2 de junho de 2026, com cerca de 20 minutos de gameplay. O estúdio o apresenta como o próximo jogo principal da franquia, feito para o PlayStation 5. Por enquanto não há data de lançamento, só o aviso de que ele chega em breve e já pode entrar na lista de desejos da PlayStation Store.",
+    "Faye, também chamada de Laufey, é a esposa de Kratos e a mãe de Atreus. A história começa depois do funeral dela, quando Faye desperta em uma terra estranha e descobre que os planos que deixou para proteger o marido e o filho estão em risco. Ela precisa atravessar o Everywhen, o pós-vida dos deuses, onde divindades de várias mitologias disputam poder. Tudo isso acontece em paralelo aos eventos do jogo de 2018.",
+    "Esse detalhe do Everywhen me chama muita atenção. O que foi mostrado já traz Sekhmet, da mitologia egípcia, e Begtse, deus da guerra mongol, e nenhum dos dois parece disposto a facilitar a vida dela. A diretora do jogo, Ariel Lawrence, descreve o lugar como um encontro de várias mitologias diferentes. Até aqui, cada fase de God of War se concentrava em um panteão, então a porta ficou bem mais aberta.",
+    "No combate, Faye não é um Kratos com outra aparência. Ela é a Mão de Ouro dos Jötnar, já se mediu de igual para igual com Thor e luta com muita velocidade, passando do chão para o ar sem quebrar o ritmo. Usa uma espada e, com a palma dourada, consegue arrancar a alma do inimigo do corpo para atacá-la ou arremessá-la contra os outros. Segundo o estúdio, a ideia é juntar a fluidez da fase grega com a construção de mundo da fase nórdica.",
+    "A voz de Faye é de Deborah Ann Woll, que volta ao papel depois de Ragnarök. Ela ganha companhia na jornada: Phranque, um cubo cósmico falante dublado por Jack Quaid, de The Boys, e Rue, uma fita encantada que guarda a espada, com voz de Perlina Lau. Já dá para ver que o tom vai ter espaço para o estranho.",
+    "Para mim, este jogo talvez preencha as lacunas que os God of War de 2018 e Ragnarök deixaram, explicando o que aconteceu e como Laufey pode voltar. Tem gente teorizando sobre a máscara de Odin, sobre o toque de trompa ligado a Jörmungandr e sobre as aparições de Faye nas visões de Kratos. Imagino a Laufey voltando para os braços do Cleitão e só consigo pensar que é um momento incrível para gostar de videogame."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O anúncio no State of Play"
+    },
+    {
+      "antes": 4,
+      "texto": "O pós-vida dos deuses"
+    },
+    {
+      "antes": 6,
+      "texto": "Elenco e o que eu espero"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

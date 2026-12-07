@@ -1,0 +1,3 @@
+img-1_playstation.com.jpg: Homem joga no PS5 com o controle DualSense diante da TV
+img-2_playstation.com.jpg: Duas pessoas jogam juntas segurando controles DualSense
+img-3_playstation.com.jpg: Console PlayStation 5 em imagem de divulgação da Sony

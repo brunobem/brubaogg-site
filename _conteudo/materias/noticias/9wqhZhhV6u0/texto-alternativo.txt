@@ -1,0 +1,3 @@
+img-1_store.steampowered.com.jpg: Herói de Fable caminha por uma rua cheia de moradores em uma vila de Albion.
+img-2_store.steampowered.com.jpg: Herói conversa com um morador em frente a uma casa coberta de flores em Fable.
+img-3_store.steampowered.com.jpg: Herói de Fable lança um feitiço de fogo contra esqueletos em meio à névoa.

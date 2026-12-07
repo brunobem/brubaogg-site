@@ -4,7 +4,7 @@
   "publicado": "2026-11-14",
   "publicar_em": "2026-11-14T11:00:00-03:00",
   "titulo": "Rockstar faz promoção de GTA antigos só no PC",
-  "resumo": "A Steam tem a GTA Trilogy com 67% de desconto e o GTA 4 com 70% até 19 de novembro, dia em que o GTA 6 sai sem versão de PC.",
+  "resumo": "A Steam tem a GTA Trilogy com 67% e o GTA 4 com 70% de desconto até o GTA 6 sair, sem versão de PC. Se for pegar um só, eu iria de GTA 4.",
   "tags": [
     "GTA 6",
     "Steam"
@@ -14,17 +14,36 @@
     {
       "nome": "PC Gamer",
       "url": "https://www.pcgamer.com/games/grand-theft-auto/rockstars-having-sale-on-old-gta-games-on-the-only-platform-grand-theft-auto-6-isnt-coming-to-ours/"
-    },
-    {
-      "nome": "Mixed News",
-      "url": "https://mixed-news.com/en/gta-trilogy-definitive-edition-steam-sale-1979/"
     }
   ],
   "assunto": "gta6-no-pc",
   "corpo": [
-    "A Steam está com GTAs antigos em promoção justamente na plataforma para a qual o GTA 6 não vem. O GTA 6 sai em 19 de novembro de 2026 só para PS5 e Xbox Series. A GTA Trilogy, com GTA 3, Vice City e San Andreas, custa 19,79 dólares, com 67% de desconto, e o GTA 4 Complete Edition, com as expansões The Lost and Damned e The Ballad of Gay Tony, custa 6 dólares, com 70% de desconto.",
-    "Segundo o PC Gamer, que chega a perguntar se estão trolando o PC, a Trilogy nunca esteve tão barata, de acordo com o IsThereAnyDeal, e o GTA 4 está perto do menor preço. A promoção vai até 19 de novembro, o dia do lançamento do GTA 6, e não aparece nas lojas do Xbox e do PlayStation. Os preços são em dólar; no Brasil, a Steam usa preço regional, então vale conferir o valor.",
-    "A Trilogy Definitive Edition foi feita pela Grove Street Games, contratada pela Rockstar, e foi uma bagunça no lançamento, em 2021. Melhorou: na Steam, Vice City e San Andreas têm avaliações \"muito positivas\", e o GTA 3, \"mistas\". O PC Gamer recomenda o GTA 4 como melhor custo-benefício.",
-    "Eu joguei a Trilogy em live e aviso: ainda tem muito bug. No GTA 3 e no Vice City eu batia em parede invisível o tempo todo, e havia porta que não abria; foi um sacrifício terminar. O GTA 4 está de boa, tirando a direção dos carros, de que todo mundo reclama. Se for comprar só um, eu iria de GTA 4. E, para mim, vai entender a Rockstar: promoção absurda no PC e o GTA 6 só no console."
-  ]
+    "Vai entender a Rockstar. Quem joga no PC não vai ter GTA 6 no dia 19 de novembro, mas ganhou um monte de GTA antigo baratinho na Steam. Parece prêmio de consolação: o jogo novo fica com PS5 e Xbox Series X|S, e para o computador sobra a nostalgia com desconto. O PC Gamer chegou a perguntar se a gente do PC está sendo trollado, e eu entendo a pergunta.",
+    "São quatro jogos divididos em dois pacotes. O primeiro é a GTA Trilogy, com GTA 3, Vice City e San Andreas, por 19,79 dólares, um corte de 67% no preço normal. O segundo é o GTA 4 Complete Edition, que já vem com as expansões The Lost and Damned e The Ballad of Gay Tony, por 6 dólares, com 70% de desconto. Esses valores são em dólar; como a Steam trabalha com preço regional no Brasil, vale conferir quanto aparece na sua conta.",
+    "Segundo o IsThereAnyDeal, citado pelo PC Gamer, a Trilogy nunca tinha chegado a um preço tão baixo, e o GTA 4 está perto do menor valor dele. Não é aquele desconto de 90% que a gente adora, mas GTA normalmente não chega lá.",
+    "A promoção termina em 19 de novembro, justamente o dia em que o GTA 6 sai. E, até onde o site viu, ela só existe na Steam: não havia sinal desses preços nas lojas do Xbox e do PlayStation. Pode ser coincidência, mas tem toda a cara de promoção pensada para o aquecimento do lançamento.",
+    "A Definitive Edition da Trilogy foi uma bagunça quando saiu, em 2021. De lá para cá melhorou: na Steam, onde chegou em 2023, Vice City e San Andreas aparecem com avaliações \"muito positivas\". O GTA 3 continua em \"misto\". O PC Gamer pondera que parte disso é a idade, já que o jogo tem 25 anos e foi o primeiro 3D da série, mas pelas análises dos jogadores ele ainda não está redondo.",
+    "E aqui eu falo por experiência. Joguei a Trilogy em live e aviso: ainda tem muito bug. No GTA 3 e no Vice City eu batia em parede invisível o tempo todo, e tinha porta que simplesmente não abria. Foi um sacrifício terminar. Se você vai comprar pela memória afetiva, vá sabendo que pode passar raiva.",
+    "O GTA 4 está de boa, tirando a direção dos carros, que todo mundo reclama. Ele é de 2008, já tem bastante tempo de estrada, mas marca a virada de tom e de design que levou a série ao que ela é hoje. O PC Gamer indica justamente ele para quem quer um GTA só, ainda mais custando menos da metade da Trilogy, e eu vou junto: se for para escolher um, iria de GTA 4.",
+    "No fim, a promoção é boa para quem quer matar a vontade enquanto o novo não chega. Só continuo achando curioso oferecer desconto absurdo no PC justamente quando o GTA 6 fica só no console."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que está em promoção"
+    },
+    {
+      "antes": 4,
+      "texto": "Até quando e onde vale"
+    },
+    {
+      "antes": 6,
+      "texto": "Minha experiência com a Trilogy"
+    },
+    {
+      "antes": 7,
+      "texto": "Qual eu compraria"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

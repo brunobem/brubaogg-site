@@ -3,32 +3,43 @@
   "categoria": "noticias",
   "publicado": "2026-04-14",
   "titulo": "NVIDIA NTC: textura neural reduz o uso de VRAM",
-  "resumo": "A Nvidia mostrou no GTC 2026 que o NTC reduz o uso de VRAM de texturas de 6,5 GB para 970 MB. Eu falei também em ganho de FPS.",
+  "resumo": "A Nvidia mostrou o NTC levando texturas de 6,5 GB para 970 MB de VRAM em uma demo. Acho promissor, mas ainda falta chegar aos jogos.",
   "tags": [
     "NVIDIA"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "TweakTown",
-      "url": "https://www.tweaktown.com/news/110886/nvidias-neural-texture-compression-cuts-vram-usage-from-6-5gb-down-to-970mb/index.html"
+      "nome": "Tom's Hardware",
+      "url": "https://www.tomshardware.com/pc-components/gpus/nvidia-ai-tech-claims-to-slash-vram-usage-by-85-percent-with-zero-quality-loss-neural-texture-compression-demo-reveals-stunning-visual-parity-between-6-5gb-of-memory-and-970mb"
     },
     {
-      "nome": "Igor'sLAB",
-      "url": "https://www.igorslab.de/en/nvidias-neural-texture-compression-ai-is-designed-to-alleviate-vram-pressure-in-pc-games/"
-    },
-    {
-      "nome": "GameGPU",
-      "url": "https://en.gamegpu.com/news/zhelezo/rtx-neural-texture-compression-nvidia-pokazala-testy-novoj-tekhnologii-szhatiya-tekstur"
-    },
-    {
-      "nome": "Let's Data Science",
-      "url": "https://letsdatascience.com/news/nvidia-uses-neural-texture-compression-to-slash-vram-a92dcbd0"
+      "nome": "Lowyat.NET",
+      "url": "https://www.lowyat.net/2026/388464/nvidia-shows-off-neural-texture-compression-cutting-vram-consumption-down-by-85/"
     }
   ],
   "corpo": [
-    "A Nvidia demonstrou no GTC 2026 o Neural Texture Compression (NTC), uma compressão de texturas por rede neural. Em uma cena de demonstração, o uso de VRAM com texturas caiu de 6,5 GB para 970 MB, uma redução de cerca de 85%, e a empresa fala em até 4 vezes mais resolução efetiva na imagem final. É um resultado de demonstração, e não uma média: os desenvolvedores precisam integrar a tecnologia, e não há benefício automático para jogos existentes.",
-    "Um relato da GameGPU diz que a tecnologia ainda está em beta, mas já tem suporte às placas RTX das séries 20, 30, 40 e 50. Em placas sem suporte adequado, o jogo volta a usar as texturas comuns. Um teste independente da Compusemble, em uma RTX 4090, mediu redução de 95,8% da memória de texturas em relação à compressão não neural, mas notou que a taxa de quadros pode cair.",
-    "Relaciono a novidade ao DLSS 5 e digo que a Nvidia anunciou que a tecnologia vai aumentar a taxa de quadros de 30 para quase 80 e diminuir o uso de VRAM; as fontes consultadas falam em redução de memória, e não em ganho de FPS. Para mim, a arquitetura só chegaria às novas placas, e quem tem placa abaixo da série 30 não verá a tecnologia."
-  ]
+    "Quem tem placa de vídeo com pouca memória sabe como é ter de baixar a textura para o jogo rodar direito. Por isso me chamou a atenção o que a Nvidia mostrou no GTC 2026: o Neural Texture Compression, ou NTC, que usa pequenas redes neurais para guardar e reconstruir texturas ocupando bem menos VRAM.",
+    "A demonstração usou uma cena de uma vila na Toscana. Com a compressão tradicional em blocos, as texturas consumiam 6,5 GB de memória de vídeo. Com o NTC, passaram a ocupar 970 MB, uma redução de cerca de 85%, com imagem praticamente idêntica e, em alguns pontos, preservando até mais detalhes. A empresa fala em até quatro vezes mais resolução efetiva na imagem final.",
+    "Em outro exemplo, anterior, um capacete de voo tinha 272 MB de texturas sem compressão. A compressão em blocos levava esse total para 98 MB, e o NTC derrubava para 11,37 MB. Além de aliviar a placa de vídeo, a técnica promete jogos com instalação menor, o que eu também receberia muito bem, do jeito que os arquivos andam pesados.",
+    "A Nvidia apresentou junto os Neural Materials, que aplicam a mesma ideia aos materiais, ou seja, à forma como cada superfície reage à luz. Em uma cena de teste, a renderização em 1080p ficou até 7,7 vezes mais rápida. É um número bonito, mas vale para aquela cena e para aquela parte do processo, não é o FPS de um jogo inteiro.",
+    "E aqui entra um cuidado. Eu relaciono a novidade ao DLSS 5, anunciado no mesmo evento, e a conta que eu tinha era de uma promessa de levar a taxa de quadros de 30 para quase 80 e ainda gastar menos VRAM. No material sobre o NTC, o que encontro com clareza é a economia de memória; esse salto de FPS eu não consegui confirmar. Também é uma demonstração, e não uma média do que os jogos vão entregar.",
+    "Para chegar até a gente, os estúdios precisam adotar a tecnologia durante o desenvolvimento, e por enquanto nenhum jogo usa o NTC. Ele também não é uma ideia presa à Nvidia: a Microsoft padronizou no DirectX o caminho para esse tipo de cálculo, com os chamados Cooperative Vectors, e a Intel já mostrou a própria demonstração. Isso me deixa mais confiante de que a coisa anda.",
+    "Meu palpite é que o benefício de verdade fica para as placas mais novas, e que quem tem uma abaixo da série 30 não vai ver essa tecnologia. É leitura minha, não uma lista oficial de compatibilidade. Se a economia se repetir em jogo de verdade, pode dar uma sobrevida boa a muita placa. Até lá, eu não escolheria uma GPU com pouca memória contando com o NTC."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a demonstração mostrou"
+    },
+    {
+      "antes": 4,
+      "texto": "Materiais, DLSS 5 e FPS"
+    },
+    {
+      "antes": 6,
+      "texto": "Quando isso chega aos jogos"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

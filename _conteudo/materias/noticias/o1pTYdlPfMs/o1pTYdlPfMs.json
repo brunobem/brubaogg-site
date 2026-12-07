@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-09-23",
   "titulo": "WoW Forever abre beta e estreia em 4 de novembro",
-  "resumo": "WoW Forever, a releitura do WoW Classic da Blizzard, abriu o beta em 17 de setembro e chega em 4 de novembro de 2026 sem servidores separados.",
+  "resumo": "WoW Forever está em beta, chega em 4 de novembro de 2026 e troca os servidores por conjuntos de regras. Estou tentado a voltar.",
   "tags": [
     "World of Warcraft"
   ],
@@ -22,13 +22,41 @@
       "url": "https://everythingedinburgh.com/games/news/wow-forever-beta-launch-how-to-play/"
     },
     {
-      "nome": "ITWire",
-      "url": "https://itwire.com/your-it-news/entertainment/world-of-warcraft-forever-is-coming-in-november-here-s-what-it-actually-is"
+      "nome": "TweakTown",
+      "url": "https://www.tweaktown.com/news/113686/blizzard-reveals-four-rulesets-for-wow-forevers-realmless-design/index.html"
+    },
+    {
+      "nome": "Massively Overpowered",
+      "url": "https://massivelyop.com/2026/09/22/world-of-warcraft-forever-lays-out-your-choices-of-dual-names-and-realm-types/"
     }
   ],
   "corpo": [
-    "WoW Forever é a releitura moderna do WoW Classic feita pela Blizzard, com o clima de 2004 como referência. O beta abriu em 17 de setembro de 2026 e segue até cerca de 21 de outubro, e o lançamento está marcado para 4 de novembro de 2026, às 15h no horário do Pacífico (19h em Brasília), incluído em quem tem assinatura ativa de World of Warcraft. O acesso ao beta exigiu um dos pacotes pagos da Blizzard.",
-    "A maior mudança, que destaco, é que não existem mais os servidores separados de sempre. Em vez de escolher um servidor, o jogador escolhe um conjunto de regras (Normal, PvP ou Roleplaying, com Hardcore previsto para depois do lançamento), o que mantém todo mundo junto e preserva o clima social do MMO original. O jogo traz três zonas novas, mais de 1.000 missões, nove masmorras, duas raids e os elfos Skyborne como raça jogável.",
-    "Por baixo do capô, pelo que apurei, data miners já encontraram bônus de equipamento interessantes, até em um item de nível baixo, o que mostra a intenção da Blizzard de fazer cada fase valer a pena. Quem espera especializações malucas, como o tanque de Shaman da Season of Discovery, terá que esperar. Relato também reclamações de instabilidade e demora nas filas do beta. Joguei WoW por muito tempo e estou tentado a voltar, ainda que brinque que a minha vida vai acabar se eu voltar."
-  ]
+    "Joguei WoW por muito tempo, e é por isso que olho para WoW Forever com um misto de vontade e medo. A Blizzard está recriando a Azeroth de 2004 como uma versão permanente, ao lado do jogo atual e do Classic, e não como uma temporada passageira. Brinco que, se eu voltar, a minha vida acaba, mas a verdade é que a tentação é grande.",
+    "O beta abriu em 17 de setembro de 2026 e vai até 21 de outubro. O acesso garantido veio nos pacotes pagos: o Skyborne Epic Pack, de 59,99 dólares, e a Warcraft Forever Collection, de 79,99 dólares. Também dá para se inscrever de graça no site oficial, mas aí a vaga depende de sorte.",
+    "O lançamento é no dia 4 de novembro, às 15h no horário do Pacífico, o que dá 20h em Brasília. Quem tem assinatura ativa ou tempo de jogo no World of Warcraft entra sem comprar nada a mais. Os pacotes de upgrade são opcionais e servem para liberar a raça nova e itens cosméticos.",
+    "A mudança que mais me chama atenção é o fim da lista de servidores. Em vez de escolher um reino antes de criar o personagem, você escolhe um conjunto de regras: Normal, PvP ou Roleplay, com o Hardcore chegando depois do lançamento. Cada um funciona como um grande espaço compartilhado, mais fácil para achar gente que joga do mesmo jeito que você.",
+    "Tem limites que vale saber antes. Não dá para fazer grupo, masmorra ou raid com quem está em outro conjunto de regras, e para trocar é preciso criar outro personagem. No PvP, você fica preso a uma facção só. Para evitar briga por nome num lugar tão cheio, os personagens terão nome e sobrenome. Se você quer jogar com amigos, combinem a escolha antes.",
+    "No conteúdo, o nível máximo continua 60, só que com muito mais coisa no caminho: mais de 1.000 missões novas, nove masmorras e duas raids. As áreas destacadas pela Blizzard são o Monte Hyjal, Shen'dralas, Riverglades e a Ilha de Zephras, onde começam os Skyborne, elfos que podem escolher entre Horda e Aliança. As primeiras raids novas estão previstas para 9 de dezembro.",
+    "O visual também recebe um trato, com sombras em tempo real e água renovada, e quem prefere o charme antigo pode alternar entre os modelos originais dos personagens e os modernos. Eu gosto dessa liberdade, porque parte da nostalgia está justamente naqueles bonecos quadrados que a gente aprendeu a amar.",
+    "O que me pega é a proposta de um mundo antigo que continua crescendo. Não é só repetir o que eu já fiz, tem lugar novo para descobrir numa Azeroth que eu conheço bem. Ao mesmo tempo, sei quanto tempo um MMO desses cobra, ainda mais um que chega duas semanas antes de GTA 6, marcado para 19 de novembro. Quem tiver agenda para os dois está de parabéns. Eu sigo olhando de longe, mas cada vez mais perto de reativar a assinatura."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Datas e quanto custa"
+    },
+    {
+      "antes": 4,
+      "texto": "O fim dos servidores separados"
+    },
+    {
+      "antes": 6,
+      "texto": "O que tem de conteúdo novo"
+    },
+    {
+      "antes": 8,
+      "texto": "Estou tentado a voltar"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

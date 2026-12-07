@@ -1,0 +1,3 @@
+img-1_riotgames.com.png: Montagem oficial da Riot Games com personagens dos jogos da empresa, usada no aviso sobre o ECA Digital no Brasil
+img-2_playvalorant.com.jpg: Arte oficial de Valorant com a agente Viper frente a frente em fundo verde e vermelho
+img-3_teamfighttactics.leagueoflegends.com.jpg: Logo oficial de Teamfight Tactics sobre fundo laranja

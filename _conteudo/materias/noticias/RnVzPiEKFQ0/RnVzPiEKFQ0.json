@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-15",
   "titulo": "Xbox XP: nova divisão leva franquias a filmes e TV",
-  "resumo": "O Xbox criou a XP, divisão com quatro áreas (Pictures, produtos, Places e parcerias), liderada por Kayleen Walters. Acho a ideia sensata, mas quero detalhes.",
+  "resumo": "O Xbox criou a XP para levar franquias a filmes, TV, produtos e eventos. Acho a ideia sensata, desde que as adaptações sejam fiéis.",
   "tags": [
     "Xbox"
   ],
@@ -14,19 +14,41 @@
       "url": "https://flowgames.gg/xbox-xp-e-divisao-expandir-franquias-cinema-e-tv/"
     },
     {
-      "nome": "TrueAchievements",
-      "url": "https://www.trueachievements.com/news/xbox-xp-division"
-    },
-    {
-      "nome": "God Is A Geek",
-      "url": "https://godisageek.com/2026/10/xbox-xp-division-film-tv/"
+      "nome": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/10/08/introducing-xp/"
     }
   ],
   "corpo": [
-    "O Xbox anunciou em 8 de outubro de 2026 a XP, uma divisão para levar as franquias do Xbox a outras mídias: cinema e TV, produtos, experiências ao vivo e parcerias. A divisão será comandada por Kayleen Walters, que trabalhou na Mojang e teve papel na expansão comercial de Minecraft. O anúncio saiu no Xbox Wire.",
-    "A XP tem quatro áreas. A Xbox Pictures cuida de adaptações para filmes e séries. A de produtos faz o licenciamento de itens oficiais para os fãs. A Xbox Places reúne eventos ao vivo, parques temáticos e outras experiências. E as parcerias envolvem criadores, marcas e comunidades, com patrocínios e collabs. O parque temático aparece só como exemplo possível, sem projeto, local nem data.",
-    "Matthew Ball, diretor de estratégia do Xbox, disse que os grandes jogos continuam no centro dessas franquias e que a meta é fazer da Microsoft a empresa de entretenimento número um do mundo. Não foram informados projetos concretos, parceiros, cronograma nem investimento.",
-    "Para mim, a divisão faz sentido. Produtos autênticos para os fãs, vendidos em loja, acho normal. Quero entender melhor a Xbox Places e as parcerias antes de opinar, e estou ansioso para saber mais, principalmente da Xbox Pictures e dos produtos.",
-    "O Xbox tem grandes jogos e estúdios, e seria legal ver animações, filmes e séries, mas as adaptações precisam ser bem feitas, fiéis aos jogos e sem viajar. A fala de Ball me parece bem política, mas faz sentido para quem está no cargo dele."
-  ]
+    "O Xbox tem personagem e mundo de sobra para render animação, filme e série, e eu gostaria muito de ver isso acontecer. A minha única condição é que seja bem feito, fiel aos jogos e sem viajar. Por isso o anúncio de uma divisão inteira dedicada a levar as franquias para fora do videogame me deixou curioso.",
+    "Ela se chama XP e foi apresentada em 8 de outubro de 2026, em um texto no Xbox Wire assinado por Matthew Ball, diretor de estratégia do Xbox. A divisão junta cinema e televisão, produtos de consumo, parcerias estratégicas e experiências ao vivo. Segundo Ball, são capacidades que já existiam espalhadas por várias equipes há anos e agora passam a trabalhar com a mesma missão: fazer as franquias chegarem a mais gente.",
+    "A XP formaliza quatro áreas de investimento. A Xbox Pictures leva mundos e personagens para filmes, séries e outras formas de narrativa. A Xbox Products cria produtos autênticos para os fãs celebrarem as franquias de que gostam.",
+    "A Xbox Places quer reunir a comunidade em eventos ao vivo, experiências imersivas, atrações, transmissões e destinos. E a Xbox Partnerships trabalha com criadores, marcas e comunidades em novas experiências, patrocínios e parcerias de marca.",
+    "Quem comanda é Kayleen Walters, e o currículo ajuda a entender a aposta. Foram 13 anos na Lucasfilm e depois a Mojang. No período dela, segundo o Xbox, Minecraft passou de 350 milhões para mais de 425 milhões de cópias vendidas, o licenciamento da marca entrou entre os 20 maiores do mundo e o filme de Minecraft teve a maior estreia já registrada para uma adaptação de videogame. A Mojang também fechou as primeiras presenças da franquia em parques temáticos.",
+    "Para mim, a divisão faz sentido. Produto oficial para fã, vendido em loja, eu acho normal, e o caso de Minecraft mostra que dá para crescer muito fora da tela do jogo. Sobre a Xbox Places e as parcerias, quero entender melhor antes de opinar. Estou mais ansioso para saber da Xbox Pictures e dos produtos.",
+    "Ainda falta o concreto. O anúncio não traz filme, série, atração, parceiro, cronograma nem valor investido. Ball escreveu que a ambição do Xbox é ser a empresa de entretenimento número um do mundo, o que me soa bem político, mas faz sentido vindo de quem ocupa o cargo dele.",
+    "Ele também disse que os grandes jogos continuam no centro dessas franquias e no coração do Xbox, e que a XP vai trabalhar com as mentes criativas dos estúdios e com parceiros de confiança. É essa parte que eu mais quero ver cumprida. Adaptação boa nasce de um jogo bom e de gente que respeita o material, e se a XP mantiver isso, quem joga só tem a ganhar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que é a XP"
+    },
+    {
+      "antes": 3,
+      "texto": "As quatro áreas"
+    },
+    {
+      "antes": 5,
+      "texto": "Quem vai comandar"
+    },
+    {
+      "antes": 6,
+      "texto": "Minha opinião"
+    },
+    {
+      "antes": 8,
+      "texto": "Os jogos continuam no centro"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

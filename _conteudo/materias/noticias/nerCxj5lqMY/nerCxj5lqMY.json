@@ -3,16 +3,12 @@
   "categoria": "noticias",
   "publicado": "2026-09-22",
   "titulo": "Resident Evil de Zach Cregger tem 80 no Metacritic",
-  "resumo": "O novo filme de Resident Evil, de Zach Cregger, tem 97% no Rotten Tomatoes e estreou no Brasil em 17 de setembro. Eu ainda não tinha assistido.",
+  "resumo": "Resident Evil de Zach Cregger tem 80 no Metacritic e estreou com US$ 60 milhões. Ainda não vi, mas sei como é difícil adaptar essa série.",
   "tags": [
     "Resident Evil"
   ],
   "spoiler": false,
   "fontes": [
-    {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/zach-creggers-resident-evil-film-becomes-the-highest-rated-video-game-movie-in-rotten-tomatoes-history/"
-    },
     {
       "nome": "Insider Gaming",
       "url": "https://insider-gaming.com/resident-evil-is-now-the-highest-rated-video-game-movie/"
@@ -28,8 +24,33 @@
   ],
   "assunto": "resident-evil-filme",
   "corpo": [
-    "O novo filme de Resident Evil, dirigido por Zach Cregger, estreou nos cinemas brasileiros em 17 de setembro de 2026 e nos Estados Unidos em 18 de setembro. A história é original, ambientada em Raccoon City, em vez de adaptar diretamente um jogo. O protagonista é Bryan, um entregador médico que precisa sobreviver a uma noite cada vez mais caótica. Destaco que o filme não usa Leon nem Claire.",
-    "A recepção da crítica foi a melhor já registrada para um filme de videogame: 97% no Rotten Tomatoes, com 91 críticas, segundo o VGC, e nota 80 no Metacritic, segundo a PC Gamer. A GameSpot deu 8 em 10, segundo a Variety, citada pelo Northeast Times. Os seis filmes anteriores da série, dirigidos por Paul W.S. Anderson, ficaram abaixo de 49 no Metacritic.",
-    "Nas bilheterias, o filme arrecadou US$ 60 milhões no fim de semana de estreia nos Estados Unidos e no Canadá, valor praticamente igual ao do recorde da franquia, Resident Evil: Afterlife, de 2010, com US$ 60,1 milhões, e US$ 108,3 milhões no mundo. Lembro que adaptar Resident Evil é difícil: ou o filme traz demais os jogos, ou fica preso a eles e perde a graça do cinema. Quando falei do filme, ainda não tinha assistido."
-  ]
+    "Um filme de Resident Evil elogiado pela crítica é uma frase que eu não estava acostumado a ler. Pois o longa de Zach Cregger tem nota 80 no Metacritic, a mais alta entre os filmes de videogame acompanhados pelo site, segundo a PC Gamer citada pelo Northeast Times. Ainda não assisti, então não vou dizer se merece, mas o tamanho da virada já é assunto.",
+    "No Rotten Tomatoes, a aprovação apareceu em 96% antes da estreia, com mais de 80 críticas, o que o colocou como o filme de videogame mais bem avaliado do site. No fim de semana de lançamento, o índice estava em 95%. A GameSpot deu 8 de 10.",
+    "A comparação com o passado explica o espanto. Os seis filmes dirigidos por Paul W.S. Anderson nunca passaram de 49 no Metacritic, marca alcançada por O Capítulo Final, de 2016. Já Bem-vindo a Raccoon City, de 2021, ficou em 44. Sair desse patamar para 80 é um salto enorme.",
+    "A escolha mais comentada foi não adaptar um jogo específico. A história é original, se passa em Raccoon City e acompanha um entregador de material médico, vivido por Austin Abrams, que vê o último serviço da noite virar uma luta contra criaturas infectadas. Nada de seguir Leon ou outro rosto conhecido.",
+    "Isso não agradou todo mundo. Cregger chegou a dizer que parecia estar em uma turnê de desculpas, e não de divulgação, e admitiu que subestimou quanta gente queria um filme com o Leon. Ao mesmo tempo, o diretor, que fez Barbarian e Weapons, afirma que o longa é feito com amor pela franquia, e a produtora Constantin consultou a Capcom mesmo sem ter obrigação em contrato.",
+    "O público respondeu. Foram US$ 60 milhões no primeiro fim de semana nos Estados Unidos e no Canadá, a melhor estreia da franquia, e US$ 108,3 milhões no mundo, segundo as estimativas do estúdio. Para ter uma ideia, isso é quase o que Resident Evil: Afterlife, de 2010, fez em toda a sua passagem pelos cinemas americanos: US$ 60,1 milhões, sem contar a inflação.",
+    "O custo de produção informado é de US$ 75 milhões, sem marketing. A nota do público no CinemaScore foi B+, um resultado bom, ainda que mais contido que o entusiasmo dos críticos. Vale acompanhar como o filme se comporta nas próximas semanas, porque terror costuma cair forte depois da estreia.",
+    "Adaptar Resident Evil é difícil, e eu penso nisso toda vez que a franquia volta ao cinema. Ou o filme traz coisa demais dos jogos, ou fica tão preso a eles que perde a graça de ser cinema. Uma crítica elogiou justamente esse equilíbrio, de honrar a fonte sem parecer refém dela, e é o que eu quero conferir.",
+    "Para mim, a ideia de contar uma noite nova dentro de Raccoon City tem potencial, porque o clima da cidade é o que importa. Quando eu assistir, aí sim dá para falar se o 80 se sustenta para quem cresceu com os jogos ou se é um bom terror que só usa o nome."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "As notas"
+    },
+    {
+      "antes": 4,
+      "texto": "Uma história original"
+    },
+    {
+      "antes": 6,
+      "texto": "A bilheteria de estreia"
+    },
+    {
+      "antes": 8,
+      "texto": "O desafio de adaptar"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

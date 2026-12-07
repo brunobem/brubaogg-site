@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-18",
   "titulo": "Cyberpunk 2077 ganha filme live-action da Paramount",
-  "resumo": "A Paramount desenvolve um filme live-action de Cyberpunk 2077, com Lorenzo di Bonaventura como produtor. Para mim, já dá para virar a página do lançamento.",
+  "resumo": "A Paramount desenvolve um filme live-action de Cyberpunk 2077. Para mim, já dá para virar a página do lançamento, desde que não apressem nada.",
   "tags": [
     "Cyberpunk 2077"
   ],
@@ -14,17 +14,38 @@
       "url": "https://flowgames.gg/cyberpunk-2077-tem-filme-em-producao-pela-paramount/"
     },
     {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/cyberpunk-2077-is-getting-a-live-action-movie-from-paramount/"
+      "nome": "Beebom",
+      "url": "https://beebom.com/cyberpunk-2077-live-action-movie-in-development-at-paramount/"
     },
     {
-      "nome": "Stevivor",
-      "url": "https://stevivor.com/news/paramount-developing-live-action-cyberpunk-2077-film-with-lorenzo-di-bonaventura/"
+      "nome": "tbreak",
+      "url": "https://tbreak.com/cyberpunk-2077-movie-paramount/"
     }
   ],
   "corpo": [
-    "A Paramount Pictures está desenvolvendo um filme live-action de Cyberpunk 2077, segundo o Deadline, em reportagem de 8 de outubro de 2026 repercutida pelo Flow Games. O produtor é Lorenzo di Bonaventura, conhecido por Transformers e G.I. Joe, em parceria com a CD Projekt Red. Ainda não há diretor, roteirista, elenco, enredo nem data de lançamento.",
-    "O jogo hoje vive outra fase. Cyberpunk 2077 saiu em 2020 com muitos bugs, e algumas lojas chegaram a oferecer reembolso, mas a CD Projekt Red reformulou o jogo. Foram 40 milhões de cópias vendidas, 15 milhões delas só da expansão Phantom Liberty, e o anime Cyberpunk: Edgerunners, da Netflix, ajudou a levar a franquia mais longe. A segunda temporada tinha estreia marcada para 20 de outubro.",
-    "Para mim, já dá para virar a página do lançamento: Cyberpunk é um sucesso, e a franquia agora entra em outras mídias. O jogo tinha muito hype e entregou muita coisa depois de anos, mas, na minha leitura, faltou mais cuidado por parte dos acionistas no lançamento. O filme provavelmente também pode dar certo, dependendo de como for feito, e minha torcida é para que os acionistas não estraguem tudo de novo."
-  ]
+    "Em 2020, se alguém me dissesse que Cyberpunk 2077 ia virar filme de um grande estúdio, eu ia achar piada. O jogo saiu cheio de bugs e teve loja oferecendo reembolso. Agora ele é assunto em Hollywood, e para mim isso mostra que já dá para virar a página daquele lançamento. A franquia deu a volta por cima.",
+    "A Paramount Pictures está desenvolvendo um filme com atores baseado em Cyberpunk 2077, segundo o Deadline, em reportagem de 8 de outubro. O produtor é Lorenzo di Bonaventura, conhecido por Transformers e G.I. Joe, e a CD Projekt Red também participa da produção. O copresidente do estúdio polonês, Michał Nowakowski, confirmou a parceria no X.",
+    "Por enquanto é só o começo. Não há diretor, roteirista, elenco, enredo nem data. Também não se sabe se o filme vai acompanhar V e Johnny Silverhand ou contar outra história em Night City, e o nome de Keanu Reeves aparece só como especulação, por ele ter vivido o Silverhand no jogo.",
+    "Vale lembrar que, em 2023, a CD Projekt Red já tinha anunciado um projeto live-action com a Anonymous Content, que na época procurava roteirista. As reportagens não dizem se uma coisa tem relação com a outra, então eu não contaria como o mesmo filme.",
+    "Os números explicam o interesse. São 40 milhões de cópias vendidas, e a expansão Phantom Liberty, que trouxe Idris Elba, soma 15 milhões. A CD Projekt reformulou o jogo depois do desastre inicial, e o anime Cyberpunk: Edgerunners, da Netflix, levou Night City para quem nunca tinha encostado num controle. A segunda temporada tem estreia marcada para 20 de outubro.",
+    "A Paramount também está de olho em outros games: coproduz o filme de Street Fighter com a Legendary e prepara um de Call of Duty para 2028. No lado dos jogos, a CD Projekt ainda trabalha em The Witcher 4 e em uma continuação de Cyberpunk, chamada por enquanto de Projeto Orion, em pré-produção.",
+    "Minha leitura é que o jogo tinha um hype enorme e acabou entregando muita coisa, só que anos depois. No lançamento, faltou mais cuidado por parte dos acionistas, que deviam ter deixado o time terminar o trabalho. É essa história que eu não quero ver repetida no cinema.",
+    "Um filme de Cyberpunk pode dar certo, sim, e o Edgerunners prova que o universo funciona fora do videogame quando tem uma boa história própria. Eu torço até para que não tentem resumir o jogo inteiro em duas horas, porque a graça de Night City está nas escolhas e nos personagens de canto de rua.",
+    "Então fico animado, com um pé atrás. Tudo depende de como for feito, de quem escrever e de quanto tempo derem para a produção. Minha torcida é simples: que os acionistas não estraguem tudo de novo e que esse mundo ganhe na tela o respeito que o jogo precisou de anos para recuperar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que foi anunciado"
+    },
+    {
+      "antes": 5,
+      "texto": "Por que a franquia interessa"
+    },
+    {
+      "antes": 7,
+      "texto": "O que eu acho"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

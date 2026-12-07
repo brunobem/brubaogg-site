@@ -1,0 +1,3 @@
+img-1_playstation.com.jpg: Personagem de pé sobre um robô gigante em meio a uma névoa amarela em gen ATLAS
+img-2_playstation.com.jpg: Protagonista observa ruínas colossais à beira da água em gen ATLAS
+img-3_playstation.com.jpg: Robô gigante voa sobre um vale com construções abandonadas em gen ATLAS

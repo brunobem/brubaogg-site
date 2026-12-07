@@ -1,0 +1,3 @@
+img-1_playstation.com.jpg: Arte oficial de Final Fantasy VII Revelation, com o logo e os personagens
+img-2_store.steampowered.com.jpg: Cloud e o grupo reunidos em um campo de flores brancas
+img-3_store.steampowered.com.jpg: Vincent Valentine em Final Fantasy VII Revelation

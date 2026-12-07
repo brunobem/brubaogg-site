@@ -4,7 +4,7 @@
   "publicado": "2026-11-03",
   "publicar_em": "2026-11-03T07:00:00-03:00",
   "titulo": "Red Dead Redemption 2 ganha mod com sistema Nemesis",
-  "resumo": "O mod enRage dá ao Red Dead Redemption 2 inimigos que lembram o que você fez, no estilo Nemesis. É grátis, está em beta e é só para PC.",
+  "resumo": "O mod enRage faz os NPCs de Red Dead Redemption 2 lembrarem o que você fez e buscarem vingança. É grátis, só para PC, e eu achei sensacional.",
   "tags": [
     "Red Dead Redemption 2"
   ],
@@ -24,10 +24,33 @@
     }
   ],
   "corpo": [
-    "Um mod chamado enRage leva para o Red Dead Redemption 2 um sistema inspirado no Nemesis, criado para Terra-média: Sombras de Mordor. O autor é o modder nicklovin99, que publicou a versão em acesso antecipado no Nexus Mods em 17 de outubro de 2026. O mod é gratuito, está em beta, recebe atualizações e funciona na versão de PC do jogo, no modo história.",
-    "Na prática, os NPCs ganham nome, temperamento, características e memória. Se o Arthur machuca, rouba ou mata alguém, a família e os amigos dessa pessoa podem ir atrás dele. Inimigos que sobrevivem podem ficar com cicatriz, dá para conversar, intimidar ou negociar, e um NPC interrogado pode mentir e armar uma emboscada. Usar máscara ajuda a esconder a identidade, e as cidades passam a julgar o Arthur pela reputação.",
-    "O mod também mexe nas gangues, com acampamentos, membros que podem trair e rivais que atacam grupos enfraquecidos. Aparecem ainda caçadores de recompensa e emboscadas, e dá para mandar telegramas para oferecer trégua ou ameaçar.",
-    "Para mim, é uma das mudanças mais legais que já vi num mod. Ele não muda a estrutura do jogo, mas muda a interação que a gente tem com ele, e isso me deixou sem palavras. O Red Dead 2 já tem NPCs que parecem ter vida própria, e ver as suas ações gerarem revolta e vingança fecha esse círculo.",
-    "Sobre o Nemesis em si: o sistema é de outra equipe, a Monolith, e a Warner tem patente dele, o que costuma ser apontado como o motivo de quase nenhum jogo ter algo parecido. Num mod de fã, sem fins comerciais, a situação é outra."
-  ]
+    "Sabe aquele sujeito que você empurrou na rua de Valentine só porque sim? Com este mod, ele não esquece. E pode aparecer depois, na mesma cidade, querendo acertar as contas. Foi essa ideia que me pegou no enRage, que coloca no Red Dead Redemption 2 um sistema de vingança que muita gente pede há anos.",
+    "A inspiração é o sistema Nemesis, criado pela Monolith para Terra-média: Sombras de Mordor, de volta em Sombras da Guerra. Nele, os orcs tinham nome e personalidade, e quem sobrevivia a uma luta contra você voltava mais forte, lembrando do que aconteceu. Um inimigo qualquer virava um rival pessoal.",
+    "O sistema quase não apareceu fora dali porque a Warner patenteou a mecânica. Um mod gratuito de fã fica em uma situação legal diferente da de um estúdio. O enRage é do modder nicklovin99, saiu em acesso antecipado no Nexus Mods em 17 de outubro de 2026 e funciona no modo história da versão de PC.",
+    "No mod, cada pessoa que você aborda ganha nome, temperamento, manias, profissão, família e passado. Insultar, roubar ou atacar aumenta o rancor, que vai de ressentido a vingativo e depois assassino. Ser gentil faz baixar. Máscara ajuda: sem alguém ver o seu rosto, a mágoa não se forma contra você.",
+    "As consequências também se espalham. Mexeu com alguém, os amigos e a família podem ir atrás do Arthur. Quem leva tiro e sobrevive pode ficar mancando ou com o braço mal curado. Dá para amarrar um inimigo e interrogar sobre o grupo, os planos e o dinheiro dele, só que o medo define quanto ele conta, e ele pode mentir para armar uma emboscada.",
+    "São oito facções, entre elas os O'Driscoll, os Lemoyne Raiders, os Skinner e o Exército. Cada uma tem líder, oficiais, recursos e rixas, e promove gente nova quando alguém cai. Elas brigam entre si mesmo sem você fazer nada. Dá para sabotar suprimentos, derrubar um oficial e deixar as rivais aproveitarem a brecha.",
+    "Há ainda caçadores de recompensa, jornais regionais contando guerras e funerais, inclusive as suas façanhas, reputação própria em cada cidade e telegramas para fazer as pazes com um nêmesis. O autor avisa que o mod está inacabado, então espere bugs. Ele precisa do ScriptHookRDR2 e do ScriptHookRDR2DotNet V2, e o criador diz que usou o Claude Code no desenvolvimento.",
+    "Para mim, é uma das mudanças mais legais que já vi num mod. Ele mantém a estrutura do jogo, mas muda a relação que a gente tem com o mundo, e isso me deixou sem palavras. O Red Dead 2 já tem NPCs que parecem ter vida própria, e ver as suas ações gerarem revolta e vingança fecha esse círculo.",
+    "Só fico na dúvida se a Rockstar e a Take-Two vão deixar o projeto no ar. Torço para que sim, porque recomeçar a história do Arthur com gente que guarda rancor daria um motivo e tanto para voltar ao velho oeste."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "De onde vem o Nemesis"
+    },
+    {
+      "antes": 4,
+      "texto": "Gente com nome e memória"
+    },
+    {
+      "antes": 6,
+      "texto": "Gangues em guerra"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu achei"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -4,3 +4,6 @@
 
 Card.png: Agente do FBI loira, de óculos e blazer escuro, sentada diante de um computador numa sala cheia de papéis, com a logo de Resident Evil Requiem. Texto na arte: "ONLINE??".
 Thumb.png: Agente do FBI loira, de óculos e blazer escuro, sentada diante de um computador numa sala cheia de papéis, com a logo de Resident Evil Requiem. Texto na arte: "ONLINE??".
+img-1_store.steampowered.com.jpg: Grace Ashcroft, de cabelo loiro e camiseta clara, aponta uma arma num ambiente escuro de Resident Evil Requiem.
+img-2_store.steampowered.com.jpg: Leon S. Kennedy ao volante de um carro, com expressão séria, em Resident Evil Requiem.
+img-3_store.steampowered.com.jpg: Grace, de costas, ilumina com um isqueiro um cômodo escuro em Resident Evil Requiem.

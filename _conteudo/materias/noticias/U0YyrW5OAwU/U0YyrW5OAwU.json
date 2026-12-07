@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-23",
   "titulo": "Assassin's Creed Destiny vazou, mas já estava cancelado",
-  "resumo": "Um vídeo de 7 minutos de Assassin's Creed Destiny, ambientado na China antiga, vazou. O jogo, da TiMi com a Ubisoft, foi cancelado em março de 2025.",
+  "resumo": "Vazaram 7 minutos de Assassin's Creed Destiny, passado na China antiga. O jogo já estava cancelado, e é uma pena, porque a arma de guarda-chuva parecia boa.",
   "tags": [
     "Assassin's Creed Destiny"
   ],
@@ -16,16 +16,32 @@
     {
       "nome": "MP1st",
       "url": "https://mp1st.com/news/report-cancelled-assassins-creed-destiny-unveiled-in-first-screenshots-gameplay-footage"
-    },
-    {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/footage-from-a-reportedly-cancelled-assassins-creed-game-set-in-china-has-leaked/"
     }
   ],
   "corpo": [
-    "Vazou um vídeo de Assassin's Creed Destiny, mas o jogo já está cancelado. Era um projeto da Ubisoft com a TiMi, estúdio da Tencent, para PC e consoles, ambientado na China, na Dinastia Qin, em 206 a.C., poucos anos depois de Assassin's Creed Jade (215 a.C.). A reportagem original é do MP1st, de 15 de outubro de 2026, repercutida pelo Flow Games.",
-    "O vídeo tem cerca de 7 minutos e veio do portfólio de desenvolvedores que trabalharam no projeto, e não de um vazamento interno da Ubisoft. A Ubisoft e a Tencent não comentaram. Ele mostra uma assassina tentando alcançar um artefato misterioso dentro de um palácio sagrado cercado pelas tropas de Xiang Yu, além do começo de uma luta de chefe contra ele.",
-    "A maior parte do material vem de um protótipo de fevereiro de 2025, e o jogo foi cancelado em março de 2025, depois de a TiMi se reorganizar. Segundo o MP1st, o projeto parece ter sido descartado cedo, então não dá para saber o quanto estava avançado. O Assassin's Creed Jade, jogo mobile da mesma TiMi, segue em desenvolvimento, sem data.",
-    "Pelo que vi, o vídeo traz as mecânicas padrão da franquia: assassinato furtivo, salto de fé, corrida pela parede e mais uma protagonista mulher. Tinha coisa legal ali, principalmente uma arma que parecia um guarda-chuva, uma mecânica nova que mudaria o combate. É o Assassin's Creed que a gente nunca vai jogar. Vazamento não é só problema do GTA 6: a Ubisoft historicamente sempre tem, ao contrário da Rockstar."
-  ]
+    "É esquisito ficar curioso por um jogo que você descobre e perde no mesmo minuto. Assim foi com Assassin's Creed Destiny: apareceu um vídeo de gameplay, bonito, com ideia nova no combate, e junto veio a informação de que o projeto já estava cancelado desde março de 2025.",
+    "A revelação é do site MP1st. Destiny era um projeto da Ubisoft com a Tencent para PC e consoles, tocado pela TiMi Studio Group, o mesmo estúdio que trabalhava em Assassin's Creed Jade, o jogo da série para celular. Os dois se passam na China da Dinastia Qin: Jade em 215 a.C. e Destiny alguns anos depois, em 206 a.C.",
+    "O vídeo tem cerca de 7 minutos e saiu do portfólio de desenvolvedores que passaram pelo projeto. A missão principal mostra uma assassina tentando chegar a um artefato misterioso dentro de um palácio sagrado, cercado pelas tropas de Xiang Yu, figura histórica chinesa. Também aparece um pedaço, ainda cru, de uma luta de chefe contra ele.",
+    "Fora isso, tem o pacote conhecido da franquia: assassinato furtivo, salto de fé, parkour e corrida pela parede. Há ainda trechos com um personagem homem, o que, para o MP1st, sugere que daria para escolher o gênero, a não ser que fosse só um modelo provisório.",
+    "A maior parte do material vem de um protótipo de fevereiro de 2025, o que indica que o jogo foi descartado cedo. Um mês antes desse protótipo, a TiMi tinha anunciado uma reorganização, dividindo o estúdio em quatro equipes, e Destiny foi cancelado pouco depois.",
+    "O MP1st lembra também que a Reuters noticiou, em 2024, que a Tencent estava se afastando de franquias ocidentais, que dão margem de lucro menor que os lançamentos chineses, e realocando gente para party games casuais. Jade sentiu o efeito e atrasou, mas continua em desenvolvimento, sem data.",
+    "O que mais me chamou a atenção foi uma arma que parece um guarda-chuva giratório. É o tipo de coisa que poderia mudar o ritmo do combate e dar uma identidade própria ao jogo. Assassin's Creed repete bastante a fórmula, então qualquer ferramenta diferente já me faz prestar atenção. E a China antiga é um cenário que eu queria muito ver a série explorar num jogo grande.",
+    "Agora, é bom lembrar que protótipo não é jogo pronto. Ambiente de teste, ícones provisórios e animação sem acabamento não dizem como ficaria o produto final. É o Assassin's Creed que a gente nunca vai jogar, e talvez ele pareça melhor justamente por isso.",
+    "E vazamento não é só problema do GTA 6. Na minha visão, a Ubisoft historicamente sempre tem coisa escapando, bem mais que a Rockstar. Neste caso nem foi um ataque ou alguém de dentro soltando segredo: foi material de portfólio, de gente querendo mostrar o que fez. Eu até entendo, porque trabalhar anos em algo que ninguém vai ver deve ser bem frustrante."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que era o Destiny"
+    },
+    {
+      "antes": 5,
+      "texto": "Por que o jogo parou"
+    },
+    {
+      "antes": 7,
+      "texto": "Minha opinião sobre o que vi"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

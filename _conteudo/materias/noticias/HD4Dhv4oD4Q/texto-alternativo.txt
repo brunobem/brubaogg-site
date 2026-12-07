@@ -6,3 +6,4 @@ Card.png: Tela inicial do SteamOS com a biblioteca de jogos, como Ultrakill, Dea
 Thumb.png: Tela inicial do SteamOS com a biblioteca de jogos, como Deadlock e Tartarugas Ninja, e o logo da Steam. Texto na arte: "SteamOS para o MAC".
 img-1_pt.linuxadictos.com.png: Área de trabalho do SteamOS com a janela "About this system" aberta, mostrando as informações do sistema.
 img-2_reddit.com.webp: Janela de terminal do SteamOS com a saída de informações do sistema, ao lado de uma imagem colorida de confeitos num prato.
+img-3_store.steampowered.com.jpg: Steam Deck de frente com a tela inicial do SteamOS mostrando jogos recentes, como Hollow Knight.

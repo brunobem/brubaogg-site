@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-09-30",
   "titulo": "Pirataria: usuários pedem para comprar Control Resonant",
-  "resumo": "Usuários de um subreddit de pirataria pediram que o Control Resonant fosse comprado. Lembro a tese de Gabe Newell: pirataria é problema de serviço.",
+  "resumo": "Até quem pirateia está dizendo para comprar Control Resonant. Para mim, pirataria se combate com bom serviço e preço justo juntos.",
   "tags": [
     "Control Resonant"
   ],
@@ -14,21 +14,44 @@
       "url": "https://mp1st.com/?p=315344"
     },
     {
-      "nome": "Dot Esports",
-      "url": "https://dotesports.com/general/news/control-resonant-pirates-buy-game-support-remedy"
-    },
-    {
       "nome": "AV Club",
       "url": "https://www.avclub.com/online-pirates-advocate-buying-control-resonant-remedy"
     },
     {
       "nome": "MCV",
       "url": "https://mcvuk.com/?p=103208"
+    },
+    {
+      "nome": "TechSpot",
+      "url": "https://www.techspot.com/news/114032-control-resonant-remedy-most-successful-steam-launch-ever.html"
     }
   ],
   "corpo": [
-    "O Control Resonant vazou um dia antes do lançamento oficial, em 24 de setembro de 2026, mas a reação no subreddit r/PiratedGames foi incomum: vários usuários disseram que comprariam o jogo mesmo assim, para apoiar a Remedy. O comentário mais votado dizia que o estúdio depende desse lançamento, e usuários notaram que o jogo é publicado pela própria Remedy, que também é dona dos direitos da franquia. O MP1st ressalva que isso não significa que ninguém esteja pirateando o jogo.",
-    "Lembro uma frase de Gabe Newell, da Valve, de 2011: a pirataria é quase sempre um problema de serviço, e não de preço. Newell descreveu um pirata que oferece o produto no mundo todo, a qualquer hora, contra um fornecedor legal com bloqueio de região e atrasos. Concordo: na Steam, compra-se com dois cliques, o jogo atualiza sozinho e há preço em reais e promoções o tempo todo.",
-    "A pirataria, digo, dá trabalho, é arriscada e o jogo ainda pode vir quebrado. Para mim, o preço é muito importante, mas atrelado ao serviço, e quando os dois são bons quase ninguém pirateia; afirmo que a Steam já provou que, com preço baixo, a pirataria some. Segundo as reportagens, o Control Resonant também se saiu melhor que o antecessor na Steam no lançamento."
-  ]
+    "Ver gente de um fórum de pirataria dizendo para os outros pagarem por um jogo é daquelas cenas que eu não esperava. Foi o que aconteceu com Control Resonant, e para mim o caso mostra que a relação do jogador com a pirataria não se resume a pegar de graça sempre que dá.",
+    "O jogo saiu em 24 de setembro de 2026 e logo já circulava crackeado. No subreddit r/PiratedGames, porém, vários usuários disseram que iam comprar. Um dos comentários mais votados explicava que esse era um dos poucos jogos que a pessoa pagaria, porque o lançamento é decisivo para a Remedy. Outro resumiu que nem todo jogo precisa ser pirateado. Isso não quer dizer que ninguém baixou: teve quem avisasse que ia piratear mesmo, apesar de achar que o estúdio merece sucesso.",
+    "A preocupação tem origem. Alan Wake 2 levou mais de um ano para recuperar o que custou, e o FBC: Firebreak não atraiu o público esperado. Segundo o IGN, citado pelo AV Club, o novo jogo precisaria vender de três a quatro milhões de cópias para dar retorno. A Remedy não está à beira da falência, como alguns comentários diziam, mas o carinho pelo estúdio é real.",
+    "E o começo foi forte. Control Resonant abriu como o mais vendido da Steam, com avaliação muito positiva, e chegou a cerca de 42,8 mil jogadores simultâneos, contra um pico de 9,2 mil do primeiro Control na plataforma. É mais de quatro vezes o número do antecessor.",
+    "Isso me lembra uma frase de Gabe Newell, chefe da Valve, de 2011: a pirataria é quase sempre um problema de serviço, não de preço. O exemplo dele era claro. Se o pirata entrega o produto no mundo todo, a qualquer hora, e a loja oficial tem bloqueio de região, atraso de meses e só vende em loja física, o pirata está oferecendo um serviço melhor. Newell também contou que a Rússia, tida como caso perdido por causa da pirataria, estava a caminho de ser o maior mercado europeu da Valve.",
+    "Concordo bastante. Na Steam, eu compro em dois cliques, o jogo atualiza sozinho, tem preço em reais e promoção o tempo todo. Já a pirataria dá trabalho, tem risco para o computador e o jogo ainda pode vir quebrado. Quando o caminho oficial é o mais confortável, pagar vira a escolha natural.",
+    "Só não tiro o preço da conta. No Brasil ele pesa muito, e para mim as duas coisas andam juntas: quando o serviço é bom e o valor é justo, quase ninguém quer ter o trabalho de piratear. Na minha opinião, a Steam já provou que preço baixo derruba a pirataria. O caso de Control Resonant acrescenta um terceiro ingrediente, que é a confiança. Estúdio que entrega jogo autoral e de qualidade cria um público que quer vê-lo continuar, e isso nenhum sistema anticópia consegue comprar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que aconteceu no Reddit"
+    },
+    {
+      "antes": 4,
+      "texto": "Como o jogo estreou"
+    },
+    {
+      "antes": 5,
+      "texto": "Serviço pesa, preço também"
+    },
+    {
+      "antes": 7,
+      "texto": "O que tiro dessa história"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

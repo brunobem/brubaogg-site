@@ -6,3 +6,4 @@ Card.png: Personagem de South Park, uma senhora de cabelo loiro, olhando uma TV 
 Thumb.png: Personagem de South Park, uma senhora de cabelo loiro, olhando uma TV que mostra uma praia lotada, com a logo de GTA VI. Texto na arte: "SOUTH PARK".
 img-1_geeksandgamers.com.jpg: Montagem com Jason e Lucia num píer, ele apontando uma arma, ao lado da arte de South Park com os personagens e a placa "South Park".
 img-2_gta.guide.jpg: Cena de South Park com Stan, Kyle e Cartman sentados a uma mesa de madeira, com um homem de chapéu de cowboy branco em pé ao lado.
+img-3_rockstargames.com.jpg: Praia lotada de Vice City em captura oficial de GTA 6, com posto de salva-vidas amarelo e banhistas na areia.

@@ -1,0 +1,3 @@
+img-1_store.steampowered.com.jpg: Personagem de Crimson Desert montado num dragão, olhando do alto um vasto vale com montanhas.
+img-2_store.steampowered.com.jpg: Guerreiro de armadura num campo, com uma coruja branca pousada no braço e montanhas nevadas ao fundo.
+img-3_store.steampowered.com.jpg: Guerreiro com escudo nas costas observa, de uma varanda de madeira vermelha, uma vila à beira de um lago.

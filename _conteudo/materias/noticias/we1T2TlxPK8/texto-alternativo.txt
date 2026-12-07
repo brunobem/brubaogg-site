@@ -1,0 +1,3 @@
+img-1_cyberpunk.net.png: Pôster oficial de Cyberpunk: Edgerunners 2, com os novos protagonistas
+img-2_cyberpunk.net.jpg: Arte de fundo com prédios de Night City no site oficial de Cyberpunk: Edgerunners 2
+img-3_cyberpunk.net.png: Arte de divulgação da CD Projekt ligada a Cyberpunk: Edgerunners 2, com uma personagem cibernética

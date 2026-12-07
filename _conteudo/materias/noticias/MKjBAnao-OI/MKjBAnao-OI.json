@@ -3,32 +3,53 @@
   "categoria": "noticias",
   "publicado": "2026-03-22",
   "titulo": "South of Midnight chega ao PS5 e ao Switch 2 em 31 de março",
-  "resumo": "O jogo do Xbox South of Midnight saiu para PS5 e Switch 2 em 31 de março de 2026, perto do primeiro aniversário do lançamento.",
+  "resumo": "South of Midnight chega ao PS5 e ao Switch 2 em 31 de março. O Xbox leva seus jogos ao PlayStation, mas não conto com o caminho inverso.",
   "tags": [
     "South of Midnight"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "PC Games",
-      "url": "https://www.pcgames.de/South-of-Midnight-Spiel-75149/News/Release-PS5-Switch-2-1521418/"
-    },
-    {
       "nome": "KitGuru",
       "url": "https://www.kitguru.net/page/30/!https:/www.kitguru.net/gaming/mustafa-mahmoud/south-of-midnight-ps5-and-switch-2-release-date-officially-confirmed/"
     },
     {
-      "nome": "Nintenderos",
-      "url": "https://www.nintenderos.com/2026/03/south-of-midnight-confirma-precio-y-tamano-de-descarga-en-nintendo-switch-2/"
+      "nome": "VGChartz",
+      "url": "https://www.vgchartz.com/article/467222/south-of-midnight-launches-march-31-for-switch-2-and-ps5/"
     },
     {
-      "nome": "Push Square",
-      "url": "https://pushsquare.com/news/2026/03/sony-returns-to-playstation-exclusivity-and-stops-single-player-pc-ports-new-report-says"
+      "nome": "TechRadar",
+      "url": "https://www.techradar.com/gaming/gaming-industry/no-more-single-player-sony-ps5-exclusives-are-coming-to-pc-according-to-a-new-report"
     }
   ],
   "corpo": [
-    "South of Midnight, da Compulsion Games, chegou ao PS5 e ao Switch 2 em 31 de março de 2026, uma semana antes do primeiro aniversário do lançamento original no Xbox e no PC. A versão de PS5 é otimizada para o PS5 Pro, o download no Switch 2 tem cerca de 48,7 GB, e o jogo segue no Game Pass. Há duas edições, a Standard e a Weaver's Edition, que acrescenta artbook digital, trilha sonora e documentário. As fontes consultadas não trazem o preço confirmado do PS5.",
-    "Lembro que o jogo foi lançado no ano anterior e concorreu a alguns prêmios do Game Awards, mas ficou um pouco esquecido. Eu o descrevo como uma história baseada no folclore dos Estados Unidos, e digo que a maioria do catálogo do Xbox está indo para o PlayStation.",
-    "Para mim, o caminho inverso não é certo: a PlayStation, com algumas alterações, voltou atrás nos portes para outras plataformas, o que foi um banho de água fria para quem não gosta ou não tem consoles. Em março de 2026, a Bloomberg informou que a Sony deixaria de lançar no PC os jogos single-player de seus estúdios."
-  ]
+    "South of Midnight é daqueles jogos que muita gente do PlayStation viu passar de longe e agora vai poder jogar, quase um ano depois. A versão de PS5 e de Nintendo Switch 2 chega em 31 de março, uma semana antes do primeiro aniversário do lançamento original, que aconteceu em abril de 2025 no Xbox Series X|S e no PC, já dentro do Game Pass.",
+    "A chegada a outras plataformas já tinha sido anunciada no fim de 2025, pouco antes do The Game Awards, com previsão para a primavera do hemisfério norte. A data exata veio agora em março, junto de um trailer destacando os elogios da crítica. Com isso, o jogo deixa de ser exclusivo de console do Xbox.",
+    "Lembro que ele concorreu a alguns prêmios no Game Awards, mas acabou ficando um pouco esquecido. É uma história baseada no folclore do sul dos Estados Unidos. Você controla Hazel, que se torna uma Tecelã, na região de Prospero. O estúdio é a Compulsion Games, o mesmo de Contrast e We Happy Few, comprado pela Microsoft em 2018.",
+    "Na crítica, os elogios foram principalmente para a música, a narrativa e a direção de arte. A reclamação mais comum foi a repetição, sobretudo no combate. Eu acho útil saber disso antes de comprar: é um jogo para quem quer mergulhar num mundo diferente, mais do que para quem procura um sistema de luta profundo.",
+    "Serão duas edições, a Standard e a Weaver's Edition, que acrescenta artbook digital, trilha sonora, documentário e outros extras. A loja do PlayStation já indica melhorias para o PS5 Pro. Até agora, não foi divulgado o preço das versões novas, nem detalhes de desempenho no Switch 2.",
+    "Como referência, no Xbox Series X o jogo roda a 60 quadros por segundo, com resolução interna entre 1080p e 4K. No Series S, fica entre 540p e 1080p. A expectativa é de algo nessa faixa nos novos consoles, mas isso ainda precisa ser confirmado na prática.",
+    "E esse lançamento mostra de novo como o catálogo do Xbox está indo para o PlayStation. A maioria dos jogos da casa já está fazendo esse caminho, e para quem tem um PS5 é ótimo: mais opção, sem precisar comprar outro aparelho.",
+    "O caminho inverso é outra história. Neste mês de março, a Bloomberg informou que a Sony não pretende mais lançar no PC seus grandes jogos single-player, e que Ghost of Yotei e Saros ficariam de fora. Os multiplayer continuariam saindo por lá, assim como jogos de outros estúdios que a Sony publica. É informação de bastidor, mas muda bastante a conversa.",
+    "Para mim, não dá para contar com essa troca justa. A PlayStation, com algumas exceções, parece voltar atrás nos portes, e isso é um banho de água fria para quem não gosta ou não tem console. Enquanto uma empresa abre as portas, a outra fecha. Aproveite South of Midnight no PS5, mas não espere a mesma generosidade do outro lado."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A caminho de novos consoles"
+    },
+    {
+      "antes": 3,
+      "texto": "Que jogo é esse"
+    },
+    {
+      "antes": 5,
+      "texto": "Edições e desempenho"
+    },
+    {
+      "antes": 7,
+      "texto": "O caminho inverso"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

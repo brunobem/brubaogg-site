@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-06-16",
   "titulo": "Final Fantasy VII Revelation é anunciado para 2027",
-  "resumo": "A Square Enix anunciou Final Fantasy VII Revelation, final da trilogia, no Summer Game Fest de 5 de junho de 2026, para a primavera de 2027.",
+  "resumo": "Final Fantasy VII Revelation fecha a trilogia na primavera de 2027, em todas as plataformas. Já quero rejogar os três em live.",
   "tags": [
     "Final Fantasy VII Revelation"
   ],
@@ -14,21 +14,37 @@
       "url": "https://www.shacknews.com/article/149489/final-fantasy-7-revelation-summer-game-fest-2026"
     },
     {
-      "nome": "Pure Xbox",
-      "url": "https://www.purexbox.com/news/2026/06/final-fantasy-vii-revelation-announced-by-square-enix-xbox-release-on-day-one"
+      "nome": "Game Informer",
+      "url": "https://www.gameinformer.com/sgf-2026/2026/06/05/the-third-final-fantasy-vii-remake-subtitle-is-revelation-and-its-coming-to-all"
     },
     {
-      "nome": "Digital Citizen",
-      "url": "https://www.digitalcitizen.life/summer-game-fest-2026-brings-final-fantasy-vii-revelation-resident-evil-veronica-alien-isolation-2-and-more-big-reveals/"
-    },
-    {
-      "nome": "GamesBeat",
-      "url": "https://gamesbeat.com/final-fantasy-vii-revelations-revealed-with-spring-2027-release-window/"
+      "nome": "Hypebeast",
+      "url": "https://hypebeast.com/2026/6/square-enix-final-fantasy-ff-7-vii-revelation-trailer-stream-release-period-announcement-info"
     }
   ],
   "corpo": [
-    "A Square Enix revelou Final Fantasy VII Revelation como encerramento do Summer Game Fest, em 5 de junho de 2026. É a terceira e última parte da trilogia remake, que conclui a história expandida de Final Fantasy VII, com lançamento na primavera de 2027; eu havia falado em meados de 2027. Pela primeira vez na série, o jogo chega ao mesmo tempo para PS5, Switch 2, Xbox Series e PC.",
-    "Na apresentação, o jogador explora o mundo livremente a partir da aeronave, desce em diferentes regiões e revisita locais como Wutai. Vincent Valentine e Cid Highwind entram no grupo jogável, e um novo sistema de armaduras, o FIT, amplia as opções de combate. A data foi fixada depois, em 8 de abril de 2027, no State of Play de 3 de setembro. Um post da PlayStation Japão chegou a falar em exclusividade de PS5, tratado pela imprensa como erro.",
-    "Descrevo o jogo como o encerramento da trilogia feita pela Square Enix, a mais aclamada de toda a franquia. Pretendo rejogar os jogos em lives, o primeiro, o segundo e o terceiro."
-  ]
+    "Já estou fazendo planos: quero rejogar a trilogia em live, o primeiro, o segundo e o terceiro, na ordem. O motivo é que o terceiro finalmente ganhou nome. Final Fantasy VII Revelation foi anunciado no Summer Game Fest, em 5 de junho, e é a última parte do remake que a Square Enix vem fazendo, para mim a trilogia mais aclamada de toda a franquia.",
+    "A janela de lançamento é a primavera de 2027 no hemisfério norte, o que quer dizer entre março e junho. Eu tinha falado em meados de 2027, então fica a correção: a expectativa é um pouco antes disso. Ainda não há um dia marcado.",
+    "A maior mudança fora do jogo está nas plataformas. Revelation sai ao mesmo tempo para PS5, Xbox Series X|S, Switch 2 e PC, pela Steam e pela Epic Games Store. Remake e Rebirth demoraram para chegar a outros aparelhos, então quem não tem PlayStation precisava esperar e ainda desviar de spoiler. Dessa vez, todo mundo começa junto, e a série deixa de ter cara de exclusivo. Para mim, isso vale mais que qualquer trailer, porque conversa de final de trilogia perde a graça quando metade das pessoas ainda não pode jogar.",
+    "Na apresentação, com o diretor Naoki Hamaguchi e Matt Mercer, o destaque foi a Highwind. O mundo aberto é percorrido com a aeronave, e dá para saltar de paraquedas em qualquer ponto, descendo até o chão sem tela de carregamento. Para quem lembra do original, em que a nave era a chave do mapa, isso tem um peso enorme. Quero ver se essa descida vai ser só um momento bonito ou se vou usar o tempo todo para escolher onde começar a explorar.",
+    "A história chega no ponto mais tenso: o Meteoro está caindo e as Weapons estão despertando. O diretor resumiu o tema do jogo em uma palavra, algo como determinação. Faz sentido para um capítulo em que o grupo não tem mais para onde empurrar o confronto com o fim do mundo.",
+    "No combate, o sistema híbrido volta, com a opção de alternar entre a ação em tempo real e o Modo Tático. A novidade são roupas e armaduras novas que interferem na forma de lutar. Eu gosto desse caminho, porque a base já funciona muito bem e o que pode renovar é ter mais jeitos de montar cada personagem.",
+    "Na dublagem em inglês há uma troca importante. Tyler Hoechlin, a voz do Sephiroth, não estava disponível, e Travis Willingham assume o papel. Vilão desse tamanho com voz nova é coisa que o fã vai notar, e fico curioso para ouvir.",
+    "Meu plano é aproveitar o tempo até a primavera de 2027 para voltar ao começo. Remake e Rebirth são longos, e chegar no final com a história fresca faz diferença. Hamaguchi disse que a equipe está comprometida em entregar a experiência definitiva na janela anunciada, e eu quero estar pronto quando ela chegar. Se você nunca jogou, é uma boa hora para começar pelo Remake, sem pressa e sem precisar correr atrás de resumo na véspera do lançamento."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Quando e onde sai"
+    },
+    {
+      "antes": 4,
+      "texto": "O que a apresentação mostrou"
+    },
+    {
+      "antes": 6,
+      "texto": "Combate, vozes e meus planos"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

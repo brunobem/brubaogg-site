@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-04-05",
   "titulo": "Epic Games demite mais de 1.000 funcionários",
-  "resumo": "A Epic Games demitiu mais de 1.000 pessoas em 24 de março de 2026, cerca de 20% da equipe, citando a queda de engajamento do Fortnite.",
+  "resumo": "A Epic Games demitiu mais de 1.000 pessoas, cerca de 20% da equipe, com a queda do Fortnite. O auge que ele viveu foi algo incrível.",
   "tags": [
     "Fortnite"
   ],
@@ -27,8 +27,27 @@
     }
   ],
   "corpo": [
-    "A Epic Games informou em 24 de março de 2026 que demitiria mais de 1.000 funcionários, cerca de 20% da equipe, ficando com cerca de 4.000. Em memorando, o CEO Tim Sweeney ligou os cortes à queda de engajamento do Fortnite desde 2025 e disse que a empresa estava gastando significativamente mais do que ganhava. Ele afirmou que os cortes não têm relação com inteligência artificial.",
-    "A Epic disse ter identificado mais de US$ 500 milhões em economias, em contratos, marketing e vagas abertas. Os demitidos recebem pelo menos quatro meses de salário-base, e alguns funcionários dos Estados Unidos, seis meses de plano de saúde. É a segunda grande rodada de cortes; a anterior foi em 2023, com 830 vagas, cerca de 16% da equipe. Relatos ligam o momento a mudanças no jogo, como modos saindo do ar e o aumento do preço dos V-Bucks.",
-    "Eu disse que a empresa não deu muitos detalhes e que circulava a ideia de corte de custos, porque o Fortnite não fatura tanto quanto antes, o que o memorando de Sweeney depois confirmou. Lembro que o jogo ficou muito tempo no auge e que isso já foi algo incrível, com tanto jogo por aí."
-  ]
+    "O Fortnite ficou tanto tempo no topo que eu me acostumei a tratar a Epic como uma empresa à prova de crise. Não é. Quando o jogo que sustenta a casa perde força, a conta chega para quem trabalha lá. E manter um mesmo título no auge por tantos anos, com tanto jogo novo disputando a nossa atenção, já tinha sido algo incrível.",
+    "Em 24 de março de 2026, a Epic Games anunciou a demissão de mais de 1.000 funcionários. São cerca de 20% da equipe, e a empresa fica com aproximadamente 4.000 pessoas. No comunicado enviado ao time e depois publicado, o CEO Tim Sweeney ligou os cortes à queda de engajamento do Fortnite que vem desde 2025 e admitiu que a Epic está gastando bem mais do que ganha.",
+    "Além das demissões, a empresa disse ter identificado mais de US$ 500 milhões em economias, mexendo em contratos, marketing e vagas que estavam abertas. Quem sai recebe pelo menos quatro meses de salário-base, com valor maior conforme o tempo de casa. Nos Estados Unidos há ainda seis meses de plano de saúde pago, além de condições melhores para as opções de ações.",
+    "Sweeney fez questão de dizer que os cortes não têm relação com inteligência artificial. Os motivos que ele apresentou são outros: crescimento mais lento do setor, jogadores gastando menos, vendas mais fracas da geração atual de consoles e a disputa de tempo com outras formas de entretenimento. Do lado da própria Epic, ele citou a dificuldade de entregar a mesma magia no Fortnite a cada temporada e a volta ainda inicial ao celular, depois das brigas com Apple e Google.",
+    "Os números ajudam a entender. Segundo o analista Mat Piscatella, o Fortnite ainda era em fevereiro o jogo com mais usuários mensais nos Estados Unidos no PlayStation e no Xbox. Só que o tempo médio de jogo caiu: no PlayStation, cinco horas a menos em um ano, para 16 horas por mês, e no Xbox, quatro a menos, para 15. Muita gente continua entrando, mas fica menos.",
+    "O momento já vinha dando sinais. Pouco antes, a Epic tinha avisado que aumentaria o preço dos V-Bucks, também citando custos, e os modos Rocket Racing, Ballistic e Festival Battle Stage vão sair do ar por não atraírem público suficiente. Não é a primeira vez que o estúdio corta fundo: em 2023, 830 pessoas foram demitidas, cerca de 16% da equipe na época.",
+    "No vídeo, comentei que a conversa era de corte de custos porque o Fortnite já não faturava como antes, e o texto de Sweeney vai nessa linha. A promessa agora é focar em conteúdo novo para o jogo e na Unreal Engine 6. Torço para dar certo, mas o que mais pesa para mim é ver mais de mil pessoas perdendo o emprego."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a Epic anunciou"
+    },
+    {
+      "antes": 4,
+      "texto": "Os motivos"
+    },
+    {
+      "antes": 6,
+      "texto": "Sinais anteriores e o próximo passo"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

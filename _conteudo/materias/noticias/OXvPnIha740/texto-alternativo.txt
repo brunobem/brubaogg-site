@@ -1,0 +1,3 @@
+img-1_teamfighttactics.leagueoflegends.com.jpg: Arte oficial do set Enchanted Wilds do Teamfight Tactics: a Lux com o cajado, cercada por criaturas mágicas da floresta.
+img-2_teamfighttactics.leagueoflegends.com.jpg: Arte oficial do comunicado sobre a mudança de motor do TFT: um pinguim de armadura segurando uma espada, com céu laranja ao fundo.
+img-3_teamfighttactics.leagueoflegends.com.jpg: Arte oficial da temporada Enchanted Wilds do TFT: a Ahri sentada, com caudas azuis e uma esfera de energia.

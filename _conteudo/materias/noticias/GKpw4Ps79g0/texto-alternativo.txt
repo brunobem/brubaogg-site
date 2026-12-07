@@ -4,3 +4,6 @@
 
 Card.png: Logo do Xbox brilhando em verde sobre um fundo escuro com partículas de luz. Texto na arte: "MÍSTICA XBOX".
 thumb.png: Logo do Xbox brilhando em verde sobre um fundo escuro com partículas de luz. Texto na arte: "MÍSTICA XBOX".
+img-1_news.xbox.com.png: Aviso de Conquista Mítica desbloqueada em Gears of War: E-Day na parte de baixo da tela do jogo.
+img-2_news.xbox.com.png: Perfil do Xbox na aba de jogos, com Gamerscore total, total de conquistas e contador de Conquistas Míticas, e jogos com 100%.
+img-3_news.xbox.com.png: Tela de progresso de Gears of War: E-Day com a Conquista Mítica destacada, 1000 de Gamerscore e 100% das conquistas.

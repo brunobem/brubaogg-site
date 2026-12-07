@@ -4,7 +4,7 @@
   "publicado": "2026-11-02",
   "publicar_em": "2026-11-05T15:00:00-03:00",
   "titulo": "GameSir lança controles inspirados em GTA 6",
-  "resumo": "A GameSir abriu a pré-venda de duas versões do G7 Pro inspiradas em GTA 6, a US$ 89,99. Não são licenciados pela Rockstar. Para mim, é carona no hype.",
+  "resumo": "A GameSir abriu pré-venda de dois G7 Pro com cara de GTA 6 a US$ 89,99, sem licença da Rockstar. Para mim, é o lado do Xbox pegando carona no hype.",
   "tags": [
     "GTA 6"
   ],
@@ -19,15 +19,39 @@
       "url": "https://insider-gaming.com/gamesir-gta-6-themed-controller/"
     },
     {
-      "nome": "Notebookcheck",
-      "url": "https://www.notebookcheck.net/GameSir-launches-GTA-VI-inspired-controllers-for-Xbox-consoles.1436137.0.html"
+      "nome": "PlayStation.Blog",
+      "url": "https://blog.playstation.com/2026/09/03/first-look-at-the-grand-theft-auto-vi-limited-edition-dualsense-wireless-controllers/"
     }
   ],
   "assunto": "gta6-carona-no-hype",
   "corpo": [
-    "A GameSir anunciou, em 28 de outubro de 2026, duas edições do controle G7 Pro inspiradas no GTA 6: Sunset Boulevard e Ocean Breeze. Cada uma custa US$ 89,99, já está em pré-venda no site da fabricante e deve chegar em novembro. Os controles funcionam no Xbox, no PC e no celular, e ainda não há informação sobre o Brasil.",
-    "Os controles não têm licença da Rockstar. O visual faz referência a Leonida, o estado onde se passa o jogo, e a GameSir fala em um clima tropical cheio de neon e em sol de Miami. Entre as especificações estão analógicos magnéticos TMR, que a marca diz acabarem com o drift, taxa de 1000 Hz, gatilhos com dois modos, quatro botões extras remapeáveis, trava de gatilho, controle de movimento e um dock de carregamento incluso.",
-    "Do lado da Sony, a parceria com a Rockstar é real: os dois DualSense oficiais de GTA 6, um preto e um branco, custam US$ 84,99, tiveram pré-venda aberta em 10 de setembro e saem em 19 de novembro, junto com o jogo, em quantidade limitada. O controle da GameSir, que não é oficial, sai um pouco mais caro.",
-    "Para mim, o lado do Xbox vem comendo pelas beiradas e aproveitando o hype do GTA 6. O jogo tem parceria direta com a Sony em campanhas de marketing, e mesmo assim marcas de acessórios para Xbox lançam produtos inspirados nele. Quem lançou foi a GameSir, e não a Microsoft, e o controle não é 100% GTA 6, é só inspirado. Mas o visual remete ao jogo, com coqueiro e fundo colorido."
-  ]
+    "A Sony ficou com o controle oficial de GTA 6, mas isso não significa que o Xbox vai ficar de mãos vazias. Quem apareceu para ocupar o espaço foi a GameSir, com dois controles que não têm o nome do jogo em lugar nenhum e que, mesmo assim, você olha e pensa em Vice City na hora.",
+    "São duas novas versões do G7 Pro, chamadas Sunset Boulevard e Ocean Breeze, anunciadas em 28 de outubro de 2026. Cada uma custa US$ 89,99, já está em pré-venda no site da fabricante e tem lançamento previsto para novembro. Eles funcionam no Xbox, no PC e no celular, e ainda não há informação sobre venda no Brasil.",
+    "Os controles não são licenciados pela Rockstar, e não existe parceria. A estética faz o serviço: cores de pôr do sol, clima tropical com neon e referências que remetem a Leonida. A própria GameSir fala em levar um pouco do sol de Miami para o seu setup. O Insider Gaming resumiu bem, ao dizer que é o mais perto de um controle de GTA 6 sem ser um.",
+    "Por dentro, é o mesmo G7 Pro. Ele tem analógicos magnéticos TMR, que prometem acabar com o temido drift, taxa de 1000 Hz, botões de micro-switch, gatilhos com dois modos de funcionamento e travas, botões remapeáveis, controle de movimento e peças trocáveis.",
+    "A caixa também acompanha o tema, com dock de carregamento, dongle, cabos e acessórios nas mesmas cores. A linha já teve edições ligadas a Phantom Blade Zero, Zenless Zone Zero, Dragon's Dogma 2 e Wuchang, e o Insider Gaming aponta que o G7 Pro custa mais ou menos metade de um DualSense Edge ou de um Xbox Elite.",
+    "Do lado da Sony, a parceria é de verdade. São dois DualSense de edição limitada, um preto e um branco, com a marca oficial do jogo, acabamento que muda de cor e coqueiros em relevo no próprio plástico. Custam US$ 84,99, entraram em pré-venda em 10 de setembro e saem a partir de 19 de novembro, junto com o jogo.",
+    "Ou seja, o controle sem licença sai cinco dólares mais caro que o oficial. Em troca, oferece botões extras, peças trocáveis e dock incluso. E, como o DualSense é para o PlayStation, quem joga no Xbox e quer um controle no clima de Vice City acaba olhando justamente para esse tipo de produto.",
+    "Para mim, o lado do Xbox vem comendo pelas beiradas e aproveitando o hype. O GTA 6 faz campanha de marketing junto com a Sony, e mesmo assim as marcas de acessórios dão um jeito de lançar coisa inspirada nele. Vale separar as coisas: quem lançou foi a GameSir, e não a Microsoft, e o controle é só inspirado no jogo.",
+    "Mesmo assim, o visual entrega a intenção, com coqueiro, fundo colorido e a data chegando bem perto da estreia. É esperto, porque pega carona em um assunto que todo mundo está falando sem precisar pagar pela marca."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Dois modelos, nenhuma licença"
+    },
+    {
+      "antes": 4,
+      "texto": "O que vem no pacote"
+    },
+    {
+      "antes": 6,
+      "texto": "A comparação com o DualSense oficial"
+    },
+    {
+      "antes": 8,
+      "texto": "Carona no hype"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

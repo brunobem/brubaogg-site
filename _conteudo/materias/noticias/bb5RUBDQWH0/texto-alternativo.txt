@@ -1,0 +1,3 @@
+img-1_adata.com.jpg: Dois pentes de memória DDR5 XPG Lancer Blade RGB, um branco e um preto, em arte de divulgação da ADATA
+img-2_xpg.com.jpg: Pentes de memória XPG Lancer RGB, preto e branco, diante de um letreiro DDR5 e do selo Red Dot 2023
+img-3_xpg.com.jpg: Pente de memória XPG ARMAX Awaken RGB DDR5 preto com iluminação colorida em arte de divulgação

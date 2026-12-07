@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-25",
   "titulo": "Steam libera conjuntos de conquistas no cliente beta",
-  "resumo": "A Steam ganhou conjuntos de conquistas com barra de progresso, troféu de conjunto completo e comparação com até três amigos. Para mim, é bom se for saudável.",
+  "resumo": "A Steam testa conjuntos de conquistas: DLC não derruba mais o 100% e dá para comparar com até três amigos. Acho ótimo, desde que a disputa seja saudável.",
   "tags": [
     "Steam"
   ],
@@ -18,14 +18,34 @@
       "url": "https://pcgamer.com/software/platforms/steam-achievements-are-getting-a-huge-overhaul-with-separate-sets-for-dlc-and-season-passes-and-an-easy-way-to-compare-with-friends"
     },
     {
-      "nome": "God Is A Geek",
-      "url": "https://godisageek.com/2026/10/steam-achievement-sets-beta/"
+      "nome": "Insider Gaming",
+      "url": "https://insider-gaming.com/steam-achievements-overhaul-now-available-in-beta/"
     }
   ],
   "corpo": [
-    "A Steam liberou no cliente beta, em 15 de outubro de 2026, os conjuntos de conquistas. O desenvolvedor agrupa as conquistas como quiser: um conjunto para o single player e outro para o multiplayer, um para cada DLC, e cada conjunto tem a própria barra de progresso. Conquistas de DLC ficam num conjunto separado e não derrubam mais o 100% do jogo base. Não há data oficial para o lançamento geral.",
-    "Quem completa um conjunto ganha um troféu de conjunto completo no perfil, que continua valendo mesmo se o jogo receber conquistas novas. Os desenvolvedores também podem arquivar conquistas sazonais ou de tempo limitado, que deixam de aparecer como pendentes. A página de conquistas foi refeita, com filtros para achar o que falta, e a aba Jogos perfeitos virou Concluídos.",
-    "Dá para comparar o progresso com até três amigos, com conquistas raras, conjuntos completos e progresso de DLC. Dezessete jogos já usam o sistema, entre eles Portal 2, Team Fortress 2, Left 4 Dead 2 e Forza Horizon 5. Não é uma platina única como a do PlayStation, mas chega perto, e vem depois de o Xbox lançar as Conquistas Míticas.",
-    "Acho legal, e acho que deve até ser promovido: conquista move as pessoas, e isso ajuda Sony, Microsoft e Valve, porque a gente joga mais para aumentar o número. A zoeira entre amigos é aceitável, mas o problema é quando alguém se acha superior só pela quantidade de conquistas. Para mim, a competição tem que ser saudável e não pode passar de uma linha."
-  ]
+    "Se você é do tipo que fecha um jogo em 100% e vê o número cair quando sai uma DLC, a Valve resolveu olhar para você. A Steam liberou no cliente beta os conjuntos de conquistas, e a mudança mais importante para mim é essa: o conteúdo extra passa a ter a própria lista, sem estragar o que você já tinha completado no jogo base.",
+    "Quem desenvolve decide quantos conjuntos criar e o que entra em cada um. Pode ser um para a campanha e outro para o multiplayer, um por DLC ou até um para cada classe de personagem. Cada conjunto tem a sua barra de progresso, e o jeito de ganhar a conquista continua o mesmo: jogando.",
+    "As conquistas do jogo base aparecem em azul e as de DLC, em roxo. Quem completa um conjunto ganha um troféu no perfil, que continua valendo mesmo se o desenvolvedor colocar conquistas novas ali depois.",
+    "Também dá para arquivar conquistas sazonais ou de tempo limitado. Quem pegou continua podendo mostrar, e quem perdeu o evento não fica com aquilo pendurado como pendência. Quem tem mania de completar tudo agradece.",
+    "A página de conquistas foi refeita, com resumo geral, progresso por conjunto e filtros para achar o que falta. A aba de jogos perfeitos passou a se chamar Concluídos e agora mostra também jogos com algum conjunto fechado.",
+    "Outra novidade é comparar o progresso com até três amigos ao mesmo tempo, incluindo conquistas raras e conjuntos completos. A PC Gamer lembra que isso e as listas separadas de DLC já existiam no PlayStation, então a Valve correu atrás.",
+    "Por enquanto, poucos jogos usam o sistema. A lista inicial tem 17, entre eles Portal 2, Team Fortress 2, Left 4 Dead 2, Forza Horizon 5, Dredge e Crusader Kings III. Como está em beta, não há data oficial para chegar a todo mundo, e depende de cada estúdio adotar nos próprios jogos.",
+    "Acho muito legal e acho que deve até ser promovido. Conquista move as pessoas. A gente volta para um jogo que já tinha deixado de lado só para pegar o que faltou, e isso ajuda Sony, Microsoft e Valve, porque quanto mais se joga, melhor para a plataforma. Não é uma platina única como a do PlayStation, mas um troféu por conjunto chega perto daquela sensação de dever cumprido.",
+    "A zoeira entre amigos eu acho aceitável, e a comparação direta vai render bastante provocação. O problema é quando alguém começa a se achar superior só pela quantidade de conquistas, como se isso medisse quem aproveita mais o jogo. Tem gente que termina a história, fica satisfeita e nunca abre essa lista, e está tudo certo. Para mim, a competição tem que ser saudável e não pode passar de uma linha."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Como funcionam os conjuntos"
+    },
+    {
+      "antes": 5,
+      "texto": "O que muda na página"
+    },
+    {
+      "antes": 8,
+      "texto": "Minha opinião"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

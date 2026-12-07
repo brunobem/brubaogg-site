@@ -1,0 +1,3 @@
+img-1_store.steampowered.com.jpg: Tela de título de KILLA, um dos jogos publicados pela Toei Games
+img-2_store.steampowered.com.jpg: A protagonista de HINO diante de uma criatura gigante, em arte em preto, branco e vermelho
+img-3_store.steampowered.com.jpg: Personagens em uma vila de DEBUG NEPHEMEE, jogo em pixel art da Toei Games

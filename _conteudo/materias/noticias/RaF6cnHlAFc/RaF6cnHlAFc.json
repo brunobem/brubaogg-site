@@ -3,33 +3,53 @@
   "categoria": "noticias",
   "publicado": "2026-09-30",
   "titulo": "God of War Laufey: pré-venda custa R$ 399,90 no Brasil",
-  "resumo": "A pré-venda de God of War Laufey abriu em 29 de setembro de 2026, com a Standard a R$ 399,90. O jogo sai em 16 de fevereiro de 2027.",
+  "resumo": "Pré-venda de God of War Laufey abre a R$ 399,90, com Deluxe a R$ 455,90. Mesmo sem o Kratos, estou curioso para jogar com a Faye.",
   "tags": [
     "God of War Laufey"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/09/god-of-war-laufey-ps5-pre-orders-live-now-starting-at-usd70"
-    },
-    {
       "nome": "Gfinity",
       "url": "https://www.gfinityesports.com/article/god-of-war-laufey-digital-deluxe-edition-pre-order-bonuses-detailed"
     },
     {
-      "nome": "Tecnoblog",
-      "url": "https://tecnoblog.net/noticias/primeiro-god-of-war-com-protagonista-mulher-entra-em-pre-venda/"
-    },
-    {
       "nome": "Canaltech",
       "url": "https://canaltech.com.br/games/god-of-war-laufey-ganha-data-de-pre-venda-e-edicoes-especiais-veja-o-que-cada-uma-tera/"
+    },
+    {
+      "nome": "CasaPS",
+      "url": "https://casaps.com.br/god-of-war-laufey-inicia-pre-venda/"
     }
   ],
   "assunto": "god-of-war-laufey",
   "corpo": [
-    "A pré-venda de God of War Laufey abriu em 29 de setembro de 2026. No Brasil, a edição Standard digital custa R$ 399,90 na PlayStation Store, e a Digital Deluxe aparece listada a R$ 455,90, valor que a Sony não confirmou oficialmente. Nos Estados Unidos, os preços são US$ 69,99 e US$ 79,99. O jogo sai em 16 de fevereiro de 2027, exclusivo para PS5 e PS5 Pro.",
-    "A edição Standard tem versão física e digital, e a Deluxe é só digital. Quem compra qualquer edição na pré-venda leva a armadura Last Wish, para Faye, a aparência Phranque Golden Leaves e um pacote de recursos para o começo do jogo; na versão física, esses bônus vêm por código na caixa. A Deluxe acrescenta o conjunto Dark Alchemy (armadura, lâmina, escamas do arco e catalisador), um mini artbook digital e a trilha sonora digital.",
-    "Em varejistas como a Amazon, a versão física apareceu perto de R$ 371 no Pix no dia da abertura da pré-venda. Digo que, mesmo sem jogar com Kratos, estou curioso para testar a Faye, e lembro que o jogo é da Santa Monica."
-  ]
+    "Mesmo sem o Kratos no controle, estou curioso para testar a Faye. God of War Laufey coloca a esposa dele e mãe do Atreus como protagonista, e a pré-venda abriu em 29 de setembro de 2026. No Brasil, a edição padrão digital custa R$ 399,90 na PlayStation Store. É preço cheio de grande lançamento, então vale entender o que vem em cada versão antes de reservar.",
+    "A Digital Deluxe sai por R$ 455,90, segundo o CasaPS, e quem pegar a padrão pode pagar R$ 56,90 para subir de edição. Na Amazon, o jogo apareceu a R$ 371,90 no dia da abertura. São valores de pré-venda, que podem mudar, mas já mostram que dá para economizar um pouco procurando no varejo.",
+    "A edição padrão tem versão física e digital. A Deluxe é só digital e traz o conjunto Alquimia Sombria, com armadura, lâmina, placas do arco e catalisador, mais um pacote de recursos, um minilivro de arte digital e a trilha sonora. A trilha é do Bear McCreary, o que para mim pesa, porque música em God of War faz muita diferença.",
+    "Quem reserva qualquer uma das duas leva a armadura Último Desejo, a aparência Folhas Douradas do Phranque e um pacote de recursos para o começo da jornada. Nada disso me parece obrigatório. Se a diferença de R$ 56 for só por visual e extras digitais, eu pensaria bem: dá para jogar a história inteira com a padrão.",
+    "A história acontece no Todo-Tempo, o além dos deuses, em paralelo aos acontecimentos de God of War e Ragnarök. Faye morreu antes do jogo de 2018, e agora a gente acompanha o que ela enfrenta do outro lado, enquanto os planos para proteger o Kratos e o Atreus ficam em risco. É uma personagem que sempre esteve presente na saga sem a gente jogar com ela.",
+    "No combate, o Canaltech destaca o Arco de Serpente, que dispara flechas e também entra em combos corpo a corpo. Apertando parte do gatilho do DualSense, entra um modo de precisão que solta várias flechas e causa mais dano, e há tipos diferentes, como as explosivas, as de tiro rápido e as que acertam vários alvos. Isso me deixa com vontade de ver o ritmo das lutas.",
+    "Como é um jogo só de PS5, o CasaPS também lista imagem em 4K, áudio 3D, carregamento rápido pelo SSD e o uso da vibração e dos gatilhos adaptáveis do DualSense. Na prática, o que eu quero sentir é esse gatilho no arco: se a resposta no controle for boa, a diferença entre jogar com o machado do Kratos e com as armas da Faye aparece na mão, e não só na tela.",
+    "O jogo é da Santa Monica Studio, que cuidou dos últimos God of War, e a data marcada é 16 de fevereiro de 2027, no PS5. Essa assinatura é o que mais me dá confiança. Trocar de protagonista em uma série desse tamanho é arriscado, mas, para mim, é justamente o tipo de risco que faz a saga não ficar repetindo a mesma coisa."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Preços e edições"
+    },
+    {
+      "antes": 4,
+      "texto": "Bônus e história"
+    },
+    {
+      "antes": 6,
+      "texto": "Combate e PS5"
+    },
+    {
+      "antes": 8,
+      "texto": "Data e expectativa"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

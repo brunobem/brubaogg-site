@@ -3,33 +3,44 @@
   "categoria": "noticias",
   "publicado": "2026-03-28",
   "titulo": "SiN: Reloaded, da Nightdive, tem data em 24 de setembro",
-  "resumo": "SiN: Reloaded, remaster do FPS de 1998 feito pela Nightdive, foi marcado para 24 de setembro de 2026, em consoles e PC.",
+  "resumo": "A Nightdive reapresentou SiN: Reloaded, remaster do FPS de 1998 previsto para 2026. Nunca joguei o original, mas talvez dê uma chance.",
   "tags": [
     "SiN: Reloaded"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Gematsu",
-      "url": "https://www.gematsu.com/2026/08/sin-reloaded-launches-september-24"
-    },
-    {
-      "nome": "Gematsu",
-      "url": "https://www.gematsu.com/2026/03/sin-reloaded-launches-in-2026-for-ps5-xbox-series-ps4-xbox-one-switch-and-pc"
-    },
-    {
       "nome": "CGMagazine",
       "url": "https://www.cgmagonline.com/news/sin-reloaded-announced-trailer-remaster"
-    },
-    {
-      "nome": "PC Games Hardware",
-      "url": "https://www.pcgameshardware.de/Spiele-Thema-239104/News/Demo-SiN-Reloaded-1545380/"
     }
   ],
   "corpo": [
-    "SiN: Reloaded, da Nightdive Studios, é uma remasterização do FPS SiN, de 1998, e não um remake completo, como cheguei a chamar. Anunciado em 2020 e colocado em espera enquanto o estúdio trabalhava em outros projetos, como System Shock, foi reapresentado em março de 2026 com lançamento em 2026.",
-    "Um relato da Gematsu de agosto marcou a estreia para 24 de setembro de 2026, para PS5, Xbox Series, Switch 2, PS4, Xbox One, Switch e PC, na Steam e na Epic Games Store. As fontes consultadas não confirmam o lançamento na data.",
-    "O original de 1998 usava uma versão modificada do motor de Quake II, o que chamo de tecnologia do Quake; a remasterização roda no motor KEX, da Nightdive. Inclui o jogo e a expansão Wages of Sin, com texturas e modelos em HD, até 4K a 144 quadros por segundo, antisserrilhado e a opção de alternar entre o visual remasterizado e o do SiN Gold original.",
-    "Na história, o jogador luta contra um chefe que desenvolve uma droga capaz de alterar o DNA humano, com formas de mutação, muito tiro e muito sangue, que chamo de ketchup. Nunca dei uma chance ao SiN, mas já joguei Quake, e talvez dê uma chance ao jogo."
-  ]
+    "Tem jogo de tiro dos anos 90 que todo mundo lembra e tem aquele que passou batido por muita gente, inclusive por mim. SiN é desse segundo grupo na minha vida: nunca dei uma chance. Agora ele está voltando com cara nova pelas mãos da Nightdive Studios, e eu fiquei pensando se não é a hora de corrigir isso.",
+    "O nome é SiN: Reloaded, e vale explicar que é uma remasterização, não um remake feito do zero, como cheguei a chamar. O projeto foi anunciado em 2020 e ficou na gaveta enquanto o estúdio cuidava de outros trabalhos, como System Shock. Por um tempo pareceu que nunca sairia, até a Nightdive mostrar o jogo de novo em março.",
+    "A previsão é para 2026, sem que o anúncio de reapresentação cravasse o dia. A lista de plataformas é grande: PC, PS5, PS4, Xbox Series, Xbox One, Switch e Switch 2. É o tipo de alcance que ajuda um jogo antigo a encontrar gente que nem era nascida quando ele saiu.",
+    "O pacote traz o jogo original e a expansão Wages of Sin, rodando no motor KEX, da própria Nightdive. Texturas e modelos foram refeitos em alta definição, com suporte a até 4K a 144 quadros por segundo e antisserrilhado. Os menus e as telas em 2D também foram melhorados, e os mapas receberam ajustes ao longo do jogo.",
+    "Os controles foram repensados para controle de console e para teclado e mouse, com interface modernizada. Tem conquistas novas, a trilha de Zak Belika em qualidade melhor e um acervo com material de bastidores. O recurso que mais me chama atenção é poder alternar entre o visual remasterizado e o do SiN Gold original, para ver o quanto mudou.",
+    "Na história, o jogador é o coronel John R. Blade, consultor de segurança em um futuro próximo e nada agradável. Do outro lado está a doutora Elexis Sinclare, que comanda uma empresa e espalha pelas ruas uma droga capaz de alterar o DNA humano. O resultado é mutação, muito tiro e muito sangue, ou ketchup, como eu chamo.",
+    "O original saiu em 1998 para PC, desenvolvido pela Ritual Entertainment e pela Hyperion e publicado pela Activision. Usava uma versão modificada do motor de Quake II, aquela tecnologia do Quake que marcou os jogos de tiro da época. Recebeu críticas razoáveis e, com os anos, virou um clássico cult.",
+    "Eu nunca joguei SiN, mas já joguei Quake, e talvez seja o empurrão que faltava. Remaster para mim funciona quando tira o incômodo da idade sem apagar a personalidade do jogo, e a opção de voltar ao visual antigo é um bom sinal nesse sentido. Fico curioso para saber se o tiroteio ainda diverte hoje ou se só a nostalgia segura."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Um projeto que voltou"
+    },
+    {
+      "antes": 4,
+      "texto": "O que muda no remaster"
+    },
+    {
+      "antes": 6,
+      "texto": "A história e o original"
+    },
+    {
+      "antes": 8,
+      "texto": "Vou dar uma chance?"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

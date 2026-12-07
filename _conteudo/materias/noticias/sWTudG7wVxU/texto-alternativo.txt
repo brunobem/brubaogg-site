@@ -1,0 +1,3 @@
+img-1_store.steampowered.com.jpg: Mergulho em Dave the Diver, com o fundo do mar em pixel art cheio de rochas e corais
+img-2_store.steampowered.com.jpg: Balcão do restaurante de sushi de Dave the Diver durante o minijogo de preparar uma bebida
+img-3_store.steampowered.com.jpg: Vila submarina de Dave the Diver, com construções entre as rochas e moradores

@@ -4,3 +4,6 @@
 
 Card.png: Lucia, de GTA 6, olhando pela janela de um carro à noite, com as luzes de uma cidade desfocadas ao fundo, e a logo do jogo. Texto na arte: "BANDIDA?".
 Thumb.png: Lucia, de GTA 6, olhando pela janela de um carro à noite, com as luzes de uma cidade desfocadas ao fundo, e a logo do jogo. Texto na arte: "BANDIDA?".
+img-1_rockstargames.com.jpg: Lucia e um parceiro com máscara de caveira, ambos armados e de costas um para o outro, diante da porta redonda de um cofre com notas voando.
+img-2_rockstargames.com.jpg: Raul Bautista ao volante de um carro, armado, com maços de dinheiro no banco ao lado.
+img-3_rockstargames.com.jpg: Lucia de uniforme laranja de presidiária, algemada, em fila com outras detentas.

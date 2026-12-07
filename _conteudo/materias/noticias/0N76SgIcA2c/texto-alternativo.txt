@@ -4,3 +4,6 @@
 
 Card.png: Caveira de roqueiro com espetos, fazendo o gesto de rock com a mão em meio a chamas, ao lado da logo de GTA 6. Texto na arte: "RADIOS".
 Thumb.png: Caveira de roqueiro com espetos, fazendo o gesto de rock com a mão em meio a chamas, ao lado da logo de GTA 6. Texto na arte: "RADIOS".
+img-1_rockstargames.com.jpg: Letreiro iluminado "Vice City" ao entardecer, com um avião passando baixo.
+img-2_rockstargames.com.jpg: Jason ao volante e Lucia no banco de trás de um carro, ambos com armas na mão.
+img-3_rockstargames.com.jpg: Pista de dança lotada numa boate de GTA 6, com plantas penduradas e luzes verdes, azuis e rosas.

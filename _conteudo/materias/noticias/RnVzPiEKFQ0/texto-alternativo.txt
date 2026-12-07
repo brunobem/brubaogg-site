@@ -4,3 +4,6 @@
 
 Card.png: Topo de um console Xbox Series X em tom verde, com a logo do Xbox. Texto na arte: "XBOX XP".
 thumb.png: Topo de um console Xbox Series X em tom verde, com a logo do Xbox. Texto na arte: "XBOX XP".
+img-1_news.xbox.com.jpg: Logo da divisão XP, o símbolo do Xbox seguido das letras XP, em branco sobre fundo preto.
+img-2_xbox.com.jpg: Arte oficial de Minecraft: personagens e animais no alto de uma montanha de blocos, com o logo do jogo.
+img-3_store.steampowered.com.jpg: Um guerreiro alienígena de armadura dourada segura uma espada de energia, com uma aeronave ao fundo, em Halo Infinite.

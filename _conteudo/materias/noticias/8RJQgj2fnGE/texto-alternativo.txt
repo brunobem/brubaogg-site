@@ -1,0 +1,3 @@
+img-1_playstation.com.jpg: Arte oficial de Marvel's Wolverine, com Logan de uniforme amarelo e garras à mostra
+img-2_playstation.com.jpg: Wolverine em combate em Marvel's Wolverine
+img-3_playstation.com.jpg: Logan em cena de Marvel's Wolverine, com uma mulher ruiva ao fundo

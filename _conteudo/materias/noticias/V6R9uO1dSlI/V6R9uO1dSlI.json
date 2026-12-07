@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-06-21",
   "titulo": "Senua: Ninja Theory revela novo jogo para 2027",
-  "resumo": "A Ninja Theory revelou Senua no Xbox Games Showcase de 7 de junho de 2026, um jogo de ação e aventura para 2027, sem ser sequência numerada.",
+  "resumo": "Senua sai em 2027 prometendo mais jogabilidade. Depois do banho de água fria que Hellblade 2 foi para mim, é exatamente o que eu queria ver.",
   "tags": [
     "Senua"
   ],
@@ -20,16 +20,36 @@
     {
       "nome": "Respawn",
       "url": "https://respawn.outlookindia.com/gaming/gaming-news/ninja-theory-unveils-senua-new-hellblade-sequel-arriving-in-2027"
-    },
-    {
-      "nome": "Techjuice",
-      "url": "https://www.techjuice.pk/ninja-theory-announces-senua-a-standalone-action-sequel-to-hellblade-2-launching-in-2027/"
     }
   ],
   "corpo": [
-    "A Ninja Theory revelou Senua no Xbox Games Showcase de 7 de junho de 2026, com lançamento em 2027 para Xbox Series, PC e PS5. O título é só Senua, e não Hellblade 3: o chefe do estúdio, Dom Matthews, disse que o nome reflete algo novo e diferente, e chamou o jogo de uma aventura de ação de verdade, mais voltada à jogabilidade que os anteriores, mais narrativos.",
-    "O trailer mostra bastante gameplay e combate, com momentos de furtividade, luta mais fluida e inimigos que parecem se posicionar de forma dinâmica; reportagens falam em mais quebra-cabeças, mais liberdade de exploração e um mundo duas vezes maior que o do jogo anterior.",
-    "Senua, a guerreira celta, está presa entre a vida e a morte em uma visão fragmentada de purgatório e precisa chegar ao além para reencontrar quem perdeu. As fontes divergem se o jogo se passa depois de Hellblade 2, e uma delas diz que o site oficial confirma que não é uma continuação direta.",
-    "Acho que o jogo promete ser bem diferente do Hellblade 2, que, para mim, estava muito focado só em gráficos e pouco em jogabilidade, porque videogame também é sobre jogar videogame. Destaco o combate no trailer, com um chefe em que Senua resgata poderes celtas, pelo que parece, e digo que o Hellblade 2 foi para mim um banho de água fria."
-  ]
+    "Hellblade 2 foi um banho de água fria para mim, e por isso o que mais me chamou atenção no anúncio de Senua não foram os gráficos. Foi ver a personagem lutando, se movimentando e usando poderes por um bom pedaço de trailer. O jogo anterior me pareceu muito focado em visual e pouco em jogabilidade, e videogame também é sobre jogar videogame. Desta vez, a Ninja Theory parece ter entendido o recado.",
+    "A revelação veio no Xbox Games Showcase de 7 de junho de 2026. O jogo é o terceiro da série, mas não se chama Hellblade 3: o título é apenas Senua. O chefe do estúdio, Dom Matthews, explicou que o nome reflete algo novo e diferente, um outro estilo de jogo. Ele não descreve o projeto como uma ruptura, e sim como uma soma: o que a série já fazia, com o que se espera de uma aventura de ação de peso.",
+    "Nas palavras do estúdio, agora é um jogo de ação e aventura sem meio-termo, com mais liberdade para o jogador, combate mais profundo e um mundo interligado. A ideia é manter a história íntima e o capricho de produção e, em cima disso, colocar muito mais jogo. Segundo o Respawn, a divisão fica mais ou menos igual entre combate, travessia e quebra-cabeças.",
+    "No combate, a lista de novidades é boa. Senua pode atacar a partir da furtividade, arremessar armas, enfrentar vários inimigos ao mesmo tempo e usar duas armas, incluindo machados curtos e longos. A movimentação também promete ficar mais rápida, com saltos, escaladas e obstáculos que dá para pular sem aquela sensação de estar andando devagar por um corredor bonito.",
+    "O destaque para mim são as chamadas habilidades de foco. Uma delas estilhaça a realidade, e Matthews contou que o jogador usa quando quiser: para abrir passagens no cenário, resolver quebra-cabeças ou empurrar inimigos na luta. No trailer, o confronto com um chefe em que Senua parece resgatar poderes celtas foi o momento que mais me animou. Se isso funcionar no controle, o combate pode ter bem mais variedade.",
+    "O mapa tem cerca de duas vezes o tamanho do de Hellblade 2, mas não é mundo aberto. Matthews foi direto: é uma história linear contada em um mapa de locais conectados. Gosto dessa escolha. Dá espaço para explorar sem transformar a jornada da personagem em uma lista de tarefas espalhada pelo cenário.",
+    "Na história, a guerreira celta está presa entre a vida e a morte, em uma visão fragmentada do purgatório, e precisa lutar para chegar ao além e reencontrar quem perdeu. O Respawn afirma que a trama começa logo depois dos dois primeiros jogos, enquanto a CGMagazine trata o título como uma continuação que, por enquanto, parece funcionar sozinha.",
+    "O lançamento está marcado para 2027, ainda sem dia, no Xbox Series X|S, no PC e no PS5. A Vice informa que o jogo entra no Game Pass e tem Xbox Play Anywhere. Para quem joga no PlayStation, é uma mudança boa, já que Hellblade 2 só chegou ao PS5 em agosto de 2025.",
+    "Ainda quero ver mais antes de comemorar, porque trailer mostra o melhor ângulo. Mas a direção me agrada: se a Ninja Theory juntar o cuidado visual que ela já tem com um combate gostoso de repetir, Senua pode ser o jogo que eu esperava do anterior. Vou ficar de olho principalmente em quanto tempo o controle fica na minha mão."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Por que o nome é só Senua"
+    },
+    {
+      "antes": 4,
+      "texto": "O que muda no combate"
+    },
+    {
+      "antes": 6,
+      "texto": "Mundo maior e história"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu espero"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

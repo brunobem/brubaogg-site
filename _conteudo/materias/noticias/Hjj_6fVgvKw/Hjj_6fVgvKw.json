@@ -3,16 +3,12 @@
   "categoria": "noticias",
   "publicado": "2026-10-05",
   "titulo": "Faye será a protagonista de God of War Laufey",
-  "resumo": "Faye, esposa de Kratos, é a protagonista de God of War Laufey, acompanhada de Phranque e Rue. Temo que ela divida demais o holofote.",
+  "resumo": "Faye é a protagonista de God of War Laufey, ao lado de Phranque e Rue. Meu receio é que ela divida demais o holofote e o jogo vire piada.",
   "tags": [
     "God of War Laufey"
   ],
   "spoiler": false,
   "fontes": [
-    {
-      "nome": "VGC",
-      "url": "https://videogameschronicle.com/news/playstation-unveils-god-of-war-laufey-a-new-ps5-entry-starring-kratoss-dead-wife-faye/"
-    },
     {
       "nome": "Gfinity",
       "url": "https://www.gfinityesports.com/article/god-of-war-laufey-cast-list-every-confirmed-voice-actor-and-character"
@@ -20,12 +16,41 @@
     {
       "nome": "Respawn",
       "url": "https://respawn.outlookindia.com/gaming/gaming-news/god-of-war-laufey-expands-the-franchise-beyond-kratos"
+    },
+    {
+      "nome": "Complex",
+      "url": "https://www.complex.com/pop-culture/a/treyalston/god-war-laufey-release-date-sdcc-2026"
     }
   ],
   "assunto": "god-of-war-laufey",
   "corpo": [
-    "God of War Laufey, revelado no State of Play de junho de 2026, faz de Faye, a falecida esposa de Kratos, a protagonista de um God of War principal pela primeira vez em 21 anos de franquia. Ela é dublada por Deborah Ann Woll. Nas informações oficiais, pelo que entendi, é Faye quem o jogador controla, com espada, arco, magia de almas e assim por diante. O jogo sai em 16 de fevereiro de 2027 para PS5.",
-    "Ela não estará sozinha. Phranque é um cubo gelatinoso falante, dublado por Jack Quaid, que ajuda na luta, e Rue, dublada por Perlina Lau, é uma fita encantada que era a guardiã da espada. Acrescento que Kratos e Atreus aparecem na história, provavelmente em alguma cena para relembrar algo.",
-    "A minha preocupação é que, com tantos personagens falando em volta, Faye acabe dividindo demais o holofote, ou que o jogo puxe para o lado da comédia; é só uma dúvida, e a minha opinião está aberta. Noto que também há muita gente que não gosta de Faye como protagonista, e que ela precisa de espaço para o jogo ser bom: se houver compartilhamento demais do holofote, pode virar piada."
-  ]
+    "A minha dúvida com God of War Laufey não é se Faye aguenta ser protagonista. É se o jogo vai deixar. Ela finalmente ganha a própria aventura, mas chega cercada de companhias falantes, e eu fico com receio de que a esposa de Kratos acabe dividindo demais a atenção logo na vez em que deveria brilhar sozinha.",
+    "É uma aposta grande. Pela primeira vez nos 21 anos da franquia, um God of War principal não é liderado por Kratos. Faye é dublada por Deborah Ann Woll, que já tinha dado voz à personagem em God of War Ragnarök e que muita gente conhece como a Karen Page de Demolidor.",
+    "Conhecida como Laufey, a Justa, ela era a grande guerreira guardiã dos gigantes de Jötunheim e a primeira dona do Machado Leviatã. Foi a morte dela que colocou a saga nórdica em movimento no jogo de 2018. Agora ela desperta no Everywhen, uma espécie de além reservado aos deuses, onde divindades nórdicas, egípcias, mongóis e de outros panteões convivem sob o domínio de dois deuses da guerra, Sekhmet e Begtse.",
+    "No controle, as novidades são fortes: Faye usa uma espada encantada, consegue arrancar a alma de um inimigo no meio da luta e usá-la como arma, e o pulo está de volta, junto com o combate aéreo. O lançamento está marcado para 16 de fevereiro de 2027, exclusivo de PS5.",
+    "Ela não estará sozinha. Phranque é um cubo gelatinoso falante, com a voz de Jack Quaid, que ajuda nas lutas. Rue, interpretada por Perlina Lau, é uma fita encantada que guardava a espada. São duas figuras bem diferentes de tudo o que eu esperava ver ao lado de uma guerreira como Faye.",
+    "Kratos e Atreus também aparecem. Segundo o Complex, na cobertura da Comic-Con de San Diego, o jogo começa com os dois cremando o corpo de Faye, e ela chega a ver fragmentos do que aconteceu em Ragnarök. Cory Barlog ainda confirmou um próximo jogo estrelado por Kratos, ligado ao final de Laufey, e disse que este não é um desvio, e sim uma ponte.",
+    "O meu medo é o seguinte: com tanta gente falando em volta, o holofote pode se espalhar demais. Ou o jogo pode puxar para o lado da comédia, e um cubo tagarela tem tudo para roubar a cena. Se isso acontecer, a jornada de Faye corre o risco de virar piada. É só uma dúvida, e a minha opinião está aberta.",
+    "Também noto que muita gente não gostou de ter Faye como protagonista. A revelação dividiu os fãs, com elogios ao gameplay, à atuação de Woll e à volta do pulo, e críticas à ausência de Kratos no comando e à mistura de mitologias. David Jaffe, criador da série, foi um dos que criticaram publicamente.",
+    "Justamente por isso ela precisa de espaço. Se o jogo quer convencer quem torceu o nariz, a melhor resposta é mostrar uma protagonista com peso, conflito e presença. Os companheiros podem ser ótimos, desde que somem à história dela em vez de disputar o centro. É isso que eu vou observar quando o jogo sair."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "Quem é Faye e onde ela está"
+    },
+    {
+      "antes": 5,
+      "texto": "Os companheiros e Kratos"
+    },
+    {
+      "antes": 7,
+      "texto": "O meu receio com o holofote"
+    },
+    {
+      "antes": 9,
+      "texto": "O que me deixa curioso"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

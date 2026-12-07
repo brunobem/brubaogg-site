@@ -3,7 +3,7 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-10-13",
   "titulo": "GTA 6: Xbox nega streaming exclusivo e acesso no PC",
-  "resumo": "A Microsoft negou ter exclusividade de streaming de GTA 6 e disse que o jogo não chega ao PC pela nuvem. Para mim, a parceria da Rockstar com a Sony pesou.",
+  "resumo": "O Xbox negou exclusividade de streaming de GTA 6 e descartou o jogo no PC pela nuvem. Para mim, a parceria da Rockstar com a Sony deve ter pesado.",
   "tags": [
     "GTA 6",
     "Xbox"
@@ -24,9 +24,32 @@
     }
   ],
   "corpo": [
-    "Em 6 de outubro de 2026, o The Verge informou que a Microsoft teria fechado exclusividade de streaming do próximo GTA com a Rockstar. Pouco depois, Matthew Ball, diretor de estratégia do Xbox, escreveu no X que parte da imprensa publicou informações equivocadas e que o jogo não terá exclusividade de streaming nem chegará ao PC por esse caminho. Ele também disse que GTA 6 sai no Xbox em 19 de novembro de 2026.",
-    "A declaração é ambígua e não deixa claros os termos do acordo. A leitura que ganhou força é a de um acordo não exclusivo de Xbox Cloud Gaming, limitado aos consoles, mas isso não foi confirmado, e o Flow Games lembra que seria incomum um acordo só de consoles, já que o serviço roda jogos em console, PC e celular. Pela cobertura, o The Verge acrescentou uma correção à reportagem sem retirar a informação sobre o streaming.",
-    "Tenho certeza de que a Rockstar pensou em levar o jogo para o streaming do Xbox e de que isso não fazia muito sentido. Para mim, a parceria do GTA com a Sony provavelmente travou muita conversa com a Microsoft, mas a reportagem não cita a Sony: essa é leitura minha. Também tem quem conte que a Rockstar bateu na porta da Microsoft no começo e ouviu um não, e que sobrou ressentimento. É relato, não confirmado, e, se for verdade, a Microsoft perdeu um potencial enorme.",
-    "Para quem esperava jogar GTA 6 no PC pelo streaming, a notícia derruba essa expectativa: a Rockstar só confirmou o jogo para PS5 e Xbox Series X|S."
-  ]
+    "Durante algumas horas, muita gente achou que ia jogar GTA 6 no PC sem esperar a Rockstar. Bastava o jogo rodar pela nuvem do Xbox, e qualquer computador com navegador compatível daria conta. Eu entendo a empolgação, mas esse atalho foi fechado quase tão rápido quanto apareceu, e por alguém de dentro do próprio Xbox.",
+    "Tudo começou em 6 de outubro de 2026, quando o jornalista Tom Warren publicou que a Microsoft teria fechado com a Rockstar a exclusividade de streaming do jogo. Segundo o relato, Asha Sharma, chefe do Xbox, teria falado disso aos funcionários. A história sugeria acesso pelo PC e até pelo Xbox One, que não está na lista de consoles do lançamento.",
+    "Poucas horas depois, Matthew Ball, diretor de estratégia do Xbox, escreveu no X que a empolgação tinha gerado informações erradas. Pela mensagem, o Xbox espera lançar GTA 6 em 19 de novembro, mas o jogo não terá streaming exclusivo nem vai para o PC por esse caminho. O jornalista depois reconheceu que a situação era mais complicada do que a primeira versão dizia e pediu desculpas pela confusão.",
+    "O detalhe é que a frase de Ball não diz que o streaming não vai existir. Ela nega a exclusividade e o PC, e só. Uma leitura que ganhou força é a de um acordo não exclusivo no Xbox Cloud Gaming, limitado aos consoles. Isso não foi confirmado por ninguém, e seria bem estranho, já que o serviço hoje funciona em console, PC, tablet e celular.",
+    "Tem outro ponto que me chama atenção. A partir de novembro, o Xbox Cloud Gaming passa a ter limite de horas: 15 por mês no Game Pass Ultimate, 10 no Premium e 5 no Essential. A empresa diz que isso afeta cerca de 4% dos assinantes. Num jogo do tamanho de GTA 6, quinze horas por mês acabariam num instante para muita gente.",
+    "Tenho certeza de que a Rockstar pensou em levar o jogo para o streaming do Xbox e de que alguma coisa ali não fechava. Para mim, a parceria do GTA com a Sony provavelmente travou muita conversa com a Microsoft. A reportagem não cita a Sony, então essa é leitura minha, e não uma informação confirmada.",
+    "Também tem quem conte que a Rockstar bateu na porta da Microsoft lá no começo, ouviu um não, e que sobrou ressentimento. É relato sem confirmação, e trato como tal. Se for verdade, a Microsoft deixou passar um potencial enorme, porque o jogo mais aguardado em anos ajudaria qualquer plataforma a vender console e assinatura.",
+    "Para quem joga no PC, a situação continua a mesma de antes do boato. A Rockstar confirmou GTA 6 apenas para PS5 e Xbox Series X|S, com edição padrão a US$ 79,99 e Ultimate a US$ 99,99, e não anunciou versão de computador nem janela para ela. Quem quiser jogar no dia 19 vai precisar de um desses consoles."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A reportagem e a resposta"
+    },
+    {
+      "antes": 4,
+      "texto": "O que ficou em aberto"
+    },
+    {
+      "antes": 6,
+      "texto": "Minha leitura sobre os bastidores"
+    },
+    {
+      "antes": 8,
+      "texto": "Para quem joga no PC"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

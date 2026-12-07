@@ -5,3 +5,5 @@
 Card.png: Dois personagens de Cyberpunk 2077, um de jaqueta de couro e outro de óculos vermelhos, diante de uma tela de personagens, com a logo do jogo. Texto na arte: "UPDATE 2.5".
 Thumb.png: Dois personagens de Cyberpunk 2077, um de jaqueta de couro e outro de óculos vermelhos, diante de uma tela de personagens, com a logo do jogo. Texto na arte: "UPDATE 2.5".
 img-1_br.ign.com.png: Rua de neon de Night City, com uma pessoa de costas olhando um letreiro e outra sentada à direita.
+img-2_store.steampowered.com.jpg: Visão em primeira pessoa de Cyberpunk 2077 atirando com uma pistola em cada mão contra inimigos.
+img-3_store.steampowered.com.jpg: Tela de criação de personagem de Cyberpunk 2077, com o rosto tatuado de V e as opções de aparência.

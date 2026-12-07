@@ -4,3 +4,6 @@
 
 card.png: Duas caixas de jogo de Nintendo Switch lado a lado, Pokémon Pokopia (Switch 2) e Pokémon Violet, com a logo da Nintendo. Texto na arte: "FEZ UMA!".
 Thumb.png: Duas caixas de jogo de Nintendo Switch lado a lado, Pokémon Pokopia (Switch 2) e Pokémon Violet, com a logo da Nintendo. Texto na arte: "FEZ UMA!".
+img-1_nintendo.com.jpg: Nintendo Switch 2 em modo de mesa com os Joy-Con soltos, em fundo vermelho, com o texto "Nintendo Switch 2 Welcome Center".
+img-2_nintendo.com.jpg: Uma mão encaixa o Nintendo Switch 2 na base, ao lado de uma TV.
+img-3_nintendo.com.jpg: TV mostrando uma partida de Mario Kart com o GameChat do Nintendo Switch 2, com a base do console no móvel.

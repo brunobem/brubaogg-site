@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-23",
   "titulo": "Xbox pergunta se Fallout e Minecraft devem ser exclusivos",
-  "resumo": "Uma enquete do Xbox Insider imagina Fallout, Minecraft e outras franquias como exclusivas de Xbox e PC. É só pesquisa, sem decisão. Estou dividido.",
+  "resumo": "Enquete do Xbox Insider imagina Fallout, Minecraft e outras franquias só em Xbox e PC. É pesquisa, sem decisão. Como jogador e pela marca, fico dividido.",
   "tags": [
     "Xbox",
     "Minecraft"
@@ -17,16 +17,35 @@
     {
       "nome": "GamesRadar",
       "url": "https://www.gamesradar.com/games/minecraft/minecraft-updates-on-playstation-and-nintendo-would-end-but-xbox-is-reportedly-asking-fans-how-they-feel-about-greater-console-exclusivity-for-current-and-upcoming-games-like-fallout-5/"
-    },
-    {
-      "nome": "Pure Xbox",
-      "url": "https://www.purexbox.com/news/2026/10/xbox-asks-fans-how-theyd-feel-about-a-really-bold-approach-to-exclusive-games"
     }
   ],
   "corpo": [
-    "O Xbox enviou uma enquete a membros selecionados do programa Xbox Insider com cenários hipotéticos sobre exclusividade, segundo o Windows Central, e o jornalista Jez Corden confirmou que ela é real. As perguntas começam com imagine um cenário. Num deles, toda a franquia Fallout ficaria exclusiva de Xbox e PC dali em diante, com os jogos antigos continuando onde estão. No mais amplo, todos os jogos de franquias do Xbox seriam exclusivos, menos Call of Duty.",
-    "As franquias citadas incluem Fallout, The Elder Scrolls, Doom, Diablo, Physint, o jogo de Hideo Kojima que o Xbox passou a publicar, e Minecraft. No cenário do Minecraft, o jogo deixaria de ser vendido no PlayStation e no Switch, e quem já o tem nessas plataformas deixaria de receber atualizações, sem mudança no PC. Call of Duty fica de fora por causa de acordos da compra da Activision. A Microsoft não comentou, e a enquete não indica decisão.",
-    "Para mim, é pesquisa de mercado clássica: a empresa joga um cenário extremo para ver até onde o público aceita. Ela se encaixa na estratégia de Asha Sharma, que assumiu o Xbox em 2026 e voltou a falar em exclusivos, com Gears of War: E-Day só em Xbox e PC. E mexer no Minecraft, que passa de 425 milhões de cópias vendidas, é mexer em vespeiro.",
-    "Exclusivo é uma prática antiga: Sony, Xbox e Nintendo sempre tiveram, e a gente escolhia o console também pelos jogos. Para o consumidor é ruim, porque o ideal é poder jogar tudo. Mas o Xbox já tentou abrir tudo e começou a virar só uma publisher. Como jogador, não quero isso; olhando a marca, faz sentido."
-  ]
+    "Fico dividido com essa. Como jogador, quero poder jogar tudo onde eu estiver. Olhando para a marca Xbox, entendo por que ela voltaria a segurar os próprios jogos. E é bem nesse ponto que a Microsoft está cutucando o público, com uma enquete que pergunta o que as pessoas fariam se franquias enormes deixassem de sair nos consoles concorrentes.",
+    "Segundo o Windows Central, a pesquisa foi enviada a membros selecionados do programa Xbox Insider, e o jornalista Jez Corden confirmou que é real. As perguntas começam pedindo para imaginar um cenário. Num deles, a franquia Fallout inteira passaria a ser exclusiva de Xbox e PC dali em diante. A pessoa então responde onde jogaria: no Xbox que já tem, num Series X ou S novo, no PC, ou se simplesmente não jogaria.",
+    "Aparecem na lista Fallout, The Elder Scrolls, Doom, Diablo, Minecraft e Physint, o jogo de Hideo Kojima que o Xbox passou a publicar depois de a Sony cancelar o projeto. O cenário mais radical torna exclusivos todos os jogos do Xbox, menos Call of Duty, que a Microsoft é obrigada por acordo a lançar em outras plataformas até pelo menos 2033.",
+    "Para o Minecraft, a proposta imaginada é ainda mais dura: o jogo deixaria de ser vendido no PlayStation e nos consoles da Nintendo, e quem já comprou ficaria sem atualizações novas. É mexer em vespeiro. Só no Japão, a versão de Switch passou de 4 milhões de cópias físicas, e a de PS4 já tinha mais de 17 milhões de jogadores em 2019.",
+    "Não há anúncio nem decisão. Mas a pergunta não surge do nada. Depois de levar quase tudo para o PS5, o Xbox mudou de rumo com a chegada de Asha Sharma, e Gears of War: E-Day foi confirmado só para Xbox e PC. Fable, que já tinha versão de PS5 confirmada, é uma exceção.",
+    "O preço dessa escolha também aparece. O Flow Games cita um levantamento da Alinea Analytics que apontou só 310 mil unidades vendidas de Gears of War: E-Day, com a maioria dos jogadores vindo pelo Game Pass. Deixar de vender para o público do PlayStation é abrir mão de dinheiro.",
+    "Para mim, é pesquisa de mercado clássica: a empresa joga um cenário extremo para ver até onde o público aguenta. Exclusivo é prática antiga. Sony, Xbox e Nintendo sempre tiveram, e a gente escolhia o console também pelos jogos. Para o consumidor é ruim, porque o ideal é ter acesso a tudo.",
+    "Só que o Xbox tentou abrir tudo e começou a parecer apenas uma publisher, e eu não quero que a marca vire só isso. Fortalecer o próprio console faz sentido. Tirar atualização de quem já pagou pelo Minecraft é outra história, e essa eu acho que passaria do limite."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a enquete pergunta"
+    },
+    {
+      "antes": 4,
+      "texto": "O caso do Minecraft"
+    },
+    {
+      "antes": 5,
+      "texto": "De onde vem a ideia"
+    },
+    {
+      "antes": 7,
+      "texto": "Minha opinião"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

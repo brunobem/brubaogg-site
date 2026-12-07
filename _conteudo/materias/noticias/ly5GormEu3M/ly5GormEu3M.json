@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-06-29",
   "titulo": "OD, de Kojima, terá sistema para quem tem medo de continuar",
-  "resumo": "Kojima disse que OD, jogo de terror publicado pela Xbox, terá um sistema para quem estiver com medo demais para continuar.",
+  "resumo": "Kojima diz que OD terá um sistema para quem tiver medo demais continuar jogando. É uma ideia de outro mundo, e vou dar uma chance.",
   "tags": [
     "OD"
   ],
@@ -14,21 +14,39 @@
       "url": "https://mp1st.com/news/kojimas-horror-game-od-system-in-place-to-allow-people-too-scared-to-continue"
     },
     {
-      "nome": "PC Gamer",
-      "url": "https://pcgamer.com/games/horror/big-companies-told-hideo-kojima-hes-crazy-for-making-od-its-something-that-no-one-has-ever-seen-before/"
-    },
-    {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/od-has-a-secret-system-to-help-players-too-scared-to-keep-playing-kojima-says/"
-    },
-    {
-      "nome": "Pure Xbox",
-      "url": "https://purexbox.com/news/2026/06/they-said-that-im-crazy-hideo-kojima-says-many-big-companies-rejected-his-new-horror-game-before-xbox-snapped-it-up"
+      "nome": "TechRadar",
+      "url": "https://www.techradar.com/gaming/kojima-productions-shares-a-freaky-new-teaser-trailer-for-its-xbox-game-studios-title-od"
     }
   ],
   "corpo": [
-    "Hideo Kojima afirmou, em uma matéria da Entertainment Weekly sobre os 25 anos do Xbox, que OD, seu jogo de terror para um jogador, terá um sistema que permite continuar a jogar quem ficar com medo demais para seguir. Ele não explicou como funciona, porque revelar mais daria pistas demais sobre o conceito. Descrevo o sistema como voltado a quem acha o jogo muito difícil; nas reportagens, é para quem tem medo demais.",
-    "Kojima disse que a ideia nasceu enquanto trabalhava no primeiro Death Stranding, sozinho, e que a levou a muitas empresas, grandes e emergentes, que disseram que ele era maluco e que não entendiam o conceito. Segundo ele, quem entendeu foi Phil Spencer, ex-CEO do Xbox, e a atual CEO, Asha Sharma, chamou o jogo de profundamente comovente. Resumo que a maioria das empresas achou o conceito difícil demais, bem à la Kojima, e que um jogo assim precisa de um resgate emocional para o jogador suportar o desafio.",
-    "OD roda em Unreal Engine 5, e o elenco inclui Sophia Lillis, Hunter Schafer e o falecido Udo Kier. Por ser do Kojima, é uma ideia de outro mundo, e vou dar uma chance ao jogo."
-  ]
+    "Jogo de terror tem um problema curioso: se ele funciona bem demais, tem gente que larga no meio. É exatamente isso que Hideo Kojima quer resolver em OD. Ele quer fazer algo o mais assustador possível e, ao mesmo tempo, dar um jeito de quem travou de medo seguir em frente. Acho essa contradição fascinante.",
+    "Em uma reportagem da Entertainment Weekly sobre o Xbox, Kojima contou que pensou num sistema para que essas pessoas continuem jogando. Não explicou como funciona, porque isso entregaria pistas demais sobre o conceito. Também disse que quer ultrapassar o limite de medo que outros jogos alcançaram, numa experiência para um jogador. O próprio nome vem de uma overdose de medo.",
+    "Kojima afirmou que carrega o conceito desde a época do primeiro Death Stranding, quando trabalhava nele sozinho. Levou a proposta a várias empresas, grandes e novas, e ouviu que estava maluco e que não dava para entender o que ele queria fazer. Segundo ele, é algo que ninguém nunca viu, um sistema de jogo novo.",
+    "Quem comprou a ideia foi o Xbox. Phil Spencer, ex-CEO da divisão, entendeu o que Kojima buscava, e a atual CEO, Asha Sharma, chamou OD de um jogo profundamente comovente. Para mim, faz sentido que um projeto assim precise de alguém disposto a apostar antes de entender tudo.",
+    "O público teve uma amostra em setembro de 2025, quando saiu o trailer com o subtítulo Knock. Em primeira pessoa, a personagem de Sophia Lillis acende velas num altar e espera, tremendo, enquanto vêm batidas na porta, rangidos, passos pesados e sussurros, até ser agarrada por trás. O clima lembra muito P.T., o projeto cancelado de Silent Hill.",
+    "Na época, Kojima já falava num sistema especial e dizia que o vídeo escondia várias pistas. O jogo é feito em Unreal Engine 5 e, segundo o TechRadar, usa tecnologia de jogo em nuvem do Xbox numa proposta de estilo totalmente novo.",
+    "O elenco reúne Sophia Lillis, de Dungeons & Dragons: Honra Entre Rebeldes, Hunter Schafer, de Euphoria, e o falecido Udo Kier, que teve o escaneamento concluído em novembro de 2025. As filmagens com os atores começaram, o que também afasta a ideia de que o jogo estivesse parado ou cancelado.",
+    "Ainda não há data de lançamento. Passaram quase três anos desde o anúncio com pouquíssima informação, e Kojima continua guardando o principal. Isso testa a paciência, mas faz parte do jeito dele de trabalhar.",
+    "Eu acredito que um jogo com essa proposta precisa de algum resgate emocional, algo que dê ao jogador forças para suportar o desafio quando o medo aperta. Não sei se é por aí que o sistema vai, e não quero adivinhar demais. Pode ser uma solução brilhante ou algo que só entenderemos jogando.",
+    "Por ser do Kojima, é uma ideia de outro mundo. Nem sempre o conceito dele é fácil de explicar, e várias empresas provaram isso ao dizer não. Mesmo assim, vou dar uma chance ao jogo, porque prefiro ver alguém tentando algo estranho a receber mais um susto repetido."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "Uma ideia que ninguém quis"
+    },
+    {
+      "antes": 5,
+      "texto": "O que já se viu de OD"
+    },
+    {
+      "antes": 7,
+      "texto": "Elenco e bastidores"
+    },
+    {
+      "antes": 9,
+      "texto": "Por que vou dar uma chance"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

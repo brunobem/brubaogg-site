@@ -3,16 +3,12 @@
   "categoria": "noticias",
   "publicado": "2026-05-17",
   "titulo": "Assassin's Creed Hexe: rumor traz Ezio como mentor",
-  "resumo": "Leakers dizem que Ezio Auditore volta como mentor em Assassin's Creed Hexe, jogo sem data oficial. A Ubisoft não comentou.",
+  "resumo": "Rumor diz que Ezio volta como mentor em Assassin's Creed Hexe. A Ubisoft não confirmou, e eu quero ver o lado mais sombrio da série.",
   "tags": [
     "Assassin's Creed Hexe"
   ],
   "spoiler": false,
   "fontes": [
-    {
-      "nome": "Digital Citizen",
-      "url": "https://www.digitalcitizen.life/assassins-creed-hexe-leak-points-to-ezios-return-and-a-link-to-the-auditore-bloodline/"
-    },
     {
       "nome": "Digital Trends",
       "url": "https://www.digitaltrends.com/gaming/assassins-creed-hexe-leak-predicts-the-return-of-a-legendary-hero-and-i-cant-wait-for-it/"
@@ -20,15 +16,35 @@
     {
       "nome": "Gfinity",
       "url": "https://www.gfinityesports.com/article/assassins-creed-hexe-report-hints-at-big-plans-that-could-rewrite-series-canon"
-    },
-    {
-      "nome": "Beebom",
-      "url": "https://beebom.com/ubisoft-reportedly-targeting-late-2027-release-date-for-assassins-creed-hexe/"
     }
   ],
   "corpo": [
-    "Segundo leakers e insiders, Ezio Auditore pode voltar como mentor da protagonista de Assassin's Creed Hexe, em uma versão mais velha, com uma frase vazada sobre um último salto de um velho. A Ubisoft não confirmou nada. Os principais nomes por trás do rumor do mentor são os leakers Rogue e j0nathan, enquanto o insider Tom Henderson é o mais citado sobre o resto do jogo.",
-    "Hexe se passaria na Alemanha do século XVI, durante os julgamentos de bruxas, com tom mais sombrio e inspirado em terror, e Würzburg como um dos locais principais. A protagonista, segundo os vazamentos, seria Anika, descendente de Claudia Auditore, irmã de Ezio. Há relato de que Ezio foi planejado para aparecer no meio do jogo, mas não se sabe se essa ideia sobreviveu à produção.",
-    "O Codename Hexe foi revelado oficialmente na Ubisoft Forward 2022, sem data de lançamento. Rogue fala em junho de 2027 como meta interna, e NateTheHate diz que o jogo não sai antes da segunda metade de 2027. Conto que o rumor veio de um insider, sem confirmação, e que o jogo ficaria mais dark do que os antigos da série, depois dos anúncios recentes da Ubisoft, como o remaster de Black Flag."
-  ]
+    "O velho Ezio Auditore pode estar voltando, e dessa vez para ensinar. É o que diz um rumor sobre Assassin's Creed Hexe: o personagem mais querido da série apareceria mais velho, como mentor da nova protagonista. Teria até uma fala vazada em que ele a chama para saltar com um velho uma última vez. Só de imaginar a cena, eu já fico interessado.",
+    "Antes de comemorar, vale o aviso: a Ubisoft não confirmou nada. Quem puxa a história são os vazadores Rogue e j0nathan. Pelo que circula, a protagonista se chama Anika e seria descendente de Claudia Auditore, a irmã de Ezio. O nome Elsa, que apareceu antes, teria sido só um nome provisório usado durante o desenvolvimento.",
+    "Se for verdade, o parentesco dá uma razão para Ezio estar ali que vai além de agradar fã antigo. Ele foi apresentado em Assassin's Creed II e carregou três jogos, e muita gente considera essa trilogia o auge da história da franquia. Trazer esse peso de volta é uma aposta forte, e arriscada na mesma medida.",
+    "O cenário seria a Alemanha dos julgamentos de bruxas, com Würzburg como um dos locais principais. O tom é mais sombrio, puxado para o terror, com perseguição, alquimia e tensão psicológica. Os vazamentos falam em foco na furtividade, florestas mais fechadas com deslocamento entre as árvores e moradores que desconfiam muito mais rápido de qualquer atitude estranha.",
+    "Também se comenta que haveria missões ligadas a rituais e investigações de bruxaria. Para mim, essa é a parte mais animadora, até mais que o Ezio. Depois dos anúncios recentes da Ubisoft, como o de Black Flag, gosto da ideia de ver a série tentando algo mais dark do que os jogos antigos.",
+    "Tem um porém. Segundo a Gfinity, a vida de Ezio não bate direito com o auge da caça às bruxas, entre o fim dos anos 1500 e o começo dos 1600. Para ele aparecer, o jogo precisaria de algum recurso de narrativa, como visões ou memórias, ou então mexer no que a série já contou.",
+    "A mesma publicação relatou, em março, que o mentor foi planejado para surgir no meio da campanha, sem saber se a ideia sobreviveu às mudanças na produção. E houve mudança grande: o diretor criativo Clint Hocking teria saído em fevereiro, e o comando passou para Jean Guesdon, que dirigiu Origins e Black Flag.",
+    "Hexe foi apresentado em 2022 como um capítulo diferente e segue sem data oficial. O jornalista Tom Henderson fala em fim de 2027, com versões para PS5, Xbox Series e PC. Até lá, muita coisa pode mudar, então eu prefiro tratar a volta de Ezio como possibilidade, e torcer para que ele não roube o jogo da Anika."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "De onde vem o rumor"
+    },
+    {
+      "antes": 4,
+      "texto": "Bruxas, medo e furtividade"
+    },
+    {
+      "antes": 6,
+      "texto": "A conta do tempo"
+    },
+    {
+      "antes": 8,
+      "texto": "Quando sai"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

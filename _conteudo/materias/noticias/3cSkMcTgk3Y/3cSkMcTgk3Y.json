@@ -3,16 +3,12 @@
   "categoria": "noticias",
   "publicado": "2026-05-01",
   "titulo": "Filme de Elden Ring tem elenco e data: 3 de março de 2028",
-  "resumo": "A A24 anunciou o elenco do filme de Elden Ring, de Alex Garland, que estreia em IMAX em 3 de março de 2028.",
+  "resumo": "O filme de Elden Ring, de Alex Garland, estreia em 3 de março de 2028. Está longe, mas espero que honre um jogo que considero obra-prima.",
   "tags": [
     "Elden Ring"
   ],
   "spoiler": false,
   "fontes": [
-    {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/elden-ring-movie-cast-revealed-as-its-claimed-a24-film-has-a-budget-well-over-100m/"
-    },
     {
       "nome": "Engadget",
       "url": "https://engadget.com/entertainment/tv-movies/the-elden-ring-movie-hits-theaters-on-march-3-2028-154411670.html"
@@ -27,8 +23,33 @@
     }
   ],
   "corpo": [
-    "A A24 e a Bandai Namco revelaram em abril de 2026 o elenco completo do filme de Elden Ring e confirmaram a estreia em IMAX em 3 de março de 2028. Alex Garland escreve e dirige, e George R. R. Martin, que fez o worldbuilding do jogo, é produtor. O orçamento seria de bem mais de US$ 100 milhões, segundo a Hollywood Reporter, e as filmagens são no Reino Unido.",
-    "Os protagonistas já anunciados são Kit Connor, Ben Whishaw e Cailee Spaeny. Entram no elenco Tom Burke, Havana Rose Liu, Sonoya Mizuno, Jonathan Pryce, Ruby Cruz, Nick Offerman, John Hodgkinson, Emma Laird, Jefferson Hall e Peter Serafinowicz. Os papéis ainda não foram revelados. Outros produtores são Peter Rice, Andrew Macdonald e Allon Reich, da DNA Films, e Vince Gerardis.",
-    "O filme está longe, mas espero que seja ótimo. Descrevo o jogo como uma obra-prima: a história de um anel e de deuses que foram destronados, com o poder dentro do anel e o jogador como um campeão que busca ser coroado, com vários finais. Recomendo dar uma chance ao jogo, cuja história é contada por livros, documentos e itens que o jogador encontra."
-  ]
+    "Março de 2028 está longe demais, e mesmo assim eu já estou na torcida para o filme de Elden Ring dar certo. Para mim o jogo é uma obra-prima, e adaptar uma obra-prima é sempre um risco. A diferença é que, desta vez, os nomes envolvidos me dão motivo para acompanhar com atenção em vez de só desconfiar.",
+    "A A24 e a Bandai Namco anunciaram em abril que a estreia será em 3 de março de 2028, com suporte a IMAX. Segundo o JoBlo, é o primeiro filme da A24 filmado para esse formato e a expectativa é que seja a produção mais cara da história do estúdio. No anúncio, as filmagens estavam para começar nas semanas seguintes.",
+    "Quem escreve e dirige é Alex Garland, de Ex Machina, Aniquilação, Guerra Civil e Warfare, além da série Devs. É um diretor que eu associo a ficção científica e a clima pesado, mas que ainda não tinha feito uma fantasia de verdade. Segundo o TheWrap, a ideia partiu dele mesmo: fã dos jogos, Garland levou a proposta à FromSoftware e à Bandai Namco.",
+    "Os três nomes que puxam o elenco são Kit Connor, de Heartstopper, Ben Whishaw, dos filmes do Paddington, e Cailee Spaeny, de Alien: Romulus. A lista completa ainda tem Tom Burke, Havana Rose Liu, Sonoya Mizuno, Jonathan Pryce, Ruby Cruz, Nick Offerman, John Hodgkinson, Emma Laird, Jefferson Hall e Peter Serafinowicz.",
+    "Os papéis de cada um não foram revelados, então ainda não dá para saber quem vai ser o Maculado nem quais chefes vão aparecer. Na produção estão George R. R. Martin, que criou a base do mundo do jogo, Peter Rice, Andrew Macdonald, Allon Reich e Vince Gerardis. Ter o Martin por perto é um bom sinal para a mitologia.",
+    "Para quem nunca jogou, o Elden Ring conta a história de um anel que guarda o poder e de deuses que perderam o trono. As Terras Intermédias caíram no caos depois que o anel foi destruído, e eu entro como um Maculado, um campeão que luta contra tudo e todos para ser coroado Elden Lord. O jogo ainda tem vários finais.",
+    "O que mais me pega é o jeito de contar. A história não vem mastigada em cenas longas: ela está nos livros, nos documentos e nas descrições dos itens que eu encontro pelo caminho. Cada um monta o quebra-cabeça do seu jeito. Num filme isso não funciona igual, e é aí que eu acho que mora o maior desafio do Garland.",
+    "Ele vai precisar escolher um caminho. Se explicar demais, perde o mistério que faz o jogo ser especial; se explicar de menos, quem chega de fora fica perdido. Eu espero que o filme seja ótimo e que consiga passar a sensação de um mundo enorme e em ruínas.",
+    "Enquanto 2028 não chega, minha recomendação é dar uma chance ao jogo. Mesmo quem apanha no começo costuma ficar preso na vontade de descobrir o que aconteceu naquele lugar, e aí o filme vai ter outro gosto."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Data e produção"
+    },
+    {
+      "antes": 4,
+      "texto": "O elenco"
+    },
+    {
+      "antes": 6,
+      "texto": "A história do jogo"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu espero"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

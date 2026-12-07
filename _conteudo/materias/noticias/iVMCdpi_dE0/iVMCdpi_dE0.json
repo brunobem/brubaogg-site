@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-07-15",
   "titulo": "Meccha Chameleon: indie barato passa de 15 milhões",
-  "resumo": "Meccha Chameleon, indie japonês de esconde-esconde feito por duas pessoas, passou de 15 milhões de cópias em 25 dias na Steam.",
+  "resumo": "Meccha Chameleon, esconde-esconde feito por duas pessoas, vendeu 15 milhões em 25 dias. Joguei e entendo o motivo: é simples e criativo.",
   "tags": [
     "Meccha Chameleon"
   ],
@@ -19,8 +19,33 @@
     }
   ],
   "corpo": [
-    "Meccha Chameleon, um indie japonês de esconde-esconde feito por duas pessoas, estourou na Steam em junho de 2026. Lançado em 9 de junho, vendeu 1 milhão de cópias em quatro dias, 10 milhões em 16 dias e 15 milhões em 25 dias, o que o tornou o jogo mais vendido de 2026, à frente de Resident Evil Requiem, Crimson Desert e 007: First Light, segundo a Hitmarker. Digo que ele superou até o EA Sports FC 26 no mês, e o pico foi de 340 mil jogadores simultâneos.",
-    "O jogador entra em um cenário, se pinta para se camuflar e se esconde, enquanto outro jogador tenta achá-lo. Foi feito em dois meses, sem orçamento de marketing, por lemorion_1224 e Haganeiro, que se conheceram na comunidade de mapas do Fortnite. O jogo custa de US$ 5 a 6 na Steam, o que traduzo em cerca de R$ 22.",
-    "O sucesso veio dos streamers e do boca a boca: pelo que vi, a maioria dos famosos largou os jogos habituais, até os competitivos, para jogar, e há shorts com mais de 10 milhões de visualizações. Já joguei e digo que as mecânicas são muito simples e liberam o artista que existe dentro de cada um."
-  ]
+    "Duas pessoas, dois meses de trabalho e nenhum dinheiro em propaganda. Com essa receita, Meccha Chameleon fez o que muito estúdio gigante, com anos de produção, não conseguiu em 2026: virar o assunto de todo mundo. É um indie japonês de esconde-esconde que parece brincadeira de criança, e eu acho que o segredo está justamente aí.",
+    "A partida divide os jogadores entre caçadores e camaleões. Quem é camaleão começa com o corpo todo branco e precisa se pintar para sumir no cenário, escolhendo cor e pose. O caçador anda pelo mapa e atira em tudo que parece suspeito, antes de o tempo acabar. É uma regra que qualquer um entende em um minuto, mesmo sem costume de jogar.",
+    "A graça está no que cada um inventa. Tem gente que vira placa de banheiro, gente que se mistura a um quadro na parede e até camaleão pintado de Homem-Aranha pendurado no teto. Os mapas variam, então a cada rodada aparece um disfarce novo, e boa parte deles é engraçada mesmo quando dá errado.",
+    "Os números assustam. O jogo saiu em 9 de junho na Steam, vendeu 1 milhão de cópias em quatro dias, 3 milhões em uma semana, 10 milhões em 16 dias e 15 milhões em 25 dias. O pico passou de 340 mil jogadores ao mesmo tempo, marca que poucos jogos alcançam na plataforma.",
+    "Segundo a Hitmarker, isso faz dele o jogo mais vendido de 2026 até aqui, à frente de Resident Evil Requiem, Crimson Desert e 007: First Light. Para ter uma ideia, a GosuGamers lembra que Requiem levou quase dois meses para chegar a 7 milhões, e Crimson Desert, quase três meses para chegar a 6 milhões.",
+    "O preço ajuda muito: fica entre US$ 5 e US$ 6 na Steam, o que dá cerca de R$ 22. Nesse valor, chamar um grupo de amigos inteiro para jogar não pesa. O jogo também é leve de baixar, com 2,41 GB, e tem interface simples, sem um monte de menu para aprender antes da primeira partida.",
+    "Quem empurrou o resto foram os streamers e o boca a boca. Pelo que vi, a maioria dos famosos largou os jogos de sempre, até os competitivos, para brincar de se esconder, e tem short com mais de 10 milhões de visualizações. A comparação com Among Us na pandemia, feita pela GosuGamers, para mim cabe bem.",
+    "Os criadores são lemorion_1224 e Haganeiro, que se conheceram na comunidade de mapas personalizados do Fortnite. Ao comemorar os 15 milhões, eles prometeram uma colaboração com uma estrela japonesa famosa, sem revelar o nome no anúncio. É um sinal de que a dupla quer aproveitar o embalo enquanto o jogo está quente.",
+    "Eu já joguei e digo que as mecânicas são muito simples e soltam o artista que existe dentro de cada um. Não precisa de reflexo de jogador profissional nem de placa de vídeo cara para se divertir. Fico curioso para ver se o sucesso se mantém quando a novidade passar, porque jogo viral costuma depender muito de conteúdo novo."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Como funciona o esconde-esconde"
+    },
+    {
+      "antes": 4,
+      "texto": "Os números da explosão"
+    },
+    {
+      "antes": 6,
+      "texto": "Preço baixo e boca a boca"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu achei jogando"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

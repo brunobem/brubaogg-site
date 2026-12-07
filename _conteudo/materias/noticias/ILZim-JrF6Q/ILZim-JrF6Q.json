@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-03-30",
   "titulo": "Digimon Up chegou ao celular em 15 de julho",
-  "resumo": "Digimon Up, free to play de criação de monstros, foi anunciado em março de 2026 e chegou ao iOS e ao Android em 15 de julho.",
+  "resumo": "Digimon Up é o novo RPG gratuito de criar monstros para celular, previsto para 2026. Me lembrou o Digimon World, que eu gosto demais.",
   "tags": [
     "Digimon"
   ],
@@ -14,21 +14,41 @@
       "url": "https://www.rpgsite.net/news/19937-digimon-up-new-game-mobile-free-to-play-monster-raising-rpg-2026-release"
     },
     {
-      "nome": "Gematsu",
-      "url": "https://www.gematsu.com/2026/07/digimon-up-now-available"
+      "nome": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2026-03-23/bandai-namco-announces-major-dlc-for-digimon-story-time-stranger-new-mobile-game-digimon-up/.235608"
     },
     {
-      "nome": "Final Weapon",
-      "url": "https://finalweapon.net/2026/07/15/digimon-up-is-now-available-for-android-and-ios/"
-    },
-    {
-      "nome": "Games.gg",
-      "url": "https://games.gg/news/digimon-up-launches-free-monsters/"
+      "nome": "Game Rant",
+      "url": "https://gamerant.com/digimon-up-mobile-game-2026/"
     }
   ],
   "corpo": [
-    "Digimon Up, da Bandai Namco, foi anunciado em março de 2026 como um RPG gratuito de criação de monstros para celulares. Eu havia falado em lançamento em abril, mas o jogo chegou ao mundo todo em 15 de julho de 2026, para iOS e Android, de graça. No iPhone, é preciso iOS 15 ou mais novo.",
-    "O jogador choca um parceiro a partir de um Digitama, o alimenta e treina por vários estágios de Digivolução e o leva à batalha com um grupo de Digimon de apoio, com foco no vínculo com um único parceiro. Há o Digivice, o jogo de cartas de Digimon e uma nova arte em pixel art. A progressão automática faz o Digimon evoluir mesmo com o aplicativo fechado.",
-    "Comparo o jogo ao Digimon World do PlayStation 1: o jogador alimenta, treina, aumenta atributos e tem batalhas, além das lutas de cartas, e, por ser free to play, provavelmente haverá pagamentos por skins e outros itens. As fontes descrevem o jogo como inspirado nas raízes de bichinho virtual da série, sem citar o Digimon World. Gosto para caramba do Digimon World."
-  ]
+    "Quando vi o Digimon Up, a primeira coisa que me veio à cabeça foi o Digimon World, do PlayStation 1. Alimentar o parceiro, treinar, subir atributos, acompanhar a evolução e colocar o bicho para brigar: é essa pegada que eu quero reencontrar, agora no celular. Eu gosto para caramba do Digimon World, então um anúncio desses pega direto na memória.",
+    "O jogo foi revelado pela Bandai Namco na Digimon Con 2026, uma transmissão feita no fim de março. Ele é um RPG de criação de monstros, gratuito para começar, que sai para iOS e Android ainda em 2026. Eu falei em lançamento em abril, mas não achei confirmação disso: o que está anunciado é só o ano. Compras dentro do aplicativo fazem parte do modelo, segundo o Game Rant.",
+    "A ideia é cuidar de um parceiro desde o Digitama, o ovo, e levar esse Digimon pelas fases de Digivolução até chegar ao nível Mega. Você escolhe o companheiro, dá comida, treina e leva para as batalhas. O Game Rant cita Agumon, Gatomon e Veemon entre os parceiros mostrados, ou seja, tem rosto conhecido de várias épocas do anime.",
+    "No trailer apareceram lutas de três contra três em sprites 2D, com Greymon, Garurumon e Andromon. A arte é pixel art nova, feita para o jogo, o que para mim combina muito com a ideia de bichinho virtual. Digimon nasceu daquele aparelhinho de bolso, e o visual em pixel conversa com isso sem precisar tentar ser um jogo de console.",
+    "A Bandai Namco também fala em personagens do anime, nos Digivices e no card game dentro da experiência. Só não está claro ainda quanto os Digivices e as cartas vão pesar no dia a dia, se são parte central ou mais um enfeite para quem é fã. Essa é uma das coisas que eu quero ver quando o jogo aparecer mais.",
+    "O slogan fala em uma jornada de Digimon que acompanha a sua vida, e isso me faz imaginar um jogo para abrir várias vezes ao dia, cuidar um pouco e fechar. Se for assim, funciona bem no celular. A diferença é que o Digimon World é um jogo de sentar e explorar, trazendo moradores de volta para a cidade, enquanto aqui o ritmo parece ser outro.",
+    "Sendo free to play, eu imagino que vai ter pagamento por skin e outros itens. É leitura minha, porque os preços e o que será vendido ainda não foram detalhados. O meu receio é o de sempre nesse tipo de jogo: se o dinheiro acelerar demais a criação do Digimon, perde a graça de cuidar e esperar.",
+    "No mesmo evento, a Bandai Namco anunciou uma grande expansão de Digimon Story: Time Stranger para 2027, e o jogo principal chega ao Switch e ao Switch 2 em 10 de julho. É um bom momento para quem é fã: tem RPG tradicional de um lado e criação de monstro no bolso do outro. Eu fico curioso para testar o Digimon Up quando sair."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que foi anunciado"
+    },
+    {
+      "antes": 4,
+      "texto": "Pixel art, Digivice e cartas"
+    },
+    {
+      "antes": 6,
+      "texto": "Para jogar no celular"
+    },
+    {
+      "antes": 8,
+      "texto": "Mais Digimon a caminho"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

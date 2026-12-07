@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-05-07",
   "titulo": "Resident Evil Requiem ganha o modo Leon Must Die Forever",
-  "resumo": "A Capcom lançou em 7 de maio de 2026 o modo gratuito Leon Must Die Forever em Resident Evil Requiem, liberado depois de zerar a campanha.",
+  "resumo": "O modo gratuito Leon Must Die Forever chegou de surpresa a Resident Evil Requiem. Eu queria Grace também, mas gostei do foco em combate.",
   "tags": [
     "Resident Evil Requiem"
   ],
@@ -18,17 +18,42 @@
       "url": "https://mp1st.com/title-updates-and-patches/resident-evil-requiem-new-update-1-300-adds-leon-must-die-forever-mode"
     },
     {
-      "nome": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/04/resident-evil-requiems-new-mini-game-update-seemingly-imminent"
+      "nome": "TechRadar",
+      "url": "https://www.techradar.com/gaming/the-mini-game-is-already-in-its-final-stages-resident-evil-requiem-director-confirms-dlc-is-imminent-but-you-need-to-make-sure-youve-finished-the-game-first"
     },
     {
-      "nome": "GamesRadar",
-      "url": "https://www.gamesradar.com/games/resident-evil/resident-evil-requiem-director-teases-more-rampaging-in-the-games-upcoming-mini-game-dlc-and-it-sure-sounds-like-were-getting-mercenaries/"
+      "nome": "GamingBolt",
+      "url": "https://gamingbolt.com/resident-evil-requiems-minigame-development-is-nearing-completion-might-be-out-after-golden-week"
     }
   ],
   "corpo": [
-    "A Capcom lançou em 7 de maio de 2026, sem aviso, a atualização 1.300 de Resident Evil Requiem, que adiciona o modo gratuito Leon Must Die Forever. Ele fica na seção de Jogos Extras e é liberado depois de terminar a história principal, em PS5, Xbox Series, Switch 2 e PC. No modo, o jogador volta a áreas já visitadas e enfrenta de novo o chefe final, com inimigos mais fortes, cinco níveis de dificuldade e um cronômetro.",
-    "A vinda de um minigame para um jogador já havia sido adiantada em entrevista à Denfaminico Gamer: o produtor Masato Kumazawa sugeriu terminar a campanha durante a Golden Week japonesa, que acabava em 6 de maio, e o diretor Koshi Nakanishi disse que o foco seria o combate. Conto que um dos diretores avisou a comunidade para terminar o jogo o quanto antes e, pelo que entendi, brincou com a frase afie o seu machado.",
-    "Eu esperava jogar o minigame com Leon ou com Grace. O modo gira em torno de Leon, que ganha habilidades aprimoradas exclusivas dele, e não é uma versão do Mercenaries, como parte da imprensa especulava antes do lançamento. Segundo o produtor, uma expansão de história já entrou em produção completa."
-  ]
+    "Quem deixou o final de Resident Evil Requiem para depois agora tem um bom motivo para correr. A Capcom soltou hoje, 7 de maio, sem aviso de horário, o modo Leon Must Die Forever, e ele só abre para quem terminou a história principal. É de graça, chega na atualização 1.300 e fica na seção de Jogos Extras. No PS5, o pacote pesa 2,1 GB.",
+    "A proposta é largar o terror de sobrevivência de lado e partir para a pancadaria. No modo, eu volto com o Leon a áreas que já visitei na campanha, enfrento versões mais fortes dos inimigos e chego de novo ao chefe final. São cinco níveis de dificuldade, cada um mais puxado que o anterior, e tudo corre contra o relógio. A ideia é terminar o mais rápido possível.",
+    "O que dá cara própria ao modo é um medidor de aprimoramento, que enche conforme os inimigos caem e libera habilidades que o Leon só tem ali. A ordem das áreas, o caminho e as opções de aprimoramento mudam a cada partida, então não dá para decorar uma rota e repetir. A MP1st comparou com o Ethan Must Die, de Resident Evil 7, e a lembrança faz sentido até pelo nome.",
+    "O aviso para zerar o jogo tinha vindo no fim de abril, em uma entrevista à revista japonesa Denfaminico Gamer. O produtor Masato Kumazawa explicou que o minigame só seria liberado depois da campanha e sugeriu aproveitar a Golden Week, o feriadão japonês que terminou em 6 de maio. Um dia depois, o modo estava no ar.",
+    "Na mesma conversa, o diretor Koshi Nakanishi disse que seria uma experiência para um jogador, baseada nas batalhas do jogo principal. Pelo que entendi, ainda teve a brincadeira de afiar o machado, e a GamingBolt leu a menção à machadinha do Leon como sinal de que o foco seria nele e na ação. A leitura estava certa.",
+    "Eu esperava poder jogar o minigame com o Leon ou com a Grace. Ficou só o Leon, e entendo a escolha, porque ele combina muito mais com um modo de combate sem pausa. Mesmo assim, queria ver como a Capcom equilibraria uma corrida contra o tempo com a Grace, que tem um jeito de jogar bem diferente.",
+    "Também não é o Mercenaries, que muita gente da imprensa apostava que voltaria. Para quem queria juntar pontos e combos no formato clássico, a MP1st entende que este lançamento praticamente descarta um Mercenaries de verdade em Requiem. Eu acho que um modo grátis, com rotas que mudam, já é um bom pretexto para reinstalar o jogo.",
+    "A atualização traz ainda correções de erros em todas as plataformas e, no PC, mais suporte ao DualSense, com gatilhos adaptáveis, resposta tátil e sensor de movimento. O jogo está no PS5, Xbox Series, Switch 2 e PC. A Capcom também confirmou os amiibo de Grace e Leon para 30 de julho, os primeiros da franquia.",
+    "E tem mais pela frente: uma expansão de história paga está em desenvolvimento, ainda sem título nem data. Com o jogo já na casa dos 7 milhões de cópias, segundo a GamingBolt, eu não esperava que a Capcom parasse tão cedo. Fico curioso para saber de quem vai ser essa história."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que é o Leon Must Die Forever"
+    },
+    {
+      "antes": 4,
+      "texto": "O aviso antes do lançamento"
+    },
+    {
+      "antes": 6,
+      "texto": "O que eu esperava"
+    },
+    {
+      "antes": 8,
+      "texto": "O que mais veio na atualização"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-25",
   "titulo": "Zelda Link's Awakening roda nativo no PC, feito com IA",
-  "resumo": "O Zelda: Link's Awakening virou o primeiro jogo de Switch recompilado nativamente para PC, com IA. Para mim, é arriscado, mas pode salvar jogos esquecidos.",
+  "resumo": "Zelda: Link's Awakening ganhou port nativo no PC, feito quase todo com IA. Acho que isso pode salvar jogos, mas com a Nintendo no meio é arriscado.",
   "tags": [
     "The Legend of Zelda: Link's Awakening"
   ],
@@ -23,9 +23,33 @@
     }
   ],
   "corpo": [
-    "O Zelda: Link's Awakening, do Switch, passou a rodar nativamente no PC, e isso é diferente de emulador. O Flow Games, com base no Wccftech, noticiou em 17 de outubro de 2026 que é o primeiro jogo de Switch recompilado para PC, sem emulação, em Windows, Linux e macOS. Emulador finge ser o console; aqui o código do jogo é traduzido direto para o PC, o que se chama de recompilação.",
-    "A ferramenta se chama LASRecomp, é pública no GitHub e ainda está em estágio inicial. Segundo o TweakTown, foi feita quase toda com IA, o Claude Code, que fez a engenharia reversa, o código e a documentação, sob direção de uma pessoa. O projeto não inclui o jogo: é preciso ter os arquivos da própria cópia, e o TweakTown descreve a recompilação como uma zona cinzenta. Antes disso, já tinham recebido ports nativos jogos de Xbox 360, PS3, PS4 e GameCube.",
-    "O port traz proporção 16:9 alterável, incluindo ultrawide, suporte a controle e a teclado e mouse, ícones de botão de PlayStation ou Xbox, câmera de 360 graus, suporte a upscalers, como o MetalFX da Apple, e um modo randomizer que embaralha a localização dos itens.",
-    "Para mim, é muito jogo esquecido, que nem a própria empresa portou, ganhando vida nova no PC, e a IA pode ajudar a comunidade a salvar jogos antigos, ainda mais com o fim da mídia física no horizonte. Mas com a Nintendo no meio fico com o pé atrás: ela costuma agir contra quem mexe nas coisas dela, e o projeto está público no GitHub, fácil de ser encontrado."
-  ]
+    "O que acontece com um jogo quando a empresa não quer levar ele para lugar nenhum? Cada vez mais, a resposta está vindo de uma pessoa só, com uma IA do lado. A bola da vez é o The Legend of Zelda: Link's Awakening de Switch, que agora roda no PC como se tivesse sido feito para ele.",
+    "Não é emulador, e a diferença importa. O emulador faz o computador fingir que é o console. Aqui entra a recompilação estática, que converte o jogo para funcionar direto no hardware do PC. Segundo o Flow Games e o TweakTown, é o primeiro título de Switch totalmente jogável nesse formato, com versões para Windows, macOS e Linux.",
+    "O jogo escolhido é o remake de 2019 do clássico de Game Boy de 1993, aquele com visual de brinquedo, que tem nota 87 no Metacritic. Antes dele, vários jogos de Xbox 360, PS3, PS4 e GameCube já tinham ganhado ports nativos nos últimos meses. O Switch era a fronteira que faltava, e ela caiu rápido.",
+    "A lista de novidades é boa. Dá para mudar a proporção da tela, inclusive jogar em ultrawide, com resolução liberada. Há suporte a controle e a teclado e mouse, ícones de botão de PlayStation ou Xbox, movimento em 360 graus opcional e suporte a upscalers, como o MetalFX da Apple. Também existe uma versão experimental para Linux em processadores Arm.",
+    "A que mais me chamou atenção foi o randomizer. Ele embaralha itens, missões e até a disposição das masmorras, com um arquivo de save para cada combinação, que dá para compartilhar com outras pessoas. Para quem já zerou o original, é praticamente uma campanha nova.",
+    "O projeto está no GitHub com o nome LASRecomp, e o criador, que assina como peiikai, não esconde o método: foi feito quase todo com o Claude Code, que cuidou da engenharia reversa, do código e da documentação. Ele também avisa que a versão ainda é beta e tem problemas sérios conhecidos. Não espere algo redondo.",
+    "Outro ponto que precisa ficar claro: o download não inclui o jogo. Você tem que fornecer os arquivos da sua própria cópia de Switch. O TweakTown classifica essas recompilações como uma zona cinzenta, tecnicamente legais, mas dependentes de um backup do jogo. E já há trabalhos iniciais mirando Super Mario Odyssey e Super Mario Bros. Wonder.",
+    "Para mim, isso abre uma porta enorme. Tem muito jogo esquecido, que nem a própria empresa se deu ao trabalho de portar, que pode ganhar vida nova no PC. A IA pode ajudar a comunidade a preservar jogos antigos, ainda mais com o fim da mídia física no horizonte. Um jogo que roda nativo não depende de um console funcionando daqui a vinte anos.",
+    "Mas com a Nintendo no meio eu fico com o pé atrás. Ela costuma agir contra quem mexe nas coisas dela, este é um jogo de apenas sete anos atrás e o projeto está público, fácil de achar. Acho a ideia ótima e, ao mesmo tempo, não apostaria que ele vai ficar no ar por muito tempo."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Não é emulador"
+    },
+    {
+      "antes": 4,
+      "texto": "O que a versão de PC traz"
+    },
+    {
+      "antes": 6,
+      "texto": "Feito quase todo com IA"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu acho disso"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

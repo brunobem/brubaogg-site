@@ -3,16 +3,12 @@
   "categoria": "noticias",
   "publicado": "2026-05-04",
   "titulo": "Phantom Blade Zero no Gamescom Latam: demo é muito difícil",
-  "resumo": "Um correspondente do BRUBAOGG testou Phantom Blade Zero no Gamescom Latam, em São Paulo, e relatou que o jogo é muito difícil.",
+  "resumo": "Meu correspondente no Gamescom Latam diz que Phantom Blade Zero é muito difícil, mas lindo. Para quem gosta de ação, vale ficar de olho.",
   "tags": [
     "Phantom Blade Zero"
   ],
   "spoiler": false,
   "fontes": [
-    {
-      "nome": "Insider Gaming",
-      "url": "https://insider-gaming.com/br/phantom-blade-zero-tera-demo-jogavel-na-gamescom-latam-2026/"
-    },
     {
       "nome": "Critical Hits",
       "url": "https://criticalhits.com.br/games/phantom-blade-zero-tera-demo-jogavel-na-gamescom-latam-2026/"
@@ -20,16 +16,37 @@
     {
       "nome": "Omelete",
       "url": "https://www.omelete.com.br/games/gamescom-latam-2026-phantom-blade-zero"
-    },
-    {
-      "nome": "Omelete",
-      "url": "https://www.omelete.com.br/games/phantom-blade-zero-gamescom-preview-jogamos"
     }
   ],
   "assunto": "phantom-blade-zero",
   "corpo": [
-    "Phantom Blade Zero foi jogável pela primeira vez para o público sul-americano no Gamescom Latam 2026, que aconteceu de 30 de abril a 3 de maio no Distrito Anhembi, em São Paulo. Um correspondente do BRUBAOGG que esteve no evento relatou que o jogo tem uma treta da pesada: é muito difícil. Segundo ele, um colega que testou o jogo ficou chocado e morreu várias vezes, muito rápido, e há gravação disso.",
-    "A demo do evento tem cerca de uma hora de conteúdo, com acesso ao sistema de combate completo, que inclui a troca entre oito armas principais e cinco Phantom Edges, e, segundo o Insider Gaming, é a mesma demo mostrada na Gamescom de 2025, com progressão, exploração e combate, inclusive chefes. Há três níveis de dificuldade: Wayfarer, Gamechanger e Hellwalker. A demo está em chinês e inglês, e o jogo completo terá português brasileiro no lançamento.",
-    "O correspondente diz que o jogo é muito bom, que o gráfico é maravilhoso e que vale a pena testar. Para quem gosta de ação pura e quer testar os reflexos, ele recomenda colocar o jogo na lista. O lançamento estava previsto para 9 de setembro e foi adiado para 29 de outubro de 2026."
-  ]
+    "Tem uma treta da pesada em Phantom Blade Zero: o jogo é muito difícil. Quem me trouxe esse aviso foi o meu correspondente no Gamescom Latam, em São Paulo. Segundo ele, um colega foi testar e saiu chocado, porque morreu várias vezes e muito rápido. E tem gravação para provar, o que é sempre a pior parte para quem passou vergonha.",
+    "O evento aconteceu de 30 de abril a 3 de maio, no Distrito Anhembi, e foi a primeira vez que o público da América do Sul pôde colocar a mão no jogo. A S-GAME, estúdio responsável, montou um espaço próprio para a demo, que ficou disponível nos quatro dias. A presença também faz parte das ações do Ano Cultural Brasil-China.",
+    "A demo tem cerca de uma hora e já vem com o sistema de combate completo. Dá para alternar entre oito armas principais e cinco Phantom Edges, que são as armas mais poderosas do jogo. Além da luta, o trecho jogável tem momentos de história durante a exploração, então não é só uma arena para apanhar de chefe.",
+    "São três níveis de dificuldade: Wayfarer, Gamechanger e Hellwalker. Ou seja, quem sofrer demais tem opção, e quem achar pouco também. A demo do evento está em chinês e inglês, o que pode atrapalhar um pouco na hora de entender os detalhes no meio da correria. A boa notícia é que o jogo completo terá português do Brasil no lançamento.",
+    "Para mim, isso pesa bastante. Em um jogo de ação com tanta arma e combinação, entender o que cada coisa faz no meu idioma ajuda a aprender mais rápido e morrer um pouco menos. Um pouco, porque pelo relato que recebi o reflexo continua mandando.",
+    "A história acompanha Soul, que levou um ferimento fatal no coração e tem só 66 dias de vida. Ele procura uma cura enquanto investiga a conspiração que o transformou em fugitivo da própria organização. No caminho, decide ajudar pessoas em missões secundárias que, segundo o estúdio, podem influenciar a trama principal.",
+    "O visual bebe do wuxia, gênero chinês que mistura artes marciais e fantasia. A equipe chama o estilo de kungfupunk, uma junção da estética dos filmes de luta dos anos 1980 e 1990 com uma cara contemporânea e estilizada. É um jeito de se diferenciar no meio de tanto jogo de ação parecido.",
+    "O meu correspondente diz que o jogo é muito bom, que o gráfico é maravilhoso e que vale a pena testar. Para quem gosta de ação pura e quer colocar os reflexos à prova, a recomendação dele é pôr na lista. O lançamento está marcado para 9 de setembro, no PS5 e no PC.",
+    "Eu fico curioso para ver se a dificuldade vai ser daquelas que dão vontade de tentar de novo ou daquelas que fazem largar o controle. Essa diferença costuma decidir se um jogo de ação vira favorito ou fica parado na biblioteca."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A demo no Anhembi"
+    },
+    {
+      "antes": 4,
+      "texto": "Dificuldade e idiomas"
+    },
+    {
+      "antes": 6,
+      "texto": "A história de Soul"
+    },
+    {
+      "antes": 8,
+      "texto": "Vale ficar de olho"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

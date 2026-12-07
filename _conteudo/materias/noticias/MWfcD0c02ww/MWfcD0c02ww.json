@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-05-24",
   "titulo": "Amazon cancela o MMORPG de O Senhor dos Anéis",
-  "resumo": "A Amazon cancelou o MMORPG de O Senhor dos Anéis, segundo a Eurogamer, e diz explorar outro jogo da franquia.",
+  "resumo": "A Amazon cancelou o MMORPG de O Senhor dos Anéis e fala em outro jogo. Se faltava qualidade, foi melhor cancelar: Tolkien merece mais.",
   "tags": [
     "O Senhor dos Anéis"
   ],
@@ -27,8 +27,27 @@
     }
   ],
   "corpo": [
-    "A Eurogamer informou em 14 de maio de 2026 que a Amazon cancelou o MMORPG de O Senhor dos Anéis, anunciado em 2023 em parceria com a Middle-earth Enterprises, da Embracer. A Amazon confirmou o cancelamento de forma indireta, ao responder à reportagem, e o futuro do projeto já estava em dúvida desde outubro de 2025, quando a empresa demitiu parte da divisão de jogos e encerrou o desenvolvimento ativo de New World.",
-    "A Amazon não abandonou a franquia. Em declaração, disse que a equipe criativa continua explorando uma nova experiência de jogo que faça justiça ao mundo de Tolkien, que trabalha de perto com a Middle-earth Enterprises e que segue animada com a propriedade. Não há detalhes sobre esse novo jogo. Foi o segundo MMO de O Senhor dos Anéis da empresa a ser cancelado: o primeiro, revelado em 2019, foi abandonado em 2021.",
-    "Minha opinião rápida é que, se o cancelamento foi por causa da qualidade do jogo, melhor ter cancelado, porque vale gastar dinheiro para ter algo bom. Lembro que já houve um jogo no passado que era relativamente bom, mas que a tecnologia atual está muito avançada e que O Senhor dos Anéis merece um jogo maravilhoso."
-  ]
+    "Se a Amazon cancelou o MMORPG de O Senhor dos Anéis porque o jogo não estava bom, eu acho que fez certo. Prefiro ver dinheiro gasto até sair algo de qualidade a receber um produto pela metade com um nome desse tamanho. A tecnologia de hoje está muito avançada, e a Terra-média merece um jogo maravilhoso.",
+    "Quem trouxe a notícia foi a Eurogamer, em 14 de maio de 2026, depois de ouvir de pessoas ligadas ao estúdio que o projeto tinha sido engavetado. A resposta da Amazon não usou a palavra cancelamento. O chefe da área de jogos, Jeff Grattis, disse que a equipe criativa continua explorando uma nova experiência de jogo que faça justiça ao mundo de Tolkien, em contato próximo com a Middle-earth Enterprises. É uma confirmação indireta, mas bem clara.",
+    "O MMO tinha sido anunciado em 2023, dentro de um acordo com o grupo Embracer, e estava com a Amazon Games Orange County, a mesma equipe de New World. O futuro dele já era uma dúvida desde outubro de 2025, quando a empresa demitiu parte da divisão de jogos, encerrou o desenvolvimento ativo de New World e avisou que ia reduzir os grandes projetos próprios, especialmente MMOs.",
+    "Segundo uma fonte ouvida pela Eurogamer, o jogo passou anos com uma ou duas pessoas tocando como projeto paralelo, e só mais perto da pré-produção a equipe começou a crescer, com gente saindo de New World. O relato diz ainda que a Amazon anunciou o projeto assim que conseguiu a licença, antes de conversar com desenvolvedores. Se foi assim, o anúncio andou muito na frente do jogo.",
+    "E não é a primeira vez. Em 2019, a empresa já tinha anunciado um MMO de O Senhor dos Anéis, para PC e consoles, em parceria com a Leyou, e esse projeto foi cancelado em 2021. São duas tentativas da Amazon no mesmo gênero e com o mesmo universo que não chegaram aos jogadores, o que me deixa com o pé atrás sobre a próxima.",
+    "A porta não fechou. A Amazon ainda tem os direitos para fazer jogos de O Senhor dos Anéis e de O Hobbit, mas não deu título, gênero nem prazo para essa nova experiência. Fora dela, há relatos de que a Warhorse, de Kingdom Come: Deliverance II, estaria trabalhando em um mundo aberto na Terra-média, e de que a Crystal Dynamics também teria um projeto na franquia. Nos dois casos, trato como algo ainda a confirmar.",
+    "Já houve jogo de O Senhor dos Anéis no passado que era relativamente bom, e é por isso que eu cobro mais agora. Não quero outro anúncio apressado só para aproveitar a licença. Quero um estúdio com tempo, equipe e uma ideia clara do que fazer com esse mundo. Se o próximo chegar assim, a espera terá valido a pena."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a Amazon respondeu"
+    },
+    {
+      "antes": 3,
+      "texto": "Um projeto em dúvida"
+    },
+    {
+      "antes": 5,
+      "texto": "Segunda tentativa e próximos passos"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

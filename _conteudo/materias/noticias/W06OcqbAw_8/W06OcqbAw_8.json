@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-09-18",
   "titulo": "Sony desiste do Physint, de Kojima, e a Xbox assume",
-  "resumo": "A PlayStation encerrou a parceria do Physint com Kojima, e a Xbox passou a publicar o jogo. O motivo, segundo a Bloomberg, seria dinheiro.",
+  "resumo": "A PlayStation saiu do Physint, de Kojima, e a Xbox assumiu. O rumor fala em dinheiro, e eu questiono a lógica enquanto sobra para live service.",
   "tags": [
     "Physint"
   ],
@@ -18,13 +18,38 @@
       "url": "https://www.shacknews.com/article/150695/playstation-physint-budget-concerns"
     },
     {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/report-playstation-cancelled-hideo-kojimas-physint-because-death-stranding-and-its-sequel-did-meet-revenue-expectations/"
+      "nome": "Game Developer",
+      "url": "https://www.gamedeveloper.com/business/xbox-to-publish-kojima-productions-physint-after-playstation-ditches-project"
     }
   ],
   "corpo": [
-    "A PlayStation encerrou a parceria com a Kojima Productions no Physint, jogo de espionagem anunciado em 2024, e a Xbox passou a publicar o título. Hideo Kojima disse que a PlayStation avisou em junho que não financiaria mais o projeto, e o fim da parceria foi anunciado em setembro de 2026. Nem a Xbox nem a Kojima Productions anunciaram as plataformas finais do jogo.",
-    "O motivo ainda é um rumor do jornalista Jason Schreier, da Bloomberg, e deve ser tratado como informação não confirmada. Segundo a reportagem, o Physint estava acima do orçamento e atrasado, e o desempenho abaixo do esperado de Death Stranding e de sua sequência pesou como um dos fatores principais. A Sony também teria receio de investir centenas de milhões de dólares em um jogo que não ficaria exclusivo do PlayStation.",
-    "A Kojima Productions contestou a reportagem em comunicado de 20 de setembro, dizendo que as alegações sobre a franquia Death Stranding e o investimento no Physint não vieram de fontes oficiais, e Kojima afirmou que a relação com a Sony continua forte. Observo que, pelo rumor, não faltou confiança no talento de Kojima, e questiono a lógica de cancelar o jogo de um criador de talento enquanto a Sony segue investindo em live service."
-  ]
+    "Abrir mão de um jogo novo de espionagem do criador de Metal Gear é o tipo de decisão que eu demoro para entender. Foi o que a PlayStation fez com o Physint, e quem pegou o projeto foi justamente a Xbox. Apresentado como um sucessor espiritual de Metal Gear Solid, ele nasceu como uma das grandes promessas do lado da Sony.",
+    "O Physint tinha sido anunciado em um evento da PlayStation em 2024, e no ano passado o estúdio revelou Charlee Fraser e Don Lee no elenco. No dia 9 de setembro de 2026, a PlayStation Studios informou que, depois de avaliar com cuidado, tomou a difícil decisão de deixar a colaboração. Disse que continua admirando a visão de Kojima e que a relação, de três décadas, segue forte. Motivo, não deu.",
+    "Logo em seguida, a Xbox anunciou que vai publicar o jogo. Asha Sharma, CEO da Xbox, disse que os criadores têm escolhas sobre onde dar vida às ideias e que é uma honra Kojima ter escolhido a Xbox. A parceria já incluía o terror OD e agora se estende a projetos de filme e TV.",
+    "Kojima contou que foi pego de surpresa pelo aviso de que o jogo seria cancelado e que passou os três meses seguintes procurando um novo parceiro para mantê-lo vivo, até fechar com a Xbox. Ou seja, o projeto esteve de fato em risco antes de o público saber de qualquer coisa.",
+    "Sobre o porquê, o que existe é uma reportagem de Jason Schreier, da Bloomberg, baseada em fonte anônima. É informação não confirmada. Segundo ela, o Physint tinha perdido prazos e caminhava para estourar bastante o orçamento, mesmo estando a anos do lançamento.",
+    "A reportagem diz ainda que Death Stranding e a sequência não atingiram a receita que a PlayStation esperava, e que a empresa não queria colocar centenas de milhões de dólares em mais um jogo que não ficaria exclusivo dos seus aparelhos para sempre. O próprio Schreier ressalvou que não está claro quanto o orçamento passou e que pode ter havido outros fatores, como conflitos entre pessoas.",
+    "Se o rumor estiver certo, dá para entender a planilha: jogo atrasado, caro e sem exclusividade garantida é difícil de defender. Mas eu observo que, nessa versão, o problema não é falta de confiança no talento de Kojima. É conta. E aí eu questiono a lógica de largar o jogo de um criador desse tamanho enquanto a Sony segue colocando dinheiro em live service.",
+    "Para a Xbox, é um ganho de imagem enorme. A empresa passa por um momento turbulento, com demissões em massa e projetos cancelados, e mesmo assim sai com um nome que muita gente associava ao PlayStation. Para quem joga, a notícia boa é que o Physint continua em desenvolvimento.",
+    "Ainda não há data de lançamento, e pelo que a reportagem indica ele está longe. Eu prefiro um jogo que demora e sai do jeito que o criador quer a um cancelamento silencioso, mas vou acompanhar se a nova parceria aguenta o mesmo ritmo de gastos."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que foi anunciado"
+    },
+    {
+      "antes": 4,
+      "texto": "O que Kojima contou"
+    },
+    {
+      "antes": 6,
+      "texto": "O rumor do motivo"
+    },
+    {
+      "antes": 8,
+      "texto": "Minha leitura"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-09-17",
   "titulo": "Marvel's Wolverine estreia com 78 no Metacritic",
-  "resumo": "O exclusivo do PS5 da Insomniac estreou com 78 no Metacritic, abaixo dos jogos anteriores do estúdio. Eu disse que não vou comprar.",
+  "resumo": "Marvel's Wolverine estreou com 78 no Metacritic, abaixo dos jogos recentes da Insomniac. Com essas notas e esse preço, eu não vou comprar agora.",
   "tags": [
     "Marvel's Wolverine"
   ],
@@ -22,17 +22,37 @@
       "url": "https://80.lv/articles/marvel-s-wolverine-review-scores-are-mixed-below-insomniac-s-previous-games"
     },
     {
-      "nome": "MP1st",
-      "url": "https://mp1st.com/?p=316130"
+      "nome": "O Vício",
+      "url": "https://ovicio.com.br/marvels-wolverine-conheca-o-novo-dublador-de-logan/"
     },
     {
-      "nome": "Tecmundo",
-      "url": "https://www.tecmundo.com.br/voxel/504488-wolverine-entra-em-pre-venda-no-brasil-veja-precos-e-edicoes-do-jogo-de-ps5.htm"
+      "nome": "Omelete",
+      "url": "https://www.omelete.com.br/games/marvels-wolverine-bonus-pre-venda-edicao-deluxe/"
     }
   ],
   "corpo": [
-    "Marvel's Wolverine, exclusivo de PS5 da Insomniac, a mesma desenvolvedora dos jogos do Homem-Aranha, foi lançado em 15 de setembro de 2026 e estreou com 78 no Metacritic, nota que chegou a 77 em levantamentos posteriores, com mais de 100 críticas. É a menor nota de um jogo da Insomniac em anos. Os críticos destacaram o combate e as atuações como pontos fortes.",
-    "Digo que o combate é visceral, responsivo e satisfatório, e que a dublagem em português traz personalidade aos personagens; Logan é dublado por Arthur Machado. O problema, para mim, está na estrutura: exploração mínima, colecionáveis escassos e um ciclo de avançar, lutar e repetir, sem muita variedade. Cito uma campanha de 12 a 15 horas, e as reportagens falam em 10 a 15.",
-    "Também houve bugs técnicos: jogadores relataram falhas como o Wolverine flutuando no ar, e a Insomniac lançou atualizações, entre elas a 1.002.001, de 6 de outubro, que melhora a estabilidade. No Brasil, a pré-venda da edição padrão digital foi de R$ 399,90. Digo que não vou comprar, principalmente depois dessas notas e pelo preço de lançamento."
-  ]
+    "Já adianto a minha decisão: eu não vou comprar Marvel's Wolverine agora. Não é implicância com o personagem nem com a Insomniac, que fez os jogos do Homem-Aranha. É que as primeiras notas não justificam, para mim, pagar preço de lançamento em um jogo curto e com uma estrutura que não me anima.",
+    "O exclusivo de PS5, que chegou em 15 de setembro, estreou com 78 no Metacritic. Com mais críticas entrando, alguns levantamentos já mostravam 77. No OpenCritic, a 80.lv registrou 79. Não é nota ruim, mas está longe do que o estúdio costuma entregar: no Metacritic, Marvel's Spider-Man tem 87, Miles Morales 85, Spider-Man 2 90 e Ratchet & Clank: Rift Apart 88. Para um estúdio acostumado a ficar perto dos 90, essa queda chama atenção.",
+    "As opiniões ficaram bem espalhadas. IGN e GameSpot deram 6 de 10, o Giant Bomb deu 2,5 de 5, enquanto o TheGamer ficou em 4 de 5, o DualShockers em 8,5 e o Hardcore Gamer cravou 5 de 5. Ou seja, tem quem amou, mas os veículos grandes puxaram a média para baixo.",
+    "Pelo lado bom, os elogios vão para o visual, o combate brutal e satisfatório, as atuações e o jeito como o Logan é retratado. A campanha tem cerca de 15 horas, e eu já tinha falado em algo entre 12 e 15. Quem quer uma aventura direta, sem mapa lotado de tarefa, pode gostar bastante disso. São qualidades importantes, principalmente a atuação, porque um Wolverine sem personalidade não se sustenta.",
+    "O que me incomoda é a outra parte. Críticos falaram em combate repetitivo, que perde força até o final, história previsível, pouco conteúdo e falta de variedade e charme. O T-Break também aponta a estrutura linear, que parece datada perto dos jogos do Homem-Aranha. Avançar, lutar e repetir, sem muito o que explorar, é um ciclo que cansa. Eu gosto de ter motivo para olhar em volta, achar alguma coisa fora do caminho e voltar depois.",
+    "Para o público brasileiro, tem um ponto positivo: o jogo é dublado em português. Logan tem a voz de Arthur Machado, que já fez o Escorpião nos jogos do Homem-Aranha e o Capuz Vermelho em Gotham Knights, e o Dentes-de-Sabre é dublado por Pierre Bittencourt. Em inglês, quem faz o Wolverine é Liam McIntyre.",
+    "Houve também uma edição Digital Deluxe, com cinco trajes, cinco variações de garras e três pontos de habilidade extras. Lá fora, o jogo é vendido como um título de 70 dólares, e é aí que a conta pesa. Por esse valor, eu quero mais do que um bom combate. Quem fez a pré-venda ainda recebeu o traje marrom clássico, garras especiais e um ponto de habilidade a mais.",
+    "Acho que Wolverine pode ser um jogo divertido, só não parece urgente. Prefiro esperar uma promoção e ver se atualizações melhoram a experiência. Enquanto isso, fico com a sensação de que o personagem merecia um projeto com mais ambição, do tamanho do que a Insomniac já provou que sabe fazer."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "As notas"
+    },
+    {
+      "antes": 4,
+      "texto": "Elogios e críticas"
+    },
+    {
+      "antes": 6,
+      "texto": "Dublagem, preço e minha decisão"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

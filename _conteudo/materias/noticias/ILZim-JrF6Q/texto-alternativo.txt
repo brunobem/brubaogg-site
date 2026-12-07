@@ -1,0 +1,3 @@
+img-1_dgup.bn-ent.net.jpg: Arte principal de Digimon Up, com o logo e vários Digimon
+img-2_dgup.bn-ent.net.jpg: Digimon iniciais, Digivices e cartas de habilidade de Digimon Up
+img-3_dgup.bn-ent.net.png: Quadro oficial das recompensas da campanha de pré-lançamento de Digimon Up

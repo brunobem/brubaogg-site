@@ -3,23 +3,15 @@
   "categoria": "noticias",
   "publicado": "2026-04-16",
   "titulo": "State of Decay 3: o trailer de 2020 era só um conceito",
-  "resumo": "O chefe da Undead Labs disse que o trailer de 2020 de State of Decay 3 era um conceito, e que o jogo existia só em um documento do Word.",
+  "resumo": "O chefe da Undead Labs admitiu que o trailer de 2020 de State of Decay 3 era só um conceito. Para mim, isso engana quem compra pelo que vê.",
   "tags": [
     "State of Decay 3"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/the-game-was-in-a-word-document-state-of-decay-3s-2020-announce-trailer-was-just-a-concept-studio-head-says"
-    },
-    {
       "nome": "Hitmarker",
       "url": "https://hitmarker.net/news/state-of-decay-3-dev-says-2020-reveal-trailer-was-just-a-concept-and-the-game-only-existed-in-a-word-document-1687305"
-    },
-    {
-      "nome": "TweakTown",
-      "url": "https://www.tweaktown.com/news/110917/state-of-decay-3s-2020-reveal-trailer-was-just-a-concept-and-zombie-deer-wont-be-on-the-menu-in-the-final-game/index.html"
     },
     {
       "nome": "T-Break",
@@ -27,8 +19,28 @@
     }
   ],
   "corpo": [
-    "O chefe da Undead Labs, Philip Holt, disse em entrevista ao podcast Sunny Games que, quando o primeiro trailer de State of Decay 3 foi revelado, em julho de 2020, não havia de fato um jogo: ele estava em um documento do Word, e a equipe principal tinha quatro ou cinco pessoas. O trailer foi feito pela Blur Studio, todo em CGI pré-renderizado, e mostrava ideias que a equipe achava que poderiam ser legais de explorar, e não imagens de uma versão jogável.",
-    "Entre as ideias que não vão entrar está a dos cervos zumbis: perguntado, Holt respondeu que não haverá cervos zumbis. A Undead Labs planejava um alfa fechado para maio de 2026, e o jogo ganhou depois o primeiro trailer de gameplay, no Xbox Games Showcase de 7 de junho, com janela em 2027. Dizer que o jogo não estava em produção é exagero: ele estava num estágio muito inicial.",
-    "Eu disse que o jogo estava em produção havia muito tempo e que um executivo reconheceu que muito do que se viu no trailer era feito de elementos que nem tinham sido desenvolvidos, só para aumentar o hype. Pergunto se isso é justo, porque muita gente que não acompanha as notícias só vê o trailer, acha legal e compra, e o jogo não tem nada daquilo."
-  ]
+    "Tem trailer que vende uma ideia e tem trailer que vende um jogo, e a diferença entre os dois me incomoda bastante. O de State of Decay 3, mostrado em julho de 2020 num evento do Xbox, deixou muita gente animada com um mundo de sobrevivência cheio de zumbis e até animal infectado. Quase seis anos depois, veio a confissão: quando aquilo foi ao ar, o jogo praticamente não existia.",
+    "Quem contou foi Philip Holt, chefe da Undead Labs, em entrevista ao Sunny Games. Segundo Holt, a revelação aconteceu tão cedo no desenvolvimento que não havia um jogo de verdade nem uma equipe de jogo formada. Eram umas quatro ou cinco pessoas trabalhando em cima de um documento do Word, com um software ainda muito inicial.",
+    "O trailer foi feito pela Blur Studio, inteiro em CGI pré-renderizado. Ele representava o que a equipe, naquele momento, achava que poderia ser legal explorar em State of Decay 3. Não era imagem de uma versão jogável, nem um pedaço rodando no motor do jogo. Era, na prática, uma carta de intenções muito bem animada.",
+    "O exemplo mais claro é o cervo zumbi. Aquele bicho infectado marcou quem assistiu, e Holt foi direto: ele não vai estar no jogo final, e os animais zumbis ficaram de fora. Alguns elementos do trailer continuam, segundo o próprio chefe do estúdio, mas quem esperava enfrentar fauna contaminada já pode tirar o cavalinho da chuva.",
+    "A conversa veio junto com um passo concreto. A Undead Labs anunciou um teste alfa no PC para maio, prometendo cooperativo para quatro pessoas, novidades na construção de base e na gestão de recursos e bastante combate. O jogo vai sair para PC e Xbox Series X|S, ainda sem janela de lançamento. Como o Xbox Games Showcase é em 7 de junho, não me espantaria ver algo por lá, mas isso não está confirmado.",
+    "Eu acompanho esse jogo há muito tempo como algo que estava sendo produzido, e agora um executivo reconhece que muito do que apareceu no trailer eram coisas que nem tinham sido desenvolvidas. A função era aumentar o hype. E eu não acho isso justo.",
+    "Quem acompanha notícia todo dia até fica sabendo que era só conceito. Só que muita gente não acompanha: vê o trailer, acha legal, guarda aquilo na cabeça e compra o jogo esperando encontrar o que viu. Se nada daquilo estiver lá, a frustração é toda de quem pagou. Um aviso grande na tela, dizendo que era conceito, já mudava bastante a história.",
+    "Do lado bom, pelo menos Holt falou com todas as letras antes de o jogo chegar, e o alfa vai colocar gente para jogar de verdade. Também ouvi do estúdio que o retorno da comunidade de State of Decay 2 está sendo observado, e é isso que eu quero ver virar jogo. Prefiro mil vezes dez minutos de gameplay feio de alfa do que um CGI lindo prometendo o que ninguém programou."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que o chefe do estúdio contou"
+    },
+    {
+      "antes": 4,
+      "texto": "Cervos zumbis fora do jogo"
+    },
+    {
+      "antes": 6,
+      "texto": "Trailer bonito não é jogo"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-31",
   "titulo": "Capcom diz que acertou a dificuldade de Onimusha",
-  "resumo": "O diretor Satoru Nihei disse ao PC Gamer que os dados de jogadores mostram a dificuldade de Onimusha: Way of the Sword no ponto certo.",
+  "resumo": "Para a Capcom, os dados mostram que a dificuldade de Onimusha: Way of the Sword ficou no ponto. Para mim, difícil nem sempre quer dizer melhor.",
   "tags": [
     "Onimusha: Way of the Sword"
   ],
@@ -12,13 +12,40 @@
     {
       "nome": "PC Gamer",
       "url": "https://www.pcgamer.com/games/action/based-on-player-data-capcoms-pretty-happy-with-the-difficulty-level-of-onimusha-way-of-the-sword-we-think-its-hit-the-right-spot/"
+    },
+    {
+      "nome": "Insider Gaming",
+      "url": "https://insider-gaming.com/onimusha-way-of-the-sword-hits-1-million-sales-on-launch-day/"
     }
   ],
   "corpo": [
-    "O diretor de Onimusha: Way of the Sword, Satoru Nihei, disse em entrevista exclusiva ao PC Gamer, publicada em 23 de outubro de 2026, que a Capcom acompanha os dados de quem joga, como onde as pessoas travam e como avançam, e que a dificuldade ficou perto da meta. Nas palavras dele, a equipe acha que acertou no ponto certo.",
-    "Nihei foi direto: nunca foi a intenção fazer um jogo particularmente difícil. Sekiro, Nioh e Ninja Gaiden são referências de jogos mais difíceis, e o Onimusha nunca quis estar nesse nível. A meta era um jogo de cerca de 20 horas, mais linear, com exploração opcional, e não um mundo aberto de 40 horas ou mais.",
-    "Para quem quer mais desafio, o modo difícil fica trancado até terminar a campanha, e no PC um mod popular no Nexus Mods deixa os inimigos mais agressivos. Os chefes Byakue e Dohatsu-ten aparecem mais de uma vez. Nihei reconheceu que algumas pessoas podem achar cansativo enfrentar os mesmos chefes e disse que a equipe ouviu esse feedback.",
-    "O jogo saiu em 4 de setembro de 2026 no PS5, no Xbox Series X|S, no PC e no Nintendo Switch 2. É o primeiro Onimusha novo em cerca de 20 anos, com Miyamoto Musashi numa Kyoto tomada por demônios. Vendeu mais de 1 milhão de cópias no dia do lançamento e tem 86 no Metacritic no PS5 e 82 no PC.",
-    "Vale registrar a visão do autor do PC Gamer, que gostou do jogo, mas acha longo demais, critica missões paralelas genéricas em Kyoto e a repetição de chefes e diz que os inimigos comuns oferecem pouca ameaça. Fica o debate para quem jogou: fácil, difícil ou no ponto certo."
-  ]
+    "Fácil demais, difícil demais ou na medida? Essa discussão acompanha Onimusha: Way of the Sword desde a demo, e agora a Capcom deu a resposta dela: para a empresa, a dificuldade ficou onde deveria. Quem falou foi o diretor Satoru Nihei, em entrevista ao PC Gamer publicada em 23 de outubro de 2026, pouco mais de um mês depois do lançamento.",
+    "Nihei explicou que a equipe acompanha os dados de quem está jogando, para ver onde as pessoas sofrem e como avançam na campanha. A tendência, segundo ele, está perto do que o estúdio queria. Os jogadores tropeçam, morrem e são derrotados em alguns pontos, mas conseguem superar e seguir em frente.",
+    "A ideia era justamente essa: deixar a história andar, mas com desafio suficiente para dar satisfação em cada inimigo vencido. O diretor foi direto ao dizer que nunca houve intenção de fazer um jogo particularmente difícil, no nível de Sekiro, Nioh ou Ninja Gaiden.",
+    "A desconfiança vinha de longe. Quando a demo saiu, e depois no lançamento, circularam clipes de inimigos do começo parados, sem fazer nada. Quem veio daqueles jogos de ação mais pesados ficou com a impressão de que seria um passeio.",
+    "O autor do PC Gamer, que jogou tudo, achou esse medo quase todo exagerado, mas reconhece que os inimigos comuns ameaçam pouco perto dos chefes. Também não ajudou o fato de a opção mais difícil só abrir depois de terminar a campanha. Não à toa, um dos mods mais baixados do jogo no Nexus Mods deixa os inimigos mais agressivos.",
+    "Sobre a duração, Nihei disse que a meta era algo em torno de 20 horas. A equipe não queria um jogo pequeno, mas também não queria esticar como os mundos abertos de 40 horas ou mais. O plano foi uma experiência quase toda linear, com exploração para quem quiser.",
+    "Já a repetição de chefes, como Byakue e Dohatsu-ten, ele admitiu que pode cansar algumas pessoas e que teria sido bom criar mais variedade. A intenção era fazer lutas tão boas que desse vontade de repetir, mas a equipe diz que ouviu o retorno. Para o autor da matéria, o problema maior nem foi o desafio, e sim o tamanho, com missões paralelas genéricas e ruas parecidas em Kyoto.",
+    "Do lado comercial, a Capcom não tem do que reclamar. Em 7 de setembro, a empresa anunciou que o jogo passou de 1 milhão de cópias já no dia do lançamento, levando a série para além de 10 milhões. É um belo retorno para uma franquia que ficou mais de 20 anos sem um título novo.",
+    "Eu acho que difícil nem sempre quer dizer melhor. Se o estúdio mirou num jogo que desafia sem travar ninguém, faz sentido comemorar quando os dados mostram isso. Ainda assim, deixar o modo mais pesado trancado me parece um erro: quem gosta de apanhar deveria poder escolher isso logo na primeira vez."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a Capcom viu nos dados"
+    },
+    {
+      "antes": 4,
+      "texto": "De onde veio a desconfiança"
+    },
+    {
+      "antes": 6,
+      "texto": "Duração e chefes repetidos"
+    },
+    {
+      "antes": 8,
+      "texto": "Vendas e minha opinião"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

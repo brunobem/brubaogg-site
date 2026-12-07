@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-11-10",
   "titulo": "SteamOS roda no Mac com o projeto FX Steam Launcher",
-  "resumo": "O FX Steam Launcher leva o SteamOS a Macs com chip da Apple e roda jogos de Windows. Para mim, é um respiro para quem tem Mac e fica sem jogos.",
+  "resumo": "O FX Steam Launcher leva o SteamOS a Macs com chip da Apple e roda jogos de Windows. Para mim, é um respiro para quem tem Mac, mas tem limites.",
   "tags": [
     "SteamOS",
     "Steam"
@@ -24,9 +24,32 @@
     }
   ],
   "corpo": [
-    "O FX Steam Launcher é um projeto independente e de código aberto que leva o SteamOS, o sistema do Steam Deck, para Macs com chip da Apple. O truque é usar a versão ARM64 do SteamOS que a Valve fez para o Steam Frame, o óculos de realidade virtual dela, que usa o mesmo tipo de processador dos Macs. O launcher baixa a imagem oficial dos servidores da Valve e cuida das atualizações.",
-    "Para rodar jogos de Windows, ele usa as mesmas camadas de tradução do Steam Deck, como Proton, FEX, DXVK e VKD3D-Proton, e passa os gráficos para o sistema da Apple. Num teste do canal ETA Prime, num Mac com chip M4 Max e configuração alta, Witcher 3, Stellar Blade e Left 4 Dead 2 passaram de 70 FPS, e o Left 4 Dead 2 passou de 200 FPS. O Stellar Blade rodou em 800p, e os outros em até 1080p.",
-    "Há limites importantes. O projeto não é oficial: a Valve hospeda a imagem do sistema, mas não participa dele. O SteamOS roda numa máquina virtual dentro do Mac, e não numa instalação nativa, e o projeto exige macOS 15 ou mais novo, com algumas funções só no macOS 26. O teste foi num Mac muito caro, então nem todo jogo deve rodar tão bem.",
-    "Para mim, é muito interessante. Quem usa Mac fica de fora da maioria dos jogos, principalmente dos indies que viralizam do nada, e é frustrante investir numa máquina cara e não poder jogar nem um simples Supermarket Simulator. Normalmente seriam necessárias gambiarras complicadas, e acho que uma opção assim facilita a vida de quem não é usuário avançado."
-  ]
+    "Imagina investir caro num Mac e não poder jogar nem um Supermarket Simulator. É essa a frustração de muita gente, principalmente quando um indie viraliza do nada e só sai para Windows. Por isso achei tão interessante o FX Steam Launcher, um projeto gratuito e de código aberto que coloca o SteamOS, o sistema do Steam Deck, para rodar em Macs com chip da Apple.",
+    "O truque é aproveitar a versão ARM64 do SteamOS que a Valve fez para o Steam Frame, o óculos de realidade virtual dela. O launcher baixa a imagem oficial direto dos servidores da Valve, algo em torno de 4,5 GB, e depois cuida das atualizações. O sistema abre numa janela ou em tela cheia, e o macOS continua disponível por trás.",
+    "Para os jogos de Windows, entram as camadas de tradução já conhecidas do Steam Deck: o Proton cuida da compatibilidade, o FEX converte o código para o processador do Mac e os gráficos passam por algumas etapas até chegar ao Metal, da Apple. Controles de Xbox e DualSense funcionam, inclusive com vibração. E dá para fechar a janela e deixar o jogo suspenso na memória, esperando onde parou, desde que o aplicativo continue aberto.",
+    "No teste do canal ETA Prime, num MacBook Pro com M4 Max, The Witcher 3, Stellar Blade e Left 4 Dead 2 passaram de 70 FPS em configuração alta, e o Left 4 Dead 2 foi além de 200. Só que Stellar Blade rodou em 800p, os outros em no máximo 1080p, e três jogos testados nem abriram. Houve também engasgos enquanto o sistema preparava os efeitos gráficos.",
+    "Num Mac mini com 16 GB de memória, jogo leve funcionou, mas os pesados sofreram. A recomendação do ETA Prime é ter pelo menos 24 GB para os mais exigentes.",
+    "O projeto não é oficial, e o SteamOS roda numa máquina virtual, não instalado direto no Mac. Precisa de macOS 15 ou mais novo, com o melhor driver gráfico só no macOS 26. Jogos com anticheat que bloqueia máquina virtual não rodam, e alguns títulos mais modernos em DirectX 12 também não iniciam.",
+    "Há ainda uma opção experimental para acelerar jogos em DirectX 11 que vem desligada por um motivo sério: com ela ativa, programas dentro do SteamOS conseguem executar código no Mac. O próprio desenvolvedor recomenda ligar só em jogos de confiança. Eu não mexeria nisso sem saber o que estou fazendo.",
+    "Mesmo com essas ressalvas, acho um respiro para quem tem Mac. O normal era depender de gambiarra complicada, e aqui o processo é baixar o aplicativo, arrastar para a pasta, criar o disco e aceitar os termos da Valve. Isso facilita muito a vida de quem não é usuário avançado. Só não compraria um Mac pensando em jogar desse jeito: vejo como um bônus para quem já tem a máquina."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Como o projeto funciona"
+    },
+    {
+      "antes": 4,
+      "texto": "O que rodou no teste"
+    },
+    {
+      "antes": 6,
+      "texto": "Os limites"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu acho"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

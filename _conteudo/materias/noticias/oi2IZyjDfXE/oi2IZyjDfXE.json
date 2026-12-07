@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-03-19",
   "titulo": "Riot passa a exigir verificação de idade no Brasil",
-  "resumo": "A Riot começou a verificar a idade dos jogadores no Brasil em 16 de março de 2026 e restringiu menores de 18 anos em LoL e TFT.",
+  "resumo": "A Riot passou a verificar a idade no Brasil e travou menores em LoL e TFT. Para mim, o CPF na conta pode virar arma contra cheater.",
   "tags": [
     "Riot Games"
   ],
@@ -27,8 +27,31 @@
     }
   ],
   "corpo": [
-    "A Riot Games passou a exigir verificação de idade no Brasil em 16 de março de 2026, para cumprir o ECA Digital. A verificação obrigatória começou com jogadores de 18 anos ou mais, e as mudanças para menores de 18 valeram a partir de 18 de março. League of Legends, Teamfight Tactics, Wild Rift, 2XKO e Legends of Runeterra tiveram a classificação indicativa elevada temporariamente para 18 anos, e a Riot espera que voltem às originais até o início de 2027.",
-    "O Valorant é a exceção: jogadores de 12 a 17 anos podem jogar com consentimento dos pais, por um sistema de controle parental com o e-mail do responsável. Para adultos, a verificação pode ser feita por CPF, cartão de crédito ou débito, documento oficial ou reconhecimento facial. Sem verificação, as skins e as contas ficam congeladas, e os perfis não são apagados: os dados ficam salvos até o usuário poder voltar.",
-    "Resumindo: é preciso ter mais de 18 anos para jogar LoL, e a verificação vale também para os jogos mobile da Riot. Para mim, a mudança tem um lado bom, porque abre um pretexto para combater hackers e cheaters, já que o jogo passa a ser ligado ao CPF: quem fizer besteira e for banido arrisca o CPF."
-  ]
+    "Ligar a conta de um jogo ao CPF parece só mais uma burocracia, mas para mim isso pode mexer com um dos maiores problemas do jogo online: o cheater. A Riot Games começou a exigir verificação de idade no Brasil, e quem não provar que tem 18 anos fica fora de boa parte do catálogo, a começar pelo League of Legends. É uma mudança grande, e vale entender o que ela faz na prática.",
+    "A verificação obrigatória começou em 16 de março de 2026 para quem tem 18 anos ou mais. Dois dias depois, em 18 de março, entraram as mudanças para os menores. League of Legends, Teamfight Tactics, Wild Rift, 2XKO e Legends of Runeterra tiveram a classificação indicativa elevada temporariamente para 18 anos no país. Ou seja, a regra pega o PC e também o celular.",
+    "A única exceção é o Valorant. Quem tem de 12 a 17 anos continua podendo jogar, desde que um responsável autorize. O adolescente informa o e-mail do pai, da mãe ou do responsável legal, que libera o acesso pelo portal de controle parental da Riot. Sem essa autorização, não entra na partida.",
+    "Para os adultos, há mais de um caminho: CPF, cartão de crédito ou débito, documento oficial ou reconhecimento facial. A Riot usa um serviço terceirizado, o Kids Web Services, para fazer essa checagem. Alguns jogadores já vinham recebendo o pedido ao fazer login antes mesmo de ele virar obrigatório, então dá para resolver de uma vez e seguir jogando.",
+    "Quem é menor e jogava LoL não perde a conta. Ela fica pausada, com progresso, skins e compras guardados, e volta quando o acesso for permitido. A Riot diz esperar que os jogos retornem às classificações originais até o início de 2027, com os menores entrando de novo mediante aprovação dos pais. Até lá, para um adolescente, é um bom tempo longe das ranqueadas.",
+    "O motivo é o ECA Digital, apelidado de Lei Felca na internet, que entrou em vigor em 17 de março. A lei acaba com a simples autodeclaração de idade, exige ferramentas de controle parental e proíbe loot box paga em jogo acessível a menores. A Riot não é a única que precisa se adaptar: títulos com recompensa aleatória e plataformas com muito público jovem, como Fortnite e Roblox, também estão no radar. E o LoL é enorme, com cerca de 130 milhões de jogadores por mês no mundo.",
+    "Entendo quem ficou irritado, principalmente o adolescente que não fez nada de errado e ficou sem jogar. Mesmo assim, vejo um lado bom. Com a conta ligada a um documento, a Riot ganha, na minha opinião, um ótimo pretexto para apertar hacker e cheater. Hoje o sujeito é banido, cria outra conta e volta. Se a punição puder ficar presa ao CPF, quem fizer besteira passa a arriscar muito mais do que um nickname. É leitura minha: a Riot apresentou a mudança como exigência da lei, não como medida contra trapaça."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que mudou e quando"
+    },
+    {
+      "antes": 4,
+      "texto": "Como fica quem joga"
+    },
+    {
+      "antes": 6,
+      "texto": "Por que a Riot fez isso"
+    },
+    {
+      "antes": 7,
+      "texto": "O lado bom, na minha opinião"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

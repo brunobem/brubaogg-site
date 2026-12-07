@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-07-14",
   "titulo": "Onimusha: Way of the Sword é antecipado para 4 de setembro",
-  "resumo": "A Capcom antecipou Onimusha: Way of the Sword de 25 para 4 de setembro, um dia depois de The Blood of Dawnwalker. Eu contraponho os dois.",
+  "resumo": "Onimusha: Way of the Sword foi de 25 para 4 de setembro, um dia depois de The Blood of Dawnwalker. Para mim, é franquia conhecida contra aposta nova.",
   "tags": [
     "Onimusha: Way of the Sword",
     "The Blood of Dawnwalker"
@@ -11,12 +11,8 @@
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Capcom",
-      "url": "https://www.capcom.co.jp/ir/english/news/pdf/e260702.pdf"
-    },
-    {
-      "nome": "Stevivor",
-      "url": "https://stevivor.com/news/onimusha-way-of-the-sword-release-date-moved-up-to-4-september/"
+      "nome": "Game Informer",
+      "url": "https://gameinformer.com/2026/07/02/onimusha-way-of-the-sword-will-now-launch-three-weeks-early"
     },
     {
       "nome": "Shacknews",
@@ -24,8 +20,33 @@
     }
   ],
   "corpo": [
-    "A Capcom antecipou em três semanas o lançamento de Onimusha: Way of the Sword, em anúncio de 2 de julho de 2026: o jogo, que sairia em 25 de setembro, chegou em 4 de setembro, para PS5, Xbox Series, Switch 2 e PC. Eu citei 24 de setembro como data original, mas a Capcom informou 25. A empresa não explicou o motivo; a imprensa especializada ligou a mudança ao calendário lotado do fim do ano, com muitos lançamentos tentando fugir do GTA 6.",
-    "A mudança colocou o jogo um dia depois de The Blood of Dawnwalker, que chegou em 3 de setembro para PS5, Xbox Series e PC. É um jogo de ação inspirado no folclore, da Rebel Wolves, estúdio fundado por Konrad Tomaszkiewicz, diretor de The Witcher 3, e por outros ex-desenvolvedores de The Witcher 3 e de Cyberpunk 2077. Os dois são jogos triple A, de grande custo de desenvolvimento e preço de lançamento alto, e lembro que houve polêmica com o valor do Dawnwalker.",
-    "Contraponho as duas apostas: Onimusha é uma franquia tradicional, que quem jogou no PlayStation 2 provavelmente já conhece, e The Blood of Dawnwalker é um jogo novo de um estúdio que nunca lançou nada, embora com gente que ajudou a fazer um RPG premiado. A escolha, para mim, é entre um jogo com referência e um jogo novo."
-  ]
+    "De um lado, uma franquia que muita gente conheceu no PlayStation 2. Do outro, o primeiro jogo de um estúdio novo. Agora os dois vão disputar a sua carteira com apenas um dia de diferença, porque a Capcom resolveu puxar Onimusha: Way of the Sword para mais cedo.",
+    "O anúncio saiu no começo de julho: o jogo, que estava marcado para 25 de setembro de 2026, passa para 4 de setembro, três semanas antes. A nova data vale para PS5, Xbox Series X e S, Switch 2 e PC. É raro a gente ver adiantamento, já que o normal nesta indústria é o contrário.",
+    "A leitura mais comum é que o fim de setembro está lotado. Na data antiga, Onimusha ficaria colado em Control Resonant e Silent Hill: Townfall, e eu ainda colocaria na conta o GTA 6, em novembro, que deixa todo mundo procurando espaço. Para mim, a Capcom fez bem em sair do meio do tumulto. Um jogo de ação com samurai precisa de um tempo só dele para a galera comentar.",
+    "Só que o novo lugar também tem vizinho. Em 3 de setembro chega The Blood of Dawnwalker, para PS5, Xbox Series e PC. É um RPG de ação com vampiros, da Rebel Wolves, estúdio formado por Konrad Tomaszkiewicz, diretor de The Witcher 3, ao lado de outros veteranos de The Witcher 3 e de Cyberpunk 2077.",
+    "A história acompanha Coen, um camponês cuja vila é atacada por vampiros que levam sua família para o lorde Brencis. Coen vai atrás, se dá mal e acaba transformado em vampiro. Pelo que o trailer indica, ele teria 30 dias para salvar os parentes, fazendo aliados e inimigos e decidindo entre o resgate e a vingança.",
+    "Os dois são jogos triple A, de produção cara e preço alto no lançamento, e lembro que teve polêmica com o valor do Dawnwalker. Pouca gente vai conseguir pegar os dois de uma vez, ainda mais no Brasil, onde um lançamento desse porte pesa no bolso.",
+    "A minha comparação é esta: Onimusha tem referência. Quem jogou no PS2 já sabe mais ou menos o que esperar do clima, da espada e dos demônios. The Blood of Dawnwalker é uma aposta no escuro, de um estúdio que nunca lançou nada, ainda que tenha gente que ajudou a fazer um RPG premiado. Um oferece segurança, o outro oferece a chance de descobrir uma série nova desde o começo.",
+    "Se você gosta de combate mais direto e quer matar a saudade, eu iria de Onimusha. Se prefere RPG, escolhas e um mundo para se perder, o Dawnwalker faz mais sentido. E se o dinheiro só der para um, não tem problema nenhum esperar o outro cair de preço mais para a frente. Com o calendário desse jeito, jogo bom para colocar na fila não vai faltar.",
+    "No fim, o adiantamento é uma boa notícia para quem já estava esperando por Onimusha: são três semanas a menos de espera. Eu vou ficar de olho em como os dois chegam, porque essa primeira semana de setembro promete uma comparação bem interessante."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A nova data"
+    },
+    {
+      "antes": 4,
+      "texto": "Do outro lado: Dawnwalker"
+    },
+    {
+      "antes": 6,
+      "texto": "Dois jogos, dois tipos de aposta"
+    },
+    {
+      "antes": 8,
+      "texto": "Setembro apertado"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

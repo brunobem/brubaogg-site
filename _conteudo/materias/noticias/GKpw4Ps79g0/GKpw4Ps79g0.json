@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-12",
   "titulo": "Xbox: Conquistas Míticas são a resposta à Platina",
-  "resumo": "O Xbox criou as Conquistas Míticas, para quem libera todas as conquistas originais de um jogo. Estão em teste com os Insiders e valem para jogos antigos.",
+  "resumo": "As Conquistas Míticas premiam quem libera todas as conquistas originais de um jogo, inclusive antigos. Para mim, o Xbox demorou muito para responder à Platina.",
   "tags": [
     "Xbox"
   ],
@@ -23,9 +23,27 @@
     }
   ],
   "corpo": [
-    "O Xbox anunciou em 29 de setembro de 2026 as Conquistas Míticas (Mythic Achievements), a resposta da Microsoft ao troféu de Platina da PlayStation. O jogador recebe a Conquista Mítica quando libera todas as conquistas originais de um jogo. As que chegam depois, por DLC ou atualizações, não são exigidas, e quem já tem o status o mantém mesmo que apareçam conquistas novas.",
-    "O recurso é retroativo e vale para jogos desde a era do Xbox 360: quem terminou um jogo elegível no passado pode receber a conquista sem jogar de novo. Ela ganha visual próprio no histórico, o total aparece no perfil e a lista de conquistas do jogo mostra o progresso até ela. Por enquanto, o recurso está em teste com os Xbox Insiders, que recebem as novidades antes dos demais jogadores, e o Xbox não divulgou data para todo mundo.",
-    "Para mim, demorou muito, muito mesmo, para o Xbox bater de frente com a Platina. Na minha opinião, a Sony acertou lá atrás ao distribuir os troféus por nível de conquista, enquanto o Xbox ficou muito tempo só na pontuação. Isso criou uma comunidade de platinadores, como são chamados os jogadores que correm atrás da Platina, que acompanha a marca e não quer perder o que já conquistou. Por isso, acho que muita gente segue comprando da Sony para não abandonar as suas platinas.",
-    "Falta saber quais jogos são elegíveis, porque o Xbox não publicou a lista completa, e quanto a Conquista Mítica vai valer em Gamerscore, valor que também não foi divulgado. É uma resposta aguardada, mas só o teste com os Insiders vai mostrar se ela atrai esse público."
-  ]
+    "Demorou, Xbox. Demorou muito mesmo. Por quase 20 anos, quem joga no PlayStation teve a Platina para mostrar que fechou um jogo de ponta a ponta, enquanto o completista do Xbox ficava com um número um pouco maior de Gamerscore. Agora a Microsoft finalmente criou a sua resposta, as Conquistas Míticas, e eu quero entender se isso chega a tempo de mudar alguma coisa.",
+    "A regra é simples: você ganha a Conquista Mítica quando libera todas as conquistas originais de um jogo. O que chega depois, por DLC ou atualização, não é exigido. E, uma vez conquistado, o status é seu, mesmo que apareçam conquistas novas. Na prática, ninguém precisa comprar expansão para garantir o selo de um jogo que já tinha fechado.",
+    "A melhor parte, na minha opinião, é que vale para trás. Jogos elegíveis que você completou no passado, inclusive os de Xbox 360, já podem aparecer com o status Mítico no perfil. O TweakTown dá o exemplo de quem fechou Halo 3: ODST em 2010 e recebe o reconhecimento agora, sem jogar de novo. O porém é que essas conquistas antigas não disparam a animação nova na tela, que só toca quando o desbloqueio acontece pela primeira vez.",
+    "A Mítica também ganha visual próprio no histórico, o total aparece no perfil e a lista de conquistas do jogo passa a mostrar quanto falta para chegar lá. Por enquanto, o recurso está em teste com os Xbox Insiders, o programa de quem recebe novidades antes. A liberação para todo mundo está prometida, mas sem data nas informações que li.",
+    "A Sony acertou lá atrás quando separou os troféus por nível e colocou a Platina no topo. O Xbox ficou tempo demais só na pontuação. Pontuação é legal, mas não tem linha de chegada: o número sobe e nunca termina. A Platina diz uma coisa clara, que aquele jogo foi concluído por inteiro.",
+    "Isso criou uma comunidade de platinadores, gente que escolhe o que jogar pensando no troféu e que olha para a própria coleção com orgulho. Quem tem anos de Platinas acumuladas não quer largar tudo e começar do zero em outro lugar. Por isso, acho que muita gente continua comprando da Sony também para não abandonar esse histórico.",
+    "É aí que o retroativo faz diferença. O Xbox não está pedindo para o jogador antigo recomeçar, está reconhecendo o que ele já fez. Ainda assim, não espero ver platinador trocando de console só por causa disso. Acho que o efeito maior é segurar e animar quem já está no Xbox e nunca teve um motivo forte para buscar os 100%. Falta ver, depois do teste, quais jogos entram e se o selo vai ter o mesmo peso que a Platina construiu ao longo desses anos."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Como funciona"
+    },
+    {
+      "antes": 4,
+      "texto": "No perfil e em teste"
+    },
+    {
+      "antes": 5,
+      "texto": "A Platina saiu na frente"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-05-05",
   "titulo": "Toei Games: divisão de jogos da dona de Dragon Ball",
-  "resumo": "A Toei Animation criou a Toei Games em abril de 2026, uma divisão de jogos que começa no PC, com propriedades novas.",
+  "resumo": "A Toei criou a Toei Games e já mostrou três jogos originais para PC, sem Dragon Ball. Acho uma boa aposta, e fico curioso.",
   "tags": [
     "Toei Games"
   ],
@@ -24,11 +24,35 @@
     {
       "nome": "Multiplayer.it",
       "url": "https://multiplayer.it/notizie/toei-casa-anime-dragon-ball-one-piece-apre-toei-games-primo-gioco-verra-annunciato-presto.html"
+    },
+    {
+      "nome": "GamingOnLinux",
+      "url": "https://www.gamingonlinux.com/2026/04/toei-company-established-toei-games-and-revealed-the-first-titles/"
     }
   ],
   "corpo": [
-    "A Toei, dona de Dragon Ball, One Piece e outros animes famosos, anunciou por volta de 20 e 21 de abril de 2026 a criação da Toei Games, uma nova subsidiária de jogos, como parte dos 75 anos da empresa. A divisão é descrita como um novo pilar do negócio, ligado ao plano Toei New Wave 2033, que quer levar as histórias da Toei para o mundo todo, segundo o presidente, Fumio Yoshimura.",
-    "A Toei Games começa pelo PC, principalmente pela Steam, e só depois deve entrar no mercado de consoles. Vai desenvolver jogos próprios e trabalhar com desenvolvedoras externas. Os primeiros lançamentos serão de propriedades novas, e não de franquias existentes da Toei, como Dragon Ball, que seguem publicadas por outras empresas. A imprensa notou que seria difícil imaginar que Dragon Ball nunca entrasse no catálogo, mas isso é especulação.",
-    "Digo que a Toei lançou uma vertente dentro da empresa, a Toei Games, e que algo novo deve vir dos títulos que a Toei tem, como Dragon Ball. Imagino que possam vir jogos de luta ou de aventura, e acho que é uma coisa boa."
-  ]
+    "O que mais me chamou atenção na Toei Games é que a dona de Dragon Ball e One Piece resolveu fazer jogo e não vai começar por Dragon Ball nem por One Piece. A empresa criou uma vertente de games dentro de casa, em abril de 2026, como parte dos 75 anos, e quer inventar marcas do zero. Para mim, é uma coisa boa, mesmo que muita gente esperasse outra.",
+    "A Toei trata a novidade como um novo pilar do negócio, ao lado de cinema, TV e eventos. O presidente, Fumio Yoshimura, ligou a decisão ao plano Toei New Wave 2033, que quer levar as histórias da empresa para o mundo todo. Segundo ele, os games são um entretenimento muito global, e a ideia é aproveitar neles o que a Toei sabe de produção em vídeo.",
+    "O começo é pelo PC, principalmente pela Steam, com consoles depois. O UK Anime Network cita os aparelhos da Sony, da Nintendo e do Xbox. O desenvolvimento junta criadores do Japão e de fora, e o próprio logo da divisão é uma versão pixelada daquela abertura clássica da Toei, com a onda batendo nas pedras.",
+    "E os primeiros jogos já apareceram, em 24 de abril. São três, segundo o GamingOnLinux. KILLA, da Black Tangerine, é uma aventura de mistério em 3D com vários finais, em que a protagonista Valhalla caça em uma ilha quem matou o seu mentor. É o que mais me soa como um jogo para acompanhar a história até o fim.",
+    "HINO, da UnGloomStudio, é uma aventura 2D de fantasia sombria. Já DEBUG NEPHEMEE, da Nephemee Studio, tem um sistema de combate em que o jogador faz o “debug” do mundo e das criaturas chamadas NEPHEMEE. São propostas bem diferentes entre si e bem longe do que se imagina quando se fala no estúdio dos grandes animes.",
+    "Isso faz sentido quando a gente lembra que os jogos recentes de Dragon Ball e Digimon foram feitos ou publicados pela Bandai Namco. Essas franquias já têm casa nos games. A Toei Games, pelo que foi anunciado, vem para publicar coisa nova, e não para tomar o lugar de quem já trabalha com os personagens conhecidos.",
+    "Mesmo assim, eu imagino que mais para frente algo possa sair dos títulos que a Toei tem, como Dragon Ball, talvez em jogo de luta ou de aventura. É leitura minha: não existe nenhum anúncio disso, e a empresa deixou claro que a primeira leva é de propriedades originais. Se um dia acontecer, vou achar ótimo.",
+    "Por enquanto, o que eu gosto é ver uma gigante da animação apostando em estúdios menores e em ideias que não dependem de nome famoso para chamar atenção. O risco é maior, porque ninguém compra KILLA pelo Goku, mas é assim que nasce a próxima marca grande. Fico curioso para ver como esses três chegam à Steam."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O plano da Toei"
+    },
+    {
+      "antes": 4,
+      "texto": "Os três primeiros jogos"
+    },
+    {
+      "antes": 6,
+      "texto": "E o Dragon Ball?"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

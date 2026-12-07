@@ -4,3 +4,6 @@
 
 Card.png: Três assassinos de armadura, um de capuz vermelho, um de branco e um de preto, com o símbolo roxo da Irmandade e a logo de Assassin's Creed Destiny. Texto na arte: "CANCELADO".
 Thumb.png: Assassino de armadura branca com o símbolo roxo da Irmandade e a logo de Assassin's Creed Destiny. Texto na arte: "EXCLUSIVOS".
+img-1_assassinscreedjade.com.jpg: Arte oficial de Assassin's Creed Codename Jade: assassino encapuzado luta no alto de uma muralha na China antiga.
+img-2_assassinscreedjade.com.jpg: Arte oficial de Assassin's Creed Codename Jade: salão de um palácio chinês com colunas vermelhas e raios de luz.
+img-3_assassinscreedjade.com.jpg: Arte oficial de Assassin's Creed Codename Jade: grande biblioteca de um palácio chinês, com estantes, escadas e cortinas vermelhas.

@@ -4,3 +4,6 @@
 
 Card.png: Logo do Xbox em verde-limão sobre um fundo preto. Texto na arte: "EXCLUSIVOS".
 Thumb.png: Logo do Xbox em verde-limão sobre um fundo preto. Texto na arte: "EXCLUSIVOS".
+img-1_store.steampowered.com.jpg: Sobrevivente de macacão azul e um cachorro pastor-alemão numa estrada destruída em Fallout 4.
+img-2_news.xbox.com.jpg: Personagens montados num ghast feliz, de óculos, sobrevoam um mundo de blocos colorido ao pôr do sol em Minecraft.
+img-3_news.xbox.com.jpg: Logo de Physint, com os dizeres A Hideo Kojima Game, e as marcas Kojima Productions e Xbox sobre fundo preto.

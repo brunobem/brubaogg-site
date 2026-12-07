@@ -4,3 +4,6 @@
 
 Card.png: Dois soldados de balaclava e colete, armados, lado a lado entre faíscas, com a logo de Counter-Strike 2. Texto na arte: "CHEATS GRÁTIS".
 Thumb.png: Dois soldados de balaclava e colete, armados, lado a lado entre faíscas, com a logo de Counter-Strike 2. Texto na arte: "CHEATS GRÁTIS".
+img-1_store.steampowered.com.jpg: Equipe de contraterroristas de Counter-Strike 2 posando com armas numa rua ensolarada, com o logo CS2 no canto.
+img-2_store.steampowered.com.jpg: Visão em primeira pessoa em Counter-Strike 2, com o jogador mirando um fuzil para uma passagem de pedra cor de areia.
+img-3_store.steampowered.com.jpg: Partida de Counter-Strike 2 em primeira pessoa, com fuzil, barris, fumaça de granada e um adversário numa vila italiana.

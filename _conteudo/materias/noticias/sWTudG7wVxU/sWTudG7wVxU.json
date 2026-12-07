@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-07-17",
   "titulo": "Dave the Diver chega ao celular em 17 de setembro",
-  "resumo": "A versão mobile de Dave the Diver chegou ao iOS e ao Android em 17 de setembro de 2026, e o jogo já passou de 10 milhões de cópias.",
+  "resumo": "Dave the Diver abriu o pré-registro no iOS e no Android, com previsão para agosto. Dá para testar de graça antes de pagar, e eu gosto disso.",
   "tags": [
     "Dave the Diver"
   ],
@@ -14,21 +14,33 @@
       "url": "https://insider-gaming.com/dave-the-diver-ios-and-android-release-confirmed/"
     },
     {
-      "nome": "Prima Games",
-      "url": "https://primagames.com/news/catch-fish-and-cook-sushi-on-your-phone-dave-the-diver-hitting-mobile-devices-soon"
-    },
-    {
-      "nome": "Khan",
-      "url": "https://sports.khan.co.kr/en/article/202609171042007"
-    },
-    {
-      "nome": "Inven Global",
-      "url": "https://labs.invenglobal.com/articles/25703/dave-the-diver-surpasses-10-million-copies-sold-worldwide"
+      "nome": "GamingonPhone",
+      "url": "https://gamingonphone.com/news/dave-the-diver-finally-opens-pre-registration-on-mobile-inviting-you-to-try-its-award-winning-underwater-adventure"
     }
   ],
   "corpo": [
-    "Dave the Diver chegou ao iOS e ao Android em 17 de setembro de 2026, lançado pela Mintrocket, e não em agosto, como indicavam as listagens das lojas e a janela divulgada em junho. Eu contava com agosto e destacava que o pré-registro já estava aberto na Play Store e na App Store. Na estreia, o jogo base teve desconto nas lojas até 30 de setembro, e o conteúdo de DREDGE e a expansão In the Jungle estavam disponíveis desde o primeiro dia.",
-    "Descrevo o modelo como free to try: não seria uma demo, e não haveria paywall no meio do mapa; o jogador testa e, se gostar, paga. As reportagens divergem sobre o formato: a Insider Gaming, a partir das listagens das lojas, falava em download gratuito e versão completa por US$ 9,99, e a Prima Games, em fases iniciais grátis e compra única para liberar o resto. O modelo final não ficou claro nas fontes consultadas.",
-    "Eu citava mais de 3 milhões de cópias do jogo no PC. A Mintrocket anunciou em 9 de setembro de 2026 que o jogo passou de 10 milhões de cópias em todas as plataformas, e ele foi indicado a melhor jogo indie no The Game Awards 2023. Lembro que o jogo mistura pesca e a gestão de um restaurante, dois jogos em um."
-  ]
+    "Mergulhar atrás de peixe de dia e servir sushi de noite é o tipo de rotina que combina demais com celular: dá para fazer um mergulho no ônibus e fechar o restaurante antes de dormir. Por isso fiquei animado de ver Dave the Diver chegando ao iOS e ao Android, e mais ainda pelo jeito como ele pretende cobrar.",
+    "A Mintrocket, que é da Nexon, abriu o pré-registro na Play Store e na App Store no fim de junho. A listagem da Apple apontava o dia 27 de agosto como data esperada, e por isso eu conto com agosto. Data de loja pode mudar, então vale tratar como previsão e não como promessa.",
+    "A versão de celular foi desenvolvida com a parceira chinesa XD e estreou primeiro na China, em fevereiro de 2026. Para o lançamento mundial, a promessa é de interface e controles refeitos para tela de toque, mantendo o visual que mistura pixel art com 3D, as missões paralelas e os minijogos.",
+    "O download é gratuito e, pela listagem, a versão completa custa US$ 9,99. Eu chamo isso de free to try: não é aquela demo capada nem um muro de pagamento no meio do mapa para arrancar dinheiro toda hora. Você testa o começo e, se gostar, paga e leva o jogo. Para mim é o modelo mais honesto que existe no celular.",
+    "Antes de se empolgar, vale olhar o aparelho. No iOS, a instalação aparece com 3,3 GB e pede iOS 13 ou mais novo. A listagem também mostra compatibilidade com Mac que tenha chip M1 ou superior e com o Apple Vision. Num celular lotado de foto e vídeo, esses gigas pesam, então já dá para ir fazendo a faxina.",
+    "Para quem nunca jogou: Dave explora o Blue Hole, um buraco no mar com mais de 200 tipos de criaturas, usando arpão e outras armas. O oxigênio é limitado, e se ele acabar você deixa para trás o que juntou. O que volta para a superfície vira prato no restaurante de sushi, e o lucro paga equipamento melhor para descer mais fundo.",
+    "É o que eu sempre falo desse jogo: são dois jogos em um. Quando cansa de mergulhar, tem salão para atender; quando o salão aperta, dá vontade de voltar para o mar. Em volta disso tem personagem esquisito, piada, paródia e várias histórias correndo ao mesmo tempo.",
+    "O momento também é bom, porque em junho saiu a expansão In the Jungle e o Dave ainda apareceu no Fortnite, então tem muita gente curiosa. Quem ficou só na vontade por não ter PC ou console vai poder experimentar sem gastar nada no primeiro contato. Só quero ver como os controles se comportam no toque na hora de mirar o arpão em peixe brigão."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Pré-registro e previsão de data"
+    },
+    {
+      "antes": 4,
+      "texto": "Testar antes de pagar"
+    },
+    {
+      "antes": 6,
+      "texto": "Dois jogos em um, no bolso"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

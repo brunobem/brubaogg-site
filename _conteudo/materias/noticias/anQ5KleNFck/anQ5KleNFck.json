@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-11-20",
   "titulo": "IA acaba com campeonato de jogos de estudantes na Austrália",
-  "resumo": "O Australian STEM Videogame Challenge, de 12 anos, terá a última edição em 2026 por causa da IA generativa. Para mim, é muito triste.",
+  "resumo": "O Australian STEM Videogame Challenge, de 12 anos, acaba após 2026 porque ficou difícil saber o que o aluno fez e o que é IA. Para mim, é muito triste.",
   "tags": [
     "IA",
     "Desenvolvimento de jogos"
@@ -11,18 +11,43 @@
   "spoiler": false,
   "fontes": [
     {
-      "nome": "PC Gamer",
-      "url": "https://www.pcgamer.com/software/ai/educational-game-dev-program-cancelled-because-students-were-submitting-games-made-entirely-with-ai/"
+      "nome": "IBTimes UK",
+      "url": "https://www.ibtimes.co.uk/australian-stem-videogame-challenge-end-ai-concerns-1831764"
     },
     {
-      "nome": "Kotaku",
-      "url": "https://kotaku.com/student-game-development-competition-shut-down-because-kids-kept-submitting-ai-slop-games-2000755605"
+      "nome": "HappyGamer",
+      "url": "https://happygamer.com/stem-videogame-challenge-ends-ai-173276/"
     }
   ],
   "corpo": [
-    "O Australian STEM Videogame Challenge, competição nacional e gratuita de desenvolvimento de jogos para estudantes, vai ter a última edição em 2026. Ela existia havia 12 anos e servia para incentivar jovens a entrar na indústria. O fim foi confirmado pelo ACER, o Conselho Australiano de Pesquisa Educacional, que organiza o evento, e noticiado pelo PC Gamer em 10 de novembro de 2026.",
-    "O motivo oficial, dito por Cathy Zemaitis, do ACER, ao PC Gamer, foi o crescimento rápido e complexo da IA generativa no desenvolvimento de jogos. Jurados contaram, num post no Reddit, que alguns alunos simplesmente geravam o jogo inteiro com IA, e perguntaram como dar nota para isso, já que não dá para dar zero. O ACER disse que não planeja adaptar a competição, e o PC Gamer relata que ela simplesmente acaba.",
-    "Há pontos que as fontes não trazem: não se sabe quantos alunos fizeram isso, nem se as regras proibiam o uso de IA. Um dos jurados sugeriu que o corte de verba pode ter pesado, mas isso é especulação dele, e o motivo oficial é só a IA.",
-    "Para mim, é muito triste. Uma competição que formava gente nova para a indústria acabou porque ninguém conseguia separar o que o aluno fez, o que a máquina fez e o uso excessivo de IA. A IA generativa cresceu de forma exponencial nos últimos anos, mas a IA como apoio ao desenvolvimento já existia havia muito tempo, e isso torna difícil, para quem avalia, saber onde termina a ajuda e começa o jogo feito pela máquina. Essa é a minha leitura."
-  ]
+    "Imagina passar o ano esperando uma competição para fazer um jogo com os seus amigos e descobrir que ela vai acabar porque ninguém consegue mais saber quem fez o quê. É isso que está acontecendo na Austrália: o Australian STEM Videogame Challenge, depois de 12 anos, tem em 2026 a sua última edição, e o motivo é a IA generativa.",
+    "A competição é gratuita, organizada pelo ACER, o Conselho Australiano de Pesquisa Educacional, e aberta a estudantes do ensino fundamental e médio. Dava para participar sozinho ou em equipes de até quatro pessoas. A proposta era criar um jogo em cima de um tema e entregar junto um documento de design e um trailer curto.",
+    "Ou seja, não valia só o jogo pronto. O aluno precisava planejar, resolver problema, trabalhar em grupo e entender o processo inteiro, do começo ao fim. Para muita gente, foi a primeira porta de entrada no desenvolvimento de jogos, e é exatamente esse aprendizado que dá sentido a um campeonato assim.",
+    "Com ferramentas que geram código, arte e outros pedaços de um jogo, ficou cada vez mais difícil para os jurados enxergar quanto daquilo saiu da cabeça do estudante. Cathy Zemaitis, do ACER, atribuiu a decisão ao crescimento rápido e complexo da IA generativa no desenvolvimento de jogos, que teria afastado o programa do seu propósito original.",
+    "Uma pessoa que disse ter sido jurada contou no Reddit que alguns trabalhos pareciam ter sido gerados inteiramente por IA e perguntou como avaliar com justiça quando não se sabe quem é o autor. É um relato sem confirmação, e não vi número nenhum sobre quantas inscrições eram assim. Mas dá para entender o tamanho do problema: sem saber quem fez, a nota perde o sentido.",
+    "Do outro lado, tem o aluno que fazia tudo direitinho. Também no Reddit, um responsável contou que o filho adolescente participava sempre, se reunia com os amigos para discutir ideias e montar os jogos, e ficou visivelmente abalado quando soube do fim. Segundo o relato, a competição era uma parte importante de quem ele é.",
+    "A mesma pessoa reconheceu que a educação precisa se adaptar à tecnologia nova, mas lamentou que os estudantes estejam perdendo uma oportunidade por causa das inscrições feitas com IA. Eu concordo com os dois pontos, e é isso que deixa a história tão incômoda.",
+    "Para mim, é muito triste. Uma competição que formava gente nova para a indústria acabou porque não dá para separar o que o aluno fez do que a máquina fez. A IA generativa cresceu de forma exponencial nos últimos anos, e o uso excessivo dela atropela justamente quem está começando e precisa errar para aprender.",
+    "Só que a IA como apoio ao desenvolvimento já existe há muito tempo, e por isso é tão difícil traçar a linha. Usar uma ferramenta para tirar dúvida ou achar um erro é uma coisa; pedir o jogo inteiro é outra. Quem gera tudo com um comando pode até entregar algo bonito, mas não aprendeu a fazer.",
+    "Na minha opinião, outros campeonatos vão bater no mesmo muro. Talvez a saída seja avaliar o processo de perto, com o aluno explicando as próprias escolhas. Fechar as portas resolve o problema do jurado, mas deixa o estudante sem o palco."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Como a competição funcionava"
+    },
+    {
+      "antes": 4,
+      "texto": "O que a IA mudou no julgamento"
+    },
+    {
+      "antes": 6,
+      "texto": "Quem sente o fim"
+    },
+    {
+      "antes": 8,
+      "texto": "Minha leitura"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

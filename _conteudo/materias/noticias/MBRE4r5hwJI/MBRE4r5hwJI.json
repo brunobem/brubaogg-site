@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-04-03",
   "titulo": "Nintendo terá jogos digitais mais baratos no Brasil",
-  "resumo": "A partir de maio de 2026, os jogos digitais próprios da Nintendo para Switch 2 terão preço sugerido diferente do físico no Brasil.",
+  "resumo": "Jogo digital da Nintendo para Switch 2 fica mais barato que o físico no Brasil. Comemoro, mas ainda é videogame para quem tem grana.",
   "tags": [
     "Nintendo"
   ],
@@ -16,15 +16,34 @@
     {
       "nome": "Canaltech",
       "url": "https://canaltech.com.br/games/por-essa-voce-nao-esperava-jogos-do-switch-2-ficarao-mais-baratos-no-brasil/"
-    },
-    {
-      "nome": "SBT News",
-      "url": "https://sbtnews.sbt.com.br/noticia/games/por-que-jogos-sao-caros-no-brasil-nintendo-explica-e-mira-reduzir-preco-digital"
     }
   ],
   "corpo": [
-    "A Nintendo anunciou que, a partir de maio de 2026, os jogos digitais que lançar exclusivamente para o Switch 2 terão preço sugerido diferente do das versões físicas no Brasil, começando com as pré-vendas de Yoshi and the Mysterious Book. A empresa justificou que não faz mais sentido cobrar o mesmo valor de quem não gera custo de produção de cartucho. Antes, jogos físicos e digitais tinham o mesmo preço.",
-    "A Nintendo também reduziu preços na eShop brasileira: Mario Kart World foi de R$ 499 para R$ 439, Donkey Kong Bananza, de R$ 439 para R$ 389, e Pokémon Pokopia, de R$ 439,90 para R$ 389,90, e os jogos digitais de Switch 1 passam a ter preço padrão de R$ 329. A empresa diz que os varejistas definem seus próprios preços, físicos e digitais, então os valores de cada título podem variar.",
-    "Destaco que a Nintendo tem se aproximado do mercado brasileiro, com traduções, legendas e até dublagens, o que não acontecia no passado. Celebro a notícia, mas lembro que um jogo ainda sai por cerca de R$ 360, e que a Nintendo é para quem tem grana, principalmente nos jogos originais. O Canaltech alerta que, com a crise dos chips de memória, é esperado um aumento no preço dos videogames em 2026."
-  ]
+    "Nintendo baixando preço no Brasil é frase que eu não estava acostumado a escrever. A empresa decidiu separar o valor do jogo digital do valor do físico no Switch 2, e a diferença vai a favor de quem compra pela loja. É uma boa notícia, daquelas que merecem comemoração, mas sem perder a noção de quanto ainda se paga.",
+    "O anúncio saiu em 25 de março de 2026. A partir de maio, começando pelas reservas de Yoshi and the Mysterious Book, os novos jogos digitais que a Nintendo lançar exclusivamente para o Switch 2 terão preço sugerido diferente do das versões físicas. Até então, os dois formatos custavam o mesmo. A justificativa é que cada um tem custos próprios de produção e distribuição: quem baixa não precisa de cartucho.",
+    "No caso do Yoshi, que chega em 21 de maio, o valor digital cai de R$ 439,90 para R$ 329,90, uma economia de R$ 110, ou 25%. A mudança vale no mundo todo, não só aqui. A empresa avisa, porém, que o varejo define os próprios preços, físicos e digitais, então vale comparar antes de comprar.",
+    "A eShop brasileira também já mostra valores menores. Mario Kart World passou de R$ 499 para R$ 439, Donkey Kong Bananza foi de R$ 439 para R$ 389 e Pokémon Pokopia saiu de R$ 439,90 para R$ 389,90. Os jogos digitais do primeiro Switch passam a ter preço padrão de R$ 329.",
+    "A assinatura entrou no pacote a partir de 1º de abril. O Nintendo Switch Online individual de 12 meses foi de R$ 120 para R$ 109, e o familiar, de R$ 219 para R$ 194. Com o Pacote Adicional, o individual caiu de R$ 299 para R$ 279, e o familiar, de R$ 469 para R$ 439. Não é uma revolução, mas qualquer alívio ajuda quem renova todo ano.",
+    "Vale lembrar o contexto. No lançamento do Switch 2, a Nintendo foi muito criticada por cobrar entre R$ 439,90 e R$ 499, enquanto outras empresas vendiam seus grandes jogos entre R$ 349 e R$ 399. Ao mesmo tempo, eu vejo a marca bem mais próxima do público brasileiro, com tradução, legendas e até dublagem, coisa que no passado simplesmente não acontecia. Baixar o digital combina com essa fase.",
+    "Eu celebro, mas com o pé no chão. Um jogo novo continua passando dos R$ 300, e para mim a Nintendo segue sendo para quem tem grana, principalmente quando se fala dos jogos originais dela. O Canaltech ainda alerta que a crise dos chips de memória deve encarecer os videogames ao longo de 2026, o que pode diminuir a festa. Se você já tem o console e não faz questão da caixinha, o digital passou a ser a escolha mais esperta."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a Nintendo anunciou"
+    },
+    {
+      "antes": 4,
+      "texto": "Os preços que já caíram"
+    },
+    {
+      "antes": 6,
+      "texto": "A Nintendo olhando para o Brasil"
+    },
+    {
+      "antes": 7,
+      "texto": "Comemoro com o pé no chão"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -1,0 +1,3 @@
+img-1_news.xbox.com.jpg: Logo de PHYSINT, jogo de Hideo Kojima, com as marcas da Kojima Productions e da Xbox
+img-2_news.xbox.com.jpg: Elenco de PHYSINT: Bill Skarsgård, Charlee Fraser, Don Lee e Minami Hamabe
+img-3_news.xbox.com.jpg: Arte de OD Knock, o terror de Kojima em parceria com a Xbox

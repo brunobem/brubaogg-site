@@ -3,21 +3,49 @@
   "categoria": "noticias",
   "publicado": "2026-11-20",
   "titulo": "Fairgames é cancelado pela Sony antes do lançamento",
-  "resumo": "O shooter PvP de assalto da Haven Studios, anunciado em 2023, foi cancelado depois de um teste em larga escala. Desta vez, sem demissões.",
+  "resumo": "A Sony cancelou o shooter de assalto da Haven depois de um teste, sem demissões. Para mim, o erro é forçar esse tipo de jogo em quem não pediu.",
   "tags": [
     "Fairgames"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "PC Gamer",
-      "url": "https://www.pcgamer.com/gaming-industry/sony-cancels-another-live-service-game-ahead-of-release-but-at-least-there-wont-be-any-layoffs-this-time/"
+      "nome": "The Escapist",
+      "url": "https://www.escapistmagazine.com/sony-cancels-fairgame-after-playtest-misses-retention-goals-haven-stays-open-as-support-studio/"
+    },
+    {
+      "nome": "Make Tech Easier",
+      "url": "https://maketecheasier.com/sony-cancels-fairgames/"
     }
   ],
   "corpo": [
-    "A Sony cancelou mais um jogo antes de lançar. Desta vez foi o Fairgames, da Haven Studios, estúdio de Montreal comprado pela PlayStation em 2022. Anunciado em 2023, era um shooter PvP com tema de assalto, cheio de cor, velocidade, explosão e tiro para todo lado. Para mim, parecia muito uma tentativa de pegar o público de um Fortnite da vida.",
-    "Segundo a Bloomberg, que teve acesso ao comunicado interno, a Sony fez um teste em larga escala e o resultado foi misto. Os executivos Sean Decker e John Doyle disseram aos funcionários que o feedback e a retenção dos jogadores ficaram abaixo das metas, e a empresa citou também o mercado difícil para shooters PvP. Com isso, o desenvolvimento foi encerrado.",
-    "A parte boa é que, desta vez, ninguém foi demitido. A Haven Studios continua e vai trabalhar com outras equipes da PlayStation. Mesmo assim, a lista de projetos de serviço contínuo que a Sony deixou pelo caminho é grande: The Last of Us Online, o battle royale de Twisted Metal, o Concord, tirado do ar menos de duas semanas depois de lançar, e agora o Fairgames.",
-    "Sinceramente, eu vi o trailer e achei legal, mas eu ia jogar? Não ia. Se fosse grátis, com muito conteúdo e com meus amigos jogando, talvez eu desse uma chance. E eu não vi ninguém falando desse jogo. Para mim, o problema é forçar esse tipo de jogo. O maior acerto da Sony nesse estilo, o Helldivers 2, virou fenômeno porque a comunidade abraçou, não porque foi empurrado."
-  ]
+    "Eu vi o trailer do Fairgames, achei até legal e nunca mais pensei nele. Também não vi ninguém falando do jogo. Agora a Sony cancelou o projeto antes do lançamento, e a minha sensação é de que esse esquecimento já dizia bastante coisa. Era um shooter PvP com tema de assalto, em que a ideia era roubar os super-ricos, feito pela Haven Studios, de Montreal, para PS5 e PC.",
+    "A decisão veio à tona em 10 de novembro de 2026, pela Bloomberg, que publicou parte do e-mail enviado aos funcionários pelos executivos Sean Decker e John Doyle. O estúdio tinha acabado de fazer um teste em larga escala. A Sony elogiou a operação, a preparação para manter o jogo no ar e a participação da comunidade, mas disse que o retorno dos jogadores foi misto e que a retenção ficou abaixo das metas.",
+    "Somando isso ao mercado difícil para shooters PvP, o desenvolvimento foi encerrado. A parte boa é que não houve demissão. A Haven continua aberta, agora trabalhando junto com outras equipes da PlayStation e procurando novas oportunidades criativas, sem nenhum jogo próprio anunciado para colocar no lugar.",
+    "O caminho até aqui foi torto. A Haven foi fundada em 2021 por Jade Raymond, que já tinha sido produtora de Assassin's Creed, e comprada pela Sony em 2022. O Fairgames apareceu em 2023, na mesma apresentação que mostrou Concord e Helldivers 2, e depois praticamente sumiu. Segundo a cobertura, ele foi reformulado mais de uma vez.",
+    "Raymond saiu do estúdio em 2025, supostamente depois de um teste externo deixar a liderança da PlayStation preocupada com a recepção e com o andamento do projeto. O teste maior, feito agora, teria dado um resultado parecido. Ou seja, o alerta já estava aceso fazia tempo.",
+    "E o Fairgames não está sozinho. A Sony já tinha cancelado o multiplayer de The Last of Us, um God of War de serviço contínuo e o projeto de Twisted Metal, e tirou o Concord do ar menos de duas semanas depois do lançamento. Em 2022, a empresa falava em ter uma dezena de jogos nesse modelo em poucos anos. A conta não fechou.",
+    "Mesmo assim, ela não está desistindo da ideia. O CEO da Sony Interactive Entertainment, Hideaki Nishino, disse à Famitsu que a PlayStation vai continuar apoiando jogos como serviço, ainda que esteja enxugando a lista de multiplayer. E tem coisa que deu certo, como Helldivers 2 e Gran Turismo 7.",
+    "Sinceramente, eu ia jogar Fairgames? Não ia. Se fosse de graça, com muito conteúdo e com os meus amigos jogando, talvez eu desse uma chance, e é muita condição para um jogo só. Esse tipo de jogo pede o seu tempo toda semana, e esse tempo já está ocupado por outras coisas.",
+    "Para mim, o problema é forçar a barra. Helldivers 2 virou fenômeno porque a comunidade abraçou, não porque alguém empurrou. Fico feliz que a equipe da Haven siga empregada, e torço para a Sony usar essa gente em algo que o público realmente queira jogar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a Sony disse para a equipe"
+    },
+    {
+      "antes": 4,
+      "texto": "Uma história cheia de reformulações"
+    },
+    {
+      "antes": 6,
+      "texto": "A fila de cancelamentos"
+    },
+    {
+      "antes": 8,
+      "texto": "Eu ia jogar? Não ia"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -1,0 +1,3 @@
+img-1_nintendo.com.jpg: Yoshi em uma fase colorida de Yoshi and the Mysterious Book
+img-2_nintendo.com.jpg: Mario e outros pilotos disputando uma corrida em Mario Kart World
+img-3_nintendo.com.jpg: Donkey Kong com Pauline no ombro em Donkey Kong Bananza

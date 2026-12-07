@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-07-23",
   "titulo": "Palworld 1.0 sai do acesso antecipado com 72 novos Pals",
-  "resumo": "Palworld chegou à versão 1.0 em 10 de julho de 2026, com 72 novos Pals e perto de 1 milhão de jogadores simultâneos, enquanto o processo da Nintendo segue.",
+  "resumo": "Palworld 1.0 traz 72 novos Pals e quase 1 milhão de jogadores na Steam. Voltei ao meu mundo e acho que a Nintendo não leva o processo.",
   "tags": [
     "Palworld"
   ],
@@ -14,25 +14,45 @@
       "url": "https://insider-gaming.com/palworld-1-0-adds-72-new-pals-world-improvements-story-overhaul-more-full-1-0-patch-notes/"
     },
     {
-      "nome": "PC Gamer",
-      "url": "https://www.pcgamer.com/games/survival-crafting/palworld-pulled-in-almost-900-000-players-over-the-weekend-its-second-highest-peak-ever/"
-    },
-    {
       "nome": "Games.gg",
       "url": "https://games.gg/news/palworld-855000-players-second-highest-peak/"
     },
     {
-      "nome": "PC Guide",
-      "url": "https://www.pcguide.com/news/palworld-devs-confirm-price-isnt-changing-in-version-1-0-as-it-leaves-early-access-and-its-still-30-off-right-now/"
-    },
-    {
       "nome": "The Sixth Axis",
       "url": "https://www.thesixthaxis.com/2024/09/19/nintendo-the-pokemon-company-are-suing-palworld-maker/"
+    },
+    {
+      "nome": "AltChar",
+      "url": "https://www.altchar.com/game-news/palworld-hit-nearly-a-million-concurrent-players-in-its-second-weekend-since-going-1.0-a2X7X9E4JbD3"
     }
   ],
   "corpo": [
-    "Palworld saiu do acesso antecipado e chegou à versão 1.0 em 10 de julho de 2026, em atualização gratuita para quem já tinha o jogo. Segundo o Insider Gaming, a versão traz 72 novos Pals (47 criaturas inéditas e 25 variantes), duas grandes regiões novas, que juntas dobram a área do mapa, o fim da história principal e o PvP. O preço não subiu e continua em US$ 29,99.",
-    "O resultado foi uma volta em massa de jogadores à Steam: o pico passou de 855 mil simultâneos no fim de semana de 11 e 12 de julho e chegou perto de 1 milhão em 19 de julho, segundo números do SteamDB, o segundo maior da história do jogo (o recorde é de janeiro de 2024). Voltei ao meu mundo e notei muitas alterações.",
-    "Enquanto isso, a Nintendo e a The Pokémon Company processam a Pocketpair, desenvolvedora do jogo, desde setembro de 2024, no Tribunal Distrital de Tóquio, por violação de patentes. As fontes consultadas não mostram decisão. Acho que a Nintendo não vai conseguir nada com o processo e vejo a Pocketpair só ganhando dinheiro."
-  ]
+    "Voltei ao meu mundo em Palworld e notei muita coisa diferente. E pelo visto eu não fui o único a voltar: a versão 1.0, que tirou o jogo do acesso antecipado em 10 de julho de 2026 depois de mais de dois anos, trouxe uma multidão de volta. Para quem largou o jogo lá no começo de 2024, é quase como pegar um save em um lugar que cresceu enquanto você estava fora.",
+    "O destaque são os 72 novos Pals, sendo 47 criaturas inéditas e 25 variantes, o que leva o total para 287. Segundo o Insider Gaming, as notas de atualização somam 27 páginas, e mais de 200 Pals tiveram a habilidade de parceiro refeita. Então não é só bicho novo para capturar: aquele seu time antigo também pode se comportar de outro jeito.",
+    "O mapa ganhou Sunreach, uma região de ilhas flutuantes acima de Palpagos, com chefes de torre próprios e minérios exclusivos, além da World Tree, que é o ponto central da história. Também entraram sete ilhas pequenas, novos assentamentos, torres de observação para viagem rápida e um planador chamado Wing Pack. A progressão da história foi enxugada, com missões secundárias, personagens e diários novos.",
+    "Tem mudança de sistema para quem gosta de montar o Pal perfeito. O Awakening usa gemas da World Tree para deixar o Pal mais forte, e a mutação é uma chance pequena, na reprodução, de nascer um com atributos maiores e uma passiva única. O bônus de captura agora pede 5 capturas em vez de 12, e a condensação máxima caiu de 116 para 48 Pals. Menos repetição, o que eu agradeço.",
+    "O preço também ajudou. A Pocketpair não aumentou o valor na saída do acesso antecipado e manteve os US$ 29,99, e quem já tinha o jogo recebeu tudo de graça. No primeiro fim de semana, o pico na Steam chegou a 855.525 jogadores ao mesmo tempo, segundo o Games.gg. No segundo, subiu para 956.613, atrás só de Counter-Strike 2, de acordo com o AltChar.",
+    "É quase 1 milhão de pessoas jogando juntas em um jogo de 2024. O recorde continua sendo o do lançamento em acesso antecipado, com cerca de 2,1 milhões em janeiro daquele ano, e o total de jogadores em todas as plataformas já passou de 40 milhões. Para um estúdio que se descreveu como uma pequena empresa independente de Tóquio, é muita coisa.",
+    "Enquanto isso, a briga judicial continua no fundo. A Nintendo e a The Pokémon Company entraram em setembro de 2024 com uma ação no Tribunal Distrital de Tóquio, pedindo que a Pocketpair pare e pague indenização por violação de patentes. É uma discussão sobre mecânicas, não sobre o desenho dos bichos. Eu não vi nenhuma decisão final até agora.",
+    "A minha opinião segue a mesma: acho que a Nintendo não vai conseguir nada com esse processo, e vejo a Pocketpair só ganhando dinheiro. Com o jogo completo, cheio de conteúdo e sem aumento de preço, quem estava esperando o 1.0 para entrar escolheu um bom momento."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Pals novos e um mapa maior"
+    },
+    {
+      "antes": 4,
+      "texto": "Reprodução e captura"
+    },
+    {
+      "antes": 5,
+      "texto": "O preço e os números na Steam"
+    },
+    {
+      "antes": 7,
+      "texto": "O processo da Nintendo"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

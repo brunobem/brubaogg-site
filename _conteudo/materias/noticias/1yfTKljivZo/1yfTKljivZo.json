@@ -3,24 +3,48 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-09-26",
   "titulo": "GTA 6: Rockstar endurece regras de mods e veta crossovers",
-  "resumo": "A Rockstar atualizou em setembro de 2026 suas regras de mods: não vale misturar personagens, mapas e vozes de outros jogos nem usar rostos reais sem permissão.",
+  "resumo": "Rockstar veta mods que misturam personagens e mapas de seus jogos. Para mim, é um balde de água fria em quem sonhava com o CJ no GTA 6.",
   "tags": [
     "GTA 6"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Kotaku",
-      "url": "https://kotaku.com/rockstar-asks-fans-to-respect-their-games-as-it-updates-strict-modding-guidelines-2000736306"
-    },
-    {
       "nome": "Beebom",
       "url": "https://beebom.com/gta-6-modding-restrictions-could-get-strict-under-rockstars-new-mod-rules/"
+    },
+    {
+      "nome": "Hardware Busters",
+      "url": "https://hwbusters.com/news/the-rockstar-mod-guidelines-ban-story-mods-and-console-ports-and-pc-still-doesnt-have-gta-6/"
     }
   ],
   "corpo": [
-    "A Rockstar atualizou, em setembro de 2026, suas diretrizes de mods, que valem para todos os seus jogos, não só GTA 6. Pelas regras, os modders não podem ampliar nem alterar histórias, missões ou personagens oficiais, nem combinar mapas, locais, personagens e itens de jogos diferentes da Rockstar. Na prática, fica vetado colocar o CJ de San Andreas, o Tommy Vercetti ou mapas antigos dentro de GTA 6.",
-    "As diretrizes também pedem respeito à propriedade intelectual de terceiros, como marcas, músicas, fotos e logotipos, e a Rockstar pede que os fãs respeitem seus jogos. As regras valem para todos os jogos da empresa, e a aplicação delas em GTA 6 só será vista depois do lançamento.",
-    "Também é proibido reaproveitar as vozes dos atores dos jogos e usar a imagem ou a voz de pessoas reais sem autorização por escrito. As regras limitam ainda a monetização fora da plataforma oficial de criadores e proíbem caixas de recompensa pagas. Ainda não há PC anunciado para GTA 6. Para mim, as regras são um balde de água fria para quem sonha em viver personagens clássicos no mapa novo."
-  ]
+    "Quem já se imaginou andando pelo mapa de GTA 6 com o CJ, de San Andreas, ou com o Tommy Vercetti pode ir guardando a ideia. A Rockstar publicou em setembro de 2026 as suas novas diretrizes de mods, e uma das regras proíbe justamente juntar personagens, mapas, locais e itens de um jogo dela em outro. Para mim, é um balde de água fria.",
+    "As regras não são só para GTA 6: valem para todos os jogos da empresa. Só que o momento chama atenção, com o lançamento marcado para 19 de novembro nos consoles. Como não existe versão de PC anunciada, e é no PC que os mods vivem, o efeito prático no jogo novo ainda vai demorar a aparecer. Nos GTAs e no Red Dead que já estão por aí, a história é outra.",
+    "Além do crossover, não pode ampliar nem alterar histórias, missões, personagens ou a continuidade oficial. Aquela campanha inteira feita por fãs, com capítulo novo para um protagonista que você gosta, fica fora. Também está vetado adaptar um jogo para rodar em console ou aparelho onde a Rockstar nunca lançou, o que atinge os ports feitos pela comunidade.",
+    "Na parte de direitos, entram as marcas, músicas, fotos, artes e lugares de terceiros, que não podem ser usados. Também não vale reaproveitar nem modificar a atuação dos dubladores dos jogos, nem usar rosto ou voz de pessoa real sem autorização por escrito. Carro de marca famosa e celebridade como personagem, que a gente vê muito em vídeo de mod, entram nessa mira.",
+    "No multiplayer, mod só pela plataforma oficial de criadores da Rockstar, ou com licença direta da empresa. A base dela é a Cfx.re, equipe do FiveM e do RedM que a Rockstar comprou em 2023. Cheat menu e programa que atrapalhe o modo online também estão proibidos, e isso eu acho justo, porque ninguém merece trapaceiro estragando a partida.",
+    "O dinheiro também ganhou cerca. Venda só pelas lojas que a Rockstar autoriza, e nada de aposta com dinheiro real, caixa de recompensa, gacha, venda de moeda do jogo, criptomoeda ou propaganda de terceiros. Fora do que for licenciado, o mod precisa ser gratuito. Nesse ponto, entendo a empresa querer evitar que servidor vire cassino.",
+    "Nem tudo acabou. Pelo que o Hardware Busters aponta, no modo de um jogador continuam possíveis as melhorias gráficas, os ajustes de dirigibilidade, os pacotes de carros, texturas e armas novas. O que praticamente some são as conversões totais e as campanhas feitas ao longo de anos. É aí que, na minha opinião, mora a parte mais criativa da comunidade.",
+    "Essa relação já teve atrito antes: em 2017, a ferramenta OpenIV recebeu uma notificação para parar, e depois houve recuo. Agora as regras estão escritas, e quem quiser fazer mod sabe onde pisa. A forma como a Rockstar vai cobrar isso em GTA 6 só dá para ver quando houver um PC. Até lá, o sonho dos clássicos no mapa novo fica bem distante."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Vale para todos os jogos da Rockstar"
+    },
+    {
+      "antes": 4,
+      "texto": "Vozes, rostos e marcas"
+    },
+    {
+      "antes": 5,
+      "texto": "Online e dinheiro"
+    },
+    {
+      "antes": 7,
+      "texto": "O que ainda dá para fazer"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

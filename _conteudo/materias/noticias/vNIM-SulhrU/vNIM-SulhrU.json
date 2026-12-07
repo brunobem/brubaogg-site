@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-22",
   "titulo": "Peak chega aos consoles com crossplay",
-  "resumo": "O Peak, febre de escalada na Steam, tinha lançamento nos consoles marcado para 22 de outubro de 2026, com crossplay. Indico, mas senti falta de variedade.",
+  "resumo": "Peak tinha data nos consoles, 22 de outubro de 2026, com crossplay. Eu indico para jogar com amigos, mas senti falta de variedade depois de algumas subidas.",
   "tags": [
     "Peak"
   ],
@@ -27,9 +27,33 @@
     }
   ],
   "corpo": [
-    "O Peak, jogo de escalada cooperativo que virou febre na Steam em 2025, tinha lançamento marcado nos consoles para 22 de outubro de 2026, segundo o anúncio da Aggro Crab e da Landfall: PS5, Xbox Series X|S e Nintendo Switch 2, com crossplay entre as plataformas. A versão de console chega com todas as atualizações já lançadas no PC, como biomas e itens novos e a Final Ascent, que tem um final alternativo. O Flow Games noticiou em 15 de outubro.",
-    "No PS5 haverá ainda uma edição física, com a Skybound, com disco, um código para dar o jogo a um amigo e um passaporte com adesivos. Segundo a AltChar, ela sai em 9 de dezembro por US$ 19,99, e a versão digital custa US$ 6,99.",
-    "Eu já joguei algumas vezes e é muito legal, principalmente no multiplayer, com os amigos gritando no microfone enquanto alguém despenca da montanha. O crossplay é o que faz isso funcionar: sem ele, só se joga com quem tem a mesma plataforma, e muita gente fica de fora, ainda mais com tanta gente indo para o PC.",
-    "Eu indico o jogo, mas, quando joguei, senti falta de variedade: a dificuldade sobe de bioma em bioma, mas depois de algumas subidas fica repetitivo. Também me preocupo com o fato de o Peak ser um jogo muito de PC, que depende dos mods da comunidade, e o console não tem mod. As desenvolvedoras já disseram que a Final Ascent, de 11 de agosto, foi a última grande atualização."
-  ]
+    "Peak é aquele jogo que fica muito melhor com os amigos gritando no microfone enquanto alguém despenca da montanha. Por isso, o que mais me interessa na chegada aos consoles é o crossplay. A Aggro Crab e a Landfall marcaram o lançamento para 22 de outubro de 2026 no PS5, no Xbox Series X|S e no Nintendo Switch 2, com todas as plataformas podendo jogar juntas.",
+    "Para quem não conhece, são de um a quatro jogadores no papel de escoteiros perdidos numa ilha, que precisam subir até o topo da montanha para pedir resgate. Tem corda, escada, estamina para controlar, ferimento para tratar e comida para procurar. Um erro pequeno pode mandar o grupo inteiro lá para baixo.",
+    "O jogo saiu no PC em junho de 2025, virou febre e, segundo a AltChar, passou de 10 milhões de cópias vendidas na Steam. A ideia nasceu numa game jam de um mês na Coreia do Sul, com gente dos dois estúdios trabalhando junta. Um começo bem modesto para um sucesso desse tamanho.",
+    "A versão de console chega com tudo o que o PC recebeu: biomas e itens novos, o chat de voz por proximidade e a Final Ascent, atualização que trouxe um final alternativo para quem juntar quatro joias. A versão digital custa US$ 6,99.",
+    "No PS5 ainda vai ter edição física, distribuída pela Skybound, prevista para 9 de dezembro por US$ 19,99. Ela vem com o disco, um passaporte de escoteiro com adesivos e um código para dar uma cópia digital a um amigo, o que combina muito com um jogo desses.",
+    "Eu já joguei algumas vezes e é muito legal, principalmente no multiplayer. Metade da graça é a bagunça: alguém jura que o caminho é por ali, cai, leva a corda junto e todo mundo começa a rir. Sem crossplay, você só joga com quem tem a mesma plataforma, e muita gente fica de fora, ainda mais com tanto amigo indo para o PC. Com ele, o grupo se junta cada um onde estiver.",
+    "Eu indico o jogo, mas, quando joguei, senti falta de variedade. A dificuldade sobe de bioma em bioma, e isso segura no começo, só que depois de algumas subidas fica repetitivo. As atualizações ajudam a mudar a cara da montanha, então quem chega agora pelo console pega o pacote bem mais cheio do que o do lançamento no PC.",
+    "Também me preocupa o fato de Peak ser um jogo muito de PC, que ganha fôlego com os mods da comunidade, e no console não tem mod. E não dá para esperar conteúdo grande para sempre: as desenvolvedoras disseram que a Final Ascent, de agosto, foi a última grande atualização. Elas explicam que Peak não é um jogo como serviço e que querem voltar aos próprios projetos, mas vão continuar corrigindo bugs.",
+    "Acho essa postura honesta. Prefiro um jogo que se assume terminado a um que fica empurrando coisa só para prender a gente. Pelo preço e para jogar em grupo, vale a diversão, desde que você não espere centenas de horas de novidade."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Que jogo é esse"
+    },
+    {
+      "antes": 4,
+      "texto": "O que vem na versão de console"
+    },
+    {
+      "antes": 6,
+      "texto": "Por que o crossplay pesa"
+    },
+    {
+      "antes": 8,
+      "texto": "O que me preocupa"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

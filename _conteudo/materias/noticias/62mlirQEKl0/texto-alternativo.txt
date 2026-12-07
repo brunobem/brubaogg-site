@@ -6,3 +6,4 @@ Card.png: O logo do PlayStation Plus, uma cruz amarela com os símbolos dos bot�
 Thumb.png: O logo do PlayStation Plus, uma cruz amarela com os símbolos dos botões, sobre um círculo laranja e roxo, com outros logos ao fundo. Texto na arte: "SONY DESLIGA O APP DO PLAYSTATION PLUS NO PC" e "BRUBAOGG".
 img-1_blog.br.playstation.com.jpg: Arte oficial com o logo do PlayStation Plus, uma cruz amarela com os símbolos dos botões, em relevo sobre fundo cinza. Texto na arte: "PlayStation Plus Collection" e "Coming to PlayStation®5".
 img-2_fastcompanybrasil.com.webp: Uma mão segurando um controle DualSense do PS5, em ilustração com retícula rosa e bege.
+img-3_blog.playstation.com.jpg: Arte de Death Stranding 2: On the Beach, com Sam beijando a cabeça de um bebê. Texto na arte: "A Hideo Kojima Game" e "Death Stranding 2 On the Beach".

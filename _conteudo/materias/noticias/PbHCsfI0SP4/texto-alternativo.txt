@@ -4,3 +4,6 @@
 
 Card.png: Logo da Steam sobre um fundo azul e roxo. Texto na arte: "CONQUISTA".
 Thumb.png: Logo da Steam sobre um fundo azul e roxo. Texto na arte: "CONQUISTA".
+img-1_store.steampowered.com.jpg: Câmara de testes de Portal 2 vista do alto, com um portal laranja na parede e feixes azuis, um dos jogos com conjuntos de conquistas.
+img-2_store.steampowered.com.jpg: Veículo off-road azul de Forza Horizon 5 sobe uma trilha de pedras, com outros carros e o mar ao fundo.
+img-3_store.steampowered.com.jpg: Barco de pesca de Dredge navega ao pôr do sol perto de um farol.

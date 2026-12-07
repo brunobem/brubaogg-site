@@ -4,3 +4,6 @@
 
 Card.png: Link, de Zelda: Link's Awakening, de costas e olhando para o lado, com o escudo nas costas, numa floresta com uma fada brilhando ao lado, e a logo de The Legend of Zelda. Texto na arte: "PORT PC".
 Thumb.png: Link, de Zelda: Link's Awakening, de costas e olhando para o lado, com o escudo nas costas, numa floresta com uma fada brilhando ao lado, e a logo de The Legend of Zelda. Texto na arte: "PORT PC".
+img-1_nintendo.com.jpg: Arte oficial com Link de espada e escudo na ilha Koholint, a montanha com o ovo ao fundo. Texto na arte: "The Legend of Zelda: Link's Awakening".
+img-2_zelda.nintendo.com.jpg: Link visto de cima num caminho entre muros de pedra, árvores e uma casa em forma de concha, no remake de Link's Awakening.
+img-3_zelda.nintendo.com.jpg: Link ao lado de Marin, que canta num jardim de flores com um cata-vento em forma de galo.

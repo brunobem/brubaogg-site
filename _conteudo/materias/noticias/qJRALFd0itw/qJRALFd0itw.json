@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-20",
   "titulo": "TCG Card Shop Simulator ganha mod de Yu-Gi-Oh!",
-  "resumo": "Um mod no Nexus Mods coloca coleções reais de Yu-Gi-Oh! de 2002 a 2011 no TCG Card Shop Simulator, com raridades e duelos. Fiquei com vontade de jogar.",
+  "resumo": "Um mod coloca cartas de Yu-Gi-Oh! de 2002 a 2011 no TCG Card Shop Simulator, com raridades e duelos. A instalação dá trabalho, mas eu queria jogar.",
   "tags": [
     "TCG Card Shop Simulator"
   ],
@@ -14,18 +14,38 @@
       "url": "https://flowgames.gg/tcg-card-shop-simulator-ganha-mod-de-yu-gi-oh/"
     },
     {
-      "nome": "Nexus Mods",
-      "url": "https://www.nexusmods.com/tcgcardshopsimulator/mods/1675"
-    },
-    {
-      "nome": "Gematsu",
-      "url": "https://www.gematsu.com/2026/08/tcg-card-shop-simulator-launches-september-15-for-ps5-xbox-series-switch-2-xbox-one-switch-and-pc"
+      "nome": "Gameluster",
+      "url": "https://gameluster.com/tcg-card-shop-simulator-1-0/"
     }
   ],
   "corpo": [
-    "Saiu um mod de Yu-Gi-Oh! para o TCG Card Shop Simulator. O Dan's YuGiOh Expansion, de dands2302, publicado no Nexus Mods, coloca no jogo cartas reais de Yu-Gi-Oh! de 2002 a 2011, com um sistema de raridades. Dá para colecionar, vender as cartas na loja e duelar contra o computador ou online com amigos. É só para PC, e o Flow Games noticiou em 11 de outubro de 2026.",
-    "A instalação dá trabalho: o mod depende de vários outros mods instalados juntos, e as instruções e os downloads estão na página dele no Nexus Mods. O jogo-base é um simulador em que se monta a própria loja de cartas, repondo prateleiras, abrindo pacotes e vendendo cartas raras.",
-    "O TCG Card Shop Simulator, da OPNeon Games, saiu do acesso antecipado e chegou à versão 1.0 em 15 de setembro de 2026, com o card game Tetramon jogável, com montagem de deck, batalhas e modo torneio, e com estreia no PS5 e nos Switch. Eu joguei em live e achei muito maneiro, com aquele espírito de simulador.",
-    "Yu-Gi-Oh! pega bastante no Brasil, porque o anime ficou muito famoso aqui e criou uma base de fãs: é um dos card games mais reconhecidos do país, mesmo com Magic e Pokémon maiores no mundo. A instalação é trabalhosa, mas fiquei muito interessado e, sendo sincero, queria jogar."
-  ]
+    "Se você cresceu vendo o Yugi puxar a carta certa na última hora, essa notícia é para você. Eu joguei o TCG Card Shop Simulator em live, achei muito maneiro, e agora apareceu um mod que pega a loja de cartas do jogo e enche de Yu-Gi-Oh!. Sendo sincero, bateu uma vontade enorme de voltar a abrir pacote.",
+    "O mod se chama Dan's YuGiOh Expansion, é do usuário dands2302 e está no Nexus Mods. O Flow Games noticiou em 11 de outubro de 2026. Como é modificação feita por fã, é coisa para quem joga no PC.",
+    "A ideia é colocar dentro do jogo as cartas de Yu-Gi-Oh! lançadas de 2002 a 2011. É justamente o período que muita gente tem na memória, da febre do anime, das cartas trocadas na escola e daquele baralho montado sem entender direito as regras. As cartas vêm com um sistema de raridades que funciona, então dá para ir atrás das mais valiosas e fazer a coleção valer mais.",
+    "O que mais me chamou a atenção, porém, é que o mod não para na coleção e na venda. Dá para participar de partidas de Yu-Gi-Oh! de verdade, e existe até a opção de duelo online. Para mim, isso muda o peso da coisa: a carta rara que saiu do pacote deixa de ser só preço na prateleira e pode virar peça do seu deck.",
+    "Não é instalar e sair jogando. Para o duelo funcionar, você precisa do TCG Card Shop Simulator, do Dan's YuGiOh Expansion e de uma série de outros mods instalados juntos. As instruções e os downloads ficam na página do mod no Nexus Mods. Eu recomendo ler tudo com calma antes de mexer nos arquivos, porque mod que depende de outro mod costuma quebrar quando falta uma peça.",
+    "Para quem não conhece, o TCG Card Shop Simulator é um simulador em que você cuida da própria loja de cartas: organiza prateleiras e pacotes, abre booster para colecionar, abastece o estoque e usa o lucro para fazer o negócio crescer. Também dá para definir formato e taxa das partidas e chamar jogadores para jogar na sua loja. O jogo é da OPNeon Games e começou em acesso antecipado na Steam em 15 de setembro de 2024.",
+    "Dois anos depois, em 15 de setembro de 2026, chegou a versão 1.0, com a estreia no PS5, no Switch e no Switch 2, além do PC e do Xbox, onde também está no Game Pass. A grande novidade dessa versão é o Tetramon, o card game do próprio jogo, em que você batalha com as cartas que juntou. Era um pedido antigo de quem jogava, e o mod de Yu-Gi-Oh! aproveita esse mesmo desejo de usar a coleção na mesa.",
+    "Yu-Gi-Oh! pega muito no Brasil. O anime ficou famoso demais por aqui e criou uma base de fãs fiel. Na minha visão, é um dos card games mais reconhecidos do país, mesmo com Magic e Pokémon sendo maiores no mundo. Juntar essa nostalgia com a rotina de lojista, abrindo pacote, precificando carta e torcendo por uma raridade, é uma combinação que faz muito sentido para mim.",
+    "A instalação é trabalhosa, eu sei, e quem está no console fica de fora dessa brincadeira. Mesmo assim, fiquei muito interessado. Se eu tiver paciência para montar tudo direitinho, é o tipo de coisa que eu queria jogar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "O que o mod coloca no jogo"
+    },
+    {
+      "antes": 5,
+      "texto": "A parte chata: instalar"
+    },
+    {
+      "antes": 6,
+      "texto": "O jogo por trás do mod"
+    },
+    {
+      "antes": 8,
+      "texto": "Por que Yu-Gi-Oh! mexe com a gente"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

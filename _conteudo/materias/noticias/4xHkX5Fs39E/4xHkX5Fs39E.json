@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-07-09",
   "titulo": "GTA 6 fica fora do topo da lista da Famitsu",
-  "resumo": "Na lista de mais aguardados da Famitsu, Pokémon, Splatoon Raiders e Goemon lideravam, e o GTA 6 aparecia mais abaixo, entre o 5º e o 7º lugar.",
+  "resumo": "GTA 6 não passa do 7º lugar entre os mais aguardados da Famitsu. Para mim, a lista mostra um Japão muito mais ligado nos jogos da Nintendo.",
   "tags": [
     "GTA 6"
   ],
@@ -15,16 +15,36 @@
     },
     {
       "nome": "Nintendo Everything",
-      "url": "https://nintendoeverything.com/famitsus-most-wanted-games-july-12-2026-final-fantasy-resonance-makes-first-appearance-zelda-in-the-top-10/"
+      "url": "https://nintendoeverything.com/famitsus-most-wanted-games-june-21-2026/"
     },
     {
       "nome": "Nintendo Everything",
-      "url": "https://nintendoeverything.com/famitsus-most-wanted-games-september-6-2026-pokemon-fire-emblem-and-zelda-in-the-top-5/"
+      "url": "https://nintendoeverything.com/famitsus-most-wanted-games-june-28-2026/"
     }
   ],
   "corpo": [
-    "Digo que GTA 6 é o jogo mais comprado do mundo, inclusive no Japão. A Famitsu, revista japonesa, publica toda semana uma lista dos jogos mais aguardados pelos leitores, e destaco o topo: Pokémon Winds / Waves em primeiro, Splatoon Raiders em segundo e Ganbare Goemon Daishuugou em terceiro. Na lista de 14 de junho de 2026, por exemplo, Pokémon tinha 631 votos, Splatoon Raiders, 500, e o Goemon, 408.",
-    "O GTA 6 aparece nas listas, mas mais abaixo: ficou em 7º lugar em 21 de junho de 2026, com 246 votos, em 5º em 12 de julho, com 281, e em 6º em 6 de setembro, com 241, sempre atrás dos jogos da Nintendo e de Persona. São votos de leitores, e não vendas, e as posições mudam a cada semana.",
-    "Me pergunto se os japoneses compraram tanto o GTA 6 ou se a mídia japonesa dá pouca bola a um jogo do Ocidente. Comparo o hype japonês pelos jogos da Nintendo, incluindo o novo Zelda, que noto ser um remake, com o hype global em torno do GTA 6."
-  ]
+    "Para mim, GTA 6 é o jogo que o mundo inteiro está esperando para comprar, e eu colocaria o Japão nessa conta sem pensar muito. Só que, quando olho a lista de jogos mais aguardados da Famitsu, a história fica bem diferente: o jogo da Rockstar aparece, mas longe do pódio, atrás de uma fila de nomes que quase não dominam a conversa aqui no Brasil.",
+    "A Famitsu é uma das revistas de games mais conhecidas do Japão e publica com frequência um ranking montado com os votos dos próprios leitores. É importante separar as coisas: esse ranking não mede venda nem pré-venda. Ele mostra o que o leitor da revista mais quer ver sair. Ainda assim, é um bom termômetro do gosto de um mercado que sempre teve personalidade própria.",
+    "Na lista publicada em 14 de junho, com votos recolhidos entre 26 de maio e 2 de junho, o topo era de Pokémon Winds e Waves, com 631 votos. Splatoon Raiders vinha em segundo, com 500, e Ganbare Goemon Daishuugo em terceiro, com 408. Persona 4 Revival e um jogo da série Rhythm Heaven completavam os cinco primeiros. GTA 6 estava só em 8º, com 207 votos.",
+    "Uma semana depois, na publicação de 21 de junho, o GTA 6 subiu para 7º, com 246 votos. Pokémon continuava na frente, agora com 678, seguido por Splatoon Raiders, com 562. A diferença é enorme: o primeiro colocado tinha quase três vezes os votos do jogo da Rockstar. Persona 4 Revival passou para o terceiro lugar, e o Goemon ficou em quarto.",
+    "Já em 28 de junho, o GTA 6 se manteve em 7º, com 281 votos. Ou seja, ele ganhou apoio de uma lista para a outra, mas não saiu do lugar, porque os de cima também cresceram. Pokémon chegou a 795 votos, Splatoon Raiders a 726 e o Goemon voltou ao terceiro posto, com 567. Fire Emblem: Fortune's Weave também ficava na frente do GTA, em 6º.",
+    "A mesma lista de 28 de junho trouxe a primeira aparição do remake de The Legend of Zelda: Ocarina of Time para o Switch 2, em 20º lugar, com 119 votos. É um jogo que já conhecemos, refeito, e eu fico curioso para ver até onde ele sobe nas próximas semanas, com o peso que Zelda tem por lá.",
+    "O que me chama atenção é a quantidade de jogos de Switch e Switch 2 nas primeiras posições. A Nintendo joga em casa, e Pokémon é um fenômeno que atravessa gerações no Japão. Quando você junta isso com RPG japonês como Persona, sobra pouco espaço no topo para um jogo ocidental, mesmo sendo o mais falado do planeta.",
+    "Aí eu me pergunto: os japoneses vão comprar tanto GTA 6 quanto o resto do mundo, ou a mídia e o público de lá simplesmente dão menos bola para um jogo do Ocidente? Pela lista, o hype japonês está muito mais virado para a Nintendo. Aqui e em boa parte do mundo, parece que só existe um lançamento no horizonte. São duas bolhas diferentes, e acho interessante lembrar disso antes de achar que o planeta inteiro pensa igual."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que é a lista da Famitsu"
+    },
+    {
+      "antes": 4,
+      "texto": "Onde o GTA 6 aparece"
+    },
+    {
+      "antes": 6,
+      "texto": "Nintendo em casa"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

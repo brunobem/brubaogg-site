@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-26",
   "titulo": "Cyberpunk 2077 ganha update 2.5 de Edgerunners 2",
-  "resumo": "O update 2.5, gratuito, traz duas missões, rádio com músicas do anime, duas armas ao mesmo tempo e mods nos consoles. Para mim, é de tirar o chapéu.",
+  "resumo": "O update 2.5, gratuito, traz duas missões, rádio com músicas do anime, armas nas duas mãos e mods nos consoles. Para mim, é de tirar o chapéu.",
   "tags": [
     "Cyberpunk 2077"
   ],
@@ -14,19 +14,42 @@
       "url": "https://flowgames.gg/cyberpunk-2077-atualizacao-2-missoes-mais-conteudo/"
     },
     {
-      "nome": "Gematsu",
-      "url": "https://www.gematsu.com/2026/10/cyberpunk-2077-version-2-5-edgerunners-ii-update-detailed"
+      "nome": "Insider Gaming",
+      "url": "https://insider-gaming.com/cyberpunk-2-5-patch-notes-edgerunners-2-update/"
     },
     {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/cyberpunk-2077-is-getting-yet-another-big-update-2-years-cd-projekt-claimed-it-was-finished/"
+      "nome": "Steam",
+      "url": "https://store.steampowered.com/news/app/1091500/view/671757730685389878"
     }
   ],
   "corpo": [
-    "O Cyberpunk 2077 ganhou o update 2.5, o Edgerunners 2 Update, gratuito, lançado em 22 de outubro de 2026 no PC (Steam, GOG e Epic), no PS5 e no Xbox Series X|S. Switch 2 e Mac recebem nos dias seguintes, sem data. Ele chega junto com a estreia de Cyberpunk: Edgerunners 2 na Netflix, em 20 de outubro, uma história independente, com elenco novo, e não uma continuação direta da primeira temporada.",
-    "São duas missões secundárias novas. Clampdown se passa antes dos eventos de Edgerunners 2 e libera depois de The Heist e de dois trabalhos para a Wakako, com um conjunto de cinco peças de roupa inspirado no King. Welcome to Paradise, que aparece como Bem-vindo ao Paraíso, é um mistério com um passeio guiado por Night City, narrado por Richard Night, o fundador da cidade, e exige nível 15 de Street Cred.",
-    "Há ainda uma rádio nova, a HKGN 102.0 FM, com músicas do anime. O novo perk Double Trouble, na árvore Cool, permite usar pistolas e revólveres da categoria Power nas duas mãos. O update trouxe também suporte a mods multiplataforma via mod.io, personalização do cyberware das mãos em cinco lojas Glamdoc, 12 cartas de tarô novas, penteados, opções no modo foto e correções de bugs.",
-    "O jogo saiu em dezembro de 2020 com muitos bugs, a ponto de ser retirado da PlayStation Store por um tempo. Hoje passou de 40 milhões de cópias vendidas, segundo anúncio de 3 de julho de 2026, e a expansão Phantom Liberty passou de 15 milhões.",
-    "Acho incrível como a CD Projekt Red realmente deu a volta por cima. Eu gosto muito de Cyberpunk e da empresa, e ver esse cuidado é de tirar o chapéu."
-  ]
+    "Um jogo de dezembro de 2020 ainda ganhando missão, arma nas duas mãos e mod no console, tudo de graça. É por isso que eu tiro o chapéu para a CD Projekt Red. O update 2.5 de Cyberpunk 2077, chamado de Mercenários 2 por aqui, saiu em 22 de outubro de 2026 e aproveita a chegada da segunda temporada do anime à Netflix.",
+    "A atualização saiu para quase todas as plataformas no mesmo dia. Quem joga no Nintendo Switch 2 ou no Mac precisa esperar mais alguns dias, segundo o Insider Gaming. E ninguém paga nada a mais: é uma atualização gratuita para quem já tem o jogo.",
+    "São duas missões secundárias novas. A primeira, Clampdown, se passa antes dos eventos de Mercenários 2 e libera depois de concluir The Heist e dois trabalhos para a Wakako; aí é esperar a mensagem dela. Nela dá para conseguir um conjunto de cinco peças inspirado no personagem King.",
+    "A segunda, Bem-vindo ao Paraíso, é um mistério com um passeio por Night City narrado por Richard Night. Para abrir, precisa ter feito The Heist e chegado ao nível 15 de Street Cred. Também entram 12 cartas de tarô novas, ligadas a uma missão que estende Fool on the Hill.",
+    "Quem curtiu a trilha do anime ganha a rádio HKGN 102.0 FM. Na jogabilidade, o destaque é o perk Double Trouble, na árvore de Cool, que vem com mais quatro perks auxiliares e permite usar pistolas e revólveres da categoria Power nas duas mãos. Para mim, é o tipo de novidade que dá vontade de começar um personagem do zero.",
+    "No visual, há conjuntos de roupa novos, penteados que antes eram só de personagens do jogo e personalização dos implantes das mãos em cinco lojas Glamdoc. O modo foto recebe poses e molduras do card game de Cyberpunk.",
+    "Outra novidade grande é o suporte a mods entre plataformas, via mod.io, com instalação direto pelo menu do jogo. Vale para PC, Mac, PS5, PS5 Pro e Xbox Series X|S, e a seleção de mods deve crescer com o tempo. Só tem um detalhe: no console, save modificado não libera conquista nem troféu.",
+    "Nos consoles chega ainda o controle de campo de visão, e os saves agora aparecem separados por campanha. No PC, entra o DLSS 4.5. Há também otimizações de desempenho, principalmente para ray tracing e PS5 Pro, e várias correções, inclusive de um erro ao salvar no Switch 2.",
+    "Todo mundo lembra de como o Cyberpunk chegou, cheio de bugs. Acho incrível como a CD Projekt Red realmente deu a volta por cima. Eu gosto muito de Cyberpunk e da empresa, e ver esse cuidado, tanto tempo depois, é de tirar o chapéu. Muita produtora teria largado o jogo bem antes e cobrado por metade disso."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "As duas missões novas"
+    },
+    {
+      "antes": 5,
+      "texto": "Rádio, armas e visual"
+    },
+    {
+      "antes": 7,
+      "texto": "Mods e melhorias"
+    },
+    {
+      "antes": 9,
+      "texto": "A volta por cima"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

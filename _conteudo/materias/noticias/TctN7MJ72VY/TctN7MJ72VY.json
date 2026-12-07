@@ -19,18 +19,33 @@
       "url": "https://insider-gaming.com/ps5-crunchyroll-anime-hub-spring-2027/"
     },
     {
-      "nome": "Gematsu",
-      "url": "https://www.gematsu.com/2026/10/crunchyroll-dedicated-hub-announced-for-ps5"
-    },
-    {
-      "nome": "AT&T",
-      "url": "https://about.att.com/story/2021/sony_funimation_global_group_completes_acquisition_crunchyroll_att.html"
+      "nome": "Anime News Network",
+      "url": "https://www.animenewsnetwork.com/news/2021-08-09/sony-funimation-global-group-completes-acquisition-of-crunchyroll-from-at-t/.176073"
     }
   ],
   "corpo": [
-    "O PS5 vai ganhar um hub de anime na tela inicial, ligado à Crunchyroll, na primavera de 2027 no hemisfério norte, entre março e junho, sem data exata. Segundo a cobertura, a novidade foi apresentada em 7 de outubro de 2026 por Hideaki Nishino, presidente e CEO da Sony Interactive Entertainment, no primeiro Anime Future Forum da Crunchyroll, em Nova York, e repercutida pelo Flow Games com base na Variety.",
-    "O hub deve reunir animes, jogos inspirados em anime e um caminho rápido para o app da Crunchyroll, que já existe no PS5 desde o lançamento do console. A mudança, portanto, é de descoberta, e não de acesso. Mais detalhes sobre conteúdo e funcionamento ainda serão divulgados. A parceria inclui ainda uma série de anime de Ghost of Tsushima: Legends, prevista para 2027.",
-    "A Sony é dona da Crunchyroll: o negócio foi anunciado em dezembro de 2020 e concluído em 9 de agosto de 2021, quando a Sony Pictures Entertainment, por meio da Funimation Global Group, comprou o negócio de anime da AT&T.",
-    "Para mim, demorou muito, muito mesmo. São mais de cinco anos desde a compra, e quem gosta de anime e quem joga costuma ser o mesmo público, então a sinergia é óbvia. Pode ter havido dificuldade técnica, mas não faz sentido para mim o hub não ter vindo antes."
-  ]
+    "A Sony é dona de um console e de um dos maiores serviços de anime do mundo, e só agora resolveu colocar um dentro da casa do outro. O PS5 vai ganhar um hub de anime na tela inicial, ligado à Crunchyroll, na primavera de 2027 no hemisfério norte, ou seja, entre março e junho. Boa notícia, mas atrasada.",
+    "Quem anunciou foi Hideaki Nishino, CEO da PlayStation, no Anime Future Forum da Crunchyroll. A ideia é um espaço para assistir e descobrir animes, explorar jogos ligados a anime e chegar rápido ao aplicativo da Crunchyroll. Ainda não há dia exato, e os detalhes sobre conteúdo e funcionamento ficaram para depois.",
+    "É bom separar as coisas: o aplicativo da Crunchyroll já está disponível no PS5. O que muda é o lugar dele na experiência do console, direto no menu inicial, junto com os jogos. A novidade é mais de descoberta do que de acesso. Quem já assina não ganha um catálogo novo por causa disso, pelo menos pelo que foi dito até aqui.",
+    "A história dos dois é antiga. A compra foi anunciada em dezembro de 2020 e concluída em 9 de agosto de 2021, quando a Funimation, da Sony, pagou US$ 1,175 bilhão à AT&T pela Crunchyroll. Naquele mês, o serviço já tinha passado de 5 milhões de assinantes, e a promessa era criar uma experiência unificada de anime o quanto antes.",
+    "Desde então, a parceria com a PlayStation foi chegando aos poucos. Rahul Purini, que preside a Crunchyroll, citou a assinatura no PlayStation e a série em anime de Ghost of Tsushima: Legends, que ainda vem aí, como passos anteriores ao hub. O raciocínio é encontrar o fã onde ele já está. No mesmo evento, a Sony também apresentou uma divisão nova, a Crunchyroll Storyworks.",
+    "E é exatamente por isso que eu acho que demorou muito, muito mesmo. São mais de cinco anos desde a compra. Se o fã já estava ali, com o controle na mão, por que esperar tanto para abrir uma porta para ele na primeira tela do aparelho?",
+    "Quem gosta de anime e quem joga costuma ser o mesmo público. Eu vejo isso o tempo todo: a pessoa termina um episódio e vai atrás do jogo daquele universo, ou zera o jogo e quer a série. A sinergia é óbvia, e deixar isso espalhado em aplicativo e loja separados é desperdiçar o que a própria empresa comprou.",
+    "Pode ter havido dificuldade técnica, contrato no meio ou outra prioridade, como a TV ao vivo que a Sony levou recentemente ao PS5, com mais de 100 canais. Mesmo assim, para mim não faz sentido o hub não ter vindo antes. Agora quero ver se ele vai ser um atalho útil, com indicação boa e jogo relacionado fácil de achar, ou só mais uma vitrine empurrando assinatura."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que o hub vai ter"
+    },
+    {
+      "antes": 4,
+      "texto": "Sony e Crunchyroll desde 2021"
+    },
+    {
+      "antes": 6,
+      "texto": "Por que acho que demorou"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

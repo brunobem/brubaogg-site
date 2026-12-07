@@ -1,0 +1,3 @@
+img-1_developer.nvidia.com.png: Lamparina de metal trabalhado e tecido verde sobre degraus de pedra, em cena renderizada pela Nvidia para o RTX Kit
+img-2_developer.nvidia.com.png: Pátio com arcos de pedra, plantas e um espelho d'água, em arte do Nvidia RTX Kit
+img-3_nvidia.com.jpg: Cena da demonstração Zorah da Nvidia, com construção coberta de plantas e o selo DLSS 5 ligado

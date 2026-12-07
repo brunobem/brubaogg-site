@@ -3,32 +3,48 @@
   "categoria": "noticias",
   "publicado": "2026-04-07",
   "titulo": "PlayStation 6 pode passar de US$ 1.000, dizem rumores",
-  "resumo": "Rumores apontam que o PS6 e o Xbox Project Helix podem custar US$ 1.000 ou mais. Nenhum preço foi confirmado.",
+  "resumo": "Rumores falam em US$ 1.000 ou mais na próxima geração, sem preço confirmado. Para mim, o PS6 pode chegar perto de R$ 10 mil no Brasil.",
   "tags": [
     "PlayStation 6"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "OpenCritic",
-      "url": "https://opencritic.com/news/33921/latest-playstation-6-price-leak-confirms-our-worst-fears"
+      "nome": "AllKeyShop",
+      "url": "https://www.allkeyshop.com/blog/en-gb/ps6-manufacturing-costs-760-price-leak-news-d/"
     },
     {
-      "nome": "HotHardware",
-      "url": "https://hothardware.com/news/sony-says-it-wont-sell-the-ps6-at-a-big-loss-as-1000-price-fears-grow"
-    },
-    {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/xbox-project-helix-could-cost-999-to-1200-report-suggests/"
-    },
-    {
-      "nome": "Olhar Digital",
-      "url": "https://olhardigital.com.br/2026/06/29/games-e-consoles/ps6-pode-custar-mais-caro/"
+      "nome": "GamingBible",
+      "url": "https://www.gamingbible.com/news/platform/xbox/xbox-dollars-price-next-gen-project-helix-console-039789-20260310"
     }
   ],
   "corpo": [
-    "Rumores e especulações sobre a próxima geração apontam preços perto ou acima de US$ 1.000. Para o PlayStation 6, o leaker Kepler_L2 estimou o custo dos componentes em cerca de US$ 760 em março de 2026 e em cerca de US$ 960 em junho; como a Sony costuma subsidiar o preço do console em US$ 100 a 200, o lançamento poderia chegar a US$ 999 ou mais. A Sony não confirmou nada e disse que não pretende vender hardware com grandes perdas.",
-    "Para o Xbox Project Helix, nome da próxima geração da Microsoft confirmado em março, o analista Moore's Law is Dead estima de US$ 999 a US$ 1.200. A CEO do Xbox, Asha Sharma, teria dito que os próximos consoles precisam de modelos mais acessíveis, porque o grande público não paga milhares de dólares.",
-    "Cito rumores de especialistas que costumam acertar, segundo os quais o console passaria de US$ 1.000, e explico que a conversão direta não vale no Brasil: o PS5, que nos Estados Unidos custa cerca de US$ 600, deveria sair bem mais barato aqui se fosse só a conversão do dólar, mas a carga tributária é alta. Para mim, o PS6 chegaria perto de R$ 10 mil no Brasil."
-  ]
+    "Pode começar a guardar dinheiro, porque a próxima geração não está com cara de barata. Os rumores que andam circulando colocam os novos consoles na faixa dos mil dólares ou acima disso, e a minha preocupação é o que esse número vira quando chega ao Brasil. Nada é oficial: nem a Sony nem a Microsoft anunciaram preço.",
+    "No caso do PlayStation 6, o dado mais concreto vem do vazador KeplerL2, que estimou o custo das peças em cerca de US$ 760 por aparelho. Isso é só a lista de componentes, sem contar o que vem depois até a caixa chegar à loja. Para comparar, a AllKeyShop calcula que as peças do PS5 saíam por volta de US$ 450.",
+    "O motivo apontado é a tecnologia que o console deve usar, com chip de 3 nanômetros, arquitetura Zen 6 da AMD e muita memória, componentes que não estão ficando mais baratos. A própria AllKeyShop trabalha com a hipótese de US$ 800 no lançamento. Nesse cenário, a Sony teria que escolher entre assumir um prejuízo grande ou cobrar bem mais.",
+    "Do lado do Xbox, a história é parecida. O próximo aparelho, chamado de Project Helix, é esperado como uma mistura de console com PC. O canal Moore's Law Is Dead prevê um preço entre US$ 900 e US$ 1.500, com pelo menos US$ 1.000 como o esperado e US$ 1.200 como o mais provável.",
+    "A conta dele passa pela crise da memória RAM e por uma placa de vídeo que, sozinha, poderia custar até US$ 650. É previsão, e eu trato como tal. Mas, quando as estimativas para os dois lados apontam para cima, fica difícil imaginar um PS6 saindo pelo preço que a gente se acostumou a ver em console novo.",
+    "Quem acompanha esse tipo de vazamento fala em passar de US$ 1.000, e aqui a conversão direta não vale. O PS5, que lá fora custa na casa dos US$ 600, deveria sair bem mais barato no Brasil se fosse só multiplicar pelo dólar. Não sai, porque a carga tributária é alta e pesa em cima do aparelho.",
+    "Por isso, o meu palpite é que o PS6 chegaria perto de R$ 10 mil por aqui. É um valor que coloca o console em outra categoria. Muita gente que sempre comprou videogame no lançamento vai ter que esperar promoção, parcelar a perder de vista ou continuar na geração atual por bastante tempo.",
+    "Eu, no lugar de quem tem um PS5 funcionando, não teria pressa nenhuma. A janela que se comenta para o PS6 é o fim de 2027, então ainda dá tempo de preço de peça mudar, para melhor ou para pior. O que eu quero ver é se Sony e Microsoft vão oferecer uma versão mais acessível, porque sem isso a nova geração nasce para pouca gente."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que se estima do PS6"
+    },
+    {
+      "antes": 4,
+      "texto": "O Xbox na mesma conta"
+    },
+    {
+      "antes": 6,
+      "texto": "E no Brasil?"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu faria agora"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

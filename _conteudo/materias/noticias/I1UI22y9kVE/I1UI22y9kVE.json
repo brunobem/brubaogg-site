@@ -3,7 +3,7 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-11-12",
   "titulo": "Take-Two diz que GTA 6 é feito à mão, mas usa IA",
-  "resumo": "O CEO da Take-Two diz que o GTA 6 é feito à mão, mas que a empresa usa IA em processos. Para mim, esse discurso é uma ladainha.",
+  "resumo": "O CEO da Take-Two diz que GTA 6 é feito à mão, mas que a empresa usa IA em processos. Para mim, esse discurso é uma ladainha.",
   "tags": [
     "GTA 6",
     "IA"
@@ -24,9 +24,32 @@
     }
   ],
   "corpo": [
-    "O CEO da Take-Two, Strauss Zelnick, voltou a dizer que Grand Theft Auto é feito à mão, com o talento humano da Rockstar. A fala saiu numa entrevista ao Wall Street Journal e foi repercutida pelo Flow Games em 5 de novembro de 2026. Antes, ele já tinha dito que a IA generativa não tem nenhuma participação no que a Rockstar está criando.",
-    "Na mesma conversa, ele afirmou que a Take-Two usa IA para otimizar processos e testar soluções que deixem a produção mais eficiente, e que trabalha com IA e aprendizado de máquina há muito tempo. Também disse que \"IA\" virou um termo ambíguo, porque muitos jogadores rejeitam qualquer ligação da tecnologia com os jogos.",
-    "Existe uma diferença que vale explicar: o que ele nega é que o conteúdo do jogo, como arte, história e mapa, tenha sido gerado por IA generativa. Usar IA e aprendizado de máquina em ferramentas, testes e otimização é outra coisa, e a indústria faz isso há anos.",
-    "Mesmo assim, eu fico pensando: para que essa ladainha? Com o GTA 6 perto do lançamento, em 19 de novembro, sempre aparece executivo falando, e não sei se é para fazer marketing ou para ganhar um pouco de holofote. Para mim, as falas parecem se contradizer: uma hora a IA vai ajudar no desenvolvimento, outra hora o jogo é feito à mão, e depois há um monte de processo com IA sendo testado. Isso é leitura minha; o próprio Zelnick admite que o termo ficou confuso."
-  ]
+    "Para que essa ladainha? É o que eu fico pensando toda vez que o assunto IA volta a rondar o GTA 6. Uma hora a tecnologia vai ajudar a fazer jogos, outra hora o jogo é feito à mão, e logo depois aparece um monte de processo com IA sendo testado. Quem só quer jogar acaba sem saber no que prestar atenção nem no que acreditar de verdade.",
+    "Desta vez, Strauss Zelnick, CEO da Take-Two, foi perguntado sobre o tema numa entrevista no palco, em uma conferência de tecnologia do Wall Street Journal, na Califórnia. Ele disse que IA virou um termo ambíguo no mercado de games, porque o consumidor não quer nada com esse nome metido nos jogos.",
+    "Em seguida, afirmou que Grand Theft Auto é feito à mão. Mas emendou que não deveria ser surpresa que videogames sejam criados em computadores, com tecnologia, e que a empresa trabalha com IA e aprendizado de máquina desde sempre. Disse também que estão tentando de tudo para fazer jogos melhores com mais eficiência.",
+    "Não é a primeira vez. Em fevereiro de 2026, falando ao GamesIndustry.biz, Zelnick já tinha dito que a IA generativa tem participação zero no que a Rockstar está construindo. Segundo ele, os mundos do estúdio são feitos à mão, prédio por prédio, rua por rua, bairro por bairro, sem geração procedural.",
+    "Na mesma conversa, porém, contou que a Take-Two tinha centenas de testes e implementações de IA pela empresa, inclusive dentro dos estúdios, e que ferramentas generativas já traziam economia de custo e de tempo em alguns casos. Ele fez a ressalva de que ferramenta sozinha não cria grande entretenimento e não substitui a criatividade.",
+    "Aqui existe uma diferença que vale explicar. O que ele nega é que o conteúdo que a gente vê no GTA 6 tenha saído de IA generativa. Usar IA e aprendizado de máquina nos bastidores, para acelerar o desenvolvimento, é outra coisa. O TweakTown aponta que Zelnick não confirmou nenhum uso específico dessas ferramentas no GTA 6, então o tamanho desse papel segue sem resposta.",
+    "Mesmo entendendo a distinção, para mim as falas parecem se contradizer, ou pelo menos confundem mais do que esclarecem. Se o uso é só em processo interno, bastaria dizer quais processos. O próprio executivo admite que o termo ficou embolado, e responder com frases de efeito não ajuda.",
+    "Com o lançamento marcado para 19 de novembro, sempre aparece algum executivo falando, e eu não sei se é para fazer marketing ou para ganhar um pouco de holofote. O que vai convencer de verdade é o jogo na mão. Se Leonida tiver aquele capricho de detalhe que a Rockstar costuma entregar, a discussão sobre a ferramenta usada nos bastidores perde muito da força."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A fala mais recente"
+    },
+    {
+      "antes": 4,
+      "texto": "O que ele já tinha dito"
+    },
+    {
+      "antes": 6,
+      "texto": "Generativa ou bastidores"
+    },
+    {
+      "antes": 7,
+      "texto": "Por que me soa ladainha"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

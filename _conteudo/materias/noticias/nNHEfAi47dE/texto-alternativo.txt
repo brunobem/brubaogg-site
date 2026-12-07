@@ -4,3 +4,6 @@
 
 Card.png: Judy Alvarez, de Cyberpunk 2077, de cabelo verde e roxo e tatuagens, apoiada numa mesa de som num bar iluminado em neon, com a logo do jogo. Texto na arte: "JÁ PERDOU?".
 Thumb.png: Judy Alvarez, de Cyberpunk 2077, de cabelo verde e roxo e tatuagens, apoiada numa mesa de som num bar iluminado em neon, com a logo do jogo. Texto na arte: "JÁ PERDOU?".
+img-1_store.steampowered.com.jpg: Johnny Silverhand e V dentro de um carro em Cyberpunk 2077
+img-2_store.steampowered.com.jpg: Rua de Night City iluminada por letreiros de neon em Cyberpunk 2077
+img-3_store.steampowered.com.jpg: V com jaqueta amarela e uma arma apoiada no ombro em Cyberpunk 2077

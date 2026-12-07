@@ -3,28 +3,49 @@
   "categoria": "noticias",
   "publicado": "2026-06-19",
   "titulo": "Emulador de Xbox 360 para Android chega via GitHub",
-  "resumo": "Emuladores de Xbox 360 para Android distribuídos pelo GitHub, como X360 Mobile e XenDroid, rodam só parte dos jogos, segundo as fontes.",
+  "resumo": "O X360 Mobile leva jogos de Xbox 360 ao Android e se baixa pelo GitHub. Está rodando bem, mas ainda é teste e pede cuidado.",
   "tags": [
     "Xbox 360"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "GitHub",
-      "url": "https://github.com/Ashnar2602/X360-Mobile---OFFICIAL"
-    },
-    {
-      "nome": "APKCombo",
-      "url": "https://apkcombo.com/x360-mobile/emu.x360.mobile/"
-    },
-    {
       "nome": "Android Authority",
-      "url": "https://androidauthority.com/xendroid-xbox-360-emulator-android-3699252"
+      "url": "https://www.androidauthority.com/new-xbox-360-emulator-android-3672973/"
+    },
+    {
+      "nome": "Mobile Gamer",
+      "url": "https://www.mobilegamer.com.br/en/2026/05/xbox-360-emulator-for-android-launches-with-public-beta-apk.html"
     }
   ],
   "corpo": [
-    "Mostrei um novo emulador de Xbox 360 para Android que, pelo que vi, roda a maioria dos jogos do console e não está nas lojas de aplicativos: o APK é baixado pelo GitHub, repositório onde desenvolvedores disponibilizam projetos de graça. Não cito o nome do programa. Entre os emuladores desse tipo que apareceram no período estão o X360 Mobile, versão pública 0.5 de 1º de junho de 2026, e o XenDroid, lançado no GitHub semanas antes de 17 de agosto.",
-    "As fontes não confirmam que algum deles rode a maioria dos jogos. O X360 Mobile se descreve como emulação experimental em ARM64, com renderizador Vulkan, e diz que compatibilidade e desempenho variam muito por jogo, aparelho, driver de GPU e configuração. O Android Authority testou o XenDroid e conseguiu jogar Call of Duty 2, Forza Motorsport 2 e Project Gotham Racing 3, e recomenda um aparelho com Snapdragon 8 Gen 2 ou superior.",
-    "Aviso que o uso não é oficial e que é preciso ter a imagem (ISO) do jogo que se quer jogar, mas digo que o emulador está rodando muito bem. Peço para aproveitar e usar com sabedoria."
-  ]
+    "Jogar Xbox 360 no celular parecia aquele papo de vídeo com título exagerado, mas está acontecendo. Tem um emulador novo para Android que não aparece na loja de aplicativos: o APK é baixado direto do GitHub, um site onde desenvolvedores disponibilizam seus projetos. O nome é X360 Mobile, e a primeira versão pública, a 0.5, saiu em 31 de maio.",
+    "Ele é baseado no Xenia Canary, um dos projetos mais conhecidos de emulação de Xbox 360 no PC. Antes de abrir para todo mundo, o programa passou por um teste fechado com alguns youtubers. E é bom entender o estágio: a versão ainda é de testes, chamada de alpha ou beta dependendo de quem noticiou.",
+    "Os desenvolvedores dizem ter testado mais de 340 jogos, com cerca de 43% classificados como jogáveis. É bastante coisa para um começo, mas não é a biblioteca inteira, nem a maioria. Entre os nomes citados estão Gears of War, Forza Horizon, Dead Space 2 e vários títulos da Xbox Live Arcade.",
+    "O Android Authority fez um teste num Galaxy S25 Ultra e mostrou bem a variação. Call of Duty 2 rodou em torno de 30 quadros por segundo, na maior parte do tempo liso. Skate 3 oscilou entre menos de 20 e 30. Já Trials HD ficou em câmera lenta. Dois desses jogos ainda deram tela preta antes de funcionar depois de reiniciar.",
+    "Não é qualquer aparelho que aguenta. O mínimo informado é Android 12, um Snapdragon com Vulkan 1.3, do 860 para cima, e 6 GB de RAM. O recomendado é um Snapdragon 8 Gen 1 ou melhor, com pelo menos 8 GB. Celulares com GPU Mali, intermediários e modelos antigos podem sofrer.",
+    "Em recursos, ele organiza a biblioteca sozinho, aceita controle por Bluetooth ou USB, permite perfil de configuração por jogo e trabalha com os drivers Turnip. Um controle faz muita diferença aqui, porque encarar jogo de 360 só na tela de toque é pedir para passar raiva.",
+    "Também é importante avisar: o uso não é oficial, e você precisa ter a imagem do jogo que quer rodar, o arquivo ISO ou XEX, tirada de uma cópia sua. O emulador não vem com jogos.",
+    "Tem mais um ponto de atenção. O código do programa é fechado, e a equipe diz que isso evita cópias maliciosas e APKs falsos. O Android Authority, por outro lado, recomendou esperar um pouco e, se for instalar, não usar um aparelho com contas sensíveis. O app pede acesso total aos arquivos, então eu levaria esse conselho a sério.",
+    "Mesmo com as ressalvas, o que vi está rodando muito bem para uma primeira versão. Há poucos anos, ninguém colocaria um console desse porte no bolso, e agora já dá para brincar com uma parte do catálogo num celular forte. Aproveite, mas use com sabedoria: baixe só do endereço oficial do projeto, não espere milagre de aparelho fraco e lembre que travamento faz parte dessa fase."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "De onde vem o emulador"
+    },
+    {
+      "antes": 3,
+      "texto": "Quantos jogos rodam"
+    },
+    {
+      "antes": 5,
+      "texto": "O que o celular precisa ter"
+    },
+    {
+      "antes": 7,
+      "texto": "Cuidados antes de instalar"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

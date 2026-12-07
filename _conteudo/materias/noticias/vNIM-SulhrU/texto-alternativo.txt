@@ -4,3 +4,6 @@
 
 Card.png: Personagens redondos e coloridos escalando uma montanha ao pôr do sol, com a logo de Peak. Texto na arte: "BORA ESCALAR".
 Thumb.png: Personagens redondos e coloridos escalando uma montanha ao pôr do sol, com a logo de Peak. Texto na arte: "BORA ESCALAR".
+img-1_store.steampowered.com.jpg: Quatro escoteiros de Peak na praia, diante do avião caído que solta fumaça.
+img-2_store.steampowered.com.jpg: Visão em primeira pessoa em Peak: do alto de uma rocha, o jogador vê um companheiro subindo por uma corda amarrada, perto de um veio de lava. Texto na imagem: "ROPE".
+img-3_store.steampowered.com.jpg: Grupo de escoteiros de Peak atravessando uma ponte de cordas entre árvores gigantes.

@@ -4,3 +4,6 @@
 
 Card.png: Mulher de cabelo longo e escuro, sorrindo, de blusa estampada, sobre um fundo cinza e roxo, com a logo do Xbox. Texto na arte: "XBOX VIVE?".
 thumb.png: Mulher de cabelo longo e escuro, sorrindo, de blusa estampada, sobre um fundo cinza e roxo, com a logo do Xbox. Texto na arte: "XBOX VIVE?".
+img-1_news.microsoft.com.jpg: Asha Sharma sorrindo, de jaqueta verde, apoiada em uma mesa de madeira em um escritório.
+img-2_store.steampowered.com.jpg: Soldados de armadura atiram numa batalha em uma rua em chamas em Gears of War: E-Day.
+img-3_store.steampowered.com.jpg: Ilha de blocos com um grande portal luminoso e heróis explorando em Minecraft Dungeons II.

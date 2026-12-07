@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-07-11",
   "titulo": "Sony vai fechar as lojas digitais do PS3 e do PS Vita",
-  "resumo": "A Sony anunciou o fechamento escalonado das lojas do PS3 e do PS Vita. Quem já comprou continua podendo baixar os jogos.",
+  "resumo": "A Sony vai fechar as lojas do PS3 e do PS Vita até julho de 2027. O que me preocupa são os jogos que nunca ganharam outra versão.",
   "tags": [
     "PlayStation 3"
   ],
@@ -16,12 +16,41 @@
     {
       "nome": "TheSixthAxis",
       "url": "https://www.thesixthaxis.com/2026/07/01/sony-is-closing-the-ps3-and-vita-ps-store-again/"
+    },
+    {
+      "nome": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/07/01/an-update-on-playstation-store-for-ps3-and-ps-vita/"
     }
   ],
   "corpo": [
-    "A Sony anunciou em 1º de julho de 2026 o fechamento escalonado das lojas digitais do PlayStation 3 e do PS Vita. México, Honduras e Nicarágua perdem a loja do PS3 a partir de agosto de 2026, e outros países da América Latina e do Oriente Médio, a partir do fim de 2026. Nos demais países, as lojas do PS3 e do Vita fecham em julho de 2027.",
-    "As fontes consultadas não citam o Brasil por nome, e eu digo que a loja do PS3 fecha por aqui ainda este ano e a do Vita em 2027. Depois do fechamento, não será possível comprar mais nada, mas quem já comprou um jogo continuará podendo baixá-lo; afirmo que a Sony garante esse acesso por tempo indeterminado.",
-    "A Sony cita o processamento de pagamentos: segundo a empresa, as lojas precisam seguir padrões atualizados, que o PS3 e o Vita não suportam mais. Ela já havia tentado fechar essas lojas em 2021 e recuou depois da reação dos jogadores.",
-    "O problema, aponto, são os jogos que nunca ganharam versão remasterizada ou remake no PS4 ou no PS5: quem nunca jogou essas obras da loja do PS3 perde a chance de comprá-las."
-  ]
+    "O que mais me incomoda no fim das lojas do PS3 e do PS Vita não é o videogame antigo ficar sem vitrine. É pensar nos jogos que nunca ganharam remaster nem remake no PS4 ou no PS5. Para quem não jogou essas obras, a porta está se fechando, e não há garantia de que outra vá se abrir.",
+    "A Sony anunciou o encerramento em 1º de julho de 2026, num texto publicado no PlayStation Blog. A própria empresa reconhece que a notícia pode decepcionar quem ainda usa os dois aparelhos, depois de quase vinte anos de apoio à geração do PS3.",
+    "O fechamento é em etapas. México, Honduras e Nicarágua perdem a loja do PS3 a partir de agosto de 2026. Outros países da América Latina e do Oriente Médio entram a partir do fim de 2026. Em todos os demais, as lojas do PS3 e do Vita fecham em julho de 2027.",
+    "A Sony não cita o Brasil pelo nome. A minha leitura é que a loja do PS3 deve fechar por aqui ainda este ano, junto com o grupo da América Latina, e a do Vita em 2027. Quem pretende comprar alguma coisa não deveria deixar para depois, justamente por causa dessa incerteza.",
+    "Depois da data, não será mais possível comprar nada novo nesses consoles. A boa notícia é que o conteúdo já comprado continua disponível para download. A empresa fala em manter isso num futuro previsível, sem dizer até quando. Eu não leria essa frase como promessa eterna.",
+    "Por isso, se você tem jogos digitais antigos na conta, vale conferir a biblioteca e baixar o que for importante. É um cuidado simples, e ninguém quer descobrir tarde demais que ficou faltando aquele título favorito no HD.",
+    "A justificativa é o processamento de pagamentos. A loja está sendo atualizada para os padrões atuais de comércio, e o PS3 e o Vita não conseguem acompanhar no nível exigido. A Sony também diz que precisa concentrar recursos nos aparelhos mais novos.",
+    "Não é a primeira tentativa. Em 2021, a empresa quis fechar essas lojas e voltou atrás depois da reação dos jogadores. Desta vez, o calendário está definido. Nintendo e Microsoft já encerraram vendas em sistemas antigos, então a Sony não está sozinha nesse caminho, mas isso não diminui a perda.",
+    "O anúncio veio no mesmo dia em que a Sony informou o fim da produção de discos para jogos novos a partir de janeiro de 2028. Juntando as duas notícias, fica claro por que tanta gente anda preocupada com preservação: o que só existe numa loja depende de a loja continuar aberta.",
+    "O PS3 foi a casa onde a PlayStation Store nasceu, em 2006, e teve muita coisa que nunca saiu dali. Eu gostaria que a Sony levasse esses jogos para os consoles atuais, em relançamento ou catálogo. Enquanto isso não acontece, quem nunca jogou vai perdendo a chance de comprar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "O calendário do fechamento"
+    },
+    {
+      "antes": 5,
+      "texto": "O que acontece com as compras"
+    },
+    {
+      "antes": 7,
+      "texto": "O motivo da Sony"
+    },
+    {
+      "antes": 9,
+      "texto": "Os jogos que ficam presos"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

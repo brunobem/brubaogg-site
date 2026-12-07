@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-19",
   "titulo": "Resident Evil Requiem quase foi um jogo online",
-  "resumo": "O diretor Koshi Nakanishi contou que Requiem começou como um Resident Evil online, mas uma pesquisa interna foi desfavorável. Acho que foi decisão medida.",
+  "resumo": "O diretor Koshi Nakanishi contou que Requiem começou como um Resident Evil online. A ideia caiu, e para mim a Capcom mediu o risco e voltou ao que funciona.",
   "tags": [
     "Resident Evil Requiem"
   ],
@@ -18,14 +18,34 @@
       "url": "https://bloody-disgusting.com/video-games/3886066/early-resident-evil-requiem-concept-was-an-online-game/"
     },
     {
-      "nome": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Resident_Evil_Requiem"
+      "nome": "Game Developer",
+      "url": "https://www.gamedeveloper.com/business/resident-evil-requiem-has-sold-over-8m-units"
     }
   ],
   "corpo": [
-    "Resident Evil Requiem quase foi um jogo online. Quem contou foi Koshi Nakanishi, diretor do jogo, no livro Biohazard 30th Special Mook, da Nikkei, em notícia de 9 de outubro de 2026 repercutida pelo Flow Games. Nakanishi contou que a ideia inicial era fazer Requiem como uma experiência online. Uma pesquisa interna deu resultado desfavorável, e a equipe resolveu priorizar o horror e deixar o online de lado.",
-    "Nakanishi chamou o processo de tentativa e erro contínuo, e a notícia não detalha o que a pesquisa media nem por que o resultado foi desfavorável. Um rumor do leaker Dusk Golem diz que o projeto começou em 2017 como multiplayer de mundo aberto, mas a Capcom não confirmou isso. Requiem saiu em fevereiro de 2026 só com campanha single player, com a história de Grace e Leon, e foi muito bem recebido.",
-    "Acho estranho tentarem fazer um Resident Evil online, já que a série sempre foi single player. Vejo um movimento das empresas atrás de jogos online e live service, para vender skins e monetizar, saindo da experiência de história. Já está provado que um ótimo single player vende e dá lucro, mas o potencial do online é exponencialmente maior.",
-    "Para mim, a fala do diretor é um jeito bem político de explicar a decisão. Empresa mede risco: na minha leitura, a Capcom fez a conta, viu que o online não daria o retorno esperado e voltou ao que sempre funcionou. Que o online ia fracassar é leitura minha, e a notícia não afirma isso."
-  ]
+    "Imaginar um Resident Evil Requiem com lobby, partida com desconhecidos e loja de skins me dá um certo arrepio, e não do tipo que a série costuma dar. Pois essa possibilidade existiu. Koshi Nakanishi, diretor do jogo, contou no livro Biohazard 30th Special Mook, da Nikkei, que a ideia inicial era desenvolver Requiem como um jogo online.",
+    "Ele descreveu o desenvolvimento como um processo contínuo de tentativa e erro. Segundo o relato do Flow Games, uma pesquisa interna voltou com resultado desfavorável, e a equipe decidiu priorizar o terror e deixar o online de lado. A notícia não detalha o que exatamente essa pesquisa mediu.",
+    "Não é a primeira vez que o assunto aparece. Em junho de 2025, antes de o jogo sair, Nakanishi já tinha falado num vídeo da Capcom que a equipe passou um tempo experimentando um Resident Evil online e também um de mundo aberto. Na época, ele disse que havia conceitos interessantes, mas que perceberam que aquilo não era o que os fãs queriam ver ou jogar.",
+    "Existe ainda um rumor do leaker Dusk Golem de que o nono jogo teria começado em 2017 como um multiplayer de mundo aberto. Isso eu trato como rumor, porque a Capcom não confirmou essa data.",
+    "O Requiem que chegou em fevereiro de 2026 é outra coisa: campanha só para um jogador, com a história de Grace Ashcroft e Leon S. Kennedy, e foi muito elogiado. O foco no medo, que o diretor liga ao Resident Evil 7, ficou no centro.",
+    "E vendeu muito. Nos resultados do trimestre encerrado em junho de 2026, a Capcom informou mais de 8 milhões de unidades. É difícil olhar para esse número e achar que a troca de rumo foi um mau negócio.",
+    "Acho estranho terem tentado fazer um Resident Evil online, já que o coração da série sempre foi a campanha de história. Terror funciona quando você está sozinho no corredor, contando munição, sem saber o que tem atrás da porta. Com três pessoas conversando no microfone, o medo vai embora rápido.",
+    "Mas eu entendo de onde vem a tentação. Vejo as empresas correndo atrás de jogo online e de serviço, para vender skin e continuar monetizando por anos, e se afastando da experiência de história. Já está provado que um ótimo single player vende e dá lucro, só que o potencial de faturamento do online é muito maior quando dá certo. O difícil é justamente dar certo.",
+    "Para mim, a fala do diretor é um jeito bem político de explicar a decisão. Empresa mede risco. Na minha leitura, a Capcom fez a conta, viu que o online não daria o retorno esperado e voltou ao que sempre funcionou. Que o projeto ia fracassar é interpretação minha, ninguém afirmou isso. De qualquer forma, fico feliz que o jogo de história foi o que saiu."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que o diretor contou"
+    },
+    {
+      "antes": 5,
+      "texto": "O jogo que realmente saiu"
+    },
+    {
+      "antes": 7,
+      "texto": "Minha opinião sobre o online"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

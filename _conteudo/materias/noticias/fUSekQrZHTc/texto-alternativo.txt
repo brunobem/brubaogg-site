@@ -4,3 +4,6 @@
 
 Card.png: Jason, de GTA 6, de boné virado para trás, dentro de um carro, com Lucia de perfil ao fundo, e a logo do jogo. Texto na arte: "ARTHUR???".
 Thumb.png: Jason, de GTA 6, de boné virado para trás, dentro de um carro, com Lucia de perfil ao fundo, e a logo do jogo. Texto na arte: "ARTHUR???".
+img-1_rockstargames.com.jpg: Jason de capuz e boné, segurando um fuzil em um local escuro com luz esverdeada, em GTA 6.
+img-2_rockstargames.com.jpg: Jason pescando em um barco, com outro homem olhando por binóculos ao fundo, em GTA 6.
+img-3_rockstargames.com.jpg: Jason mira com um fuzil à noite, com os prédios iluminados de Vice City ao fundo, em GTA 6.

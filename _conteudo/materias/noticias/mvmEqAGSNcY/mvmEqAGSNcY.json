@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-03-17",
   "titulo": "Fortnite: Salve o Mundo vira gratuito em 16 de abril",
-  "resumo": "A Epic tornou o modo Salve o Mundo, de Fortnite, gratuito em 16 de abril de 2026, com estreia no Switch 2.",
+  "resumo": "Salve o Mundo, o Fortnite original, vira gratuito em 16 de abril. Recomendo: jogar com amigos contra hordas de zumbis é muito legal.",
   "tags": [
     "Fortnite"
   ],
@@ -18,17 +18,38 @@
       "url": "https://www.gamedeveloper.com/business/fortnite-save-the-world-goes-free-to-play"
     },
     {
-      "nome": "The Sixth Axis",
-      "url": "https://www.thesixthaxis.com/2026/04/16/fortnite-save-the-world-is-now-free-to-play-and-on-switch-2-for-the-first-time/"
-    },
-    {
       "nome": "Full Cleared",
       "url": "https://fullcleared.com/news/the-original-fortnite-mode-is-going-free-to-play/"
     }
   ],
   "corpo": [
-    "A Epic Games tornou o Salve o Mundo (Save the World), o modo cooperativo original de Fortnite, gratuito em 16 de abril de 2026, quase uma década depois do lançamento em acesso antecipado pago, em 2017. A mudança foi anunciada em março, e o modo estreou no Switch 2 ao mesmo tempo. Ele está em PS4, PS5, Xbox One, Xbox Series, Switch 2 e PC, mas não em celulares nem no Switch original.",
-    "No Salve o Mundo, os jogadores se juntam para coletar recursos, construir fortes e defesas e enfrentar hordas de inimigos parecidos com zumbis, em missões cooperativas. Quem pagou antes, os fundadores, continua ganhando V-Bucks por missões diárias e outras atividades. A Epic abriu pré-registro com recompensas por metas de 300 mil, 700 mil e 1 milhão de inscrições, e, depois do lançamento, uma missão cruzada ligou o modo ao Battle Royale.",
-    "Lembro que o Fortnite começou como um jogo contra hordas, em que se mata zumbis com amigos e se constrói uma base, e que esse jogo era pago antes de a Epic abrir o Battle Royale. É muito legal jogar com amigos contra hordas de zumbis, e recomendo o modo."
-  ]
+    "Muita gente que joga Fortnite hoje não faz ideia de que ele nasceu como um jogo de sobreviver a zumbis. Antes da ilha, do ônibus e das skins de todo mundo, a proposta era juntar os amigos, levantar uma base e segurar as hordas. Eu lembro disso, e por isso achei ótimo saber que essa parte do jogo vai abrir para todo mundo.",
+    "A Epic Games anunciou em 11 de março que o modo Salve o Mundo vira gratuito em 16 de abril. Ele entrou em acesso antecipado pago em 2017, saiu desse estágio em 2020 e continuou sendo cobrado. Enquanto isso, o Battle Royale, de graça, virou o fenômeno que a gente conhece e levou a maior parte da atenção da empresa.",
+    "No Salve o Mundo a briga é contra o jogo, não contra outros jogadores. A equipe coleta recursos, constrói fortes e armadilhas e defende o objetivo enquanto ondas de monstros parecidos com zumbis atacam. A construção, que no Battle Royale virou disputa de reflexo, aqui serve para planejar a defesa com calma e dividir tarefas.",
+    "A versão gratuita chega a PS4, PS5, Xbox One, Xbox Series, Xbox Cloud Gaming, Switch 2, PC, GeForce Now e Amazon Luna. A entrada no Switch 2 é novidade. Ficam de fora celulares, tablets e o primeiro Switch, então quem só joga no telefone não vai conseguir aproveitar dessa vez.",
+    "A Epic abriu um pré-registro com prêmios por metas da comunidade. Com 300 mil inscrições sai um estandarte da Jess, com 700 mil vem um spray de construção do Kyle e com 1 milhão libera um herói, o Snowstrike. Quem se registrar antes de 16 de abril leva tudo o que for desbloqueado, mesmo que entre depois de a meta já ter sido batida.",
+    "Para quem pagou lá atrás, a venda do modo foi pausada em 11 de março, por causa da transição. Os fundadores continuam ganhando V-Bucks com missões diárias, alertas de missão e defesas do abrigo, e quem já jogava recebe um pacote de itens como agradecimento pelos nove anos segurando a horda.",
+    "O momento chama atenção. Um dia antes, a Epic tinha avisado que os V-Bucks vão render menos pelo mesmo dinheiro a partir de 19 de março, para ajudar a pagar as contas. Eu vejo o modo gratuito como um agrado que cai bem nessa hora, embora a empresa não tenha ligado uma coisa à outra.",
+    "Também acho uma boa chance para quem cansou de ser eliminado no Battle Royale por um moleque que constrói um prédio em dois segundos. No cooperativo dá para aprender no seu ritmo, conversar com o time e curtir o jogo sem aquela pressão de ser o último vivo.",
+    "Eu recomendo o modo. Jogar com amigos contra hordas de zumbis, montando a base juntos e vendo se ela aguenta, é muito legal, e agora não custa nada para testar. Se você tem um grupo parado procurando o que jogar, esse é um bom motivo para marcar a noite de 16 de abril."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O Fortnite original"
+    },
+    {
+      "antes": 4,
+      "texto": "Plataformas e recompensas"
+    },
+    {
+      "antes": 6,
+      "texto": "Fundadores e V-Bucks"
+    },
+    {
+      "antes": 8,
+      "texto": "Por que eu recomendo"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

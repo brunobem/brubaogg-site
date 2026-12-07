@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-05-27",
   "titulo": "Darksiders Warmastered: grátis no Xbox, US$ 10 no PS5",
-  "resumo": "A THQ Nordic lançou o Darksiders Warmastered Edition em 19 de maio de 2026, com upgrade grátis no Xbox e pago no PlayStation.",
+  "resumo": "Darksiders Warmastered chegou ao PS5 e Xbox Series: upgrade grátis no Xbox e US$ 9,99 no PlayStation. Para mim, quem tem PS4 sai perdendo.",
   "tags": [
     "Darksiders"
   ],
@@ -27,8 +27,33 @@
     }
   ],
   "corpo": [
-    "A THQ Nordic lançou em 19 de maio de 2026 o Darksiders Warmastered Edition para PS5 e Xbox Series. Quem tem a versão de Xbox One recebe o upgrade para o Xbox Series de graça, enquanto quem tem a versão de PS4 paga US$ 9,99 pelo upgrade para o PS5. O preço das versões de nova geração é de US$ 29,99.",
-    "Segundo a cobertura, a diferença se explica em parte pelo preço: a versão de Xbox One subiu de US$ 19,99 para US$ 29,99, o que na prática paga a compensação do upgrade gratuito, enquanto a versão de PS4 continua a US$ 19,99. A THQ Nordic não explicou por que o upgrade do PS5 é pago. A decisão é da publicadora, e as fontes consultadas não a ligam à Sony.",
-    "Digo que a Sony tem uma política de preço muito restritiva e me pergunto se há ordens da alta cúpula da empresa; para mim, o caso resume que no Xbox o upgrade chegou de graça e, para a Sony, é preciso pagar. Descrevo Darksiders como um jogo antigo, com lore baseada no catolicismo e no Evangelho, parecida com a de God of War, em que o jogador controla um dos cavaleiros do Apocalipse, dependendo do jogo."
-  ]
+    "O mesmo jogo, a mesma melhoria, o mesmo dia de lançamento, e só um lado paga. Foi isso que me chamou a atenção no Darksiders Warmastered Edition: quem tem a versão de Xbox One recebe o upgrade para o Xbox Series sem gastar nada, enquanto quem tem a versão de PS4 precisa pagar US$ 9,99 para levar o jogo ao PS5. É o tipo de diferença pequena no valor que incomoda bastante no princípio.",
+    "A THQ Nordic lançou essa versão em 19 de maio de 2026 para PS5 e Xbox Series X|S. O pacote traz renderização nativa em 4K, 60 quadros por segundo estáveis e um modo foto. A cobertura também cita cenas renderizadas novamente e sombras melhores.",
+    "Vale lembrar que não estamos falando de um jogo novo. Darksiders saiu originalmente há 16 anos, na época do PS3 e do Xbox 360, e a edição Warmastered, de 2016, já era uma remasterização. Ou seja, o upgrade é uma melhoria em cima de uma melhoria, e é aí que a cobrança fica ainda mais difícil de engolir.",
+    "Quem compra do zero paga US$ 29,99 tanto no PS5 quanto no Xbox Series. A diferença está nas versões antigas. No PlayStation, a de PS4 continua à venda por US$ 19,99, e quem quiser subir para o PS5 paga os US$ 9,99 depois. No Xbox, a versão de Xbox One subiu de US$ 19,99 para US$ 29,99.",
+    "Isso explica boa parte da história. Para quem ainda não tinha o jogo, os US$ 10 a mais já estão embutidos no preço do Xbox, e o upgrade gratuito sai dessa conta. Quem sai na vantagem de verdade é quem comprou a versão de Xbox One antes do aumento. E quem fica no prejuízo é o dono da versão de PS4, que, se não pagar, segue rodando a versão antiga no PS5, sem o 4K novo.",
+    "A THQ Nordic não explicou por que um upgrade é grátis e o outro não, e as fontes que li não colocam a decisão na conta da Sony. Oficialmente, quem anunciou os preços foi a publicadora. Mesmo assim, eu acho que a Sony tem uma política de preço muito restritiva, e fico me perguntando se existe alguma ordem da alta cúpula da empresa por trás desse tipo de coisa. É só uma desconfiança minha, não uma informação confirmada.",
+    "O resumo, para mim, é simples: no Xbox o upgrade chegou de graça, e no PlayStation é preciso pagar. Quando a mudança é basicamente resolução, fluidez e um modo foto, eu entendo muito bem quem se sente passado para trás.",
+    "Para quem nunca jogou, Darksiders é um jogo antigo com uma proposta que chama atenção. A lore é baseada no catolicismo e no Evangelho, com uma pegada parecida com a de God of War, e o jogador controla um dos cavaleiros do Apocalipse, que muda dependendo do jogo da série. Neste primeiro, o protagonista é War, em uma aventura que mistura combate pesado, quebra-cabeças, exploração e um visual inspirado em quadrinhos.",
+    "Se você vai entrar agora e não tem nenhuma versão antiga, a discussão do upgrade nem te afeta, porque o preço de entrada é igual nos dois consoles. A briga é de quem já tinha o jogo na biblioteca."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a THQ Nordic lançou"
+    },
+    {
+      "antes": 4,
+      "texto": "A conta dos preços"
+    },
+    {
+      "antes": 6,
+      "texto": "Por que o PlayStation paga"
+    },
+    {
+      "antes": 8,
+      "texto": "Um jogo que vale conhecer"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

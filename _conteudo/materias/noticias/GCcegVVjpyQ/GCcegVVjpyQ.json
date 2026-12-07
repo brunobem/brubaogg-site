@@ -4,7 +4,7 @@
   "publicado": "2026-11-03",
   "publicar_em": "2026-11-03T15:00:00-03:00",
   "titulo": "Modern Warfare 4 volta à boa forma segundo a crítica",
-  "resumo": "A campanha de Modern Warfare 4 levou nota 9 na review da Flow Games, e o jogo ficou entre 84 e 86 no Metacritic. Quero entender o que o público espera.",
+  "resumo": "Modern Warfare 4 levou 86 no Metacritic do PC e 9 na campanha pela Flow Games. Depois do Black Ops 7, quero entender o que o público espera.",
   "tags": [
     "Call of Duty: Modern Warfare 4"
   ],
@@ -24,9 +24,33 @@
     }
   ],
   "corpo": [
-    "Call of Duty: Modern Warfare 4 saiu em 23 de outubro de 2026 para PS5, Xbox Series, Switch 2 e PC, pela Infinity Ward. A review da Flow Games, focada na campanha, deu nota 9 e disse que a série voltou à boa forma. A história mostra uma invasão da Coreia do Sul pela Coreia do Norte, com o Capitão Price atrás do ministro da Defesa russo, vivido por Mads Mikkelsen. A campanha dura de 6 a 8 horas e tem missões variadas.",
-    "Entre as críticas estão a falta de troféu de platina e o quarto episódio da história tratado como DLC. A recepção geral é boa: o Metacritic ficou entre 84 e 86, conforme a plataforma, e o OpenCritic em torno de 85, com todos os críticos recomendando o jogo.",
-    "O contraste é o Black Ops 7, de 2025, que tem nota 65 no Metacritic e menos de 40% de avaliações positivas na Steam. O diretor de marketing da Activision, Tyler Bahl, admitiu que a empresa não ficou feliz com todos os aspectos do jogo do ano passado e que ouviu o feedback. A Activision descreve o Modern Warfare 4 como um retorno ao jogo de tiro militar realista.",
-    "Para mim, o interessante é entender a expectativa do público. Entra jogo, sai jogo, e sempre tem gente frustrada com a história, a gameplay ou a guerra, e muita gente não gostou do Black Ops 7. Minha percepção, sem dado específico do Brasil, é que aqui existe uma base grande que não curte nada muito tecnológico ou futurista. Também tenho curiosidade sobre quanto o público gosta da campanha e não só do modo aberto, o Warzone, que acho que é o mais jogado."
-  ]
+    "Todo ano sai um Call of Duty, e todo ano tem gente frustrada: é a história, é a gameplay, é o tipo de guerra. Por isso, mais do que a nota, o que me interessa no Modern Warfare 4 é entender o que o público quer da série. Pela primeira leva da crítica, a Infinity Ward acertou a mão desta vez.",
+    "O jogo saiu em 23 de outubro de 2026 para PS5, Xbox Series X|S, Switch 2 e PC. No levantamento do GamerFuzion, feito no dia do lançamento, a versão de PC tinha 86 no Metacritic, com 14 análises, todas positivas. No OpenCritic, a média era 85, com 100% dos críticos recomendando. São números que ainda podem mudar, e as versões de console ainda não tinham nota no Metacritic.",
+    "A Flow Games, avaliando só a campanha, deu nota 9 e disse que a franquia voltou à boa forma. A história parte de uma invasão da Coreia do Sul pela Coreia do Norte, com o Capitão Price caçando o ministro da Defesa russo, vivido por Mads Mikkelsen. A campanha leva de 6 a 8 horas, e o elogio vai para a variedade: perseguição, direção em alta velocidade, infiltração furtiva e combate corpo a corpo.",
+    "A análise também destaca o peso maior na movimentação, mais pé no chão e sem aquela sensação de mochila a jato, além de um visual que impressiona. Do outro lado, o autor reclamou da falta de troféu de platina e de o episódio entrar na coleção Modern Warfare como se fosse DLC.",
+    "No pacote completo, o GamerFuzion mostra elogios ao DMZ, principalmente ao mapa Hajin, e ao multiplayer. As reclamações passam por pareamento, pontos de renascimento, o DMZ ter deixado de ser gratuito e a vantagem dada a quem compra a edição Vault. Na Steam, 88% das 3.150 análises em inglês eram positivas.",
+    "Essa recepção pesa ainda mais por causa do Black Ops 7, de 2025. Para a Flow Games, o multiplayer e os zumbis dele tinham qualidades, mas a campanha foi um fracasso. E a própria Activision reconheceu o problema: em entrevista ao The Game Business, repercutida pelo Windows Central, o diretor de marketing Tyler Bahl disse que a empresa não ficou feliz com todos os aspectos do jogo do ano passado e que ouviu o feedback.",
+    "A resposta, segundo ele, é voltar ao tiro militar realista, cinematográfico e autêntico. Bahl ainda disse que, mesmo vendendo bem, se as pessoas não gostarem do jogo, a equipe terá errado. É uma boa promessa, que eu quero ver valendo na prática.",
+    "Muita gente não gostou do Black Ops 7, e a minha percepção, sem nenhum dado específico do Brasil, é que aqui existe uma base grande que não curte nada muito tecnológico ou futurista. Para esse pessoal, o pé no chão deve cair bem.",
+    "Também tenho curiosidade de saber quanto o público realmente liga para a campanha. Acho que o modo aberto, o Warzone, é o mais jogado, então uma campanha excelente pode não ser o que segura a galera no jogo."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "As notas da crítica"
+    },
+    {
+      "antes": 4,
+      "texto": "Elogios e reclamações"
+    },
+    {
+      "antes": 6,
+      "texto": "O peso do Black Ops 7"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu quero entender"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

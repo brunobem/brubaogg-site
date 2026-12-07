@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-04-10",
   "titulo": "TFT Set 17, Space Gods, acaba com o carrossel",
-  "resumo": "O Set 17 de Teamfight Tactics, Space Gods, entrou no ar em 15 de abril de 2026 e troca o carrossel pelo Reino dos Deuses.",
+  "resumo": "O Set 17 de TFT, Space Gods, chega em 15 de abril e troca o carrossel pelo Reino dos Deuses. Gostei da volta de vários campeões.",
   "tags": [
     "Teamfight Tactics"
   ],
@@ -14,21 +14,38 @@
       "url": "https://www.invenglobal.com/articles/20370/teamfight-tactics-reveals-set-17-space-gods"
     },
     {
-      "nome": "Mobalytics",
-      "url": "https://mobalytics.gg/tft/guides/set-17-reveal-space-gods"
-    },
-    {
-      "nome": "Insider Gaming",
-      "url": "https://insider-gaming.com/tft-space-gods-set-17/"
-    },
-    {
-      "nome": "Esports.gg",
-      "url": "https://esports.gg/news/teamfight-tactics/tft-set-17-space-gods-now-live-tft-set-17-1-patch-notes-and-details/"
+      "nome": "Riot Games",
+      "url": "https://teamfighttactics.leagueoflegends.com/en-us/news/game-updates/tft-set-17-space-gods-overview/"
     }
   ],
   "corpo": [
-    "O Set 17 de Teamfight Tactics, Space Gods, entrou no ar em 15 de abril de 2026 e acaba com o carrossel clássico. No lugar, entra o Reino dos Deuses (Realm of the Gods): em cada partida, dois deuses são sorteados, e, no meio dos estágios, o jogador volta ao reino para escolher uma oferenda de cada um, em vez de escolher campeões e itens em uma roda compartilhada.",
-    "Os deuses são Soraka (das Estrelas), Yasuo (do Abismo), Ahri (da Opulência), Thresh (dos Pactos), Kayle (da Ordem), Varus (do Amor), Evelynn (da Tentação), Ekko (do Tempo) e Aurelion Sol (das Maravilhas). Voltam campeões queridos pelos fãs, como Master Yi, Pyke e Maokai, e Fiora, Shen, Vex, Graves e Blitzcrank estreiam como campeões de custo cinco pela primeira vez. Um aumento de herói dá acesso a Zed, um campeão de custo cinco que se clona infinitamente.",
-    "Destaco o retorno de vários personagens que o TFT não via havia muito tempo e a mudança mecânica: sem o carrossel, o jogador passa a escolher oferendas de dois deuses sorteados, que dão benefícios durante a partida. Pelo que entendi, nos estágios 2, 3 e 4 a dinâmica funciona de forma diferente, e os jogadores escolhem a oferenda divina já no estágio 4-7."
-  ]
+    "Correr em roda atrás de um item sempre foi uma das cenas mais características do Teamfight Tactics, e é justamente ela que vai embora. O Set 17, Space Gods, chega em 15 de abril de 2026, com o patch 17.1, e pela primeira vez na história do jogo o carrossel dá lugar a outra mecânica. Para mim, essa é a mudança que realmente muda o jeito de pensar a partida.",
+    "A novidade se chama Reino dos Deuses (Realm of the Gods). Em vez de escolher campeões e itens em uma roda dividida com os adversários, você vê dois deuses sorteados e pega a oferenda de um deles. Depois, o Pengu oferece um segundo agrado, mais fraco. Toda oferenda divina vem com um componente de item, então ninguém fica sem.",
+    "Pelo que entendi, vale a pena criar fidelidade. Quem escolhe o mesmo deus mais de uma vez no começo e no meio do jogo se alinha a ele e, no estágio 4-7, recebe uma bênção própria, em uma escolha parecida com a do Dragão do Tesouro de Dragonlands. Depois disso, o deus ainda entrega recompensas de tempos em tempos até o fim.",
+    "São nove: Soraka, Yasuo, Ahri, Thresh, Kayle, Varus, Evelynn, Ekko e Aurelion Sol. Cada um puxa para um lado. Soraka ajuda com vida, Ahri com ouro, Kayle com itens, Varus com campeões, Yasuo fortalece casas do tabuleiro, Evelynn cobra um risco em troca de prêmios melhores e Aurelion Sol pede que você complete missões. Como só dois aparecem por partida, o plano precisa se adaptar.",
+    "Uma dúvida que eu teria é sobre quem está perdendo, porque o carrossel dava a vez primeiro para quem tinha menos vida. A Riot manteve essa ideia de recuperação: a oferta do Pengu é ajustada conforme a sua vida em relação aos outros jogadores.",
+    "Outra coisa que destaco é o retorno de personagens que o TFT não via havia um bom tempo, como Master Yi, Pyke e Maokai. Entre as unidades de custo cinco, Fiora, Shen, Vex, Graves e Blitzcrank aparecem nesse nível pela primeira vez. E um dos aumentos de herói libera o Zed como um custo cinco que se clona sem limite, algo que quero muito ver funcionando.",
+    "Nos traços, tem de tudo um pouco. Anima recompensa sequência de derrotas, Dark Star cria um buraco negro que engole inimigos com pouca vida, Mecha transforma unidades em uma forma mais forte e Stargazer muda a constelação do tabuleiro a cada jogo. São cerca de 40 aumentos novos, sendo oito de herói.",
+    "Para quem gosta de cosmético, chegam Chibis como Xayah e Syndra, versões Unbound de Katarina e Mordekaiser e uma arena nova. O conjunto já passou pelo servidor de testes a partir de 31 de março.",
+    "Todo mundo vai ter que reaprender o ritmo das primeiras rodadas, e acho isso bom. Trocar uma mecânica tão antiga é arriscado, mas dá cara de jogo novo para um set, e a escolha entre deuses promete decisões mais interessantes do que correr atrás do que sobrou na roda."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O Reino dos Deuses"
+    },
+    {
+      "antes": 4,
+      "texto": "Quem são os deuses"
+    },
+    {
+      "antes": 6,
+      "texto": "Campeões que voltam e estreiam"
+    },
+    {
+      "antes": 8,
+      "texto": "Traços, aumentos e visuais"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

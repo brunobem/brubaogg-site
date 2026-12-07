@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-09",
   "titulo": "171, o GTA brasileiro, é adiado para 2027",
-  "resumo": "A Betagames adiou o 171 para 2027 e confirmou a morte do cofundador Diogo Moraes. Lembro a longa trajetória do jogo.",
+  "resumo": "A Betagames adiou o 171 para 2027 e confirmou a morte de Diogo Moraes. Para mim, é hora de apoiar a equipe e a família.",
   "tags": [
     "171"
   ],
@@ -27,8 +27,33 @@
     }
   ],
   "corpo": [
-    "A Betagames Group adiou o lançamento da versão completa de 171, o chamado GTA brasileiro, de 2026 para 2027, em comunicado divulgado entre 30 de setembro e 1º de outubro de 2026, conforme o veículo. Segundo a empresa, seria possível lançar em 2026, mas só retirando missões e entregando um modo história incompleto. A proximidade do lançamento de GTA 6 também pesou. O jogo segue em acesso antecipado na Steam e na Nuuvem, por R$ 59,99, sem data de lançamento definida.",
-    "No mesmo comunicado, a Betagames confirmou a morte de Diogo Moraes, um dos fundadores do estúdio, que atuava como designer e programador e participou do projeto desde o início. A causa não foi divulgada. A empresa classificou a perda como um dos momentos mais difíceis de sua história e disse que a equipe segue se dedicando a honrar a visão dele para o jogo; a morte, segundo ela, não foi o único motivo do adiamento.",
-    "Lembro que o 171 tem uma das histórias de desenvolvimento mais longas do cenário nacional: Patreon em 2015, campanhas no Catarse em 2019 e 2020 e um alfa em acesso antecipado na Steam em 2022, com vários adiamentos e muitas críticas. Para mim, a equipe foi se profissionalizando a cada comunicação, e o problema foram as promessas de data. Agora, é hora de deixar as críticas de lado e dar força à equipe e à família de Diogo."
-  ]
+    "Desta vez, falar de adiamento do 171 é diferente. É fácil olhar uma data nova e fazer piada, e muita gente fez isso com esse jogo ao longo dos anos. Só que junto do aviso veio uma notícia muito mais pesada: a equipe perdeu uma das pessoas que sonharam o projeto. Por isso, antes de qualquer cobrança, quero falar dele.",
+    "A Betagames Group confirmou a morte de Diogo Moraes, fundador do estúdio, que atuava como designer e programador e esteve em várias frentes do desenvolvimento desde o primeiro dia. A causa não foi divulgada. A empresa descreveu a perda como o momento mais difícil da sua história e disse que a equipe segue trabalhando para honrar a visão dele.",
+    "Diogo contou, em entrevista ao UOL, que a ideia nasceu dos mods de GTA San Andreas que colocavam elementos brasileiros no jogo, muito populares por aqui. Era ele quem mais conversava com a comunidade, explicando com paciência os tropeços do caminho. Quem acompanhou o 171 conhece esse jeito de mostrar o trabalho enquanto ele acontecia.",
+    "Sobre a data, a versão completa, prevista para o terceiro trimestre de 2026, ficou para 2027, sem dia marcado. O estúdio afirma que até daria para lançar agora, mas cortando missões e entregando um modo história incompleto, o que preferiu não fazer. A campanha é o coração dessa nova fase.",
+    "Outro fator é GTA 6, marcado para 19 de novembro. Várias produtoras estão mexendo no calendário, e a Betagames não quer disputar atenção em uma janela tão lotada. O comunicado veio com imagens novas, com cenas de história, personagens, chuva e áreas diferentes do mapa. E a morte de Diogo, apesar do impacto, não aparece como o único motivo da mudança.",
+    "O jogo continua disponível em acesso antecipado, e quem já comprou não perde nada. Ele está na Steam e na Nuuvem por R$ 59,99, com a cidade fictícia de Sumariti, ruas, carros e arquitetura de periferia que a gente reconhece. A versão final também foi anunciada para consoles de PlayStation, Xbox e para o Nintendo Switch.",
+    "É um dos desenvolvimentos mais longos do cenário nacional. Teve Patreon em 2015, campanhas no Catarse em 2019 e 2020 e a chegada do acesso antecipado na Steam em novembro de 2022. No meio disso, vieram adiamentos seguidos, de 2024 para 2025, depois para 2026 e agora para 2027, além de muitas críticas.",
+    "Para mim, a equipe foi se profissionalizando a cada comunicado, e o maior problema sempre foram as promessas de data. Dessa vez, o próprio estúdio reconheceu que já errou estimativas e disse que só vai anunciar o dia quando tiver segurança. Acho a melhor decisão: é preferível esperar sem prazo do que se frustrar de novo.",
+    "Fazer um jogo desse tamanho no Brasil, bancado em boa parte pela comunidade, já seria difícil em condições normais. Perder quem puxava o projeto torna tudo mais duro. Agora é hora de deixar as críticas de lado e dar força à equipe e à família do Diogo. Torço para o 171 sair do jeito que ele imaginou."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A perda de Diogo Moraes"
+    },
+    {
+      "antes": 4,
+      "texto": "Por que o jogo foi adiado"
+    },
+    {
+      "antes": 6,
+      "texto": "Uma caminhada longa"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu penso"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -3,32 +3,53 @@
   "categoria": "noticias",
   "publicado": "2026-05-02",
   "titulo": "PlayStation vai exigir verificação de idade no Brasil",
-  "resumo": "A PlayStation passou a pedir verificação de idade a contas de adultos no Brasil, por causa do ECA Digital, para comprar jogos 18+.",
+  "resumo": "A PlayStation avisou que vai exigir verificação de idade para mensagens e chat de voz. Com o ECA Digital, quero ver como isso fica no Brasil.",
   "tags": [
     "PlayStation"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "PlayStation",
-      "url": "https://www.playstation.com/pt-br/support/account/age-verification-faq/"
-    },
-    {
-      "nome": "Olhar Digital",
-      "url": "https://olhardigital.com.br/2026/06/12/games-e-consoles/playstation-exigira-verificacao-de-idade/"
-    },
-    {
-      "nome": "Canaltech",
-      "url": "https://canaltech.com.br/games/nova-exigencia-do-playstation-vai-mudar-a-forma-como-voce-compra-jogos-no-brasil/"
-    },
-    {
       "nome": "Bem Paraná",
       "url": "https://www.bemparana.com.br/noticias/parana/plataformas-de-jogos-adotam-medidas-desiguais-diante-do-eca-digital/"
+    },
+    {
+      "nome": "Game Rant",
+      "url": "https://gamerant.com/playstation-age-verification-online-features-voice-chat/"
+    },
+    {
+      "nome": "Dexerto",
+      "url": "https://www.dexerto.com/gaming/playstation-is-locking-messages-and-voice-chat-behind-age-verification-3354426/"
     }
   ],
   "corpo": [
-    "A PlayStation passou a pedir verificação de idade a contas de adultos registradas no Brasil, por causa do ECA Digital, conhecido como Lei Felca. A Sony avisou os usuários em junho de 2026 que a verificação é necessária para comprar jogos e conteúdo 18+ na PlayStation Store: quem não verificar continua jogando e pode comprar outros jogos, mas não títulos 18+. A verificação é feita uma vez por conta.",
-    "A verificação é feita pela terceirizada Yoti, por número de celular pós-pago em nome do titular, por escaneamento facial, que estima a idade pela geometria do rosto, ou por documento de identidade, com passaporte, carteira de motorista ou RG, em 3 a 6 minutos. A PlayStation recebe só o resultado, e a Yoti exclui os dados do rosto. Contas novas podem ser solicitadas durante a criação, e contas existentes, ao usar certos recursos.",
-    "Relatei em maio que a PlayStation tinha dito a veículos de imprensa que inseriria uma política de privacidade para uso de comunicação e que menores sem verificação não poderiam usar comunicação nos jogos nem nas ferramentas da PlayStation; as fontes consultadas só trazem a verificação para compras 18+. A lei é a Lei nº 15.211/25, cujos decretos de regulamentação foram assinados em março de 2026."
-  ]
+    "Quem usa o PlayStation para jogar com os amigos vai precisar provar que é adulto para continuar conversando. Esse é o ponto que mais pesa na novidade para mim, porque mexe com o chat de voz e as mensagens, que fazem parte de quase toda partida online. Jogar continua liberado, mas jogar conversando passa a depender de uma checagem.",
+    "A Sony Interactive Entertainment começou a avisar usuários em abril de 2026 de que, ainda neste ano, será necessário verificar a idade para continuar usando os recursos de comunicação do PlayStation. A empresa diz que faz isso para cumprir regulamentações no mundo todo e para criar experiências seguras e adequadas à idade para jogadores e famílias, respeitando a privacidade.",
+    "Quem não verificar, ou não conseguir verificar, fica sem mensagens e sem chat de voz no console. O restante segue funcionando: jogos, troféus e a PlayStation Store não são afetados. Segundo o aviso, é uma checagem feita uma única vez, que costuma levar poucos minutos, e dá para fazer antes de a exigência começar a valer.",
+    "Os métodos citados são três: escaneamento facial, envio de um documento oficial ou verificação pelo número de celular. A empresa não deu uma data fechada para o mundo inteiro. A informação que apareceu é que no Reino Unido e na Irlanda a exigência passa a valer em junho de 2026, e foi principalmente de lá que vieram os relatos de quem recebeu o e-mail.",
+    "Por isso é bom separar as coisas. O aviso fala em regulamentação global, mas o que li não traz o calendário nem o passo a passo específico para o Brasil. O que dá para dizer é que o país já tem uma lei que empurra as empresas nessa direção.",
+    "O ECA Digital entrou em vigor em março de 2026 e obriga empresas de tecnologia a adotar mecanismos de verificação de idade, proteção por padrão e respostas mais rápidas a conteúdo nocivo. As plataformas de jogos reagiram cada uma de um jeito. A Roblox passou a exigir verificação para acessar o chat, a Riot passou a pedir consentimento dos responsáveis para contas de menores, e a Rockstar suspendeu as vendas digitais na própria loja no Brasil.",
+    "Naquele começo, os consoles estavam se adaptando mais devagar, com Sony, Microsoft e Nintendo apoiadas nos controles parentais de sempre. Agora a PlayStation dá um passo mais direto, e olhando para a comunicação, que é justamente onde especialistas apontam boa parte do risco para crianças: as interações e o próprio chat.",
+    "Eu entendo a intenção. Proteger menor de idade em chat é algo que faz sentido, e o próprio histórico de problemas em plataformas abertas mostra por quê. O meu cuidado é com a forma. Muita gente vai torcer o nariz para mandar foto do rosto ou documento só para continuar falando com o grupo de sempre, e eu quero ver com clareza o que é guardado e por quem.",
+    "Minha dica prática é ficar de olho no e-mail e nas configurações da conta. Se o chat é parte importante do seu jogo, vale resolver a verificação com calma, antes de descobrir o bloqueio no meio de uma partida."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a Sony avisou"
+    },
+    {
+      "antes": 4,
+      "texto": "Como a verificação deve funcionar"
+    },
+    {
+      "antes": 6,
+      "texto": "O ECA Digital no Brasil"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu acho disso"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-19",
   "titulo": "Wolverine teve 35% das vendas em disco no PS5",
-  "resumo": "Segundo a Ampere, 35% das vendas de Marvel's Wolverine no PS5 em setembro foram em disco. Para mim, o fim da mídia física prejudica quem tem pouco dinheiro.",
+  "resumo": "Wolverine vendeu 35% em disco no PS5, segundo a Ampere. Não é a maioria, mas para mim o fim da mídia física pesa em quem depende de usado.",
   "tags": [
     "Marvel's Wolverine",
     "PlayStation"
@@ -15,19 +15,43 @@
       "url": "https://flowgames.gg/fim-dos-discos-wolverine-teve-35-vendas-midia-fisica/"
     },
     {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/35-of-sonys-wolverine-launch-sales-were-the-disc-version-data-suggests/"
+      "nome": "PlayStation Universe",
+      "url": "https://www.psu.com/news/marvels-wolverine-reportedly-had-35-of-its-launch-sales-from-the-physical-release/"
     },
     {
-      "nome": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/10/europe-shows-up-for-physical-games-51percent-of-wolverines-ps5-sales-for-disc-version"
+      "nome": "PlayStation.Blog",
+      "url": "https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles"
     }
   ],
   "assunto": "fim-da-midia-fisica",
   "corpo": [
-    "Marvel's Wolverine teve cerca de 35% das vendas em mídia física no PS5 em setembro de 2026, segundo estimativa da Ampere Analytics divulgada pelo The Game Business e repercutida pelo Flow Games em 9 de outubro. O jogo vendeu cerca de 2,16 milhões de cópias no mês. São dados de analistas, e não números da Sony.",
-    "Outros jogos tiveram participação parecida: Onimusha: Way of the Sword, 30%; The Blood of Dawnwalker, 36%; e Silent Hill: Townfall, 45%. A Sony disse que cerca de 82% das vendas no PlayStation são digitais, mas as fontes são diferentes, então a comparação não é direta. O Push Square aponta que, na Europa, a fatia física do Wolverine chegou a 51%.",
-    "A Sony anunciou que, a partir de janeiro de 2028, os jogos novos do PlayStation sairão só em formato digital. Não sei se o Wolverine é a métrica ideal, porque o jogo não foi tão bem recebido quanto outros da Insomniac, como o Homem-Aranha, e essa comparação é opinião minha. Ainda assim, 35% não chega à metade, o que parece corroborar a ideia de que o público prefere digital.",
-    "Para mim, o maior problema do fim do disco é o mercado de usados, que é enorme. No varejo, o jogo fica mais barato com o tempo: dá para comprar, zerar e revender, recuperando parte do que gastou, e quem compra o usado paga menos. No digital, o jogo fica preso na conta e não volta para ninguém. Sei que o disco custa mais para a empresa, mas nunca foi sobre ser melhor para ela, e sim para o consumidor."
-  ]
+    "Trinta e cinco por cento é pouco ou é muito? Fiquei olhando para esse número do Marvel's Wolverine, porque ele serve para os dois lados da briga do disco. Quem defende o digital vai dizer que a caixinha não chegou nem perto da metade. Quem gosta de mídia física vai lembrar que mais de um terço de um lançamento enorme não é coisa que se jogue fora.",
+    "O dado é da Ampere, divulgado pelo The Game Business: em setembro de 2026, o Wolverine vendeu cerca de 2,16 milhões de cópias, e 35% delas foram em disco. Foi o segundo jogo de PS5 mais vendido do mês, atrás apenas do EA Sports FC 27. Vale lembrar que é estimativa de analista, e não um balanço oficial da Sony.",
+    "Ele não está sozinho. Onimusha: Way of the Sword ficou com 30% em disco, The Blood of Dawnwalker com 36% e Silent Hill: Townfall chegou a 45%, quase metade. Na Europa, segundo dados da GSD, a versão física do Wolverine foi a 51% das vendas de lançamento. Na França passou de dois terços, enquanto no Reino Unido aconteceu o contrário, com dois terços no digital.",
+    "Esses números aparecem num momento delicado. Em julho, a Sony anunciou que vai parar de produzir discos para jogos novos do PlayStation a partir de janeiro de 2028. Depois disso, os lançamentos serão vendidos apenas em formato digital, na PS Store e nas lojas. O que saiu ou sair em disco antes dessa data não é afetado.",
+    "A justificativa oficial é que a preferência do público pelo digital já supera de longe a mídia física, e a Sony diz que cerca de 82% das vendas no PlayStation são digitais. É um número bem diferente dos 35% do Wolverine, mas as fontes e os recortes não são os mesmos, então não dá para colocar um contra o outro como se fosse a mesma conta.",
+    "Não sei se o Wolverine é a melhor régua para essa discussão. Na minha leitura, o jogo não foi tão bem recebido quanto outros da Insomniac, como o Homem-Aranha. Por ser exclusivo de PlayStation, ele também atrai quem coleciona. O analista Joost van Dreunen comentou justamente isso, que as pessoas têm necessidade de colecionar e que a indústria quer seguir em frente, mas não tão rápido.",
+    "Mesmo assim, preciso ser honesto: 35% não é a maioria, e esse resultado parece reforçar que boa parte do público já compra digital. Só que eu não acho que maioria resolva tudo. Um jogo que vende mais de 2 milhões de cópias num mês, com um terço disso em disco, tem muita gente do outro lado do balcão.",
+    "Para mim, o maior problema do fim do disco é o mercado de usados, que é enorme. No varejo, o jogo fica mais barato com o tempo. Dá para comprar, zerar e revender, recuperando parte do que gastou, e quem leva o usado paga menos. No digital, o jogo fica preso na conta e não volta para ninguém. Quem tem pouco dinheiro é quem mais sente essa diferença.",
+    "Shawn Layden, que já foi chefe dos estúdios da PlayStation, resumiu bem o incômodo ao dizer que, se você não pode vender uma coisa, você não é dono dela. Sei que fabricar disco custa para a empresa, mas essa discussão nunca foi sobre o que é melhor para ela, e sim para o consumidor."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que os números mostram"
+    },
+    {
+      "antes": 4,
+      "texto": "A decisão da Sony"
+    },
+    {
+      "antes": 6,
+      "texto": "Por que 35% não me deixa tranquilo"
+    },
+    {
+      "antes": 8,
+      "texto": "O problema dos usados"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

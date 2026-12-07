@@ -4,3 +4,6 @@
 
 Card.png: Ilustração de um casal, ele de regata branca e ela de rosa, sentado numa picape clássica diante da logo verde do Xbox, com a logo de GTA 6. Texto na arte: "STREAMING DO XBOX?".
 thumb.png: Ilustração de um casal, ele de regata branca e ela de rosa, sentado numa picape clássica diante da logo verde do Xbox, com a logo de GTA 6. Texto na arte: "STREAMING DO XBOX?".
+img-1_rockstargames.com.jpg: Jason e Lucia parados numa porta, encarando um homem grande de costas, em GTA 6.
+img-2_rockstargames.com.jpg: Vista aérea de um bairro de Vice City, com prédios claros, palmeiras e uma quadra de basquete.
+img-3_rockstargames.com.jpg: Hidroavião voando sobre as ilhas e o mar azul de Leonida Keys, com uma ponte longa ao fundo.

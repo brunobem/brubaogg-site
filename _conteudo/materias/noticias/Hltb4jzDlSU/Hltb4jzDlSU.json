@@ -3,32 +3,49 @@
   "categoria": "noticias",
   "publicado": "2026-05-30",
   "titulo": "State of Play e o fim dos portes da Sony para PC",
-  "resumo": "A Sony deixou de levar jogos single-player ao PC, segundo a Bloomberg. O State of Play de 2 de junho mostrou God of War Laufey e Wolverine.",
+  "resumo": "Com os jogos single-player voltando a ser exclusivos, vem aí o State of Play de 2 de junho. Minha dica é ir com a expectativa baixa e sem esperar GTA.",
   "tags": [
     "PlayStation"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Push Square",
-      "url": "https://pushsquare.com/news/2026/03/sony-returns-to-playstation-exclusivity-and-stops-single-player-pc-ports-new-report-says"
+      "nome": "Wccftech",
+      "url": "https://wccftech.com/sony-state-of-play-june-2-marvels-wolverine//amp/"
     },
     {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/playstations-pc-port-era-appears-over-as-sony-scrubs-key-policy-language/"
-    },
-    {
-      "nome": "God Is a Geek",
-      "url": "https://godisageek.com/2026/06/sony-state-of-play-june-2026-announcements/"
-    },
-    {
-      "nome": "T-Break",
-      "url": "https://tbreak.com/everything-announced-during-playstations-june-2026-state-of-play/"
+      "nome": "Game Informer",
+      "url": "https://gameinformer.com/2026/05/20/playstation-state-of-play-set-for-june-will-feature-marvels-wolverine"
     }
   ],
   "corpo": [
-    "Em março de 2026, a Bloomberg informou que a Sony deixaria de lançar no PC os jogos single-player de seus estúdios. Segundo o relato, o presidente da PlayStation Studios, Hermen Hulst, disse à equipe que os jogos narrativos para um jogador seriam exclusivos do PlayStation. A mudança afeta títulos como Marvel's Wolverine e Intergalactic: The Heretic Prophet, enquanto jogos de serviço, como Marathon, seguem em outras plataformas. O relatório anual da Sony também retirou a frase sobre levar seus jogos a várias plataformas, como o PC.",
-    "O State of Play aconteceu em 2 de junho de 2026 e durou mais de 60 minutos. O Wolverine abriu o evento com cerca de 10 minutos de gameplay, com lançamento em 15 de setembro, e o God of War Laufey fechou a apresentação, na época sem data. Também apareceram a data de Phantom Blade Zero, novidades de Control Resonant e o anúncio de Until Dawn 2. Segundo os resumos, Intergalactic e GTA 6 não apareceram.",
-    "Eu avisava que a expectativa devia ser baixa: o evento falaria do Wolverine e talvez de mais um exclusivo, e eu nem esperava ouvir falar de GTA, por uma possível parceria de exclusividade de marketing entre a Sony e a Rockstar, que é hipótese minha. O segundo exclusivo foi o God of War Laufey, e o GTA 6 de fato ficou de fora."
-  ]
+    "Quem joga no PC e vinha esperando os grandes exclusivos da Sony chegarem um tempo depois pode começar a mudar de plano. E é com essa virada no ar que a PlayStation vai fazer o próximo State of Play, na terça, 2 de junho de 2026. O recado para mim é claro: se quiser jogar o que for mostrado de single-player dos estúdios da casa, vai ser no console.",
+    "A informação que circula neste mês de maio é que Hermen Hulst, chefe da PlayStation Studios, confirmou que os jogos single-player da casa voltam a ser exclusivos de console. Ghost of Yotei e Saros, que já saíram, entram na lista dos que não vão para o PC, e Marvel's Wolverine também não deve ir. A Game Informer resume o momento como a PlayStation se afastando dos lançamentos próprios no computador.",
+    "Eu entendo o lado da empresa: exclusivo é o que faz muita gente comprar um PS5. Mas é uma pena para quem investiu num PC e tinha se acostumado a receber esses jogos, mesmo com atraso. Agora a escolha volta a ser aquela antiga, entre ter o console ou ficar de fora.",
+    "O State of Play começa às 18h no horário de Brasília, com transmissão no YouTube e na Twitch, e promete mais de 60 minutos de novidades. O único jogo confirmado até agora é Marvel's Wolverine, da Insomniac, que deve abrir a apresentação com mais combate e detalhes. O lançamento dele está marcado para 15 de setembro no PS5.",
+    "O evento de junho virou uma espécie de substituto da antiga coletiva da E3, com anúncios grandes dos estúdios da Sony e de parceiros. Por isso a expectativa costuma disparar, e é aí que mora o perigo de se decepcionar.",
+    "Entre os nomes que podem pintar, a imprensa cita Intergalactic, da Naughty Dog, Fairgames, Horizon Hunters Gathering e o remake da trilogia original de God of War. Dos parceiros, aparecem como possibilidades Phantom Blade Zero, Marvel Tokon: Fighting Souls, Silent Hill: Townfall e Kena: Scars of Kosmora. Vale lembrar que isso é lista de candidatos, não de confirmados.",
+    "Eu vou avisar logo: segura a expectativa. Acho que o evento vai falar do Wolverine e talvez de mais um exclusivo de peso. O resto deve ser um pacote de jogos de parceiros, atualizações e trailers, o que é normal nesse formato.",
+    "GTA eu nem espero ouvir falar. A minha hipótese é que exista uma parceria de exclusividade de marketing entre a Sony e a Rockstar, e que a Rockstar prefira mostrar o jogo no tempo dela, em momento próprio. Repito que isso é palpite meu, ninguém anunciou nada nesse sentido para este evento.",
+    "No fim, o State of Play ganha um peso diferente neste ano. Se os single-player ficam presos ao PS5, cada anúncio de exclusivo funciona como argumento de venda do console. Eu vou assistir de olho principalmente no Wolverine, que tem tudo para ser o grande motivo para ter um PS5 no segundo semestre."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Fim da era dos portes"
+    },
+    {
+      "antes": 4,
+      "texto": "O que está confirmado no evento"
+    },
+    {
+      "antes": 6,
+      "texto": "Quem mais pode aparecer"
+    },
+    {
+      "antes": 7,
+      "texto": "Minha aposta"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

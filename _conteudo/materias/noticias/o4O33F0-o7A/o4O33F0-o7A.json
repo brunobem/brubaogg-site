@@ -3,16 +3,12 @@
   "categoria": "noticias",
   "publicado": "2026-05-10",
   "titulo": "MindsEye corta o preço e ganha a missão Blacklisted",
-  "resumo": "A Build A Rocket Boy assumiu a publicação de MindsEye, cortou o preço de forma permanente e lançou a missão gratuita Blacklisted em 28 de abril.",
+  "resumo": "A Build A Rocket Boy cortou o preço de MindsEye e lançou a missão grátis Blacklisted. Vejo uma tentativa pesada de voltar ao mercado.",
   "tags": [
     "MindsEye"
   ],
   "spoiler": false,
   "fontes": [
-    {
-      "nome": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/05/ps5-gigaflop-mindseye-gets-a-permanent-price-reduction-free-update-and-ps-plus-premium-trial"
-    },
     {
       "nome": "Analog Stick Gaming",
       "url": "https://www.analogstickgaming.com/news/blacklisted-arrives-in-mindseye"
@@ -23,8 +19,27 @@
     }
   ],
   "corpo": [
-    "A Build A Rocket Boy, estúdio de MindsEye, passou a ser também a publicadora do jogo, depois de adquirir os direitos da IOI Partners, braço de publicação da IO Interactive, a produtora de Hitman, que encerrou a parceria. A mudança veio junto de uma atualização de 28 de abril de 2026 e de um corte permanente de preço: US$ 34,99 na edição Standard e US$ 47,99 na Deluxe, com o upgrade avulso a US$ 17,99.",
-    "A atualização trouxe a missão gratuita Blacklisted, entregue pelo hub ARCADIA, e melhorias no jogo e nas ferramentas de criação do BUILD.ARCADIA. A missão ia contar com o Agente 47, de Hitman, mas, com o fim da parceria, a protagonista passou a ser Julia Black, assassina de elite enviada pela Meridian a Redrock City.",
-    "Lembro que o jogo foi lançado em 2025 com muitos bugs, depois de chegar com muito hype por vir de um dos criadores de GTA, e que já está na atualização 7 e alguma coisa. Para mim, a desenvolvedora investe pesado em atualizações e em um novo personagem na tentativa de voltar ao mercado, e no Brasil o jogo estava em torno de R$ 150, após uma queda grande de preço."
-  ]
+    "Quando vejo um jogo que chegou quebrado baixar o preço e lançar missão nova quase um ano depois, leio como uma tentativa séria de voltar ao mercado. É o que está acontecendo com MindsEye. Ele foi lançado em 10 de junho de 2025 com muitos bugs, depois de um hype enorme por ter à frente Leslie Benzies, um dos nomes ligados a GTA, e agora a Build A Rocket Boy está investindo pesado para mudar essa imagem.",
+    "A recepção na estreia foi duríssima. No Metacritic, o jogo ficou com média 37 no PC, 33 no Xbox Series X|S e 28 no PS5. Três dias depois do lançamento já saía a primeira de uma série de correções de emergência. Ainda em 2025 vieram as demissões no estúdio e, em outubro, uma carta aberta de funcionários e ex-funcionários criticando a liderança. Lembro bem do tamanho do tombo.",
+    "A virada mais recente começou nos bastidores. Em março de 2026, a IO Interactive, produtora de Hitman, encerrou a parceria de publicação. A Build A Rocket Boy ficou com os direitos que estavam com o selo IOI Partners e passou a publicar o próprio jogo. Com isso, o crossover com Hitman que estava planejado foi cancelado, o que para mim era um dos poucos chamarizes que ele tinha pela frente.",
+    "Junto veio a atualização de 28 de abril, com um corte permanente de preço. A edição Standard passou a custar US$ 34,99, a Deluxe, US$ 47,99, e o upgrade avulso, US$ 17,99. No Brasil, vi o jogo em torno de R$ 150, uma queda grande. Ele está disponível no PC, pela Steam e pela Epic Games Store, no PS5 e no Xbox Series X|S.",
+    "A novidade principal é Blacklisted, que o co-CEO Mark Gerhard apresenta como a primeira campanha de história nova desde o lançamento. Em vez de ser um DLC tradicional, ela chega pelo ARCADIA, o espaço dentro do jogo que reúne missões, corridas, desafios e conteúdo criado com as ferramentas do próprio MindsEye. A protagonista é Julia Black, assassina de elite enviada pela agência Meridian a Redrock City para eliminar alvos importantes e sabotar um negócio perigoso.",
+    "Julia nasceu do que seria a participação de Hitman, retrabalhada depois do fim da parceria. A atualização também mexe no BUILD.ARCADIA, a ferramenta de criação, com recursos novos no PC, como falas ambientes para os NPCs, além de melhorias nos que já existiam. Quem já tem o jogo ganha conteúdo, e quem estava de fora encontra uma porta de entrada mais barata.",
+    "Pelo que acompanho, MindsEye já está na atualização 7 e alguma coisa, e isso mostra que o estúdio não largou o projeto. Personagem nova, missão grátis e preço menor são um pacote claro de quem quer uma segunda chance. Eu reconheço o esforço, mas a primeira impressão pesou muito, e convencer quem viu aquele lançamento vai ser a parte mais difícil."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O tombo do lançamento"
+    },
+    {
+      "antes": 4,
+      "texto": "Preço novo e missão Blacklisted"
+    },
+    {
+      "antes": 6,
+      "texto": "A segunda chance"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

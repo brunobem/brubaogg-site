@@ -1,0 +1,3 @@
+img-1_store.steampowered.com.jpg: Herói de Fable a cavalo diante de um castelo com torres, em captura do jogo
+img-2_store.steampowered.com.jpg: Personagem de Fable caminha pela rua de uma vila com torre de relógio e moradores
+img-3_store.steampowered.com.jpg: Herói de Fable enfrenta um galo gigante com a espada na mão

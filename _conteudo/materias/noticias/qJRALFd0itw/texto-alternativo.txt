@@ -4,3 +4,6 @@
 
 Card.png: Ilustração de Yugi Muto e Seto Kaiba, de Yu-Gi-Oh!, segurando cartas, com a logo de TCG Card Shop Simulator. Texto na arte: "YU GI OH??".
 Thumb.png: Ilustração de Yugi Muto e Seto Kaiba, de Yu-Gi-Oh!, segurando cartas, com a logo de TCG Card Shop Simulator. Texto na arte: "YU GI OH??".
+img-1_store.steampowered.com.jpg: Abertura de pacote no TCG Card Shop Simulator, com as cartas em leque, selos de novidade e o valor total.
+img-2_store.steampowered.com.jpg: Clientes jogando cartas nas mesas dentro da loja do TCG Card Shop Simulator.
+img-3_store.steampowered.com.jpg: Loja do TCG Card Shop Simulator vista de cima, com prateleiras cheias de produtos, vitrines e mesas.

@@ -3,20 +3,12 @@
   "categoria": "noticias",
   "publicado": "2026-07-07",
   "titulo": "Cyberpunk: Edgerunners 2 estreia em 20 de outubro",
-  "resumo": "O teaser de Cyberpunk: Edgerunners 2 apresentou uma história independente, com elenco novo, e a série estreia na Netflix em 20 de outubro.",
+  "resumo": "O teaser de Cyberpunk: Edgerunners 2 traz história e elenco novos. Pelo que vi, acho que a trama vai escalar para todo o universo de Cyberpunk.",
   "tags": [
     "Cyberpunk: Edgerunners 2"
   ],
   "spoiler": false,
   "fontes": [
-    {
-      "nome": "CD Projekt Red",
-      "url": "https://press.cdprojektred.com/en/news/1837/cyberpunk-edgerunners-2-premiere-date-announced-alongside-new-trailer"
-    },
-    {
-      "nome": "Anime Corner",
-      "url": "https://animecorner.me/cyberpunk-edgerunners-2-first-teaser-trailer-revealed/"
-    },
     {
       "nome": "Hypebeast",
       "url": "https://hypebeast.com/2026/6/netflix-cyberpunk-edgerunners-2-official-teaser-trailer-release-info"
@@ -24,11 +16,31 @@
     {
       "nome": "Dread Central",
       "url": "https://www.dreadcentral.com/streaming-home-video/579057/netflixs-brutal-cyberpunk-edgerunners-2-trailer-delivers-all-the-sci-fi-body-horror-goods/"
+    },
+    {
+      "nome": "Anime Corner",
+      "url": "https://animecorner.me/cyberpunk-edgerunners-2-first-teaser-trailer-revealed/"
     }
   ],
   "corpo": [
-    "O teaser de Cyberpunk: Edgerunners 2, série do Studio Trigger para a Netflix, mostra uma história independente, de 10 episódios, com personagens novos, que não continua a trama de David e Lucy da primeira temporada. A estreia está marcada para 20 de outubro de 2026, data anunciada em 21 de agosto. Aparecem Roman Carax, um cinéfilo que filma conflitos locais com uma câmera retrô, Talia Yang, que luta com cyberware da Maelstrom, a netrunner D e o veterano Kingsley, perto da ciberpsicose.",
-    "Destaco que o Blackwall aparece no teaser, leitura minha das imagens, já que as reportagens consultadas não citam o detalhe. Para quem nunca jogou Cyberpunk 2077, explico que o Blackwall é uma barreira que isola uma inteligência artificial avançada demais, e que governos do mundo todo fazem um esforço enorme para mantê-la presa; quem passa por ela vira, nas minhas palavras, cyber louco.",
-    "Na primeira temporada, de setembro de 2022, a animação seguia uma gangue local, de bairro, chamada Edgerunners. Agora, vejo sinais de que a história vai escalar para todo o universo de Cyberpunk, com mudança até no design da animação."
-  ]
+    "O que mais me chamou atenção no teaser de Cyberpunk: Edgerunners 2 foi o Blackwall. É uma leitura minha das imagens, porque as reportagens que li não citam esse detalhe, mas, se eu estiver certo, a nova história não vai ficar presa a briga de rua. Ela pode mexer com a coisa mais perigosa daquele mundo.",
+    "Para quem nunca jogou Cyberpunk 2077, explico. O Blackwall é uma barreira que isola inteligências artificiais avançadas demais, e há um esforço enorme para mantê-las do lado de lá. Quem se mete a atravessar essa fronteira costuma pagar caro e, nas minhas palavras, acaba virando um cyber louco.",
+    "A série é uma parceria do Studio Trigger com a CD Projekt Red para a Netflix. É uma história independente, de 10 episódios, com um elenco todo novo. Então não espere a continuação direta da trama do David Martinez, o garoto de rua que conduzia a primeira temporada, lançada em setembro de 2022. Para quem está chegando agora, isso é ótimo: dá para assistir sem ter visto o resto, embora eu recomende muito conhecer a primeira.",
+    "O teaser apresenta quatro personagens. Roman Carax filma tudo com uma câmera retrô, e boa parte das imagens aparece como se fosse a gravação dele. Talia Yang deixou o mundo corporativo e usa implantes no estilo da gangue Maelstrom. D é uma netrunner de cabelo azul-escuro. E Kingsley, o King, é um veterano de armadura pesada que está perto da ciberpsicose.",
+    "A trilha do vídeo é You Can't Run From Me, de Rico Nasty, e a violência vem sem freio, com muito horror corporal. A janela anunciada junto do teaser é o outono do hemisfério norte, ou seja, o segundo semestre de 2026. É um começo de divulgação bem agressivo, que deixa claro que a série não vai aliviar o tom para agradar um público maior.",
+    "Atrás das câmeras, a direção é de Kai Ikarashi, que comandou o episódio 6 da primeira temporada. Ichigo Kanno cuida do design dos personagens e Masahiko Otsuka escreve o roteiro. Dá para sentir a mudança no traço: o visual dos novos protagonistas tem uma pegada diferente da que a gente conhecia. Gosto de ver alguém que já conhece aquele mundo por dentro assumindo o comando.",
+    "Na primeira temporada, a animação acompanhava uma turma local, de bairro, tentando sobreviver em Night City. Era uma história pessoal, e por isso doeu tanto. Agora, vejo sinais de que a trama vai escalar para todo o universo de Cyberpunk, com consequências bem maiores do que o destino de um grupo. Mudar de escala é arriscado, porque o que é grande demais às vezes fica distante.",
+    "Fico animado, com um pé atrás. Edgerunners funcionou porque a gente se importava com aquelas pessoas, e é isso que o novo elenco precisa conquistar. Se conseguir juntar esse lado humano com uma ameaça do tamanho do Blackwall, a Trigger tem tudo para fazer outra temporada que fica na cabeça."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "História e personagens novos"
+    },
+    {
+      "antes": 6,
+      "texto": "Equipe e o que espero"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

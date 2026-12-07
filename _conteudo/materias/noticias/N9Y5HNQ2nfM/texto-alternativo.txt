@@ -1,0 +1,3 @@
+img-1_xbox.com.jpg: Arte oficial de Fortnite com personagens em ação, a ilha do jogo e o logo Fortnite.
+img-2_xbox.com.jpg: Arte de LEGO Fortnite Odyssey: quatro personagens em versão LEGO no alto de um morro, com o logo do modo.
+img-3_xbox.com.jpg: Arte de Fortnite Save the World: heróis armados contra uma horda, com o texto "Fortnite Save the World".

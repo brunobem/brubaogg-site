@@ -4,3 +4,6 @@
 
 Card.png: Homem de tranças, óculos escuros, corrente dourada e terno azul numa festa à noite, entre plantas, com a logo de GTA 6. Texto na arte: "GANGSTER".
 thumb.png: Homem de tranças, óculos escuros, corrente dourada e terno azul numa festa à noite, entre plantas, com a logo de GTA 6. Texto na arte: "GANGSTER".
+img-1_rockstargames.com.jpg: Policiais e frequentadores da noite em torno de uma viatura em Vice City
+img-2_rockstargames.com.jpg: Helicóptero e veículos atravessando o pântano de Grassrivers em GTA 6
+img-3_rockstargames.com.jpg: Dois homens tatuados e mal-encarados em uma sala com plantas em GTA 6

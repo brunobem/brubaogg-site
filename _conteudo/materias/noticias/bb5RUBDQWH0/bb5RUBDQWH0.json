@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-07-08",
   "titulo": "Memória RAM deve ficar mais cara por causa da IA",
-  "resumo": "A demanda da inteligência artificial segue encarecendo a memória RAM. A TrendForce previu alta de 13% a 18% nos contratos de DRAM no 3º trimestre.",
+  "resumo": "A IA segue encarecendo a memória: a TrendForce prevê alta de 13% a 18% na DRAM no 3º trimestre. Para quem quer montar um PC, acho o cenário muito ruim.",
   "tags": [
     "Memória RAM"
   ],
@@ -14,17 +14,32 @@
       "url": "https://www.trendforce.com/presscenter/news/20260703-13134.html"
     },
     {
-      "nome": "Naavik",
-      "url": "https://naavik.co/digest/the-ai-boom-is-repricing-gaming-hardware-and-rewiring-the-console-business/"
-    },
-    {
-      "nome": "TechRepublic",
-      "url": "https://www.techrepublic.com/article/news-xbox-console-price-increase/"
+      "nome": "Game Informer",
+      "url": "https://gameinformer.com/2026/06/25/xbox-consoles-are-getting-another-price-increase-in-august"
     }
   ],
   "corpo": [
-    "O preço da memória RAM segue subindo porque a demanda de inteligência artificial consome boa parte da produção. A TrendForce projetou, em relatório de 3 de julho de 2026, que os preços de contrato da DRAM subiriam de 13% a 18% no terceiro trimestre, em ritmo menor que nos trimestres anteriores, porque os compradores de PCs e celulares chegaram ao limite do que podem pagar. Os fabricantes seguem priorizando clientes de IA e de servidores.",
-    "Eu estimava cerca de 50% de aumento até setembro. Analistas citados pela Naavik falavam em altas de 40% a 50% para o consumidor no terceiro trimestre e de 30% a 40% no quarto. O impacto já chegou aos consoles: em 1º de agosto, a Microsoft reajustou o Xbox em US$ 100 nos modelos de 512 GB e em US$ 150 nos de 1 TB, citando o custo de memória e armazenamento, e o PS5 chegou a US$ 649,99, segundo a Naavik.",
-    "Eu citava uma projeção de queda em 2027, mas não brusca. A Naavik, no entanto, vê preços estáveis ou em alta ao longo de 2027, com normalização só a partir de cerca de 2028. Para quem monta um PC gamer, chamo o cenário de muito ruim, e o dilema é esperar a turbulência passar ou montar um computador novo agora."
-  ]
+    "Quem está juntando dinheiro para montar um PC gamer vive um dilema ingrato: comprar agora, pagando caro, ou esperar uma turbulência que não tem hora para passar. A culpa é da memória. A demanda da inteligência artificial vem consumindo boa parte da produção, e o preço da RAM segue subindo. Para mim, o cenário é muito ruim.",
+    "Em levantamento publicado em 3 de julho de 2026, a consultoria TrendForce disse que o mercado de DRAM continua extremamente apertado no terceiro trimestre. A previsão é de alta de 13% a 18% nos preços de contrato em relação ao trimestre anterior. Para o NAND, a memória usada nos SSDs, a estimativa é de 10% a 15%. É importante entender que preço de contrato é o que grandes compradores negociam, e não a etiqueta da loja.",
+    "O ritmo é menor do que nos trimestres anteriores, mas o motivo não é exatamente uma boa notícia. Os preços chegaram a um recorde, e os clientes de PCs e celulares estão no limite do que conseguem pagar. Ao mesmo tempo, os fabricantes continuam dando prioridade à IA e aos servidores na hora de dividir a produção, o que reduz o que sobra para a memória de computador.",
+    "A conta chega em outros lugares. A TrendForce espera notebooks mais caros no varejo, conforme os componentes de custo maior entram nos estoques, e celulares com preço reajustado. Nem a memória de placa de vídeo escapa: o fornecimento de GDDR6 e GDDR7 segue restrito, e os preços sobem junto com o resto da DRAM.",
+    "Nos consoles, o impacto já apareceu. Em 25 de junho, a Microsoft anunciou que, a partir de 1º de agosto, os Xbox de 512 GB ficam US$ 100 mais caros nos Estados Unidos e os de 1 TB, US$ 150, além de encerrar o modelo de 2 TB. A empresa afirma que memória e armazenamento para console subiram mais de 2,5 vezes e que espera que dobrem de novo até o outono americano de 2027.",
+    "Eu trabalhava com uma estimativa de cerca de 50% de aumento até setembro e com uma projeção de queda em 2027, mas nada brusco. São números que variam muito conforme o produto e a fonte, e os 13% a 18% da TrendForce valem só para o contrato no trimestre. Já a expectativa da Microsoft me deixa bem menos otimista sobre um alívio no ano que vem.",
+    "Se eu tivesse de decidir, olharia primeiro para a necessidade. Quem está sem computador ou não consegue mais rodar o que joga talvez não ganhe nada esperando, porque não há queda clara no horizonte. Quem tem uma máquina que ainda dá conta pode segurar a compra e acompanhar os preços. O que eu não faria é montar um PC novo só por vontade, no meio desse aperto."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que prevê a TrendForce"
+    },
+    {
+      "antes": 4,
+      "texto": "Do notebook ao console"
+    },
+    {
+      "antes": 6,
+      "texto": "Esperar ou montar agora"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

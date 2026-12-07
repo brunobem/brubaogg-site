@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-04-17",
   "titulo": "Samson estreia com notas baixas no Metacritic",
-  "resumo": "O jogo Samson, da Liquid Swords, estreou em 8 de abril de 2026 com 48 no Metacritic. Para mim, ainda vale pelo preço baixo.",
+  "resumo": "Samson estreou no PC com notas baixas e muitos bugs. Para mim, pelo preço e pelo tamanho do estúdio, ainda vale olhar numa promoção.",
   "tags": [
     "Samson"
   ],
@@ -14,22 +14,43 @@
       "url": "https://en.wikipedia.org/wiki/Samson_(video_game)"
     },
     {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/avalanche-co-founder-says-his-new-studios-first-game-samson-has-unacceptable-bugs-following-rough-launch"
+      "nome": "Wccftech (patch)",
+      "url": "https://wccftech.com/liquid-swords-calls-samson-game-breaking-bugs-unacceptable-patch-coming-friday/"
     },
     {
-      "nome": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/04/our-hype-for-samson-on-ps5-crashes-as-gta-like-gets-slammed-by-reviews"
-    },
-    {
-      "nome": "The Sixth Axis",
-      "url": "https://www.thesixthaxis.com/2026/09/04/samson-a-tyndalston-story-is-coming-to-ps5-and-xbox-series-xs-this-month/"
+      "nome": "Wccftech (análise)",
+      "url": "https://wccftech.com/review/samson-review-liquid-swords/"
     }
   ],
   "assunto": "samson",
   "corpo": [
-    "Samson: A Tyndalston Story, jogo de ação em mundo aberto da Liquid Swords, estúdio de Christofer Sundberg, cofundador da Avalanche, chegou ao PC em abril de 2026 por US$ 25. Estreou com 48 no Metacritic, com 15 críticas, e depois subiu para 51, com nota de usuários 5,7. Os críticos apontaram bugs e falta de acabamento. Sundberg reconheceu que o jogo teve bugs demais e falta de polimento.",
-    "Os consoles ficaram para depois: o PS5 e o Xbox Series receberiam o jogo em 21 de setembro de 2026, com modos de qualidade a 30 fps e de desempenho a 60 fps. As fontes consultadas não trazem notas dos consoles.",
-    "Digo que o jogo, que muita gente achou parecido com John Wick pelo protagonista, saiu a cerca de R$ 70 na Steam e tem notas muito baixas, com reclamações sobre a condução dos veículos e sobre as lutas, que são muito fáceis. Para mim, as pessoas esquecem que não é um triple A, de desenvolvimento em larga escala: o jogo veio barato, de uma desenvolvedora pequena. Indico o jogo se sobrar uma graninha ou se esperar uma promoção, e acho que é legal."
-  ]
+    "Antes de jogar a pedra em Samson, eu acho que vale olhar a etiqueta de preço. O jogo estreou com notas baixas no Metacritic, e com motivo, mas muita gente está cobrando dele o que se cobra de um triple A. Ele não é isso: saiu barato, por cerca de R$ 70 na Steam, e foi feito por uma desenvolvedora pequena. Isso não apaga os problemas, só muda a régua que eu uso.",
+    "Samson: A Tyndalston Story é o primeiro jogo da Liquid Swords, estúdio sueco de Christofer Sundberg, cofundador da Avalanche. Chegou ao PC em 8 de abril, por US$ 25, com a ideia de um mundo aberto de pancadaria e direção. O próprio Sundberg já tinha avisado que não era um GTA nem um jogo triple A, e que a aposta era em intensidade, não em tamanho.",
+    "Na história, eu controlo Samson McCray, um motorista de fuga e brigador que deve dinheiro a chefões de St. Louis depois de um serviço que deu errado. A irmã dele, Oonagh, fica como garantia. De volta à cidade de Tyndalston, ele precisa pagar uma parte da dívida todo dia, fazendo trabalhos. Quem não paga vê os cobradores virem atrás no dia seguinte.",
+    "É uma ideia que me agrada, porque dá pressão. Cada missão gasta pontos de ação, e a história principal não paga o suficiente, então os bicos viram obrigação. O combate é todo corpo a corpo, em terceira pessoa, e o carro também serve de arma, o que faz sentido para um pessoal que vem de Mad Max.",
+    "O problema é a execução. No lançamento apareceram bugs que travavam missões, quedas de desempenho e uma inteligência artificial fraca. A análise do Wccftech deu 5,5 e reclamou de carros que ficavam rodando em círculo ou parados, de missões repetitivas e de golpes que falhavam por causa da taxa de quadros. Outros sites, como Gamereactor e Destructoid, deram 4 e 6.",
+    "Eu também vejo reclamação sobre a condução dos veículos e sobre as lutas, que são fáceis demais. E muita gente olhou para o protagonista e pensou em John Wick, o que cria uma expectativa difícil de bater com o orçamento que o jogo tem.",
+    "A resposta veio rápido. No mesmo dia do lançamento, Sundberg disse que os bugs e o desempenho eram inaceitáveis e prometeu um primeiro patch para 10 de abril, com correções de travamentos, de progressão de missões, de engasgos e espaço para até oito saves. Ele também afirmou que o estúdio segue comprometido com Samson e com Tyndalston.",
+    "Vale lembrar que o desenvolvimento não foi tranquilo. Em 2025 o estúdio demitiu cerca de metade da equipe, o jogo foi reestruturado e o combate à distância saiu. Quando eu junto isso com o preço, entendo melhor por que ele chegou desse jeito. Entender não é desculpar: quem pagou quer um jogo que funcione.",
+    "Minha indicação é essa: se sobrar uma graninha, ou se aparecer uma promoção depois de mais correções, eu acho que é um jogo legal de experimentar. Se a ideia é comprar esperando um acabamento de superprodução, melhor passar longe por enquanto."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que é Samson"
+    },
+    {
+      "antes": 4,
+      "texto": "Dívida diária e pancadaria"
+    },
+    {
+      "antes": 7,
+      "texto": "Patch e bastidores"
+    },
+    {
+      "antes": 9,
+      "texto": "Vale a pena?"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

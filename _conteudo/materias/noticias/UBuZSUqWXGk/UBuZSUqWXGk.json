@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-04-13",
   "titulo": "Pragmata terá dublagem em português brasileiro",
-  "resumo": "A Capcom confirmou dublagem em português brasileiro para Pragmata, que saiu em 17 de abril de 2026 por R$ 299,90 e passou de 1 milhão de cópias.",
+  "resumo": "Pragmata, da Capcom, terá dublagem em português brasileiro. Gostei da notícia, mas acho o jogo caro para comprar logo no lançamento.",
   "tags": [
     "Pragmata"
   ],
@@ -18,18 +18,43 @@
       "url": "https://www.omelete.com.br/games/pragmata-clipe-dublado-em-pt-br"
     },
     {
-      "nome": "Insider Gaming",
-      "url": "https://insider-gaming.com/br/pragmata-data-e-horario-de-lancamento-no-brasil/"
+      "nome": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/03/18/pragmata-hands-on-preview-boss-weapons/"
     },
     {
-      "nome": "GosuGamers",
-      "url": "https://www.gosugamers.net/entertainment/news/78308-capcom-s-pragmata-surpasses-one-million-copies-sold-in-just-two-days-after-launch"
+      "nome": "GamingTrend",
+      "url": "https://gamingtrend.com/news/pragmata-demo-is-now-live/"
     }
   ],
   "assunto": "pragmata",
   "corpo": [
-    "A Capcom confirmou que Pragmata terá dublagem em português brasileiro e divulgou um trecho dublado. A empresa não revelou o nome de quem faz as vozes de Hugh e Diana. O jogo estava previsto para 24 de abril, mas foi antecipado para 17 de abril de 2026, para PS5, Xbox Series e PC, com o Switch 2 no Japão e na Ásia em 24 de abril. No Brasil, o lançamento foi à meia-noite nos consoles e à 1h no PC, e o preço citado é R$ 299,90.",
-    "A Capcom anunciou em 20 de abril que Pragmata, seu novo IP, passou de 1 milhão de cópias vendidas, em poucos dias, sem contar o Switch 2 em algumas regiões. Apresento o jogo como a aventura de Hugh, um astronauta que explora uma estação espacial na Lua junto com Diana, uma androide parecida com uma menininha, que por isso aparece fora do traje nos trailers, sem respirar, porque não precisa.",
-    "A localização é uma onda no Brasil, e muita gente está esperando o jogo. Eu mesmo pretendo dar uma oportunidade, talvez não no lançamento, porque acho o jogo muito caro, mas considero interessante que seja dublado."
-  ]
+    "Ouvir um jogo novo em português ainda me anima, e agora é a vez de Pragmata. A Capcom podia ter parado nas legendas, já que é uma franquia que ninguém conhece ainda, mas resolveu dublar. Para mim isso mostra que o público brasileiro entrou na conta desde o começo, e não depois de o jogo se provar.",
+    "O anúncio saiu em 2 de abril pela Capcom Brasil, com um trecho em que Hugh e Diana, os dois protagonistas, já falam o nosso idioma. A empresa não disse quem são os dubladores. Segundo o Omelete, os nomes devem aparecer nas próximas semanas, junto com o lançamento.",
+    "A data está logo ali: 17 de abril, para PS5, Xbox Series, Switch 2 e PC. A previsão original era 24 de abril, e a Capcom antecipou em uma semana na maior parte das regiões. O jogo também já passou pela fase gold, ou seja, a versão final está pronta.",
+    "A história se passa numa estação de pesquisa na Lua. Hugh é um astronauta preso lá, e Diana é uma androide com jeito de menininha, ligada aos sistemas da base e aos robôs que deram defeito. É por ela ser uma máquina que aparece sem traje nos trailers: não precisa respirar. Os dois tentam entender o que aconteceu e levar Hugh de volta para casa.",
+    "O que me chama a atenção é que eu controlo os dois ao mesmo tempo. Hugh cuida das armas e Diana hackeia os inimigos para abrir as defesas deles, num tipo de quebra-cabeça rodando no meio do tiroteio. É ação com puzzle, e a dublagem pode ajudar bastante, porque o jogo vive da conversa entre essa dupla.",
+    "Quem testou antes, como o editor do Xbox Wire, falou de um rifle de carga para longa distância, de uma arma parecida com lança-granadas que derruba os robôs e de um chamariz que leva os inimigos para armadilhas. Também apareceu um chefe do tamanho de um prédio e uma área que recria Nova York dentro da base lunar, cheia de neon.",
+    "Entre uma missão e outra existe uma base central, num ponto de trem, com guarda-roupa, melhorias e um espaço só para a Diana. Quem quiser sentir o clima antes de gastar pode procurar a demo gratuita Sketchbook, que saiu primeiro na Steam, em dezembro de 2025, com a promessa de chegar também aos consoles.",
+    "A localização virou uma onda no Brasil, e eu vejo muita gente esperando por Pragmata. Dublagem faz diferença principalmente numa cena de combate corrido, em que ler legenda e hackear robô ao mesmo tempo seria pedir demais.",
+    "Eu mesmo pretendo dar uma oportunidade ao jogo, talvez não no lançamento, porque acho o preço muito alto para uma franquia que ainda precisa mostrar a que veio. Mesmo assim, considero a dublagem um ponto bem interessante a favor, e fico curioso para saber como essa dupla soa em português durante o jogo inteiro."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O anúncio e a data"
+    },
+    {
+      "antes": 4,
+      "texto": "Hugh e Diana"
+    },
+    {
+      "antes": 6,
+      "texto": "O que já se sabe do jogo"
+    },
+    {
+      "antes": 8,
+      "texto": "Minha opinião"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

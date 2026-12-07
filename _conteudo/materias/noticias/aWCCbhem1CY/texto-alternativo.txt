@@ -4,3 +4,6 @@
 
 Card.png: Produtos da coleção oficial de GTA 6 sobre uma mesa: bonés rosa e preto, camisetas (uma preta com a estampa de Vice City), sacola rosa, isqueiro e chaveiros, com a logo do jogo. Texto na arte: "PRODUTOS".
 thumb.png: Produtos da coleção oficial de GTA 6 sobre uma mesa: bonés rosa e preto, camisetas (uma preta com a estampa de Vice City), sacola rosa, isqueiro e chaveiros, com a logo do jogo. Texto na arte: "PRODUTOS".
+img-1_rockstargames.com.jpg: Lucia e Jason com bonés e camisetas de Vice City, diante de um mural da cidade com um jacaré, em GTA 6.
+img-2_rockstargames.com.jpg: Jason de camisa estampada e óculos escuros em uma sacada, em GTA 6.
+img-3_rockstargames.com.jpg: Lucia e Jason de costas um para o outro, com palmeiras e céu alaranjado, em arte da Ultimate Edition de GTA 6.

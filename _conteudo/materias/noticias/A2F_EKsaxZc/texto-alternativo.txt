@@ -4,3 +4,6 @@
 
 Card.png: Homem e mulher dentro de um carro, ela segurando uma arma, em cena de GTA 6, com a logo do jogo. Texto na arte: "JOGOS DE AZAR".
 thumb.png: Homem e mulher dentro de um carro, ela segurando uma arma, em cena de GTA 6, com a logo do jogo. Texto na arte: "JOGOS DE AZAR".
+img-1_rockstargames.com.jpg: Grupo reunido em frente a uma loja à noite em GTA 6, com uma moto rosa e azul no centro.
+img-2_rockstargames.com.jpg: Um homem de jaqueta preta e uma mulher posam em frente a uma fachada com janela gradeada em GTA 6.
+img-3_rockstargames.com.jpg: Carro clássico amarelo customizado, com rodas grandes douradas, sobre fundo laranja, em GTA 6.

@@ -3,33 +3,48 @@
   "categoria": "noticias",
   "publicado": "2026-06-04",
   "titulo": "Fable é adiado para 23 de fevereiro de 2027",
-  "resumo": "A Xbox adiou Fable de 2026 para fevereiro de 2027, e o Xbox Games Showcase confirmou o dia 23. Para mim, o GTA 6 está por trás da decisão.",
+  "resumo": "A Xbox adiou Fable do outono de 2026 para fevereiro de 2027. Para mim, o GTA 6 pesa muito nessa decisão, e adiar faz sentido.",
   "tags": [
     "Fable"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/after-being-delayed-to-2027-fable-finally-has-an-actual-release-date/"
-    },
-    {
-      "nome": "Shacknews",
-      "url": "https://www.shacknews.com/article/149504/fable-release-date-xbox-games-showcase-2026"
-    },
-    {
-      "nome": "Gematsu",
-      "url": "https://gematsu.com/2026/05/fable-delayed-to-february-2027"
-    },
-    {
       "nome": "Hitmarker",
       "url": "https://hitmarker.net/news/fable-has-been-delayed-to-2027-xbox-announces-1725127"
+    },
+    {
+      "nome": "Engadget",
+      "url": "https://www.engadget.com/2183963/fable-dodges-gta-vi-with-another-delay/"
+    },
+    {
+      "nome": "Game Informer",
+      "url": "https://gameinformer.com/2026/05/29/fable-delayed-to-february-2027"
     }
   ],
   "assunto": "fable-adiamento",
   "corpo": [
-    "A Xbox e a Playground Games adiaram Fable da janela de outono de 2026 para fevereiro de 2027. Em 7 de junho de 2026, no Xbox Games Showcase, um novo trailer confirmou a data de 23 de fevereiro de 2027, para Xbox Series, PS5 e PC, com acesso antecipado a partir de 18 de fevereiro para quem comprar a Premium Edition. O trailer também revelou Hayley Atwell como a vilã, Isabel.",
-    "A Xbox disse que o jogo precisava de um momento dedicado e que o ano está cheio de grandes lançamentos, entre eles GTA 6, Call of Duty: Modern Warfare 4 e Halo: Campaign Evolved. Matt Booty, chefe de conteúdo do Xbox, disse que o jogo está em ótima forma. Alguns veículos foram céticos, porque a garantia veio logo depois de um desmentido público da própria mudança de data.",
-    "Lembro que, em notícia anterior, a publicadora dizia que o jogo ainda sairia em 2026, e que eu achava que isso não fazia muito sentido, com o GTA 6 chegando em novembro. Depois de uma conversa com acionistas da Take-Two, dona da Rockstar, a data foi mantida, o que fez vários outros jogos fugirem. Para mim, Fable parece maravilhoso, mas o público tem pouco dinheiro e a maioria vai jogar o GTA 6, então faz sentido adiar."
-  ]
+    "Eu já achava que não fazia muito sentido lançar Fable em 2026, com o GTA 6 chegando em novembro, e agora a Xbox saiu da frente. O novo RPG da Playground Games deixou a janela do outono americano e foi para fevereiro de 2027. Lembro que, em uma notícia anterior, a publicadora ainda dizia que o jogo sairia neste ano.",
+    "O anúncio veio em 29 de maio de 2026, em uma publicação da Xbox no X. A empresa explicou que está organizando os lançamentos de fim de ano da forma que considera melhor para os jogadores e que quer dar a Fable um momento dedicado. A própria mensagem cita a fila: Halo: Campaign Evolved, Gears of War: E-Day, Call of Duty: Modern Warfare 4, Control Resonant, Star Wars: Galactic Racer e Grand Theft Auto VI.",
+    "Matt Booty, chefe de conteúdo da Xbox, disse no podcast oficial da marca que Fable está em ótima forma, que a equipe se sente muito bem com o ponto em que o jogo está e que a intenção é dar a ele uma janela só dele. Entendo o recado: o problema, segundo a empresa, é o calendário, e não o jogo. Mesmo assim, mais alguns meses de acabamento nunca fazem mal.",
+    "Não é a primeira vez que o projeto muda de data. O reboot foi anunciado em 2020, e a Microsoft só mostrou gameplay de verdade em janeiro de 2026. Quando chegar às lojas, terão sido cerca de sete anos entre o anúncio e o lançamento. A versão para PS5, ao lado de Xbox Series X e S e PC, também já está confirmada, e a Xbox promete um novo olhar sobre o jogo no showcase de 7 de junho.",
+    "Para mim, o GTA 6 é o centro dessa história. Pelo que acompanhei, depois que a Take-Two, dona da Rockstar, manteve a data de 19 de novembro em conversa com os acionistas, vários jogos começaram a fugir dali. E eu entendo: é um lançamento que deve ser o maior de todos os tempos, e quem divide a mesma época com ele corre o risco de passar despercebido.",
+    "Pense do lado de quem joga. O dinheiro é curto, o tempo também, e a maioria vai jogar GTA 6. Um RPG grande como Fable pede muitas horas e atenção, e eu prefiro que ele chegue quando as pessoas tiverem espaço para ele. Para a Xbox, que ainda tem outros nomes pesados no fim do ano, também é um jeito de não colocar os próprios jogos para brigar entre si.",
+    "Fable parece maravilhoso, e é justamente por isso que o adiamento me incomoda menos do que poderia. Esperar até fevereiro é chato para quem contava com ele neste ano, mas acho que o jogo tem muito mais a ganhar assim. Eu preferia jogar antes, só que faz sentido adiar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a Xbox anunciou"
+    },
+    {
+      "antes": 4,
+      "texto": "Uma espera longa"
+    },
+    {
+      "antes": 5,
+      "texto": "O peso do GTA 6"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

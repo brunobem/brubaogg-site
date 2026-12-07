@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-05-26",
   "titulo": "Fortnite volta à App Store do iPhone no mundo todo",
-  "resumo": "A Epic anunciou em 19 de maio de 2026 que o Fortnite voltou à App Store em quase todo o mundo, com exceção da Austrália.",
+  "resumo": "O Fortnite voltou à App Store no mundo todo, menos na Austrália. Para quem joga no iPhone é ótimo, mas a briga entre Epic e Apple não acabou.",
   "tags": [
     "Fortnite"
   ],
@@ -20,15 +20,35 @@
     {
       "nome": "TechCrunch",
       "url": "https://techcrunch.com/2026/04/06/apple-epic-games-lawsuit-supreme-court-appeal-app-store-commission/"
-    },
-    {
-      "nome": "jeu.video",
-      "url": "https://jeu.video/en/article/fortnite-iphone-brazil-epic-games-store"
     }
   ],
   "corpo": [
-    "A Epic Games anunciou em 19 de maio de 2026 que o Fortnite voltou à App Store em quase todo o mundo, com a Austrália como principal exceção, onde o retorno depende de uma decisão judicial. A Epic ligou a volta ao caso nos Estados Unidos e disse que governos não vão aceitar taxas abusivas da Apple quando ela for obrigada a revelar seus custos. O jogo já estava na App Store americana desde maio de 2025 e voltou ao Google Play em 19 de março de 2026.",
-    "A briga começou em 2020, quando a Epic criou um pagamento direto para os V-Bucks que evitava as taxas da Apple, e o jogo foi removido. Explico que parte do dinheiro das compras de skins feitas no aplicativo ia para a Apple, e estimo essa fatia em cerca de 20%; as fontes consultadas falam em comissão de 30%. A Epic queria que os usuários pudessem baixar o aplicativo e fazer as compras normalmente dentro da própria loja.",
-    "A disputa segue na Justiça americana: a Suprema Corte aceitou em 30 de junho de 2026 julgar o recurso da Apple contra a decisão de desacato. Digo que não se sabe como foi o acordo, mas que o Fortnite voltou e já pode estar liberado no iPhone. No Brasil, a Epic anunciou em 30 de julho de 2026 que o jogo volta ao iPhone pela Epic Games Store, e não pela App Store."
-  ]
+    "Quem tem iPhone finalmente pode baixar Fortnite do jeito mais simples que existe, direto pela App Store, em quase qualquer lugar do mundo. Parece pouca coisa, mas foram anos em que uma briga entre duas empresas gigantes deixou o jogador no meio, sem poder instalar um dos jogos mais populares do planeta no próprio celular.",
+    "A Epic Games anunciou a volta em 19 de maio de 2026, para iPhone e iPad, com direito a um traje, o Yeddy, para quem entrar e subir de nível. A grande exceção é a Austrália: a Epic diz que venceu o processo por lá, mas que a Apple continua impondo termos que considera ilegais, e o retorno depende de uma decisão da Justiça.",
+    "O jogo já tinha voltado à App Store dos Estados Unidos em 2025, depois de quase cinco anos fora, e no começo deste mês reapareceu no Japão junto com o aplicativo da Epic Games Store. No Android, o retorno à Google Play aconteceu em 19 de março, depois de 2.044 dias de ausência. Aos poucos, a Epic foi fechando o mapa.",
+    "Tudo começou em 2020, quando a Epic colocou no jogo um sistema próprio de pagamento para os V-Bucks, que passava por fora das taxas da Apple. A Apple removeu o Fortnite, e a Epic foi para a Justiça. O que estava em disputa era simples de entender: parte do dinheiro de cada compra de skin feita no aplicativo ficava com a dona do iPhone.",
+    "Eu achava que essa fatia girava em torno de 20%, mas a comissão padrão da Apple é de 30%. Depois que a Justiça americana mandou liberar pagamentos por fora, a empresa passou a cobrar 27% nesses casos, quase o mesmo. Os tribunais entenderam que isso esvaziava a ordem e consideraram a Apple em desacato.",
+    "E a história não terminou. Em abril, a Apple avisou que levaria o caso à Suprema Corte americana. A Epic diz que o Fortnite volta agora porque está confiante de que, quando a Apple for obrigada a mostrar os custos que justificam as taxas, governos do mundo todo não vão aceitar o que ela chama de cobranças abusivas. Segundo o PocketGamer.biz, a Epic já gastou mais de 100 milhões de dólares em advogados nessa guerra.",
+    "Não sei como ficaram os bastidores, nem se houve algum acordo, mas o resultado prático é que o jogo está de volta. Para quem joga no iPhone, é só procurar na loja, instalar e entrar com a conta da Epic. Muita gente que tinha parado no celular, ou que nunca tinha conseguido testar ali, ganha uma porta aberta.",
+    "Eu vejo isso como uma boa notícia, principalmente porque quem mais sofreu com a briga foi quem só queria jogar. Também acho saudável que alguém questione quanto uma loja pode cobrar para estar no seu aparelho, já que o usuário de iPhone quase nunca teve alternativa. Agora, não tem santo nessa história: a Epic também está defendendo o próprio bolso. Vou acompanhar o que a Justiça americana decidir, porque isso pode mexer com o preço de muito mais coisa do que skin de Fortnite."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a Epic anunciou"
+    },
+    {
+      "antes": 4,
+      "texto": "Como a briga começou"
+    },
+    {
+      "antes": 6,
+      "texto": "A disputa continua"
+    },
+    {
+      "antes": 8,
+      "texto": "O que muda para quem joga"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

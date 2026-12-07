@@ -3,7 +3,7 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-10-13",
   "titulo": "GTA 6 deve ficar sem loot box, mas terá compras no jogo",
-  "resumo": "A classificação etária de GTA 6 não cita jogos de azar, apostas nem loot box, mas avisa de compras no jogo. A Rockstar não comentou. Para mim, é boa notícia.",
+  "resumo": "GTA 6 avisa de compras no jogo, mas a classificação não cita apostas nem loot box. Para mim, é uma ótima notícia, ainda sem palavra da Rockstar.",
   "tags": [
     "GTA 6"
   ],
@@ -23,9 +23,27 @@
     }
   ],
   "corpo": [
-    "A classificação etária de GTA 6 não traz descritor de jogos de azar. Nos Estados Unidos, a ESRB deu ao jogo a classificação M (Mature 17+), com violência intensa, sangue, humor adulto, nudez, linguagem forte, conteúdo sexual e uso de drogas e álcool. Segundo reportagem do Flow Games de 6 de outubro de 2026, não aparecem referências a loot box, apostas, cassinos nem minigames de sorte.",
-    "O que aparece é um aviso de compras dentro do jogo, o que indica que existe conteúdo pago. A Rockstar não confirmou nada sobre apostas, loot boxes ou monetização, e não se sabe se a ausência é escolha criativa ou uma forma de evitar polêmica: o Flow Games cita a Lei Felca, no Brasil, como hipótese. Na Europa, o jogo aparece com PEGI 18, que também sinaliza compras dentro do jogo. O lançamento está marcado para 19 de novembro de 2026, no PS5 e no Xbox Series X|S.",
-    "Para mim, é uma ótima notícia, ainda que seja leitura da classificação e não confirmação da Rockstar, então vamos com calma. Loot box é a mecânica em que o jogo se comporta como uma aposta: abrir uma caixinha e torcer para vir algo bom. A compra dentro do jogo continua lá, mas, se não tiver caixinha, já é um respiro enorme.",
-    "Eu espero que continue havendo cassinos no mundo do jogo, como sempre houve na série, porque a franquia retrata os Estados Unidos. Isso é diferente de apostas e de mecânicas parecidas com o jogo do tigrinho no celular, que não aparecem na classificação. A reportagem não fala de cassinos nem do jogo do tigrinho: esse contexto é opinião minha."
-  ]
+    "Quando ouvi falar em compras dentro do jogo em GTA 6, a primeira coisa que fui procurar foi a tal caixinha surpresa. E ela não está lá. A classificação etária do jogo avisa que existe conteúdo pago, mas não traz nada sobre jogos de azar, apostas ou loot box. Não é uma promessa da Rockstar, que não falou do assunto, só que já me deixa bem mais tranquilo para o lançamento.",
+    "Nos Estados Unidos, a ESRB deu a GTA 6 a classificação M (Mature 17+), com sete descritores: sangue, violência intensa, humor adulto, nudez, linguagem forte, conteúdo sexual forte e uso de drogas e álcool. Ao lado deles aparece o aviso de compras no jogo. Segundo o GTA Boom, as páginas da PlayStation Store e da Xbox Store já mostravam esses selos no começo de outubro de 2026, e o site oficial do jogo repete os mesmos alertas.",
+    "Em outros países o selo também é de adulto. No Reino Unido, é PEGI 18, que sinaliza drogas, conteúdo sexual, violência extrema, nudez e compras no jogo. Austrália e Nova Zelândia citam com todas as letras as cenas de sexo. O Flow Games reparou justamente no que ficou de fora: nada de loot boxes, apostas, cassinos ou minigames de sorte valendo ganhos.",
+    "O selo de compras no jogo é mais amplo do que parece. A ESRB usa o mesmo aviso para expansões, passes de temporada, assinaturas, melhorias e moeda virtual. GTA 6 já tem um extra pago à venda, o upgrade para a Ultimate Edition, que aparece por 20 dólares na loja do Xbox. Isso não prova que seja a única compra coberta pelo aviso, mas mostra que ele não significa, sozinho, microtransação.",
+    "O GTA Boom lembra ainda que a Take-Two, dona da Rockstar, disse que GTA 6 vai ser lançado sem modo online e sem gastos recorrentes. Ou seja, para o começo, o cenário é de um jogo vendido como jogo. O que vem depois, com um possível online, a classificação não conta, e eu não vou fingir que sei.",
+    "Para mim, é uma ótima notícia. Loot box é a mecânica em que o jogo vira uma aposta: você paga, abre a caixinha e torce para vir algo bom. Num jogo desse tamanho, que muita gente vai jogar por anos, ficar sem isso é um respiro enorme. O Flow Games levanta a hipótese de a Rockstar querer evitar polêmicas, inclusive no Brasil, onde o jogo já está no radar da Lei Felca, mas ninguém confirmou o motivo.",
+    "Eu só espero que o mundo do jogo continue tendo seus cassinos e suas coisas erradas, porque GTA é uma sátira dos Estados Unidos e isso faz parte do cenário. Uma coisa é o personagem jogar dentro da história. Outra, bem diferente, é um esquema parecido com o jogo do tigrinho tirando dinheiro de verdade de quem está com o controle na mão. É esse segundo que não quero ver. O lançamento está marcado para 19 de novembro, no PS5 e no Xbox Series X|S."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que diz a classificação"
+    },
+    {
+      "antes": 4,
+      "texto": "O que o aviso de compras cobre"
+    },
+    {
+      "antes": 6,
+      "texto": "Por que gostei"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-07-19",
   "titulo": "Minecraft: almofadas para sentar dividem a comunidade",
-  "resumo": "A Mojang testou almofadas para sentar e camas de palha no Minecraft. Relato que parte da comunidade reclama dos carrinhos de mina.",
+  "resumo": "O Minecraft testa almofadas para sentar, 17 anos depois. Para mim, a graça virou debate: tem jogador perguntando pelo carrinho de mina.",
   "tags": [
     "Minecraft"
   ],
@@ -14,17 +14,44 @@
       "url": "https://www.dexerto.com/minecraft/minecraft-finally-lets-players-properly-sit-down-after-17-years-3383944/"
     },
     {
-      "nome": "Kotaku",
-      "url": "https://kotaku.com/minecraft-adds-the-ability-to-sit-17-years-later-and-its-reinventing-everything-2000714330"
-    },
-    {
       "nome": "Games.gg",
       "url": "https://games.gg/news/minecraft-adds-cushions-straw-bed-preview/"
+    },
+    {
+      "nome": "Xataka",
+      "url": "https://www.xataka.com/videojuegos/minecraft-ha-decidido-dejar-a-jugadores-que-hagan-algo-banal-sentarse-paso-ha-revolucionado-juego"
+    },
+    {
+      "nome": "Automaton",
+      "url": "https://automaton-media.com/articles/newsjp/minecraft-20260710-454252/"
     }
   ],
   "corpo": [
-    "A Mojang adicionou ao Minecraft, em versões de teste de julho de 2026 (snapshot do Java e preview do Bedrock), as almofadas, o primeiro item feito só para o jogador sentar, depois de cerca de 17 anos. Elas são feitas com três lajes de lã da mesma cor, existem em 16 cores, não têm colisão e quebram se o bloco de baixo for removido. A atualização também trouxe a cama de palha, feita com fardos de feno, que permite dormir sem trocar o ponto de renascimento.",
-    "Era um dos recursos mais pedidos pela comunidade, e as reportagens descrevem a recepção como entusiasmada. Relato uma divisão: digo que, para fazer a atualização, a Mojang mexeu no carrinho de mina, e parte dos jogadores pergunta para que os carrinhos servem agora, já que o truque do carrinho escondido em uma escada era o jeito de sentar. As reportagens consultadas não citam mudança nos carrinhos.",
-    "Resumo o clima: tem gente dizendo que a Mojang não entende nada do próprio jogo e tem gente dizendo que era exatamente isso que o jogo precisava. Segundo o Kotaku, os jogadores também já usaram as almofadas como elevador, colocando uma a cada seis blocos de altura, e a Mojang pode ajustar isso por se tratar de um recurso em teste."
-  ]
+    "Se almofada serve para sentar, para que serve o carrinho de mina escondido na escada? Pelo que vi, essa é a bronca de uma parte da comunidade do Minecraft. A Mojang finalmente criou um jeito oficial de descansar o personagem, e o que parecia a novidade mais inofensiva do mundo conseguiu dividir opiniões.",
+    "As almofadas apareceram em 7 de julho de 2026, nas versões de teste: o snapshot do Java e o preview do Bedrock. É o primeiro item feito só para sentar, depois de cerca de 17 anos de jogo. Cada uma é feita com três lajes de lã da mesma cor, e há 16 cores disponíveis.",
+    "Elas podem ser colocadas em superfícies planas, não têm colisão, não saem do lugar e quebram se o bloco de baixo for removido. Também não dão vida, fome nem bônus nenhum. É decoração e interpretação: sentar em volta da fogueira com os amigos, montar uma sala de verdade. O conteúdo faz parte do terceiro pacote de novidades do ano, previsto para o outono do hemisfério norte.",
+    "Junto veio a cama de palha, que eu acho até mais útil. Três fardos de feno rendem quatro delas, e dá para passar a noite sem trocar o ponto de renascimento. Ela quebra depois de um uso e não funciona no Nether nem no End. Para quem explora longe de casa, acaba aquele medo de morrer e renascer no meio do nada.",
+    "Em poucos dias, os jogadores transformaram a almofada em outra coisa. Como dá para clicar de longe e sentar na hora, uma fileira delas vira transporte rápido, e circulou vídeo mostrando que fica mais veloz que o carrinho de mina. Também teve elevador com uma almofada a cada seis blocos, telhado, móveis e pista de dança com redstone. Como é teste, a Mojang ainda pode mudar o comportamento.",
+    "A recepção geral que as reportagens descrevem é animada, mas não é unânime. Durante anos, a cadeira improvisada era um carrinho escondido dentro de um bloco de escada, e tem jogador perguntando para que ele serve agora. Também já vi quem diga que a Mojang mexeu no carrinho para fazer a atualização. É leitura minha do que circula: não achei confirmação de mudança nos carrinhos.",
+    "O clima que eu vejo é esse: um lado diz que a Mojang não entende o próprio jogo, o outro diz que era exatamente disso que o Minecraft precisava. Eu fico mais perto do segundo. Truque criativo é a cara do jogo, mas um pedido tão antigo merecia solução simples, que qualquer pessoa use sem tutorial. O carrinho continua nos trilhos, onde sempre fez sentido. O que quero ver é se a Mojang vai segurar o transporte por almofada ou deixar a bagunça como parte da graça."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Como funcionam as almofadas"
+    },
+    {
+      "antes": 4,
+      "texto": "A cama de palha"
+    },
+    {
+      "antes": 5,
+      "texto": "O que a comunidade já aprontou"
+    },
+    {
+      "antes": 6,
+      "texto": "A divisão e o carrinho de mina"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

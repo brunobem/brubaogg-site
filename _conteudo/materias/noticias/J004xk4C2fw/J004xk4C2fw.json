@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-07-06",
   "titulo": "Sony diz que vai insistir em jogos live service",
-  "resumo": "Em entrevista à Famitsu, o presidente da PlayStation reafirmou a aposta em live service, apesar de Concord, Destiny 2 e Marathon.",
+  "resumo": "O presidente da PlayStation reafirmou a aposta em live service. Depois de Concord, Destiny 2 e Marathon, duvido que insistir faça sentido.",
   "tags": [
     "PlayStation"
   ],
@@ -14,21 +14,46 @@
       "url": "https://hitmarker.net/news/sony-reaffirms-commitment-to-live-service-games-despite-concord-failure-and-765-million-bungie-loss-1747052"
     },
     {
-      "nome": "PC Gamer",
-      "url": "https://pcgamer.com/gaming-industry/sony-games-boss-says-company-will-bravely-keep-sending-live-services-over-the-top-despite-cancelling-8-of-the-12-ones-planned-for-2025-and-wiping-out-most-of-destiny-2s-developers/"
+      "nome": "Wccftech",
+      "url": "https://wccftech.com/marathon-estimated-hit-1-2m-copies-sold-across-steam-ps5-xbox/"
     },
     {
-      "nome": "TweakTown",
-      "url": "https://tweaktown.com/news/110641/marathon-has-sold-1-2-million-copies-on-all-platforms-analyst-firm-estimates/index.html"
-    },
-    {
-      "nome": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/08/sonys-live-service-strategy-may-have-failed-but-helldivers-2-has-been-a-monstrous-hit"
+      "nome": "TechRadar",
+      "url": "https://www.techradar.com/gaming/gaming-industry/no-more-single-player-sony-ps5-exclusives-are-coming-to-pc-according-to-a-new-report"
     }
   ],
   "corpo": [
-    "A Sony diz que vai continuar investindo em jogos live service. Em entrevista à revista japonesa Famitsu, o presidente da PlayStation, Hideaki Nishino, afirmou que esses jogos atraem usuários em escala global e que a empresa quer ampliar o mercado com conteúdo próprio e de terceiros, porque nesse modelo é importante oferecer algo de forma contínua.",
-    "O histórico recente, porém, é ruim. O Concord foi retirado de venda em duas semanas, e o estúdio que o fez, a Firewalk, foi fechado. O PC Gamer relata que a Sony cancelou oito dos 12 live services planejados para 2025. Lembro ainda do Destiny 2, da Bungie, comprada pela Sony por bilhões e com a base de jogadores em queda, pelo que vi, e do Marathon, que a Alinea Analytics estimou em cerca de 1,2 milhão de cópias nos primeiros 19 dias. Para mim, o jogo chegou morto.",
-    "Também há exemplos de sucesso: segundo a Sony, o Helldivers 2 já atraiu mais de 22 milhões de jogadores desde 2024. Mesmo assim, questiono se faz sentido a Sony insistir no modelo depois de tantos fracassos, quando a resposta dela, pelo que entendo, é investir mais dinheiro."
-  ]
+    "Quantos tombos uma empresa precisa levar antes de mudar de ideia? No caso da Sony, pelo visto, mais do que ela já levou. Em entrevista à revista japonesa Famitsu, o presidente da PlayStation, Hideaki Nishino, deixou claro que a companhia vai continuar apostando em jogos live service, aqueles feitos para ficar no ar por anos, recebendo conteúdo novo.",
+    "O argumento dele é que esse tipo de jogo atrai público no mundo inteiro. Por isso, a Sony quer continuar movimentando o mercado com títulos próprios e de outras empresas, porque no modelo é importante entregar alguma coisa o tempo todo. Em outras palavras, nada de recuar.",
+    "O problema é o histórico recente. O Concord foi retirado de venda em menos de duas semanas, e a Firewalk, estúdio responsável por ele, acabou fechada. É difícil imaginar um fracasso mais barulhento do que um jogo que mal chegou e já foi embora.",
+    "Depois vem a Bungie, comprada pela Sony por US$ 3,6 bilhões. A empresa já registrou uma perda contábil de US$ 765 milhões ligada a essa aquisição, e na semana passada 292 pessoas do estúdio foram cortadas. A casa do Destiny, que era para ensinar a Sony a fazer live service, virou mais um problema na conta.",
+    "E tem o Marathon. Uma estimativa da Alinea Analytics, de março, falava em 1,2 milhão de cópias em quase três semanas, somando tudo. Desse total, cerca de 800 mil seriam na Steam, 217 mil no PS5 e 133 mil no Xbox. São números de consultoria, não da Sony, mas mostram um jogo que vendeu muito mais no PC do que no console da própria dona.",
+    "A mesma consultoria apontou que a maioria de quem estava no Marathon já tinha jogado Destiny 2, algo em torno de 78% na Steam. Ou seja, ele parece ter conversado principalmente com quem já era da casa. Para mim, o jogo chegou morto, sem aquele barulho que um lançamento desse tamanho precisava fazer para puxar gente nova.",
+    "Também há mudança de rota em volta disso. Em março, a Bloomberg informou que a Sony deixaria de levar para o PC os grandes jogos single-player, enquanto os multiplayer continuariam saindo lá. Agora o recado é parecido: o que é de campanha fica como exclusivo, e o live service mira PS5 e computador juntos, porque precisa de gente para sobreviver.",
+    "Dá para entender o lado deles. Quando um desses jogos acerta, como o Helldivers 2, ele rende por muito tempo e mantém uma comunidade ativa. O sonho de qualquer empresa é ter um desses. Só que para cada acerto existe uma fila de projetos que consomem anos de trabalho e somem sem deixar nada.",
+    "Eu questiono se faz sentido insistir depois de tantos fracassos, quando a resposta, pelo que entendo, é colocar mais dinheiro. A PlayStation ficou forte com jogo de história, daquele que você termina e lembra. Não precisa abandonar o online, mas apostar menos, escolher melhor e parar de tratar o live service como obrigação seria um bom começo."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a Sony defende"
+    },
+    {
+      "antes": 3,
+      "texto": "Concord e Bungie"
+    },
+    {
+      "antes": 5,
+      "texto": "O caso do Marathon"
+    },
+    {
+      "antes": 7,
+      "texto": "PC, console e exclusivos"
+    },
+    {
+      "antes": 9,
+      "texto": "Minha opinião"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

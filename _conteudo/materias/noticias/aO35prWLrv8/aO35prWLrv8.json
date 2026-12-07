@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-05-25",
   "titulo": "inZOI no PS5: lançamento seria só no 1º semestre de 2027",
-  "resumo": "A Krafton anunciou inZOI para PS5 em 2025, para o 1º semestre de 2026. Pelo que vi, a janela agora é o 1º semestre de 2027.",
+  "resumo": "O PS5 de inZOI ficou para o 1º semestre de 2027. Para mim, esperar faz sentido se o console não receber um simples porte do PC.",
   "tags": [
     "inZOI"
   ],
@@ -14,18 +14,50 @@
       "url": "https://www.gameswelt.de/inzoi/news/ps5-version-erhaelt-release-zeitraum-331408"
     },
     {
-      "nome": "Herald Goa",
-      "url": "https://www.heraldgoa.in/?p=475121"
-    },
-    {
       "nome": "KitGuru",
       "url": "https://www.kitguru.net/page/74/!https:/www.kitguru.net/gaming/mustafa-mahmoud/inzoi-officially-announced-for-ps5-xbox-release-currently-under-consideration/"
+    },
+    {
+      "nome": "Sims Community",
+      "url": "https://simscommunity.info/2026/05/15/inzoi-coming-to-playstation-5-2027/"
+    },
+    {
+      "nome": "PlayStation LifeStyle",
+      "url": "https://www.playstationlifestyle.net/2026/05/18/long-awaited-ps5-game-quietly-delayed-by-a-year"
     }
   ],
   "corpo": [
-    "O simulador de vida inZOI, da Krafton, foi anunciado para PS5 em 13 de agosto de 2025, com lançamento previsto para o primeiro semestre de 2026. Pelo que vi, o diretor do jogo afirmou que a versão de PS5 chega no primeiro semestre de 2027, e um relato do Herald Goa diz o mesmo; as fontes consultadas não incluem um comunicado da Krafton confirmando a nova janela. O Xbox, na época do anúncio, estava apenas em consideração.",
-    "Lembro que o jogo chegou à Steam em acesso antecipado há mais de um ano, com relativa fama, porque muita gente gostou de um The Sims evoluído, com gráficos mais realistas. Conto que o diretor disse que a versão de PS5 não é simplesmente um porte, e sim um jogo desenvolvido para o código do console.",
-    "O Herald Goa descreve a versão como refeita para o PS5, com suporte ao DualSense e controles redesenhados, enquanto a Krafton disse em 2025 que ela seria otimizada para o console e manteria os principais sistemas do PC.",
-    "O diretor de inZOI é Hyungjun Kim, o Kjun, que também é CEO do inZOI Studio."
-  ]
+    "Quem estava esperando para criar a primeira família de inZOI no PS5 ainda em 2026 vai ter que rever os planos. O simulador de vida da Krafton agora está previsto para o primeiro semestre de 2027 no console da Sony. É praticamente um ano a mais de espera, e a mudança chegou de um jeito discreto, num diário de desenvolvimento e numa atualização da página do jogo na Steam, sem um grande trailer de adiamento.",
+    "A previsão anterior vem de agosto de 2025. No dia 13 daquele mês, a Krafton anunciou a versão de PlayStation 5, e o comunicado falava em primeiro semestre de 2026. A promessa era de um jogo otimizado para o console, com os principais sistemas e recursos do PC preservados e os comandos adaptados ao controle. Agora a janela mudou, mas ainda não existe um dia marcado.",
+    "Lembro bem de como inZOI apareceu. Ele chegou à Steam em acesso antecipado no fim de março de 2025 e vendeu mais de um milhão de cópias na primeira semana. Muita gente comprou a ideia de um The Sims evoluído, com gráficos bem mais realistas, cidades inspiradas em lugares de verdade e um editor de personagem enorme, com mais de 250 opções de cabelo, pele, corpo, roupas, acessórios e até unhas.",
+    "Depois da explosão inicial, a recepção ficou mais morna. Em agosto de 2025, o KitGuru já descrevia as avaliações recentes como mistas. Isso é normal em acesso antecipado, mas muda o peso da versão de console: quem compra no PS5 não quer sentir que está testando um projeto pela metade.",
+    "É exatamente esse o argumento do estúdio. Hyungjun Kim, o Kjun, produtor do jogo, explicou que o jogador de console espera um produto mais completo e polido no lançamento, e que por isso a versão de PS5 está sendo tratada de outra forma. A ideia, segundo a equipe, não é fazer um porte um para um do que existe no computador.",
+    "Na prática, o trabalho tem algumas frentes. A equipe precisa fazer cidades grandes, cheias de Zois agindo por conta própria, rodarem num hardware fixo. Também está redesenhando os controles em torno do DualSense, em vez de mouse e teclado, e pensando na tela da TV, vista de longe. O vídeo de demonstração mostrou menus radiais e comandos na tela, bem no estilo de outros simuladores de vida em console.",
+    "Um detalhe que achei importante: o estúdio avisou que fazer grandes testes beta públicos no console deve ser difícil. Para compensar, pretende mostrar vídeos de gameplay e abrir conversa com a comunidade pelo Discord ou outra plataforma. A página na PS Store já permite colocar o jogo na lista de desejos, mas preço e suporte ao PS5 Pro seguem sem confirmação.",
+    "Sobre o Xbox, no anúncio de 2025 o estúdio dizia apenas que a versão estava em consideração, sem confirmar nada. Então eu não contaria com ela por enquanto.",
+    "Para mim, o atraso é chato, mas faz sentido. Simulador de vida é um gênero cheio de menu, clique e detalhe pequeno, e tudo isso fica horrível quando é jogado de qualquer jeito no controle. Prefiro esperar até 2027 e receber um inZOI pensado para o sofá do que um porte travado só para cumprir data. Agora a Krafton precisa usar esse tempo bem, porque um segundo adiamento já pegaria muito pior."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que tinha sido prometido"
+    },
+    {
+      "antes": 3,
+      "texto": "Um começo muito forte na Steam"
+    },
+    {
+      "antes": 5,
+      "texto": "Não é um simples porte"
+    },
+    {
+      "antes": 7,
+      "texto": "O que ainda não sabemos"
+    },
+    {
+      "antes": 9,
+      "texto": "Minha opinião sobre a espera"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

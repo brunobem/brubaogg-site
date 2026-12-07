@@ -3,32 +3,52 @@
   "categoria": "noticias",
   "publicado": "2026-04-11",
   "titulo": "Resident Evil clássicos chegam à Steam, com DRM da Capcom",
-  "resumo": "Resident Evil 1, 2 e 3 originais chegaram à Steam em abril de 2026, com a proteção Enigma da Capcom e sem pacote.",
+  "resumo": "Resident Evil 1, 2 e 3 originais chegaram à Steam com o DRM Enigma. Acho que jogo da época do PlayStation 1 não precisava desse peso extra.",
   "tags": [
     "Resident Evil"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/gogs-optimised-ports-of-the-original-pc-resident-evil-trilogy-are-now-on-steam-too"
-    },
-    {
       "nome": "Shacknews",
       "url": "https://www.shacknews.com/article/148560/resident-evil-1-2-3-steam-release"
     },
     {
-      "nome": "Overclock3D",
-      "url": "https://overclock3d.net/news/software/the-resident-evil-classic-trilogy-has-arrived-on-steam/"
-    },
-    {
       "nome": "SteamDeckHQ",
       "url": "https://steamdeckhq.com/news/the-original-resident-evil-titles-release-on-steam/"
+    },
+    {
+      "nome": "GamingOnLinux",
+      "url": "https://www.gamingonlinux.com/2026/04/breath-of-fire-iv-plus-classic-resident-evil-1-3-from-gog-arrive-on-steam-but-with-drm"
+    },
+    {
+      "nome": "Siliconera",
+      "url": "https://www.siliconera.com/first-3-resident-evil-games-and-breath-of-fire-iv-head-to-steam-with-drm/"
     }
   ],
   "corpo": [
-    "Os três primeiros Resident Evil voltaram à Steam em abril de 2026, com a Resident Evil Classic Collection, que traz as versões de PC originais de Resident Evil, Resident Evil 2 e Resident Evil 3: Nemesis, depois de uma passagem pela GOG. Segundo a Shacknews, o lançamento coincidiu com os 30 anos da franquia. As versões são baseadas nos relançamentos otimizados da GOG, com resolução 4K e suporte a controles, e não nas versões de PlayStation 1.",
-    "Na Steam, os jogos são vendidos separadamente, sem pacote, e tiveram 50% de desconto até 15 de abril. A principal crítica é o DRM Enigma Protector da Capcom, que não existe nas versões da GOG, livres de DRM, e que pode pesar um pouco no desempenho e, segundo usuários, causar problemas no Steam Deck.",
-    "Lembro que os clássicos não estavam mais disponíveis na Steam e que as versões originais só estavam na GOG, e que sempre houve formas diferentes de jogá-los. Noto a inclusão do sistema antipirataria, que deixa o jogo mais pesado, mas acho que um jogo de PlayStation 1 não deve pesar tanto."
-  ]
+    "Colocar sistema antipirataria em jogo da época do PlayStation 1 me parece estranho. É a primeira coisa que penso ao ver a volta dos clássicos de Resident Evil à Steam: a notícia é boa, mas veio com uma trava que ninguém pediu, em jogos que já podiam ser comprados sem ela em outra loja.",
+    "A Capcom lançou de surpresa Resident Evil, Resident Evil 2 e Resident Evil 3: Nemesis na Steam, no começo de abril, no ano em que a franquia faz 30 anos. São as versões de PC, as mesmas que a GOG já tinha recuperado, e a própria página da Steam informa que a GOG participou do desenvolvimento. Junto chegou também Breath of Fire IV.",
+    "Essas versões trazem melhorias e correções de compatibilidade, como suporte melhor a teclado e mouse, ajustes no áudio, novas opções de tela e cenas de vídeo aprimoradas. Para quem nunca conseguiu fazer esses jogos rodarem direito em um PC atual, é um caminho bem mais simples. Os jogos continuam os mesmos na essência; o que muda é conseguir abrir e jogar sem ficar caçando correção em fórum.",
+    "Cada jogo é vendido separadamente, sem pacote da trilogia. O preço cheio é de 9,99 dólares cada, o mesmo da GOG, e no lançamento a Steam deu 50% de desconto, saindo por 4,99 dólares até 15 de abril. Quem quer os três paga cerca de 15 dólares dentro da promoção.",
+    "A crítica principal é o DRM. As versões da Steam usam o Enigma Protector e pedem aceite de um contrato de uso, enquanto as da GOG não têm nada disso. Na prática, é o mesmo jogo com uma camada a mais em uma das lojas, e o comprador precisa saber disso antes de escolher. Para mim, quando a versão sem trava existe e custa o mesmo preço cheio, fica difícil defender a decisão.",
+    "No Steam Deck a situação é mais chata. O SteamDeckHQ relata que Resident Evil 1 e 2 mostram um erro de registro ao abrir, e que é preciso usar Proton GE, Protontricks e editar o registro na mão. O site também aponta controles esquisitos, cenas pequenas no primeiro jogo e um consumo de bateria um pouco maior por causa do DRM. O 3 pede uma configuração de controle feita pela comunidade. O texto do GamingOnLinux vai na mesma linha e diz que os jogos parecem precisar de ajustes para rodar em Linux e SteamOS.",
+    "Eu sempre digo que nunca faltaram formas de jogar esses clássicos, mas fazia falta tê-los na loja onde a maioria do PC já está. Isso eu comemoro. O problema é o sistema antipirataria, que deixa o programa mais pesado e complica justamente quem pagou. Um jogo tão antigo não deveria exigir esforço nenhum da máquina.",
+    "Se você joga no computador e se importa com isso, a versão da GOG continua sendo a mais limpa. Se quer praticidade e tudo na mesma biblioteca, a da Steam resolve. No Steam Deck, eu olharia os relatos com calma antes de comprar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que chegou à Steam"
+    },
+    {
+      "antes": 5,
+      "texto": "O DRM e o Steam Deck"
+    },
+    {
+      "antes": 7,
+      "texto": "Minha opinião"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

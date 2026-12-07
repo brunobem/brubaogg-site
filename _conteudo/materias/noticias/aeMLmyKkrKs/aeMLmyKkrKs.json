@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-04-30",
   "titulo": "Samson terá atualizações e versão para consoles",
-  "resumo": "A Liquid Swords divulgou em abril de 2026 o roteiro de atualizações de Samson e confirmou os consoles, que receberam o jogo em 21 de setembro.",
+  "resumo": "Depois de um começo cheio de bugs, Samson ganhou roteiro de atualizações e janela para os consoles. Para mim, o jogo saiu com cara de beta.",
   "tags": [
     "Samson"
   ],
@@ -14,22 +14,47 @@
       "url": "https://wccftech.com/samson-ps5-xbox-series-release-date-liquid-swords-2026-roadmap/amp/"
     },
     {
-      "nome": "The Sixth Axis",
-      "url": "https://www.thesixthaxis.com/2026/09/04/samson-a-tyndalston-story-is-coming-to-ps5-and-xbox-series-xs-this-month/"
-    },
-    {
-      "nome": "Digital Citizen",
-      "url": "https://www.digitalcitizen.life/samson-gets-september-21-release-date-on-xbox-series-x-and-s/"
-    },
-    {
       "nome": "Traxion",
       "url": "https://traxion.gg/driver-inspired-car-chase-game-samson-coming-to-consoles-this-autumn/"
+    },
+    {
+      "nome": "Wccftech",
+      "url": "https://wccftech.com/liquid-swords-calls-samson-game-breaking-bugs-unacceptable-patch-coming-friday/"
+    },
+    {
+      "nome": "GamingBolt",
+      "url": "https://gamingbolt.com/samson-debuts-to-mixed-steam-rating-as-developer-unveils-major-patch-for-april-10th"
     }
   ],
   "assunto": "samson",
   "corpo": [
-    "Depois de um lançamento difícil no PC, a Liquid Swords divulgou um roteiro de atualizações para Samson: A Tyndalston Story. A Atualização 3, em 22 de abril, trouxe melhorias de combate, novas variantes de carros, ajuste de veículos pelo teclado, otimização e correções; a Atualização 4, em 29 de abril, tratou de feedback da comunidade e de estabilidade, e a 5 estava prevista para 6 de maio. Havia ainda um conteúdo focado em combate para meados de maio e outro focado em veículos para meados de junho.",
-    "A versão para PS5 e Xbox Series foi marcada para 21 de setembro de 2026, com modos de qualidade a 30 fps e de desempenho a 60 fps no Xbox Series X, o PS5 e o PS5 Pro com os mesmos modos, e o Xbox Series S mirando 30 fps. Os consoles não tiveram pré-venda. O estúdio considera mais conteúdo de história, mas disse que não vai incluir multiplayer.",
-    "O jogo chegou ao PC com polêmicas e notas mais baixas, mas prometeu uma jogabilidade parecida com a de GTA com gráficos atuais, e ganharia um port para o PS5 e os consoles em breve, segundo a desenvolvedora. Noto que o lançamento é meio beta, com o conteúdo sendo atualizado ao longo do tempo. Na época, imaginei que o jogo chegasse ao PS5 depois de ter bastante conteúdo."
-  ]
+    "Sabe aquele jogo que chega na loja antes de estar pronto? É a sensação que Samson: A Tyndalston Story me passa. Ele saiu no PC em 8 de abril de 2026 e, poucos dias depois, o estúdio já estava mostrando um calendário cheio de remendos e conteúdo novo, com os consoles no fim da fila.",
+    "Samson é a estreia da Liquid Swords, estúdio de Christofer Sundberg, fundador da Avalanche e um dos criadores de Just Cause. É um jogo de ação em mundo aberto numa cidade fictícia dos anos 90, Tyndalston, em que Samson McCray, motorista de fuga recém-saído da prisão, tenta quitar dívidas. A proposta lembra GTA com gráficos atuais, mas em escala menor e com preço mais baixo, com perseguições de carro no estilo de Driver.",
+    "No dia do lançamento, Sundberg publicou na Steam que muitos jogadores estavam encontrando bugs que travavam o jogo e problemas de desempenho, e chamou isso de inaceitável. No dia seguinte, a avaliação na Steam estava em \"mista\", com 51% de recomendações em 646 análises, e a nota no Metacritic era 53. As críticas falavam de bugs e de jogabilidade repetitiva.",
+    "A primeira correção grande foi marcada para 10 de abril, com ajustes de engasgos, de travamentos de áudio, animação e placa de vídeo, de missões que impediam o avanço e com a possibilidade de ter até oito saves.",
+    "Depois veio o roteiro. A Atualização 3, marcada para 22 de abril, prometia melhorias de combate, novas variantes de carros, ajuste de veículos pelo teclado, botão para andar, mudanças no dano sofrido pelo jogador, por NPCs e por veículos, refinamento das provas de tempo, otimização e mais correções. A Atualização 4, de 29 de abril, mirava o retorno da comunidade, com estabilidade e polimento. A 5 ficou para 6 de maio, e uma 6 aparecia ainda sem data.",
+    "Além das correções, existem dois pacotes de conteúdo no plano: um focado em combate, para meados de maio, e outro focado em veículos, para meados de junho. É bastante coisa em pouco tempo para um estúdio estreante, e mostra que a equipe não pretende abandonar o jogo.",
+    "PS5 e Xbox Series aparecem como último item do calendário de 2026, para o outono do hemisfério norte, ou seja, entre setembro e dezembro, ainda sem dia marcado. Antes do lançamento, Sundberg tinha explicado que o jogo já rodava em console, mas que a equipe não tinha braço para fechar essas versões enquanto priorizava o PC. O Traxion lembrou que essa janela pode cair perto do GTA 6, previsto para novembro, o que é uma vizinhança bem pesada.",
+    "Na minha visão, é um lançamento meio beta: o jogo está à venda, mas vai sendo completado e consertado ao longo do tempo. Isso é ruim para quem pagou no primeiro dia e pegou a pior versão. Por outro lado, quem joga em console pode sair ganhando. Imagino que Samson só chegue ao PS5 depois de ter bastante conteúdo e muitos problemas resolvidos.",
+    "Se eu fosse você e tivesse curiosidade pela ideia, esperaria as próximas atualizações antes de comprar no PC. Um jogo de crime menor, direto e focado em carro e pancadaria tem seu espaço, só precisa funcionar direito para a gente conseguir julgar o que ele é de verdade."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "Um começo complicado"
+    },
+    {
+      "antes": 5,
+      "texto": "O calendário de atualizações"
+    },
+    {
+      "antes": 7,
+      "texto": "E os consoles?"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu acho"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

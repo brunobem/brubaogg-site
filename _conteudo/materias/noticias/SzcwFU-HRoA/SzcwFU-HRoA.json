@@ -3,16 +3,12 @@
   "categoria": "noticias",
   "publicado": "2026-04-24",
   "titulo": "Resident Evil de Cregger agrada em exibições-teste",
-  "resumo": "Em abril de 2026, o filme de Resident Evil de Zach Cregger teve reações positivas em exibições-teste. Ele cortou piadas e estreou em 18 de setembro.",
+  "resumo": "O filme de Resident Evil de Zach Cregger agradou em exibições-teste. Para mim, o que importa é quem assiste sair dizendo: isso é Resident Evil.",
   "tags": [
     "Resident Evil"
   ],
   "spoiler": false,
   "fontes": [
-    {
-      "nome": "JoBlo",
-      "url": "https://www.joblo.com/resident-evil-test-screenings/"
-    },
     {
       "nome": "Insider Gaming",
       "url": "https://insider-gaming.com/resident-evil-movie-reportedly-earns-great-reaction-at-early-test-screening/"
@@ -22,14 +18,43 @@
       "url": "https://www.thepopverse.com/movies-resident-evil-movie-adaptation-zach-cregger-test-audience-positive"
     },
     {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/zach-creggers-resident-evil-film-becomes-the-highest-rated-video-game-movie-in-rotten-tomatoes-history/"
+      "nome": "TheWrap",
+      "url": "https://www.thewrap.com/creative-content/movies/resident-evil-zach-cregger-trailer-footage-description/"
+    },
+    {
+      "nome": "MovieWeb",
+      "url": "https://movieweb.com/first-resident-evil-trailer-cinema-con/"
     }
   ],
   "assunto": "resident-evil-filme",
   "corpo": [
-    "O filme de Resident Evil de Zach Cregger teve exibições-teste em abril de 2026, com reações descritas como fortemente positivas, segundo o World of Reel e o Insider Gaming. Um espectador comparou o filme a uma versão de terror de Mad Max: Estrada da Fúria. O filme tem cerca de 90 minutos, segundo o relato.",
-    "Cregger disse à Hollywood Reporter que o público gostou do filme, mas achou engraçado demais, e que cortou o máximo de piadas possível, o que melhorou a reação. A história é original, com Austin Abrams no papel de Bryan, um entregador médico pego no meio de um surto biológico, e o filme estreou em 18 de setembro de 2026, com sessões antecipadas em 17 de setembro.",
-    "Eu disse que a Sony estava mostrando o filme, já pronto, a grupos de pessoas para medir a reação, e que a maioria dizia que aquilo é Resident Evil. Na época, não havia trailer nem informações do roteiro, e rumores indicavam que o filme não teria os heróis principais e seguiria um homem que estava no apocalipse em Raccoon City. Depois, o filme chegou ao cinema com 97% no Rotten Tomatoes, segundo o VGC."
-  ]
+    "Filme de videogame pode ter monstro, logo na tela e referência escondida, e mesmo assim não parecer o jogo. Por isso o que mais me chamou atenção nas conversas sobre o novo Resident Evil foi a ideia de que quem viu saiu com a sensação de que aquilo é Resident Evil. Esse é o teste que eu levo a sério numa adaptação, mais do que qualquer promessa de diretor.",
+    "Pelo que circulou, a Sony anda mostrando o filme de Zach Cregger a grupos de pessoas para medir a reação antes da estreia. É bom deixar claro que essas exibições-teste não foram confirmadas oficialmente. O que temos são relatos de insiders e de sites que acompanham os bastidores de Hollywood.",
+    "O primeiro relato veio do insider DanielRPK, que descreveu as reações como ótimas, segundo o Insider Gaming. O World of Reel, citado pelo The Popverse, falou em reações fortemente positivas, num filme de cerca de 90 minutos, daqueles que aceleram e não freiam. Um espectador chegou a comparar com uma versão de terror de Mad Max: Estrada da Fúria.",
+    "Nem tudo é tão simples. O mesmo World of Reel diz que o filme tem praticamente nada a ver com os jogos, fora alguns easter eggs e monstros reconhecíveis, e quase nenhuma construção de mundo. Entre os fãs, a notícia também dividiu: teve gente animada e gente desconfiada de que quem é apaixonado pela série não vá se conectar.",
+    "A trama é original e não tem ligação com os filmes anteriores. Austin Abrams, que trabalhou com Cregger em A Hora do Mal, faz Bryan, um entregador de material médico mandado para Raccoon City que cai no meio de um surto. Cregger já indicou que a história pode se passar entre os acontecimentos de Resident Evil 2 e 3.",
+    "Os rumores dizem que os heróis principais ficam de fora. A ideia seria acompanhar um homem comum perdido no apocalipse. Eu entendo o receio, mas não acho isso um problema por si só. Raccoon City é grande o suficiente para caber a história de alguém que não é policial nem agente treinado.",
+    "Também já tivemos um gostinho do que vem aí. No CinemaCon, em abril, a Sony exibiu para o público do evento as primeiras imagens. Pelas descrições do TheWrap, Bryan chega a uma casa numa noite de neve pedindo para usar o telefone e depois dá de cara com criaturas, algumas se jogando de um prédio e explodindo em cima de carros.",
+    "Eu ainda não vi trailer nem tenho informação detalhada do roteiro, então seguro um pouco a empolgação. Cregger fez Noites Brutais e A Hora do Mal, dois filmes que sabem alternar tensão e loucura, e isso combina com uma série que vai do terror de sobrevivência à ação. Ele já avisou que não quer uma adaptação ao pé da letra, e sim um bom filme que passe a experiência de jogar.",
+    "A estreia está marcada para 18 de setembro de 2026. Depois de tantas tentativas de levar Resident Evil ao cinema, incluindo os seis filmes com Milla Jovovich e o reboot de 2021, eu torço para essa primeira reação se confirmar. Se a sensação na sala for a de estar dentro daquele pesadelo, para mim já vale o ingresso."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "O que se falou das exibições"
+    },
+    {
+      "antes": 5,
+      "texto": "A história de Bryan"
+    },
+    {
+      "antes": 7,
+      "texto": "As primeiras imagens"
+    },
+    {
+      "antes": 9,
+      "texto": "O que eu espero do filme"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

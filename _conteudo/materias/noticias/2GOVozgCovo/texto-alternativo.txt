@@ -4,3 +4,6 @@
 
 Card.png: Personagem em forma de alho-poró, de óculos escuros e colete tático azul, diante de um posto de gasolina e palmeiras ao pôr do sol, com a logo de GTA 6. Texto na arte: "CYBERLEAK".
 Thumb.png: Personagem em forma de alho-poró, de óculos escuros e colete tático azul, diante de um posto de gasolina e palmeiras ao pôr do sol, com a logo de GTA 6. Texto na arte: "CYBERLEAK".
+img-1_rockstargames.com.jpg: Lucia, de GTA 6, dando um soco num saco de pancadas numa academia.
+img-2_rockstargames.com.jpg: Lucia e Jason armados diante da porta de um cofre, ele com o rosto coberto por uma máscara, com notas de dinheiro no ar.
+img-3_rockstargames.com.jpg: Avião voando baixo sobre o letreiro gigante de Vice City ao entardecer.

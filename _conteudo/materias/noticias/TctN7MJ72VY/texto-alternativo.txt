@@ -4,3 +4,6 @@
 
 card.png: Logo da Crunchyroll sobre um fundo laranja e bege. Texto na arte: "PS5 CRUNCHYROLL".
 thumb.png: Logo da Crunchyroll sobre um fundo laranja e bege. Texto na arte: "PS5 CRUNCHYROLL".
+img-1_blog.playstation.com.jpg: Arte da Crunchyroll com a PlayStation, com os logos das duas marcas e pôsteres de animes
+img-2_playstation.com.jpg: Aba de mídia do menu do PS5, com o ícone da Crunchyroll entre os aplicativos de streaming
+img-3_playstation.com.jpg: Console PlayStation 5 deitado, visto de frente, em foto oficial de produto

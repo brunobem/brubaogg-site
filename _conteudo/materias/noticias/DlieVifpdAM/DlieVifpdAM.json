@@ -3,16 +3,12 @@
   "categoria": "noticias",
   "publicado": "2026-10-03",
   "titulo": "Minecraft ganha The Sift, a primeira dimensão em 14 anos",
-  "resumo": "A Mojang revelou The Sift, a quarta dimensão do Minecraft e a primeira desde o End, em 2011. Ela chega ao jogo em 2027.",
+  "resumo": "A Mojang revelou The Sift, a quarta dimensão do Minecraft, que chega em 2027. Para mim é para comemorar, mesmo com a demora.",
   "tags": [
     "Minecraft"
   ],
   "spoiler": false,
   "fontes": [
-    {
-      "nome": "Stevivor",
-      "url": "https://stevivor.com/news/minecraft-gets-its-fourth-dimension-as-mojang-reveals-the-sift/"
-    },
     {
       "nome": "Nerdist",
       "url": "https://nerdist.com/article/minecraft-unveils-new-dimension-the-sift/"
@@ -22,13 +18,42 @@
       "url": "https://www.pockettactics.com/minecraft/the-sift-dimension"
     },
     {
-      "nome": "Digital Citizen",
-      "url": "https://www.digitalcitizen.life/minecraft-is-getting-its-first-new-dimension-in-15-years-with-the-sift-in-2027/"
+      "nome": "GameLuster",
+      "url": "https://gameluster.com/minecraft-the-sift-dimension/"
     }
   ],
   "corpo": [
-    "A Mojang revelou, no Minecraft Live de setembro de 2026, The Sift, a quarta dimensão do Minecraft e a primeira nova desde The End, que chegou em 2011. Desde então eram só Overworld, Nether e End. Ela chega ao Minecraft Java e Bedrock em 2027, mas estreia antes em Minecraft Dungeons II, que chegou em 29 de setembro de 2026 ao Switch e ao Switch 2.",
-    "A Mojang divulgou pouco: não detalhou como chegar lá, nem quais biomas, criaturas e blocos virão para o jogo principal. Pelo que se viu em Dungeons II, o ambiente tem vegetação azul-esverdeada e blocos rosados, além de um fluido iridescente chamado ichor, que queima o jogador, mas não afeta as criaturas locais.",
-    "Digo que um diretor criativo da Mojang descreveu a dimensão como um tipo de Overworld diferente, bonito e colorido, onde dá até para imaginar morar, com pedra vermelha, laranja, vegetação verde e inimigos novos; as reportagens consultadas descrevem blocos rosados. Para mim, Minecraft é um dos melhores jogos que já joguei, e é um momento de comemorar, mesmo que a Mojang e a Microsoft demorem muito para lançar novidades."
-  ]
+    "Quantas vezes você já atravessou um portal para o Nether achando que o Minecraft não tinha mais para onde ir? Pois agora tem. A Mojang revelou no Minecraft Live de setembro de 2026 o The Sift, a quarta dimensão do jogo. É a primeira novidade desse tamanho desde que o End completou o trio, lá na versão 1.0, em 2011. São mais de 14 anos vivendo só entre Overworld, Nether e End.",
+    "A notícia tem um porém: no Minecraft principal, Java e Bedrock, o The Sift só chega em 2027, sem mês definido. Quem quiser conhecer antes precisa passar pelo Minecraft Dungeons II, o RPG de ação derivado, que saiu em 29 de setembro nas principais plataformas, incluindo o primeiro Nintendo Switch.",
+    "Pelo que foi mostrado, o The Sift é uma dimensão ligada a almas, com um visual de sonho, campos rosados, vegetação própria, biomas exclusivos, muitos blocos novos e várias criaturas. Ela também tem uma espécie de ciclo de dia e noite, algo que muda bastante a sensação de explorar um lugar fora do Overworld.",
+    "Três biomas já apareceram. O Meadows é o campo cheio de plantas. O Carapace lembra um deserto tomado por fósseis. E o Hills usa cores parecidas com as do primeiro, mas com um clima mais sinistro, com terreno aberto e vazio suspenso sobre ravinas profundas.",
+    "O perigo que mais me chamou atenção é o ichor, um líquido furta-cor que incendeia e machuca o jogador. Já as criaturas de lá nadam nele numa boa. Imagina construir uma base na beira disso e cair sem querer com o inventário cheio.",
+    "Måns Olson, diretor criativo, explicou que a equipe queria algo diferente do resto. Enquanto o Nether e o End passam uma ameaça escancarada, o The Sift foi desenhado para parecer sereno, com uma paleta de cores própria, quase como um outro tipo de Overworld. Isso não quer dizer segurança total: em Dungeons II, os Illagers estão invadindo o lugar.",
+    "A entrada ainda é um mistério no jogo principal. Em Dungeons II, é preciso tocar blocos musicais na ordem certa diante de um portal numa cidade antiga. Ninguém confirmou se no Minecraft normal vai ser assim, se vai exigir uma preparação longa como a do End ou se será simples como acender um portal do Nether. Também não se sabe como os novos materiais vão mexer com construção, poções e sobrevivência.",
+    "Para mim, Minecraft é um dos melhores jogos que já joguei, e esse é um momento de comemorar. Uma dimensão nova dá motivo para criar mundo do zero, chamar os amigos de volta e redescobrir aquela sensação de não saber o que tem do outro lado do portal, que é o que o jogo faz de melhor.",
+    "Só não vou fingir que a espera não incomoda. A Mojang e a Microsoft demoram muito para lançar novidades grandes, e quatorze anos para ganhar uma dimensão é tempo demais num jogo desse tamanho. Que 2027 venha com um The Sift cheio de coisa para fazer, e não só com uma paisagem bonita."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Quando e onde chega"
+    },
+    {
+      "antes": 3,
+      "texto": "Como é o The Sift"
+    },
+    {
+      "antes": 5,
+      "texto": "Perigos e proposta"
+    },
+    {
+      "antes": 7,
+      "texto": "O que falta saber"
+    },
+    {
+      "antes": 8,
+      "texto": "Por que vou comemorar"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -6,3 +6,4 @@ Card.png: Close do rosto de um homem de cabelo escuro e expressão séria, o CEO
 Thumb.png: Close do rosto de um homem de cabelo escuro e expressão séria, o CEO da Take-Two. Texto na arte: "CEO DA TAKE-TWO" e "BRUBAOGG".
 img-1_adrenaline.com.br.webp: Logo da Take-Two Interactive, com o T2 azul, e os logos da Rockstar Games, 2K, Private Division, Ghost Story Games e Socialpoint, sobre um céu rosa com prédios ao fundo.
 img-2_viciados.net.webp: Logo do GTA VI ao lado do logo T2 da Take-Two Interactive, sobre um fundo de pôr do sol em tons de roxo e laranja.
+img-3_rockstargames.com.jpg: Vista aérea de Vice City em GTA 6, com prédios, palmeiras, ruas movimentadas e quadras no terraço sob o céu azul.
