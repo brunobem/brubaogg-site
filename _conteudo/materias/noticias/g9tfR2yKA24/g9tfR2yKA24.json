@@ -3,16 +3,12 @@
   "categoria": "noticias",
   "publicado": "2026-06-18",
   "titulo": "Guild Wars 3 é anunciado para PC e PS5, com beta em 2027",
-  "resumo": "A ArenaNet anunciou Guild Wars 3 no Summer Game Fest de 5 de junho de 2026, para PC e PS5, com beta prevista para o outono de 2027.",
+  "resumo": "A ArenaNet anunciou Guild Wars 3 para PC e PS5, com beta no outono de 2027. Achei bonito, mas me pergunto quem ainda tem tempo para farmar em MMO.",
   "tags": [
     "Guild Wars 3"
   ],
   "spoiler": false,
   "fontes": [
-    {
-      "nome": "Shacknews",
-      "url": "https://www.shacknews.com/article/149477/guild-wars-3-announced-sgf-2026"
-    },
     {
       "nome": "Game Informer",
       "url": "https://gameinformer.com/sgf-2026/2026/06/05/guild-wars-3-announced-for-pc-and-ps5-with-a-beta-coming-next-year"
@@ -27,8 +23,33 @@
     }
   ],
   "corpo": [
-    "A ArenaNet anunciou Guild Wars 3 no Summer Game Fest de 5 de junho de 2026, para PC e PS5, a primeira vez da série em um console, com Unreal Engine 5. O beta está previsto para o outono de 2027, com inscrições abertas em GuildWars3.com, e não há data de lançamento. Eu havia falado em beta no fim de 2026, mas as fontes apontam 2027.",
-    "O jogo se passa em Tyria, mas em um período anterior ao do primeiro jogo, na época em que reinos humanos e facções de guildas se enfrentavam. No trailer, o personagem Vaelwarden explora a região de Orr, e a história gira em torno de proteger forças da natureza e espirituais em meio a conflitos entre guildas rivais. O trailer não mostrou gameplay.",
-    "A região explorada é muito parecida com Mists of Pandaria, de World of Warcraft, e não consegui deixar de reparar. Comento que a galera dos MMORPGs está em escassez, com poucas pessoas que ainda gostam de ficar farmando o tempo todo, e brinco que a vida adulta não permite."
-  ]
+    "Anunciar um MMORPG novo em 2026 é um ato de coragem. É um tipo de jogo que pede horas e horas do seu dia, e sinto que a turma disposta a isso anda cada vez mais escassa. Mesmo assim, a ArenaNet resolveu apostar e revelou Guild Wars 3 no Summer Game Fest, no dia 5 de junho de 2026.",
+    "O jogo vai sair para PC, inclusive pela Steam, e para PS5. É a primeira vez que a série chega a um console, um movimento grande para uma franquia que sempre viveu no computador. O combate, segundo o estúdio, está sendo ajustado para funcionar tanto no controle quanto no teclado.",
+    "Data de lançamento ainda não existe. O que há é um beta previsto para o outono de 2027 no hemisfério norte, que é a nossa primavera. Eu tinha falado em beta no fim de 2026, mas estava errado: é 2027 mesmo. Quem se interessar já pode se registrar no site GuildWars3.com e colocar o jogo na lista de desejos da Steam e da PlayStation Store.",
+    "A história continua em Tyria, o mundo da série, só que muito antes do que conhecemos: cerca de mil anos antes do primeiro jogo. É a época em que reinos humanos e facções de guildas se enfrentavam, um período que antes aparecia só como lembrança na história.",
+    "A aventura acontece na região de Orr, uma fronteira enorme e cheia de magia. O jogador assume o papel de um Vaelwarden, membro de uma guilda de aventureiros que protege os espíritos selvagens e a própria terra. Dá para jogar sozinho ou montar um grupo com outras pessoas.",
+    "Pela descrição oficial, o jogo é feito na Unreal Engine 5 e aposta em exploração de mundo aberto, combate dinâmico e um mundo que muda conforme as escolhas dos jogadores. Há também conteúdo cooperativo para guildas, guerras grandes de jogador contra jogador e um sistema de eventos de mundo.",
+    "Vale lembrar o peso do nome. O primeiro Guild Wars é de 2005 e ficou conhecido por não cobrar mensalidade e pelo foco em PvP. Guild Wars 2 saiu em 2012 e segue com um público fiel depois de quase 14 anos de suporte e expansões. O anúncio não explicou como o terceiro vai ganhar dinheiro, e essa é uma resposta que eu quero ouvir. A ArenaNet prometeu liberar mais informações entre o segundo semestre de 2026 e 2027.",
+    "O trailer é muito bonito, mas é uma cinemática: não mostrou gameplay. Por isso, por enquanto, eu seguro a empolgação. O que não consegui deixar de reparar é que a região explorada lembra muito Mists of Pandaria, expansão de World of Warcraft. Pode ser só impressão do primeiro olhar, mas foi a primeira coisa que me veio à cabeça.",
+    "Minha maior dúvida é de público. Hoje vejo poucas pessoas que ainda gostam de ficar farmando o tempo todo. Quem passava a madrugada em MMO cresceu, arrumou trabalho e conta para pagar, e a vida adulta não permite. Se Guild Wars 3 respeitar o tempo de quem só consegue jogar um pouco por dia, aí acho que ele tem chance de trazer essa turma de volta."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que foi anunciado"
+    },
+    {
+      "antes": 4,
+      "texto": "Onde e quando a história se passa"
+    },
+    {
+      "antes": 6,
+      "texto": "O que o jogo promete"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu achei"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

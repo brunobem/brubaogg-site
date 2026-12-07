@@ -201,8 +201,8 @@ export default async function () {
       if (g.status !== 0) a.push(achado('alto', T, `[atualizado] o gerador recusou o campo: ${g.saida.slice(-200)}`));
       else {
         const h = txt(rel), longa = new Date(`${hoje}T12:00:00-03:00`).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Sao_Paulo' });
-        if (!h.includes(`Atualizado em <time datetime="${hoje}">${longa}</time>`) || h.includes('Publicado em <time')) a.push(achado('alto', T, '[atualizado] a assinatura devia mostrar "Atualizado em" com a data do campo', rel));
-        if (!h.includes(`data-pagefind-ignore datetime="${e.publicado}"></time>`)) a.push(achado('alto', T, '[atualizado] a busca devia continuar ordenando pela data de publicacao', rel));
+        if (!h.includes(`</time> &middot; Atualizado em <time datetime="${hoje}">${longa}</time>`)) a.push(achado('alto', T, '[atualizado] a assinatura devia mostrar "Atualizado em" com a data do campo, depois da publicacao', rel));
+        if (!h.includes(`Publicado em <time data-pagefind-sort="data[datetime]" data-pagefind-meta="data[datetime]" data-pagefind-ignore datetime="${e.publicado}">`)) a.push(achado('alto', T, '[atualizado] a publicacao devia aparecer, no <time> que a busca ordena', rel));
         const mod = hoje > new Date(e.publicado).toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' }) ? hoje : publicadoNoArtigo;
         if (!h.includes(`"datePublished":"${publicadoNoArtigo}","dateModified":"${mod}"`)) a.push(achado('alto', T, `[atualizado] datePublished devia ficar ${publicadoNoArtigo} e dateModified ser ${mod}`, rel));
         if (txt('sitemap.xml').match(endereco)?.[1] !== hoje) a.push(achado('alto', T, `[atualizado] o lastmod do sitemap devia ser ${hoje}`, rel));

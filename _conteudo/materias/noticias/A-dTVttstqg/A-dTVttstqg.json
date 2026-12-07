@@ -4,7 +4,7 @@
   "publicado": "2026-11-27",
   "publicar_em": "2026-11-30T07:00:00-03:00",
   "titulo": "GTA 6 tem menos missões que San Andreas, mas é mais denso",
-  "resumo": "A campanha de GTA 6 tem de 91 a 93 missões, abaixo das 100 do San Andreas. Para mim, mesmo com menos missões, o jogo novo é bem mais denso.",
+  "resumo": "A campanha de GTA 6 tem de 91 a 93 missões e não passa o San Andreas. Para mim, mesmo com menos missões, o jogo novo é bem mais denso.",
   "tags": [
     "GTA 6"
   ],
@@ -31,15 +31,41 @@
       "url": "https://www.dexerto.com/gta/gta-6-is-giving-players-more-freedom-to-complete-missions-their-own-way-3416453/"
     },
     {
-      "nome": "GTABase",
-      "url": "https://gtabase.com/gta-6/missions"
+      "nome": "GameRant",
+      "url": "https://gamerant.com/gta-every-game-how-long-to-beat-before-grand-theft-auto-6/"
     }
   ],
   "corpo": [
-    "GTA 6 não superou o GTA San Andreas em quantidade de missões. A campanha principal do jogo novo, lançado em 19 de novembro de 2026 para PS5 e Xbox Series X|S, fica entre 91 e 93 missões, dependendo de você contar ou não umas tarefas opcionais que aparecem no meio da história. Já o San Andreas tem 100 missões de história, ou 101 se você contar a abertura, com o CJ chegando em Los Santos. Ou seja, o recorde da série continua sendo do jogo de 2004.",
-    "Esses números são contagens de sites especializados, porque a Rockstar não divulgou um total oficial. A Red Bull e o Interesting Engineering chegam a 91 missões somando os cinco capítulos da história de Jason e Lucia: 22, 11, 26, 25 e 7. O terceiro capítulo é o mais pesado, com 26. A Flow Games fala em até 93, e o total provisório sobe para 132 se entrarem as 39 missões secundárias de um levantamento preliminar do GTA6 Central. O critério muda tudo: o GTABase, que separa tarefas curtas que outros sites juntam, lista 107 missões principais.",
-    "Mesmo abaixo do San Andreas, o GTA 6 tem a maior campanha da série desde ele. Pelas mesmas listas do GTABase, o GTA 4 tem 88 missões de história seguindo um dos finais, e o GTA 5 mostra 69 no contador do próprio jogo.",
-    "A Rockstar explicou como pensou essas missões. Rob Nelson, da Rockstar North, disse à IGN que houve um esforço bem consciente para abrir as missões onde dava. Tem missão com uma rota ideal que você pode simplesmente ignorar, e se o plano dá errado, aquilo vira uma perseguição policial em vez de aparecer que a missão falhou. Segundo a Engadget, também tem missão que muda por causa de uma escolha feita horas antes.",
-    "Por isso, mesmo com menos missões, para mim o GTA 6 parece bem mais denso. A história sozinha já passa de 40 horas, enquanto a do San Andreas fica na casa das 30. Quantidade de missão não é a mesma coisa que quantidade de conteúdo: são menos missões, mas cada uma pesa mais."
-  ]
+    "Quem olhar só o número vai achar que o GTA 6 encolheu em relação ao GTA San Andreas, e é aí que mora o engano. O jogo de 2004 continua na frente em quantidade de missões de história, mas contar missão e medir tamanho de jogo são coisas bem diferentes. Para mim, o novo é muito mais denso, e os próprios dados da campanha ajudam a explicar por quê.",
+    "A campanha principal do GTA 6, lançado em 19 de novembro de 2026 para PS5 e Xbox Series X|S, fica entre 91 e 93 missões. A diferença depende de contar ou não umas tarefas opcionais no meio da história. A Rockstar não é a fonte desses totais: são contagens de sites especializados. A Flow Games diz ter confirmado 93 na própria análise.",
+    "A Red Bull e o Interesting Engineering chegam a 91 somando cinco capítulos: 22 missões no primeiro, 11 no segundo, 26 no terceiro, 25 no quarto e 7 no último. Ou seja, o miolo da história concentra mais da metade de tudo, com Jason e Lucia já juntos em Vice City.",
+    "Fora da campanha, um levantamento preliminar do GTA6 Central citado pela Flow Games fala em 39 missões secundárias, o que levaria o total provisório para 132. Nessa conta não entram corridas, esportes, assaltos, eventos aleatórios nem colecionáveis. Para comparar com a série, o Interesting Engineering lembra que a história do GTA 5 tem 74 missões.",
+    "Aqui a diferença aparece de verdade. A Red Bull fala em pelo menos 65 horas de história principal, e a Flow Games, em 40 a 50 horas. Mesmo pegando a estimativa mais baixa, já passa com folga do San Andreas, que o GameRant coloca em cerca de 30 horas na história, 45 com conteúdo paralelo e 71 horas e meia para fazer tudo. No GTA 6, buscar os 100% pode passar de 200 horas.",
+    "A Rockstar também mudou o jeito de montar missão. Rob Nelson, da Rockstar North, disse à IGN que houve um esforço bem consciente para abrir as coisas onde fosse possível. Em algumas fugas existe uma rota ideal, mas quem ignorar ainda consegue escapar. Um serviço que dá errado pode virar perseguição policial em vez de tela de missão fracassada.",
+    "Segundo a Engadget, há ainda missões que se desenrolam de forma diferente por causa de decisões tomadas antes. Isso ajuda a entender por que não existe um menu para repetir missão: quem quiser voltar precisa carregar um save manual. Também sumiram os objetivos de medalha de ouro que vinham no GTA 5.",
+    "Por isso, mesmo com menos missões que o San Andreas, para mim o GTA 6 parece bem maior onde importa. Tenho carinho enorme pelo jogo do CJ, mas número de missão não é a mesma coisa que quantidade de conteúdo. Prefiro uma missão que me deixa escolher o caminho a três que me mandam seguir uma seta. São menos missões, e cada uma pesa mais."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Quantas missões o jogo tem"
+    },
+    {
+      "antes": 4,
+      "texto": "Secundárias e comparação"
+    },
+    {
+      "antes": 5,
+      "texto": "Quanto tempo leva"
+    },
+    {
+      "antes": 6,
+      "texto": "Missões mais abertas"
+    },
+    {
+      "antes": 8,
+      "texto": "Por que acho mais denso"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

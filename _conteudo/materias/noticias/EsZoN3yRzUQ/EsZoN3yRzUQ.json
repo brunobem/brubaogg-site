@@ -3,28 +3,43 @@
   "categoria": "noticias",
   "publicado": "2026-05-22",
   "titulo": "Caravan SandWitch chega ao celular em agosto",
-  "resumo": "A aventura Caravan SandWitch, de 2024, chegou ao iOS e ao Android em agosto de 2026, depois de anunciada em maio.",
+  "resumo": "Caravan SandWitch vai para iOS e Android, com agosto como previsão. Não espere ação: para mim o forte é a história e a exploração.",
   "tags": [
     "Caravan SandWitch"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Wikipedia",
-      "url": "https://en.wikipedia.org/wiki/Caravan_SandWitch"
-    },
-    {
       "nome": "Pocket Gamer",
       "url": "https://www.pocketgamer.com/caravan-sandwitch/announcement/"
     },
     {
-      "nome": "Dealabs",
-      "url": "https://www.dealabs.com/bons-plans/caravan-sandwitch-gratuit-sur-android-et-ios-dematerialise-3395899"
+      "nome": "GamingOnPhone",
+      "url": "https://gamingonphone.com/news/caravan-sandwitch-takes-you-on-a-heartfelt-sci-fi-road-trip-adventure-arriving-soon-on-mobile/"
     }
   ],
   "corpo": [
-    "Caravan SandWitch, aventura de exploração do estúdio francês Plane Toast, lançada em 2024 para PC, PS5 e Switch, chegou ao iOS e ao Android em agosto de 2026, depois do anúncio de maio. A Wikipédia registra 4 de agosto como data, enquanto eu citei 24 de agosto. Em fim de agosto, o jogo também foi oferecido de graça por cerca de uma semana na loja Epic Games para celular.",
-    "O jogo é uma aventura contemplativa, sem combate nem falha: a jogadora, Sauge, procura a irmã desaparecida, Garance, em um mundo pós-apocalíptico chamado Cigalo, viajando de van ou a pé e melhorando o veículo para abrir novas rotas. Destaco que não há tanta gameplay de ação, e que a história explica por que o mundo ficou devastado.",
-    "Lembro que o jogo fez muito sucesso em 2024, ano em que foi lançado no PC, e que agora sai dessa plataforma para os aplicativos. Em 2025, ele ganhou os prêmios de melhor jogo independente e de melhor primeiro jogo no Pégases."
-  ]
+    "Se você procura tiro, pancadaria ou tela de game over no celular, pode passar direto. Caravan SandWitch é o contrário disso: um jogo para pegar a van, rodar sem pressa e ir entendendo o que aconteceu com aquele mundo. A novidade é que essa viagem está a caminho do iOS e do Android, e eu acho que o formato combina muito com quem joga um pouquinho de cada vez.",
+    "O anúncio é da Dear Villagers com a Plug In Digital. O jogo, feito pelo Studio Plane Toast, saiu em 2024 no PC e nos consoles, e agora está com pré-registro aberto no Google Play e na App Store. A página da loja da Apple aponta 4 de agosto como data de lançamento. Como é a informação da própria listagem, eu trataria como previsão, porque data de loja pode mudar.",
+    "A história se passa em Cigalo, um mundo de ficção científica inspirado na Provença, no sul da França, só que levado a um estado mais árido e castigado. Você está atrás de uma irmã desaparecida e, no caminho, vai descobrindo como a exploração humana mudou o planeta e quem vive nele. A tal SandWitch do nome é uma das figuras misteriosas desse lugar.",
+    "Não tem tanta gameplay de ação, e é bom deixar isso claro antes de baixar. Não há combate, não há como falhar e não existe cronômetro correndo por trás. O que existe é exploração de ruínas e terrenos difíceis, conversa e ajuda aos moradores com tarefas do dia a dia. Você anda no seu ritmo, com a van e um punhado de ferramentas.",
+    "A van é o coração da coisa. As melhorias não servem para ficar mais rápido ou mais forte, e sim para alcançar passagens e ruínas que antes estavam fora do alcance. Gosto dessa escolha, porque a progressão vira curiosidade: você melhora o veículo para ver o que tem do outro lado, e não para subir número na tela.",
+    "O mundo é habitado, mas sem multidão. Tem os Reinetos, uma espécie nativa, tem robôs que ficaram para trás e tem os humanos que resolveram não ir embora. Quanto mais você se envolve com essa gente, mais o lugar vai ganhando cara de casa. O tema é pesado, de abuso e abandono de um planeta, mas a proposta é reflexiva e não depressiva.",
+    "Para mim, o maior atrativo é a história explicar por que o mundo ficou daquele jeito, aos poucos, sem despejar tudo de uma vez. O jogo foi muito bem recebido quando saiu, e levar para o aplicativo abre a porta para quem não tem PC nem console. Só fico curioso para saber como vai ficar a direção da van nos controles de toque, que é onde um jogo assim pode ganhar ou perder o jogador."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Quando chega ao celular"
+    },
+    {
+      "antes": 4,
+      "texto": "Sem combate e sem pressa"
+    },
+    {
+      "antes": 6,
+      "texto": "Quem mora em Cigalo"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

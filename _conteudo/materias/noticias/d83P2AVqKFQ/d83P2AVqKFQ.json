@@ -3,20 +3,12 @@
   "categoria": "noticias",
   "publicado": "2026-04-23",
   "titulo": "Blizzard ajuda nas cinemáticas de Fable, diz Matt Booty",
-  "resumo": "Matt Booty, do Xbox, disse em abril de 2026 que a equipe de cinemáticas da Blizzard ajuda a Playground Games em Fable.",
+  "resumo": "Matt Booty revelou que a equipe de cinemáticas da Blizzard ajuda em Fable. Gosto da notícia e talvez dê uma chance ao jogo.",
   "tags": [
     "Fable"
   ],
   "spoiler": false,
   "fontes": [
-    {
-      "nome": "Pure Xbox",
-      "url": "https://www.purexbox.com/news/2026/04/xbox-exec-reveals-that-blizzard-is-helping-out-with-development-on-fable"
-    },
-    {
-      "nome": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/04/cinematic-specialist-blizzard-helping-out-on-fables-cutscenes"
-    },
     {
       "nome": "Wccftech",
       "url": "https://wccftech.com/fable-cinematics-blizzard-help//amp/"
@@ -28,8 +20,32 @@
   ],
   "assunto": "fable-adiamento",
   "corpo": [
-    "Matt Booty, chefe de conteúdo do Xbox, disse no Official Xbox Podcast, em abril de 2026, que a equipe de cinemáticas da Blizzard está ajudando no Fable. Ele usou o caso como exemplo de estúdios do Xbox compartilhando conhecimento: a Blizzard ajuda a Playground Games a produzir as cenas principais do jogo, e as cinemáticas da Blizzard são vistas como referência no setor.",
-    "Booty citou outros exemplos: a Compulsion Games usando o estúdio de captura de movimentos da Activision e a Rare ajudando a Double Fine em Kiln. Parte do trabalho já aparece nos trailers do Fable, que tiveram Richard Ayoade como um personagem que explica o mundo. Depois da compra da Activision Blizzard pela Microsoft, a Blizzard passou a fazer parte dos estúdios do Xbox.",
-    "Digo que as cinemáticas da Blizzard costumam ser incríveis, que o Fable me chamou muita atenção pelo universo expandido e que talvez dê uma chance ao jogo. Na época, o Fable estava previsto para o outono de 2026; foi adiado depois para 23 de fevereiro de 2027."
-  ]
+    "Se tem uma coisa que a Blizzard sabe fazer é cinemática. As cenas dela costumam ser incríveis, daquelas que a gente assiste mesmo sem jogar o jogo. Por isso gostei de saber que essa equipe está dando uma força ao novo Fable, o reboot que a Playground Games prepara para o Xbox.",
+    "Quem contou foi Matt Booty, chefe de conteúdo da Microsoft Gaming, em uma participação no podcast oficial do Xbox, em abril de 2026. A frase foi direta: a equipe de cinemáticas da Blizzard está ajudando em Fable. Ele não detalhou quais cenas passam pelas mãos desse time nem o tamanho da colaboração. Booty assumiu o cargo há pouco tempo, na mesma mudança que colocou Asha Sharma no comando da Microsoft Gaming depois da aposentadoria de Phil Spencer, então vale prestar atenção no que ele destaca.",
+    "O comentário apareceu quando Booty falava de como os estúdios do Xbox trocam conhecimento depois que criam conexões entre si. A Blizzard faz parte dessa família desde que a Microsoft comprou a Activision Blizzard, e Fable é um dos primeiros exemplos que me fazem enxergar na prática o que essa compra pode render além de números.",
+    "Ele citou outros casos. A Compulsion Games, de Montreal, usa o estúdio de captura de movimentos da Activision. A Rare, com a experiência de multiplayer de Sea of Thieves, ajuda a Double Fine em Kiln, um jogo de cerâmica. A The Coalition, de Vancouver, é a referência interna em Unreal Engine, o que beneficia o estúdio responsável por Clockwork Revolution. E a experiência da Obsidian em Grounded agora ajuda no desenvolvimento de State of Decay 3.",
+    "O currículo da Blizzard nessa área pesa. A Wccftech lembra os prêmios que as animações acumularam desde a época de Diablo III e das expansões de World of Warcraft, com destaque para a abertura de Wrath of the Lich King e a cena da morte de Arthas. Quem acompanhou sabe o tamanho do capricho.",
+    "Os trailers de Fable já davam uma amostra de cenas muito bem feitas, principalmente quando o ator britânico Richard Ayoade apareceu como parte do jogo. Agora dá para entender melhor de onde vem parte desse acabamento. Cinemática não é o mais importante de um game, claro. O que vai decidir se Fable é bom é o que a gente faz com o controle na mão, mas uma história bem contada ajuda muito um RPG de fantasia.",
+    "Sobre a data, Fable está previsto para o outono de 2026 no hemisfério norte, em PC, PlayStation 5 e Xbox Series X|S. Surgiram rumores de um adiamento, ligados à chegada de GTA 6, e a equipe respondeu que o plano continua o mesmo.",
+    "Da minha parte, Fable me chamou muita atenção pelo universo expandido que vem mostrando. Com a Blizzard cuidando de um pedaço das cenas, a curiosidade aumentou, e talvez eu dê uma chance ao jogo."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que Matt Booty disse"
+    },
+    {
+      "antes": 4,
+      "texto": "Estúdios que se ajudam"
+    },
+    {
+      "antes": 6,
+      "texto": "O que isso muda em Fable"
+    },
+    {
+      "antes": 8,
+      "texto": "Minha expectativa"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

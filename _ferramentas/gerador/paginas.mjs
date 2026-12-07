@@ -625,12 +625,11 @@ function leituraHtml({ icone }, palavras, ign) {
 // "Por Bruno Bem · Publicado em <data> · Texto com apoio de IA": a data fica aqui (nao mais no alto) e a ordenacao da busca le este <time>; o link do apoio de IA leva a Sobre
 // o circulo do autor: a foto (AUTOR_FOTO em config.mjs; decorativa, o nome vem escrito ao lado) ou, sem foto, a inicial do nome
 export const avatarHtml = () => `<span class="avatar" aria-hidden="true">${AUTOR_FOTO ? `<img src="../${AUTOR_FOTO}" alt="" width="32" height="32">` : AUTOR[0]}</span>`;
-// Com "atualizado" (AAAA-MM-DD) a assinatura mostra "Atualizado em" e a busca continua ordenando pela PUBLICACAO, num <time> escondido e vazio.
+// Com "atualizado" (AAAA-MM-DD) a assinatura mostra as duas datas, "Publicado em ... · Atualizado em ..."; a busca continua ordenando pela PUBLICACAO.
 function autoriaHtml({ publicado, atualizado, indexavel, ign }) {
   const busca = indexavel ? ' data-pagefind-sort="data[datetime]" data-pagefind-meta="data[datetime]" data-pagefind-ignore' : '';
-  const data = atualizado
-    ? `Atualizado em <time datetime="${atualizado}">${dataLonga(`${atualizado}T12:00:00-03:00`)}</time>${indexavel ? `<time hidden${busca} datetime="${publicado}"></time>` : ''}` // meio-dia: so o dia viraria a vespera em Brasilia
-    : `Publicado em <time${busca} datetime="${publicado}">${dataLonga(publicado)}</time>`;
+  const refeito = atualizado ? ` &middot; Atualizado em <time datetime="${atualizado}">${dataLonga(`${atualizado}T12:00:00-03:00`)}</time>` : ''; // meio-dia: so o dia viraria a vespera em Brasilia
+  const data = `Publicado em <time${busca} datetime="${publicado}">${dataLonga(publicado)}</time>${refeito}`;
   return `<p class="autoria"${ign}>${avatarHtml()}<span>Por <b>${AUTOR}</b> &middot; ${data}</span><a class="autoria-ia" href="../sobre.html">Texto com apoio de IA</a></p>`;
 }
 

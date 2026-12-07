@@ -3,32 +3,53 @@
   "categoria": "noticias",
   "publicado": "2026-06-22",
   "titulo": "Kingdom Hearts 4 ganha trailer e mira o fim de 2027",
-  "resumo": "Kingdom Hearts 4 apareceu em gameplay no Nintendo Direct de junho de 2026 e ganhou janela no fim de 2027 no D23, em agosto.",
+  "resumo": "Kingdom Hearts 4 ganhou trailer no Nintendo Direct, ainda sem data. Parece coisa de criança, mas acho a série complexa e muito boa.",
   "tags": [
     "Kingdom Hearts 4"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "9to5Toys",
-      "url": "https://9to5toys.com/2026/08/15/kingdom-hearts-4-release-trailer-and-new-disney-anime-announced/"
-    },
-    {
-      "nome": "Gfinity",
-      "url": "https://www.gfinityesports.com/article/kingdom-hearts-4-trailer-drops-releasing-late-2027-tv-show-confirmed"
-    },
-    {
-      "nome": "Siliconera",
-      "url": "https://www.siliconera.com/d23-kingdom-hearts-4-trailer-shows-2027-release-date-coco-world/"
-    },
-    {
       "nome": "Games.gg",
       "url": "https://games.gg/es/news/tr%C3%A1iler-de-kingdom-hearts-4-revelado-en-el-nintendo-direct/"
+    },
+    {
+      "nome": "Engadget",
+      "url": "https://engadget.com/2190645/kingdom-hearts-iv-gets-a-surprise-nintendo-direct-trailer-drop"
+    },
+    {
+      "nome": "RPGFan",
+      "url": "https://www.rpgfan.com/2026/06/09/kingdom-hearts-iv-switch-2-ps5-xbox-pc/"
     }
   ],
   "corpo": [
-    "Kingdom Hearts 4 teve a primeira aparição em gameplay no Nintendo Direct de junho de 2026, com confirmação para o Switch 2. Em agosto, no D23, um novo trailer mostrou um mundo baseado em Coco, da Pixar, e deu ao jogo uma janela de lançamento no fim de 2027, para Switch 2, PS5, Xbox Series e PC (Steam e Epic Games Store). A Square Enix também anunciou uma série animada de Kingdom Hearts para o Disney+, sem data.",
-    "O trailer do D23 dura menos de um minuto e meio, traz de volta aliados de Sora e mostra o Rei Mickey, Donald e Pateta procurando um jeito de encontrar e salvar Sora.",
-    "Explico a franquia a quem não conhece: é bem complexa e muito boa, um JRPG de ação, e não um RPG de turno padrão, com bastante elemento de hack and slash e uma história que entrelaça personagens da Disney e envolve até viagem no tempo e as franquias anteriores. Acho o jogo muito legal, ainda que pareça meio bobinho, de criança e cartunesco."
-  ]
+    "Quem olha Sora ao lado do Donald e do Pateta pode achar que Kingdom Hearts é um joguinho para criança. Não se engane: é uma das séries mais enroladas que existem, e o novo trailer de Kingdom Hearts 4, mostrado no Nintendo Direct de 9 de junho de 2026, é um bom motivo para falar disso. Fazia quatro anos que a gente não via nada de peso do jogo, anunciado lá em 2022.",
+    "A cena se passa em Quadratum, a cidade apresentada no final de Kingdom Hearts III, com ruas inspiradas em Tóquio e um visual bem mais realista do que o costume da série. Um personagem de capuz escuro, daqueles que lembram a Organização XIII, narra que a chegada de Sora e dos outros mexeu com o lugar.",
+    "Depois vem o que interessa: combate. Sora enfrenta Heartless de todos os tamanhos, salta de um lado para o outro e, no meio dos golpes, abre portas no ar para surfar em correntes de energia até os inimigos. Aparecem também personagens novos, além do retorno de Donald e Pateta.",
+    "O jogo está confirmado para Nintendo Switch 2, PS5, Xbox Series X|S e PC, pela Steam, Epic Games Store e Microsoft Store, com todas as versões saindo juntas. Para uma série com raízes tão fortes no PlayStation, estrear no console da Nintendo no primeiro dia é um recado grande.",
+    "Agora o balde de água fria: a Square Enix não deu data. A empresa só disse que vai revelar mais detalhes no futuro. O que eu deixo no radar é 2027, quando a franquia faz 25 anos. A própria Square Enix mostrou um logo especial de aniversário, então espero novidade grande por aí. Isso não é data de lançamento, é bom deixar claro.",
+    "Enquanto o quarto não chega, vem a Kingdom Hearts Collection [I~III], em 8 de outubro, também para Switch 2, PS5, Xbox Series X|S e PC. Ela junta o HD 1.5+2.5 ReMIX, o HD 2.8 Final Chapter Prologue e o Kingdom Hearts III com a expansão Re Mind.",
+    "No Switch, a diferença é importante: agora são versões que rodam no próprio console, e não pela nuvem. Já saiu uma demo de Kingdom Hearts III no Switch 2, e quem tem as versões antigas elegíveis ganha 50% de desconto na compra digital das novas.",
+    "Para quem nunca jogou, eu explico assim: é um JRPG de ação, e não um RPG de turno padrão, com bastante elemento de hack and slash. A história entrelaça personagens da Disney, envolve até viagem no tempo e puxa fios de vários jogos anteriores. Por isso cair direto no quarto pode deixar você boiando.",
+    "Eu acho a série muito boa, mesmo parecendo meio bobinha e cartunesca à primeira vista. É justamente essa mistura que me pega: o Pateta do lado de uma trama complicada, cheia de reviravolta. Se você tem curiosidade, a coletânea é um bom jeito de chegar preparado. E eu fico curioso para ver como os mundos da Disney vão combinar com esse visual mais pé no chão de Quadratum."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que o trailer mostrou"
+    },
+    {
+      "antes": 4,
+      "texto": "Plataformas e data"
+    },
+    {
+      "antes": 6,
+      "texto": "Para colocar a história em dia"
+    },
+    {
+      "antes": 8,
+      "texto": "Por que vale conhecer"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -1,0 +1,3 @@
+img-1_playstation.com.jpg: Console PlayStation 5 deitado, visto de lado, em fundo branco
+img-2_playstation.com.jpg: PlayStation Portal visto de frente, em fundo azul escuro
+img-3_playstation.com.jpg: PlayStation Portal e fones sem fio da Sony sobre uma mesa de madeira

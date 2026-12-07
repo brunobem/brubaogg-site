@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-06-20",
   "titulo": "State of Decay 3 mostra gameplay e mira 2027",
-  "resumo": "No Xbox Games Showcase de 7 de junho de 2026, State of Decay 3 ganhou o primeiro trailer de gameplay e janela de lançamento em 2027.",
+  "resumo": "State of Decay 3 mostrou gameplay no Xbox Showcase e mira 2027. Achei muito maneiro, principalmente para sobreviver com amigos.",
   "tags": [
     "State of Decay 3"
   ],
@@ -14,21 +14,40 @@
       "url": "https://engadget.com/2189069/undead-labs-finally-shows-off-state-of-decay-3-gameplay-in-new-trailer"
     },
     {
-      "nome": "Pure Xbox",
-      "url": "https://www.purexbox.com/news/2026/06/xboxs-state-of-decay-3-returns-with-a-gameplay-reveal-and-new-release-window"
-    },
-    {
       "nome": "Shacknews",
       "url": "https://www.shacknews.com/article/149505/state-of-decay-3-trailer"
     },
     {
       "nome": "Insider Gaming",
       "url": "https://insider-gaming.com/state-of-decay-3-trailer-release-window/"
+    },
+    {
+      "nome": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/06/07/state-of-decay-3-first-gameplay-reveal-xbox-games-showcase-2026/"
     }
   ],
   "corpo": [
-    "O Xbox Games Showcase de 7 de junho de 2026 trouxe o primeiro trailer com gameplay de State of Decay 3, seis anos depois do anúncio, e uma janela de lançamento em 2027, sem data. O jogo da Undead Labs sai para Xbox, Steam e PS5, com modo solo e co-op de mundo compartilhado para até quatro jogadores.",
-    "O trailer mistura gameplay e cenas, e mostra veículos, armas personalizáveis e sobreviventes com morte permanente. A Undead Labs disse que já há jogadores testando uma versão alfa, com lista de espera no site de playtest. Um dos veículos sugere que mais detalhes de data venham no Developer_Direct, no fim de janeiro, mas isso é especulação.",
-    "Explico que o primeiro trailer não trazia gameplay, e que desta vez o vídeo é a gameplay oficial. Para quem não conhece, resumo a série como um jogo de sobrevivência em grupo, em que o jogador monta uma base e sobrevive com amigos a hordas e hordas de zumbis, e digo que é muito maneiro."
-  ]
+    "Finalmente dá para ver State of Decay 3 funcionando. Depois de seis anos desde o anúncio, e de um primeiro trailer que não trazia gameplay, a Undead Labs levou ao Xbox Games Showcase de 7 de junho um vídeo do jogo de verdade. Segundo o diretor criativo Kevin Patzelt, tudo ali é capturado do jogo, sem computação gráfica, tirando o logo do estúdio.",
+    "A janela de lançamento é 2027, ainda sem dia. O jogo sai no Xbox Series X|S, no PC, incluindo o Steam, e no PS5, além de entrar no Game Pass. Dá para jogar sozinho ou em um mundo compartilhado com até quatro pessoas. Quem quiser testar antes pode entrar na lista de espera do playtest, que já tem uma versão alfa rodando.",
+    "Para quem não conhece a série, é sobrevivência em grupo: você monta uma base, cuida de uma comunidade de sobreviventes, sai para buscar recursos e aguenta hordas e hordas de zumbis. A morte é permanente, então perder um personagem dói. É muito maneiro, principalmente quando cada um da turma assume uma tarefa.",
+    "A maior novidade são os Ninhos da Praga, focos de infestação que crescem pelo mapa e podem ser destruídos. Cada um tem comportamentos próprios, o que deve fazer uma campanha ficar diferente da outra. Eles também guardam parte do melhor saque, porque quase ninguém se arriscou a entrar lá. Risco alto e prêmio bom é a receita certa para esse tipo de jogo.",
+    "O combate mudou bastante. Em State of Decay 2 havia um botão de ataque; agora são um golpe rápido e um golpe forte, além da esquiva. As armas ganham jeito de gambiarra de fim do mundo, como um facão serrilhado ou reforçado com vergalhão, que corta melhor mas cansa mais. Gosto quando a melhoria cobra um preço, porque obriga a pensar no que levar. Os tipos de zumbi partem dos que já existiam, mas evoluídos, com os lentos, os mais frescos e os blindados agindo cada um de um jeito.",
+    "O mapa promete cerca de quatro vezes o tamanho de um mapa do segundo jogo e fica todo aberto desde o começo. Cada grupo pode ter até três bases, construindo junto ou cada um no seu canto. O mundo é compartilhado de forma assíncrona: os amigos podem avançar a história e erguer construções no mesmo save em horários diferentes. Também há os enclaves, grupos com vontades próprias, em que dá para ganhar confiança, fazer aliança e até recrutar gente.",
+    "State of Decay 2 saiu em 2018, então a espera já está longa, e 2027 ainda é um prazo largo. Eu prefiro isso a uma data chutada que depois escorrega. O que quero ver nos próximos meses é o jogo em partidas mais longas, com a base sendo atacada e a turma tendo que decidir quem fica e quem sai. É aí que a série se prova."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Quando sai e como testar"
+    },
+    {
+      "antes": 4,
+      "texto": "Ninhos da Praga e combate novo"
+    },
+    {
+      "antes": 6,
+      "texto": "Mundo maior e compartilhado"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

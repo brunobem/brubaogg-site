@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-04-27",
   "titulo": "Roblox ganha versão nativa para o PS5",
-  "resumo": "O Roblox ganhou em 14 de abril de 2026 uma versão nativa para PS5, com carregamento até 30% mais rápido e suporte a haptics do DualSense.",
+  "resumo": "Roblox ganhou versão nativa para PS5, com carregamento até 30% mais rápido e DualSense. Para mim, o ganho real depende dos criadores.",
   "tags": [
     "Roblox"
   ],
@@ -12,10 +12,6 @@
     {
       "nome": "PlayStation Blog",
       "url": "https://blog.playstation.com/2026/04/14/an-upgraded-version-of-roblox-launches-on-ps5-today/"
-    },
-    {
-      "nome": "Gematsu",
-      "url": "https://www.gematsu.com/2026/04/roblox-now-available-for-ps5"
     },
     {
       "nome": "Gfinity",
@@ -27,8 +23,33 @@
     }
   ],
   "corpo": [
-    "O Roblox lançou em 14 de abril de 2026 uma versão nativa para o PS5, construída para o console. Antes, o jogo rodava no PS5 como uma versão de PS4. A PlayStation anunciou a novidade no blog oficial no mesmo dia. A nova versão carrega até 30% mais rápido, segundo relatos (o número é um máximo, e não um ganho típico), e tem menus mais fáceis de navegar.",
-    "Há suporte aos recursos do DualSense, como a vibração háptica, que varia de acordo com cada jogo, e os criadores ganham mais oportunidades de usar o controle para dar imersão. A versão tem limitações: não há chat por teclado e não há multijogador em tela dividida.",
-    "Esclareço que o Roblox já estava no PlayStation 4 e agora foi atualizado para o motor do PlayStation 5, ficando 30% mais rápido e usando os componentes do controle, com vibração que muda conforme o que o jogador faz. Digo que haverá mais recursos de criação para quem joga no PS5."
-  ]
+    "Antes de alguém achar que o Roblox só agora chegou ao PlayStation, eu esclareço: ele já estava lá desde outubro de 2023 e rodava no PS5 como a versão de PS4. O que mudou em 14 de abril de 2026 é que o aplicativo passou a ser nativo, feito especificamente para o console novo.",
+    "Segundo o blog oficial do PlayStation, a versão está mais suave e responde melhor, com carregamentos até 30% mais rápidos. Repare no até: é o máximo, e não um ganho que vai aparecer sempre. O guia do site The Spike também cita menos travamentos e uma taxa de quadros mais estável, principalmente em jogos com muita gente.",
+    "Os menus ficaram mais fáceis de navegar no controle, e o DualSense passa a ter vibração háptica. Esses recursos variam de acordo com cada jogo, porque dependem do que o criador resolver fazer. O aplicativo continua gratuito na PlayStation Store, e dá para entrar com a conta que você já usa.",
+    "Para mim, essa é a parte mais importante. O Roblox é uma plataforma cheia de jogos feitos por outras pessoas, e no anúncio vários criadores falaram sobre adaptar tudo para o controle. O responsável por Dueling Grounds, um jogo de luta corpo a corpo, criou uma trava de câmera para o jogador focar só no adversário.",
+    "Em Dandy’s World, a equipe fez um sistema de adesivos para quem está no console se comunicar sem sofrer digitando. Já o pessoal de NFL Universe Football fala em aproveitar a potência do PS5 para melhorar o visual, e os criadores de Scary Shawarma Kiosk dizem que o clima de terror aparece melhor em um hardware mais forte. Eles também esperam alcançar quem gosta de terror no console, mas nunca pensou no Roblox como lugar para isso.",
+    "Nem tudo foi resolvido. Não há suporte a chat com teclado, não há multiplayer em tela dividida e alguns jogos ainda não estão bem otimizados para console. Se você pretendia jogar com alguém no mesmo sofá, na mesma tela, essa versão não entrega isso.",
+    "O crossplay continua: dá para jogar com amigos no PC, no celular e no Xbox. Quem quiser ajustar isso encontra a opção nas configurações da PlayStation Network, dentro do próprio Roblox.",
+    "Gosto da mudança porque ela é de graça para quem já joga e mexe justamente no que incomoda no console, que é esperar carregar e brigar com menu pensado para mouse ou toque. Com a vibração do controle respondendo ao que o jogador faz, a experiência tende a ficar mais imersiva.",
+    "Também digo que devem aparecer mais recursos para os criadores explorarem no PS5. O tamanho do salto vai depender deles: um jogo atualizado com carinho pode parecer outro, enquanto um abandonado provavelmente só vai carregar mais rápido. É isso que eu vou acompanhar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que melhorou"
+    },
+    {
+      "antes": 4,
+      "texto": "O que os criadores estão fazendo"
+    },
+    {
+      "antes": 6,
+      "texto": "As limitações"
+    },
+    {
+      "antes": 8,
+      "texto": "Minha leitura"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -4,7 +4,7 @@
   "publicado": "2026-11-23",
   "publicar_em": "2026-11-23T07:00:00-03:00",
   "titulo": "The Game Awards 2026 na Disney+ não sai do YouTube",
-  "resumo": "O The Game Awards 2026 também vai passar na Disney+, mas segue grátis no YouTube, na Twitch e no Roblox. Para mim, o jogo do ano é do GTA 6.",
+  "resumo": "O The Game Awards 2026 também vai passar na Disney+, mas segue no YouTube, na Twitch e no Roblox. Para mim, o jogo do ano é do GTA 6.",
   "tags": [
     "The Game Awards",
     "GTA 6"
@@ -34,10 +34,32 @@
     }
   ],
   "corpo": [
-    "O The Game Awards 2026 vai passar ao vivo na Disney+, a primeira vez que a premiação entra no serviço da Disney. O anúncio saiu em 12 de novembro de 2026, num post oficial do evento no X. A primeira coisa que eu pensei quando vi a notícia foi: o show vai sair do YouTube? Fui atrás, e a resposta é não. A Disney+ entra como mais uma opção, e não como substituta das plataformas de sempre.",
-    "A premiação continua de graça no YouTube, na Twitch, no X e no TikTok. E este ano tem uma novidade curiosa: quem tem 18 anos ou mais vai poder assistir dentro do Roblox, votando e interagindo durante a transmissão. O show acontece na quinta-feira, 10 de dezembro de 2026, às 21h30 no horário de Brasília, no Peacock Theater, em Los Angeles.",
-    "O que ainda não está claro é onde a Disney+ vai transmitir. A Disney fala em mercados internacionais selecionados e não divulgou a lista de países, então ainda não dá para cravar se o Brasil entra. Geoff Keighley, criador do evento, disse que a parceria serve para ampliar o alcance do show e engajar mais fãs do que nunca. A Disney, por sua vez, falou em aproximar o público das histórias e dos personagens de games de que ele gosta.",
-    "Isso também não é exatamente novo. Em 2025, o Prime Video transmitiu o The Game Awards pela primeira vez, sem tirar o show das outras plataformas, e a edição bateu recorde de audiência, segundo Keighley. Para mim, a lógica dele é clara: espalhar o evento pelo maior número de lugares possível. E a Disney, que já levou os Muppets ao palco da premiação nos últimos três anos, quer ficar perto dos games.",
+    "A primeira coisa que eu pensei quando li que o The Game Awards 2026 vai para a Disney+ foi: lá se vai o show do YouTube. Fui atrás, e pode respirar. A Disney+ entra como mais uma opção, e não como substituta das plataformas de sempre. É a primeira vez que a premiação passa ao vivo no serviço da Disney, num anúncio que saiu em 12 de novembro de 2026.",
+    "Quem já assiste pelo YouTube ou pela Twitch não precisa mudar nada nem assinar coisa nova. As plataformas de costume continuam valendo. E ainda tem uma novidade curiosa: quem tem 18 anos ou mais vai poder acompanhar o show inteiro dentro do Roblox, votando e interagindo enquanto tudo acontece.",
+    "A cerimônia é na quinta-feira, 10 de dezembro de 2026, às 21h30 no horário de Brasília, no Peacock Theater, em Los Angeles. O pacote é aquele que a gente conhece: os prêmios, anúncios mundiais de jogos, atualizações de títulos já anunciados e apresentações musicais. Para muita gente, os trailers são o prato principal e os troféus são o acompanhamento.",
+    "O que ainda não está claro é onde exatamente a Disney+ vai transmitir. O anúncio fala só em mercados internacionais selecionados, sem lista de países. Então eu não cravo que o Brasil entra, mesmo com a Flow Games apostando que sim pelo histórico das duas empresas. Se você quer garantir, o YouTube e a Twitch continuam sendo o caminho seguro.",
+    "Geoff Keighley, criador do evento, disse estar empolgado em levar o The Game Awards ao público da Disney+ no mundo todo. E a conta faz sentido para ele: segundo a Pocket Tactics, a edição de 2025 alcançou 171 milhões de pessoas. Quanto mais portas abertas, mais gente pode esbarrar no show, inclusive quem nem costuma acompanhar notícia de jogo.",
+    "A Disney, por sua vez, falou em conectar os fãs às histórias e aos personagens de games de que eles gostam. A empresa já vinha rondando o palco, com os Muppets aparecendo na premiação nos últimos três anos. Ela também prometeu anúncios e surpresas de alguns dos jogos da casa mais esperados.",
+    "Teve quem lesse essa promessa como sinal de um trailer de Kingdom Hearts 4, como a própria Pocket Tactics. Por enquanto é palpite, e eu prefiro não criar expectativa. Mas é fácil entender a animação: quando a dona do streaming também tem personagem em jogo, a noite pode render mais que um logo na tela.",
     "Os indicados saíram em 17 de novembro, e a categoria de jogo do ano tem Grand Theft Auto VI, 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem e The Legend of Zelda: Ocarina of Time. Para mim, a briga é entre GTA 6 e Zelda, e eu sou time GTA 6. O Zelda é bacana, mas é remake, e na minha opinião isso pesa: nenhum remake ganhou o prêmio principal do The Game Awards até hoje."
-  ]
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Onde assistir"
+    },
+    {
+      "antes": 4,
+      "texto": "E o Brasil?"
+    },
+    {
+      "antes": 6,
+      "texto": "Por que a Disney quer o show"
+    },
+    {
+      "antes": 8,
+      "texto": "Quem leva o jogo do ano"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

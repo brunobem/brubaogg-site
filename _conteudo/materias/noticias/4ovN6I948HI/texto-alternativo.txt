@@ -4,3 +4,6 @@
 
 Card.png: Tornado se formando sobre o mar ao fundo de uma ponte e de ilhas com vegetação, com a logo de GTA 6. Texto na arte: "FURACÃO".
 Thumb.png: Tornado se formando sobre o mar ao fundo de uma ponte e de ilhas com vegetação, com a logo de GTA 6. Texto na arte: "FURACÃO".
+img-1_rockstargames.com.jpg: Nuvens carregadas ao entardecer sobre os prédios de Vice City em GTA 6
+img-2_rockstargames.com.jpg: Céu fechado e alaranjado sobre a cidade de Port Gellhorn em GTA 6
+img-3_rockstargames.com.jpg: Veículos atravessando um pântano de Leonida sob um céu cheio de nuvens em GTA 6

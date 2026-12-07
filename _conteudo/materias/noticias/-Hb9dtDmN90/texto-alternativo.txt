@@ -1,0 +1,3 @@
+img-1_play.google.com.png: Partida de BLACK: Extraction Raiders na tela de um celular, com a chamada Extraction Simplified
+img-2_play.google.com.png: Mapa de BLACK: Extraction Raiders na tela de um celular, com a chamada Know the Terrain
+img-3_play.google.com.png: Espaço social de BLACK: Extraction Raiders na tela de um celular, com a chamada Social Realm

@@ -4,3 +4,6 @@
 
 Card.png: Geralt de Rívia em primeiro plano, com Yennefer e Triss ao fundo, e a logo de The Witcher 3: Wild Hunt Remastered. Texto na arte: "BOM? 94 DE NOTA".
 Thumb.png: Geralt de Rívia em primeiro plano, com Yennefer e Triss ao fundo, e a logo de The Witcher 3: Wild Hunt Remastered. Texto na arte: "BOM? 94 DE NOTA".
+img-1_store.steampowered.com.jpg: Geralt de Rívia com a espada nas costas em The Witcher 3 Remastered
+img-2_store.steampowered.com.jpg: Geralt caminha em direção a um castelo entre montanhas em The Witcher 3 Remastered
+img-3_store.steampowered.com.jpg: Um urso ruge no meio da floresta em The Witcher 3 Remastered

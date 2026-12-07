@@ -3,28 +3,48 @@
   "categoria": "noticias",
   "publicado": "2026-05-13",
   "titulo": "Subnautica 2 estreia em acesso antecipado com co-op",
-  "resumo": "Subnautica 2 chegou ao acesso antecipado em 14 de maio de 2026, com co-op para até quatro jogadores, e vendeu 2 milhões de cópias em 12 horas.",
+  "resumo": "Subnautica 2 estreou em acesso antecipado com co-op para quatro e mais de 1 milhão de cópias antes da estreia. Para mim, o fundo do mar segue incrível.",
   "tags": [
     "Subnautica 2"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Gematsu",
-      "url": "https://www.gematsu.com/2026/05/subnautica-2-early-access-sales-top-two-million-in-12-hours"
-    },
-    {
-      "nome": "Digital Citizen",
-      "url": "https://www.digitalcitizen.life/subnautica-2-reportedly-sells-more-than-4-million-copies-in-less-than-a-week/"
-    },
-    {
       "nome": "Full Cleared",
       "url": "https://fullcleared.com/news/subnautica-2-tops-1m-sold-465k-concurrent-players/"
+    },
+    {
+      "nome": "Vice",
+      "url": "https://www.vice.com/en/article/subnautica-2-early-access-release-date-confirmed-heres-whats-included/"
     }
   ],
   "corpo": [
-    "Subnautica 2 chegou ao acesso antecipado em 14 de maio de 2026, para PC (Steam, Epic Games Store e Microsoft Store) e Xbox Series, e também está no Game Pass. É a primeira vez que a série tem cooperativo, para até quatro jogadores. Destaco que, por ser acesso antecipado, o jogo ainda não está completo, e que ele é muito aguardado pela galera dos jogos de sobrevivência e de construção.",
-    "A Unknown Worlds informou que o acesso antecipado passou de 2 milhões de cópias vendidas em 12 horas. A Alinea Analytics estimou mais de 4,1 milhões em menos de uma semana, a maior parte na Steam, onde o pico foi de mais de 467 mil jogadores simultâneos, com cerca de 91% a 92% de avaliações positivas. Os números de vendas da Alinea são estimativas, e relatos dizem que o jogo deve ficar de dois a três anos em acesso antecipado.",
-    "Jogos de sobrevivência são sempre legais, e a temática do fundo do oceano parece incrível, ainda com pegadas alienígenas."
-  ]
+    "O que mais me chama em Subnautica 2 é a chance de encarar o fundo do mar acompanhado. A série sempre teve aquela sensação de estar sozinho num oceano alienígena, e agora dá para levar mais três pessoas junto. Jogos de sobrevivência são sempre legais para mim, e essa temática submarina, com pegada de outro planeta, parece incrível. O jogo estreou em acesso antecipado em 14 de maio de 2026, para PC e Xbox.",
+    "O cooperativo está disponível desde o começo do acesso antecipado, para até quatro jogadores. É uma novidade grande para quem acompanha a franquia, que começou com Subnautica, em 2018, e continuou com Below Zero, em 2021. As duas eram experiências para um jogador, e muita gente do gênero de sobrevivência e construção queria justamente dividir o mergulho, a coleta de recursos e os sustos com os amigos.",
+    "Acesso antecipado quer dizer que o jogo ainda não está completo, e vale ter isso em mente antes de comprar. No lançamento há vários biomas para explorar e uma parte da narrativa, mas a história inteira ainda não está lá. Boa parte dela é contada pela própria exploração, então quem gosta de ir juntando as peças enquanto nada vai ter o que fazer desde já.",
+    "A previsão que aparece na página do jogo na Steam é de dois a três anos em acesso antecipado antes da versão final. É um prazo parecido com o que os dois jogos anteriores levaram. A Unknown Worlds planeja atualizações durante esse período. O preço de entrada é de cerca de US$ 30, e a tendência anunciada é subir quando sair a versão 1.0.",
+    "Para quem assina, o jogo saiu no primeiro dia no Game Pass, tanto no Ultimate quanto no PC Game Pass. Eu acho isso um baita caminho para testar sem compromisso, principalmente se você quer montar um grupo de quatro e nem todo mundo está disposto a pagar pelo jogo ainda incompleto.",
+    "Os números já mostram o tamanho da espera. A Unknown Worlds confirmou mais de 1 milhão de cópias vendidas antes mesmo da estreia, com a pré-venda aberta poucos dias antes, e o jogo chegou ao topo dos mais vendidos da Steam em vários países. No dia do lançamento, o pico passou de 465 mil jogadores simultâneos na plataforma, sem contar quem entrou pelo Xbox.",
+    "O interesse também apareceu nos trailers. O cinemático, de 30 de abril, passou de 10 milhões de visualizações, e o de gameplay, de 9 de maio, passou de 5 milhões. Não é surpresa para uma série cujo primeiro jogo vendeu mais de 18 milhões de cópias ao longo dos anos. Fernando Melo, produtor executivo, tratou a estreia como o começo de uma aventura para desbravar as profundezas junto com os jogadores.",
+    "E o caminho até aqui não foi tranquilo. Teve um ano de adiamentos, processo na Justiça e uma briga pública entre a Krafton, dona do estúdio, e os fundadores, que acabaram voltando aos cargos. Mesmo assim, o lançamento não perdeu força. Fico curioso para ver como o co-op muda o clima do jogo, porque medo de criatura gigante em grupo pode virar tanto tensão quanto risada."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Mergulho em grupo"
+    },
+    {
+      "antes": 4,
+      "texto": "Prazo, preço e Game Pass"
+    },
+    {
+      "antes": 6,
+      "texto": "Estreia gigante"
+    },
+    {
+      "antes": 8,
+      "texto": "Um caminho turbulento"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

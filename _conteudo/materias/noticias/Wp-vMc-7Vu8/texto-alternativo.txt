@@ -1,0 +1,3 @@
+img-1_store.steampowered.com.jpg: Vista da cidade de Paralives no alto de um penhasco, com casas coloridas, uma torre e túneis
+img-2_store.steampowered.com.jpg: Família de Paralives num quarto de criança, com um adulto segurando um bebê
+img-3_store.steampowered.com.jpg: Tela de criação de personagem de Paralives, na aba de personalidade

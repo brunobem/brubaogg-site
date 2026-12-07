@@ -1,0 +1,3 @@
+img-1_playstation.com.jpg: Logo do Roblox sobre um mosaico de jogos da plataforma
+img-2_playstation.com.jpg: Arte de Dueling Grounds, jogo de luta do Roblox, com personagens em duelo
+img-3_playstation.com.jpg: Arte de um jogo de tiro do Roblox, com combatentes em ação

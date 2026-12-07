@@ -3,7 +3,7 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-09-15",
   "titulo": "GTA 6 será liberado à meia-noite de 19 de novembro no Brasil",
-  "resumo": "GTA 6 chega ao Brasil à meia-noite de 19 de novembro, segundo a PlayStation Store. A Nova Zelândia recebe cerca de 16 horas antes.",
+  "resumo": "GTA 6 libera no Brasil à meia-noite de 19 de novembro. Gente em outros países joga antes: minha dica é fugir das redes por causa dos spoilers.",
   "tags": [
     "GTA 6"
   ],
@@ -19,8 +19,28 @@
     }
   ],
   "corpo": [
-    "Segundo a listagem da PlayStation Store, GTA 6 chega ao Brasil à meia-noite de 19 de novembro de 2026, no horário de Brasília, ou seja, quem quiser jogar na hora precisa ficar acordado na virada de 18 para 19. A Rockstar definiu o lançamento à meia-noite no horário local de cada região, e não em um horário global único. Para quem comprar a versão digital, o pré-carregamento começa em 12 de novembro.",
-    "No PS5, o horário segue a região da conta na PlayStation Store. A Rockstar não anunciou nenhum acesso antecipado, e trocar a região do console para jogar antes não é um recurso oficial.",
-    "Por causa do fuso, a Nova Zelândia é o primeiro país a receber o jogo, às 8h de Brasília de 18 de novembro, cerca de 16 horas antes do Brasil. Austrália, Japão, Reino Unido e boa parte da Europa também recebem antes. Haverá gente jogando e postando spoilers horas antes. Sugiro desligar as redes sociais em 17 de novembro, e vou fazer uma live para jogar com o público."
-  ]
+    "Já pode ir preparando o café. Segundo a PlayStation Store, GTA 6 libera no Brasil à meia-noite de 19 de novembro de 2026, no horário de Brasília. Na prática, é na virada de quarta para quinta, e quem quiser jogar no primeiro minuto vai ter que ficar acordado. Eu já sei como vou passar essa noite.",
+    "A Rockstar confirmou o lançamento em 19 de novembro para PlayStation 5 e Xbox Series X|S. A liberação digital segue a meia-noite local de cada região, então não existe um horário único para o mundo inteiro. Na loja brasileira, a marcação aparece como 3h no horário universal, que é exatamente 0h em Brasília.",
+    "Quem comprar a versão digital pode fazer o pré-carregamento a partir de 12 de novembro. A versão física vem com um código de download, que também permite baixar antes. Vale conferir se o código é da mesma região da sua conta, para não ter dor de cabeça na hora de ativar. Com um jogo desse tamanho, deixar o download para a noite da estreia é pedir para sofrer.",
+    "Como cada lugar vira o dia em um momento, tem gente que começa bem antes da gente. São 15 janelas de liberação pelo mundo. A primeira, com a Nova Zelândia entre os primeiros países, abre às 8h de Brasília do dia 18, cerca de 16 horas antes do Brasil. A última só chega às 3h da manhã do dia 19, no nosso horário.",
+    "No Xbox, existe o velho truque de mudar a região do console para a Nova Zelândia nas configurações, algo que a comunidade já fez em outros lançamentos, como o de Forza Horizon 6. Mas atenção: isso não é um acesso antecipado oficial, a Rockstar não anunciou nada do tipo e não há garantia de que funcione com GTA 6.",
+    "No PS5, o truque não funciona do mesmo jeito, porque o console segue o horário da PlayStation Store. Também não há acesso antecipado ligado à pré-venda em nenhuma das duas plataformas. Ou seja, comprar antes serve para garantir o jogo e baixar com calma, não para jogar mais cedo.",
+    "O que me preocupa mesmo são os spoilers. Vai ter gente jogando, gravando e postando horas antes de o jogo abrir por aqui, e basta um vídeo atravessado no seu feed para estragar uma cena. Minha sugestão é desligar as redes sociais já no dia 17 de novembro, antes da primeira liberação. Parece exagero, mas a espera foi longa demais para tomar spoiler na reta final.",
+    "E quando o relógio virar, a ideia é jogar junto: vou fazer uma live para começar GTA 6 com o público. Deixa o jogo baixado, avisa o chefe que a quinta vai ser puxada e aparece por lá."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Horário e pré-carregamento"
+    },
+    {
+      "antes": 4,
+      "texto": "Quem joga antes"
+    },
+    {
+      "antes": 7,
+      "texto": "Spoilers e live"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

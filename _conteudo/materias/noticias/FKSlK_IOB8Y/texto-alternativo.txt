@@ -4,3 +4,6 @@
 
 Card.png: Lucia, de GTA 6, de cabelo castanho com franja e casaco de pele estampado, ao lado de um carro, com a logo do jogo. Texto na arte: "UNICA".
 Thumb.png: Lucia, de GTA 6, de cabelo castanho com franja e casaco de pele estampado, ao lado de um carro, com a logo do jogo. Texto na arte: "UNICA".
+img-1_rockstargames.com.jpg: Lucia segura a alça da regata de Jason, com um helicóptero e os prédios de Vice City ao fundo em GTA 6
+img-2_rockstargames.com.jpg: Lucia apoiada na lataria de um carro conversível, com Jason ao volante segurando um copo em GTA 6
+img-3_rockstargames.com.jpg: Lucia com um drinque num terraço à noite, com Jason ao fundo entre os convidados em GTA 6

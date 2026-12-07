@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-05-11",
   "titulo": "Sony explica a verificação de 30 dias dos jogos digitais",
-  "resumo": "A Sony diz que a verificação de 30 dias em jogos digitais do PS4 e do PS5 é uma checagem online única, e não recorrente.",
+  "resumo": "A Sony diz que a checagem dos jogos digitais no PS4 e PS5 é única. Alívio, mas sem isso o jogo não seria de verdade seu.",
   "tags": [
     "PlayStation"
   ],
@@ -27,8 +27,27 @@
     }
   ],
   "corpo": [
-    "Usuários de PS4 e PS5 notaram, em jogos digitais comprados a partir de março ou de meados de abril de 2026, conforme a fonte, um contador de 30 dias, e surgiu o temor de que o jogo exigisse conexão periódica para continuar acessível. Explico que o DRM é um sistema de verificação de compra, que confere as IDs do que o jogador comprou contra as chaves que ele possui para saber se o jogo foi pirateado.",
-    "Em esclarecimento ao Game File, a Sony disse que só é preciso uma checagem online única depois da compra para confirmar a licença, e que depois disso a licença funciona sem novas verificações. Testes da comunidade ligam o contador à política de reembolso de 14 dias da PlayStation, mas a Sony não confirmou o motivo. Jogos em disco não são afetados.",
-    "Entendo que a Sony voltou atrás: a verificação seria feita uma única vez, 30 dias depois da compra, e nunca mais. Sem essa explicação, o jogador não teria um jogo de verdade, porque ficar 30 dias offline poderia significar perder o acesso."
-  ]
+    "Imagine pagar por um jogo, ficar um mês sem internet e descobrir que ele não abre mais. Foi esse o medo que tomou conta de quem compra jogo digital no PS4 e no PS5, e eu entendo perfeitamente. Se o acesso dependesse de se conectar de tempos em tempos, aquele jogo não seria de verdade seu. Seria quase um aluguel com preço de compra. E quem tem internet ruim, viaja muito ou guarda o console para jogar nas férias sentiria isso primeiro.",
+    "Tudo começou quando jogadores notaram um contador de 30 dias em jogos digitais recém-comprados. O youtuber Lance MacDonald ajudou a espalhar a descoberta. A data de início varia conforme a fonte, entre março e meados de abril de 2026, e o Hitmarker liga a novidade à atualização 13.20 do sistema do PS5. Zerado o contador sem conexão, o jogo ficaria bloqueado até o console voltar à rede. Alguns jogadores chegaram a testar o console offline para ver o que acontecia.",
+    "Isso tem nome: DRM, um sistema de verificação de compra. Na prática, o console confere se aquele jogo tem uma licença válida na sua conta, para impedir que cópias irregulares rodem. O problema nunca foi a Sony querer saber se o jogo foi comprado. O problema era a possibilidade de essa conferência se repetir para sempre e travar quem está offline. Uma checagem pontual é uma coisa. Uma cobrança de presença todo mês é outra bem diferente.",
+    "Em resposta ao Game File, a Sony disse que os jogadores podem continuar acessando os jogos comprados como sempre. Segundo a empresa, é necessária uma única checagem online depois da compra, para confirmar a licença, e depois disso não há novas verificações. É essa a parte que muda tudo: o contador não fica voltando todo mês. Feita a confirmação, o jogo deve rodar offline normalmente, que é o que se espera de algo que você pagou.",
+    "Os testes da comunidade ajudam a entender. Pelo que um usuário do fórum ResetEra levantou, a compra nova recebe uma licença temporária, que vira permanente quando o console se conecta alguns dias depois, provavelmente a partir de 15 dias. Esse prazo bate com a janela de reembolso de 14 dias da PlayStation Store. É um teste de comunidade, não uma regra publicada, então eu trato o número de dias como indício.",
+    "A teoria é que a medida fecha uma brecha de gente que pedia o dinheiro de volta e continuava com o jogo. A Sony, porém, não confirmou o motivo. Sobre quem usa disco, o T-Break informa, com base na GameStop, que a mídia física não precisa dessa verificação, e que compras anteriores a março não são afetadas.",
+    "Na minha leitura, a Sony acalmou o principal. Muita gente lembrou do plano do Xbox One em 2013, que exigia conexão diária e acabou abandonado pela Microsoft, e dá para ver por que o assunto pegou fogo. Meu conselho para quem comprar digital é deixar o console conectado pelo menos uma vez depois de passadas as duas primeiras semanas. E eu queria que a empresa tivesse explicado isso antes, em vez de depois do susto."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O contador de 30 dias"
+    },
+    {
+      "antes": 4,
+      "texto": "O que a Sony respondeu"
+    },
+    {
+      "antes": 6,
+      "texto": "Reembolso, disco e o que fica"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

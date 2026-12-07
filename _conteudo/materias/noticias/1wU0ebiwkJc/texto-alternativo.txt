@@ -4,3 +4,6 @@
 
 Card.png: Microfone em neon com a palavra "PODCAST" sobre uma cidade roxa ao anoitecer, ao lado da logo de GTA 6. Texto na arte: "POD GG?".
 thumb.png: Microfone em neon com a palavra "PODCAST" sobre uma cidade roxa ao anoitecer, ao lado da logo de GTA 6. Texto na arte: "POD GG?".
+img-1_rockstargames.com.jpg: Lucia usando fones de ouvido na academia em GTA 6
+img-2_rockstargames.com.jpg: Jason a pé na rua, à noite, com um aparelho na mão em GTA 6
+img-3_rockstargames.com.jpg: Jason ao volante de um carro, com palmeiras ao fundo, em GTA 6

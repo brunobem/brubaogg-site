@@ -140,7 +140,7 @@ export function validarMateria(m, { id, rel, situacao, publicado }) {
     else if (d > new Date(Date.now() + 36 * 3600 * 1000)) P(`"publicado" ${JSON.stringify(m.publicado)} esta no futuro (confira o ano).`);
   }
 
-  // "atualizado" (opcional): o dia em que o texto foi refeito. Troca a assinatura para "Atualizado em" e vira o dateModified e a data do sitemap; a publicacao nao muda.
+  // "atualizado" (opcional): o dia em que o texto foi refeito. Acrescenta "Atualizado em" na assinatura e vira o dateModified e a data do sitemap; a publicacao nao muda.
   if (m.atualizado != null) {
     const dia = (d) => d.toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' }); // AAAA-MM-DD em Brasilia
     const d = typeof m.atualizado === 'string' && /^\d{4}-\d{2}-\d{2}$/.test(m.atualizado) ? dataDePublicacao(m.atualizado) : null;

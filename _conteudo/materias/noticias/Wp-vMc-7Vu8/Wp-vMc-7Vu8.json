@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-06-01",
   "titulo": "Paralives chega ao acesso antecipado e desafia o The Sims",
-  "resumo": "O Paralives entrou em acesso antecipado na Steam em 25 de maio de 2026, a US$ 39,99. Para mim, é o fim da era de ouro do The Sims.",
+  "resumo": "Paralives entrou em acesso antecipado a US$ 39,99 e promete nunca ter DLC pago. Para mim, a era de ouro do The Sims está chegando ao fim.",
   "tags": [
     "Paralives"
   ],
@@ -14,17 +14,37 @@
       "url": "https://labs.invenglobal.com/articles/22023/the-indie-game-sims-fans-have-been-waiting-for-early-access-launches-may-25"
     },
     {
-      "nome": "Gematsu",
-      "url": "https://www.gematsu.com/2025/06/paralives-launches-in-early-access-on-december-8"
-    },
-    {
       "nome": "The Sims Tree",
       "url": "https://thesimstree.com/en/news-about-the-sims/tst-news/paralives-enters-early-access-full-breakdown-of-features,-price,-and-future-plans.html"
     }
   ],
   "corpo": [
-    "O Paralives, simulador de vida independente, entrou em acesso antecipado na Steam em 25 de maio de 2026, depois de um adiamento de dezembro de 2025. A versão custa US$ 39,99, é só para PC e Mac, e a equipe diz que o preço vai subir conforme o conteúdo aumentar. Os desenvolvedores prometem nunca ter DLC pago, só atualizações gratuitas, e planejam uma fase de correções de junho a setembro de 2026 e a primeira grande atualização no quarto trimestre.",
-    "Acho que a época de ouro do The Sims está chegando ao fim, porque cada vez mais jogos de simulação de vida aparecem. Cito o Paralives, que ficou muito famoso com o acesso antecipado, e o inZOI, desenvolvido na Coreia do Sul, que traz um lado um pouco mais realista. O Paralives, para mim, é mais parecido com o visual do The Sims, e talvez por isso tenha feito sucesso na plataforma.",
-    "Recomendo dar uma chance ao Paralives. Ainda não há data para a versão 1.0 nem versões de console anunciadas."
-  ]
+    "Acho que a época de ouro do The Sims está chegando ao fim. Não é porque a série sumiu, e sim porque, pela primeira vez em muito tempo, quem gosta de simulação de vida tem para onde olhar. O nome da vez é o Paralives, um jogo independente que entrou em acesso antecipado na Steam em 25 de maio de 2026 e chegou cercado de muita expectativa.",
+    "O projeto começou em 2019 como trabalho de uma pessoa só, o desenvolvedor Alex Masse. Com o apoio da comunidade pelo Patreon, virou o Paralives Studio, que contava com 14 pessoas em junho de 2025. Antes mesmo do lançamento, o jogo já tinha passado de 1 milhão de listas de desejos na Steam, um número enorme para um estúdio desse tamanho.",
+    "A espera ainda teve um adiamento no meio. A estreia estava marcada para 8 de dezembro de 2025, mas em novembro a equipe segurou o jogo: o criador de personagens e o modo de construção agradavam, só que o modo de vida tinha bugs importantes e a cidade oferecia poucas atividades. Nos meses extras entraram quase 300 objetos de construção, mais de 100 itens de personalização, 191 animações e mais de 30 novidades no modo de vida.",
+    "No lançamento já há uma cidade aberta sem telas de carregamento, carreiras, personalidades com emoções e desejos, relacionamentos, filhos, envelhecimento e morte. A construção permite paredes em qualquer ângulo, inclusive curvas, com grade opcional, e dá para redimensionar móveis. No criador de personagens há controle de altura, tatuagens, camadas de roupa e uma roda de cores para tudo. As ferramentas de mod estão disponíveis desde o primeiro dia.",
+    "O que mais me chama atenção é o modelo de negócio. O Paralives custa US$ 39,99, apenas para PC e Mac, e o estúdio promete que o jogo nunca terá DLC pago, só atualizações gratuitas. Em troca, o preço deve subir aos poucos conforme o conteúdo aumenta, até o valor cheio na versão 1.0. Para quem se acostumou com a pilha de expansões pagas do The Sims 4, é uma diferença e tanto.",
+    "E ainda falta muita coisa. Estão previstos clima e estações, cachorros, gatos e cavalos, carros, bicicletas e barcos, piscinas, natação, jardinagem, pesca, árvore genealógica e festas como casamentos. O acesso antecipado deve durar cerca de dois anos, então quem entrar agora precisa saber que está comprando um jogo em construção. Versões de console não foram anunciadas.",
+    "O Paralives não está sozinho nessa. Também existe o inZOI, desenvolvido na Coreia do Sul pela KRAFTON, que segue um lado mais realista. O Paralives, para mim, é mais parecido com o visual do The Sims, com aquele jeito de desenho, e talvez por isso tenha feito tanto sucesso. Quanto mais opção aparece, menos o The Sims pode se acomodar.",
+    "Minha recomendação é dar uma chance ao Paralives, sabendo que ele ainda vai crescer bastante."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "De uma pessoa só a um estúdio"
+    },
+    {
+      "antes": 4,
+      "texto": "O que já dá para fazer"
+    },
+    {
+      "antes": 5,
+      "texto": "Preço e promessa de atualizações"
+    },
+    {
+      "antes": 7,
+      "texto": "Concorrência para o The Sims"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

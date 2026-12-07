@@ -88,6 +88,60 @@
    ],
    "nome": "img-2_hardware.com.br.jpg",
    "fonte": "hardware.com.br"
+  },
+  "img-3": {
+   "h": "a3d7f4f9",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  }
+ },
+ "-Hb9dtDmN90": {
+  "img-1": {
+   "h": "5539f749",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_play.google.com.png",
+   "fonte": "play.google.com"
+  },
+  "img-2": {
+   "h": "097a748d",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_play.google.com.png",
+   "fonte": "play.google.com"
+  },
+  "img-3": {
+   "h": "75c76836",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_play.google.com.png",
+   "fonte": "play.google.com"
   }
  },
  "-IprdutP1Ro": {
@@ -194,6 +248,47 @@
    ],
    "nome": "img-3_rockstargames.com.jpg",
    "fonte": "rockstargames.com"
+  }
+ },
+ "-Sp1Bc--7U4": {
+  "img-1": {
+   "h": "4e6818a0",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "3ce7cb4e",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "dabc2ac4",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
   }
  },
  "-tOgB2biuSc": {
@@ -313,6 +408,47 @@
    "fonte": "br.ign.com"
   }
  },
+ "0A8aoQdfnE0": {
+  "img-1": {
+   "h": "99e0a48a",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "e5448626",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "4acfbd1e",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  }
+ },
  "0Elyi0ck3ro": {
   "thumb": {
    "h": "a1adcd44",
@@ -363,6 +499,19 @@
    ],
    "nome": "img-2_pt.ign.com.jpg",
    "fonte": "pt.ign.com"
+  },
+  "img-3": {
+   "h": "70f144b3",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_leagueoflegends.com.jpg",
+   "fonte": "leagueoflegends.com"
   }
  },
  "0MJSZDtYypY": {
@@ -506,6 +655,19 @@
    ],
    "nome": "img-2_playstation.com.webp",
    "fonte": "playstation.com"
+  },
+  "img-3": {
+   "h": "271a6d8b",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
   }
  },
  "0eEJoMm-wqs": {
@@ -794,6 +956,45 @@
     1200
    ],
    "nome": "card.png"
+  },
+  "img-1": {
+   "h": "d89d9cc6",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-2": {
+   "h": "41d6b1a6",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-3": {
+   "h": "e314d426",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
   }
  },
  "1xTm8gDnl7w": {
@@ -1218,6 +1419,45 @@
     1200
    ],
    "nome": "card.png"
+  },
+  "img-1": {
+   "h": "bf018834",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "2d91f4d4",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "6d8551fa",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
   }
  },
  "4BMIanA6ftY": {
@@ -1259,6 +1499,129 @@
    ],
    "nome": "img-3_steam.com.jpg",
    "fonte": "steam.com"
+  }
+ },
+ "4UTaVkvCTvw": {
+  "img-1": {
+   "h": "3dfbac27",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "9b90fee1",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "803ab9a5",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  }
+ },
+ "4ZNqsJrs3mU": {
+  "img-1": {
+   "h": "715dc8bd",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_paramountgames.com.jpg",
+   "fonte": "paramountgames.com"
+  },
+  "img-2": {
+   "h": "150bc044",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_paramountgames.com.png",
+   "fonte": "paramountgames.com"
+  },
+  "img-3": {
+   "h": "14f1eed0",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_paramountgames.com.jpg",
+   "fonte": "paramountgames.com"
+  }
+ },
+ "4ZNsH8dbwRY": {
+  "img-1": {
+   "h": "0fcf40bc",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_nintendo.com.jpg",
+   "fonte": "nintendo.com"
+  },
+  "img-2": {
+   "h": "52e948d6",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-3": {
+   "h": "2c132972",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_nintendo.com.jpg",
+   "fonte": "nintendo.com"
   }
  },
  "4cRcl6xDXx8": {
@@ -1350,6 +1713,45 @@
     1200
    ],
    "nome": "card.png"
+  },
+  "img-1": {
+   "h": "18a35ce5",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-2": {
+   "h": "3f36de98",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-3": {
+   "h": "edbc0bbf",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
   }
  },
  "4pQybcxjlEE": {
@@ -1795,6 +2197,47 @@
    "fonte": "steampowered.com"
   }
  },
+ "6UPhgpchDMI": {
+  "img-1": {
+   "h": "e0669ba2",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-2": {
+   "h": "412c8a55",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-3": {
+   "h": "c659f0d3",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  }
+ },
  "6iAX0UsxGMg": {
   "thumb": {
    "h": "3ef976cf",
@@ -2033,6 +2476,47 @@
    "fonte": "flowgames.gg"
   }
  },
+ "74_WIBNzmxo": {
+  "img-1": {
+   "h": "ac10b606",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_itch.io.jpg",
+   "fonte": "itch.io"
+  },
+  "img-2": {
+   "h": "91ffa4f8",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_itch.io.jpg",
+   "fonte": "itch.io"
+  },
+  "img-3": {
+   "h": "1857fe44",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_itch.io.jpg",
+   "fonte": "itch.io"
+  }
+ },
  "7GZ5hXl0jZ4": {
   "thumb": {
    "h": "f0577485",
@@ -2189,6 +2673,47 @@
    "fonte": "nintendo.com"
   }
  },
+ "7syuziX0x6M": {
+  "img-1": {
+   "h": "24f0ed81",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_blog.playstation.com.jpg",
+   "fonte": "blog.playstation.com"
+  },
+  "img-2": {
+   "h": "94a9d088",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_playstation.com.jpg",
+   "fonte": "playstation.com"
+  },
+  "img-3": {
+   "h": "6ac5356d",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_playstation.com.jpg",
+   "fonte": "playstation.com"
+  }
+ },
  "7zhb47qaXOM": {
   "img-1": {
    "h": "ebc7f7ea",
@@ -2269,6 +2794,47 @@
    ],
    "nome": "img-3_steam.com.jpg",
    "fonte": "steam.com"
+  }
+ },
+ "8G8w1jrOjNk": {
+  "img-1": {
+   "h": "6c1c2f51",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "4817cfb8",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "0a617424",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
   }
  },
  "8H5tAatW7FU": {
@@ -3189,6 +3755,19 @@
    ],
    "nome": "img-2_rollingstone.com.br.jpg",
    "fonte": "rollingstone.com.br"
+  },
+  "img-3": {
+   "h": "c5c22218",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
   }
  },
  "Dd4Uni1T0UU": {
@@ -3388,6 +3967,47 @@
    "fonte": "playstation.com"
   }
  },
+ "E1d6cBcOD4M": {
+  "img-1": {
+   "h": "1b7b57ac",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-2": {
+   "h": "412c8a55",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-3": {
+   "h": "3b1644dd",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  }
+ },
  "EVxUkph2vUA": {
   "thumb": {
    "h": "ffb1dfee",
@@ -3481,6 +4101,88 @@
    "fonte": "steam.com"
   }
  },
+ "EsZoN3yRzUQ": {
+  "img-1": {
+   "h": "75d71e05",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "b55fe5c3",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "fddccb3f",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  }
+ },
+ "F4IG0wwMzTA": {
+  "img-1": {
+   "h": "f51a66ac",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "0660eaa8",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "f31f907b",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  }
+ },
  "F4SwdnhJp4k": {
   "thumb": {
    "h": "7641ca6d",
@@ -3544,6 +4246,47 @@
    ],
    "nome": "img-3_kotaku.com.jpg",
    "fonte": "kotaku.com"
+  }
+ },
+ "F7Upfis9jLc": {
+  "img-1": {
+   "h": "2e5eb50a",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "8e524f76",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "ac92898e",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
   }
  },
  "FBJCzu-vKJg": {
@@ -3611,6 +4354,45 @@
     1200
    ],
    "nome": "card.png"
+  },
+  "img-1": {
+   "h": "1b7b57ac",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-2": {
+   "h": "c98909db",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-3": {
+   "h": "bf799613",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
   }
  },
  "GCcegVVjpyQ": {
@@ -3975,6 +4757,19 @@
    ],
    "nome": "img-2_viciados.net.webp",
    "fonte": "viciados.net"
+  },
+  "img-3": {
+   "h": "bd629d66",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_playstation.com.jpg",
+   "fonte": "playstation.com"
   }
  },
  "Hjj_6fVgvKw": {
@@ -5023,6 +5818,47 @@
    "fonte": "brubaogg.com.br"
   }
  },
+ "Mi7kZTXfUnE": {
+  "img-1": {
+   "h": "f1b5e0a0",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_playstation.com.jpg",
+   "fonte": "playstation.com"
+  },
+  "img-2": {
+   "h": "10f48548",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_playstation.com.jpg",
+   "fonte": "playstation.com"
+  },
+  "img-3": {
+   "h": "5084bf74",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_playstation.com.jpg",
+   "fonte": "playstation.com"
+  }
+ },
  "Mj4wUTobJuk": {
   "thumb": {
    "h": "0f65e09e",
@@ -5334,6 +6170,47 @@
     1200
    ],
    "nome": "card.png"
+  }
+ },
+ "PMwJCVf4fQM": {
+  "img-1": {
+   "h": "d1523fad",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_kineticgames.co.uk.jpg",
+   "fonte": "kineticgames.co.uk"
+  },
+  "img-2": {
+   "h": "c65b9fc0",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "bfc3ad25",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
   }
  },
  "POSipYmm7rI": {
@@ -5739,6 +6616,19 @@
    ],
    "nome": "img-2_thegamer.com.jpg",
    "fonte": "thegamer.com"
+  },
+  "img-3": {
+   "h": "0fcf40bc",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_nintendo.com.jpg",
+   "fonte": "nintendo.com"
   }
  },
  "RYdWvAWrhkI": {
@@ -6124,6 +7014,47 @@
    ],
    "nome": "img-3_store.steampowered.com.jpg",
    "fonte": "store.steampowered.com"
+  }
+ },
+ "TGfJiJZEsGo": {
+  "img-1": {
+   "h": "1b7b57ac",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-2": {
+   "h": "56d638cd",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-3": {
+   "h": "c6c2cafb",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
   }
  },
  "TIYaY73dWK0": {
@@ -6535,6 +7466,47 @@
    "fonte": "steam.com"
   }
  },
+ "WUbpvjMA4Ik": {
+  "img-1": {
+   "h": "18453620",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_playstation.com.jpg",
+   "fonte": "playstation.com"
+  },
+  "img-2": {
+   "h": "85861e13",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_playstation.com.jpg",
+   "fonte": "playstation.com"
+  },
+  "img-3": {
+   "h": "22f76222",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_playstation.com.jpg",
+   "fonte": "playstation.com"
+  }
+ },
  "WYxJNeIvixw": {
   "img-1": {
    "h": "4745f6b7",
@@ -6574,6 +7546,47 @@
    ],
    "nome": "img-3_steam.com.jpg",
    "fonte": "steam.com"
+  }
+ },
+ "Wp-vMc-7Vu8": {
+  "img-1": {
+   "h": "3cb29ebd",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "a21ad718",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "7a005982",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
   }
  },
  "XPfEiPq4Lgo": {
@@ -7068,6 +8081,47 @@
    ],
    "nome": "img-6_steampowered.com.jpg",
    "fonte": "steampowered.com"
+  }
+ },
+ "ZwmVBGQxPeU": {
+  "img-1": {
+   "h": "08dda680",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "9902b2b4",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "35916bf3",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
   }
  },
  "_BcWDMjx7JU": {
@@ -8034,6 +9088,47 @@
    "fonte": "steam.com"
   }
  },
+ "d83P2AVqKFQ": {
+  "img-1": {
+   "h": "a73126fa",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "f51a66ac",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "c06bc751",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  }
+ },
  "dBnMuTq_yic": {
   "thumb": {
    "h": "021eacae",
@@ -8503,6 +9598,88 @@
    "fonte": "store.steampowered.com"
   }
  },
+ "eMtTTOhEBUg": {
+  "img-1": {
+   "h": "4919eccc",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "3bfc8261",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "91093575",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  }
+ },
+ "eYlKXoJ8YXw": {
+  "img-1": {
+   "h": "65868d3f",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-2": {
+   "h": "39c1d69c",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-3": {
+   "h": "62b7c18d",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  }
+ },
  "fC69eu4pLe4": {
   "img-1": {
    "h": "1b7b57ac",
@@ -8542,6 +9719,47 @@
    ],
    "nome": "img-3_rockstargames.com.jpg",
    "fonte": "rockstargames.com"
+  }
+ },
+ "fLZvU_e1uco": {
+  "img-1": {
+   "h": "9c25c6a5",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "463b7159",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "1d8bdf73",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
   }
  },
  "fUSekQrZHTc": {
@@ -8609,6 +9827,88 @@
    ],
    "nome": "img-3_steam.com.jpg",
    "fonte": "steam.com"
+  }
+ },
+ "g9tfR2yKA24": {
+  "img-1": {
+   "h": "ce255dfd",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "82f0cc21",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "aff29502",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  }
+ },
+ "gK3u9VlLG4U": {
+  "img-1": {
+   "h": "7f51f4d2",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "bd012cd6",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "bf22440b",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
   }
  },
  "gtF9qGD16J4": {
@@ -8778,6 +10078,47 @@
    "fonte": "brubaogg.com.br"
   }
  },
+ "hcl0UIWG-5o": {
+  "img-1": {
+   "h": "5bbf6bee",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "ae6153a3",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "18c7c9ae",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  }
+ },
  "hj23XGC6j9w": {
   "img-1": {
    "h": "0d533cec",
@@ -8817,6 +10158,47 @@
    ],
    "nome": "img-3_steam.com.jpg",
    "fonte": "steam.com"
+  }
+ },
+ "hona2j5P-eg": {
+  "img-1": {
+   "h": "3f1eff73",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "3c285129",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "142b77c6",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
   }
  },
  "iFVEscG9dHY": {
@@ -9072,6 +10454,47 @@
    "fonte": "pt.ign.com"
   }
  },
+ "jEN9FAI5vK0": {
+  "img-1": {
+   "h": "ef57b2e7",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "97d3b48c",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "2f442798",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  }
+ },
  "jYC4LX79me8": {
   "thumb": {
    "h": "d09d496c",
@@ -9323,6 +10746,47 @@
    "fonte": "polygon.com"
   }
  },
+ "kStFmmXUGc0": {
+  "img-1": {
+   "h": "5c948b1e",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_playstation.com.jpg",
+   "fonte": "playstation.com"
+  },
+  "img-2": {
+   "h": "f5f9d1b2",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_playstation.com.jpg",
+   "fonte": "playstation.com"
+  },
+  "img-3": {
+   "h": "b65b4f0e",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_playstation.com.jpg",
+   "fonte": "playstation.com"
+  }
+ },
  "kgI3Z8A1iB0": {
   "thumb": {
    "h": "a9636b25",
@@ -9468,6 +10932,47 @@
    ],
    "nome": "img-3_playstation.com.jpg",
    "fonte": "playstation.com"
+  }
+ },
+ "l7s-A-btkmw": {
+  "img-1": {
+   "h": "e9c6a55b",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_nopixel.net.jpg",
+   "fonte": "nopixel.net"
+  },
+  "img-2": {
+   "h": "3348fa00",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_nopixel.net.jpg",
+   "fonte": "nopixel.net"
+  },
+  "img-3": {
+   "h": "2bde16f6",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_nopixel.net.jpg",
+   "fonte": "nopixel.net"
   }
  },
  "lAnApAbZkNk": {
@@ -10579,6 +12084,47 @@
    "fonte": "steam.com"
   }
  },
+ "pTUvyjlkkFw": {
+  "img-1": {
+   "h": "8def1ec9",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-2": {
+   "h": "1b7b57ac",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-3": {
+   "h": "fa8a8741",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  }
+ },
  "pW_hLwquscM": {
   "thumb": {
    "h": "c8395ad3",
@@ -10668,6 +12214,47 @@
    ],
    "nome": "img-3_steam.com.jpg",
    "fonte": "steam.com"
+  }
+ },
+ "phK3AB6T6G0": {
+  "img-1": {
+   "h": "6edfa419",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_callofduty.com.jpg",
+   "fonte": "callofduty.com"
+  },
+  "img-2": {
+   "h": "ff087da9",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_callofduty.com.jpg",
+   "fonte": "callofduty.com"
+  },
+  "img-3": {
+   "h": "d4d87d40",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_callofduty.com.jpg",
+   "fonte": "callofduty.com"
   }
  },
  "qJRALFd0itw": {
@@ -11092,6 +12679,129 @@
    "fonte": "playstation.com"
   }
  },
+ "src4bJoxy6c": {
+  "img-1": {
+   "h": "52e948d6",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-2": {
+   "h": "252e9023",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-3": {
+   "h": "412c8a55",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  }
+ },
+ "stQ5UXGM8yU": {
+  "img-1": {
+   "h": "a4a58b49",
+   "w": 2229,
+   "a": 1254,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_blizzard.com.jpg",
+   "fonte": "blizzard.com"
+  },
+  "img-2": {
+   "h": "1b6592f5",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_blizzard.com.jpg",
+   "fonte": "blizzard.com"
+  },
+  "img-3": {
+   "h": "3a11a9d1",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_blizzard.com.jpg",
+   "fonte": "blizzard.com"
+  }
+ },
+ "t4xjzDru66Y": {
+  "img-1": {
+   "h": "2118c44f",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "8fea1eb5",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "48e50037",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  }
+ },
  "t6-ggpSTvi4": {
   "img-1": {
    "h": "69236013",
@@ -11408,6 +13118,88 @@
    "fonte": "rockstargames.com"
   }
  },
+ "vANlTtdsn_4": {
+  "img-1": {
+   "h": "753f5b9a",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "d61eef03",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "ff2a43c5",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  }
+ },
+ "vEMyPF5as9U": {
+  "img-1": {
+   "h": "3187ebf2",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-2": {
+   "h": "71675ef9",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  },
+  "img-3": {
+   "h": "17c8f0df",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_store.steampowered.com.jpg",
+   "fonte": "store.steampowered.com"
+  }
+ },
  "vNIM-SulhrU": {
   "thumb": {
    "h": "be77113d",
@@ -11696,6 +13488,45 @@
     1200
    ],
    "nome": "card.png"
+  },
+  "img-1": {
+   "h": "4922692f",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-2": {
+   "h": "a641f940",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-3": {
+   "h": "3849a683",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
   }
  },
  "xmSzvg8gv18": {
@@ -11735,6 +13566,32 @@
    ],
    "nome": "img-1_tmc.com.br.jpg",
    "fonte": "tmc.com.br"
+  },
+  "img-2": {
+   "h": "0f14c52a",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
+  },
+  "img-3": {
+   "h": "2b26ee04",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
   }
  },
  "y-XP9EtbdM4": {
@@ -12090,6 +13947,47 @@
    ],
    "nome": "img-3_rockstargames.com.jpg",
    "fonte": "rockstargames.com"
+  }
+ },
+ "z2ThsgxUWzc": {
+  "img-1": {
+   "h": "acb4b067",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_playstation.com.jpg",
+   "fonte": "playstation.com"
+  },
+  "img-2": {
+   "h": "5f4e921a",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_playstation.com.jpg",
+   "fonte": "playstation.com"
+  },
+  "img-3": {
+   "h": "f3122928",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_playstation.com.jpg",
+   "fonte": "playstation.com"
   }
  },
  "zH52WJYVO30": {

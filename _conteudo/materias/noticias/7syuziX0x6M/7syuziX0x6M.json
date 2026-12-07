@@ -3,7 +3,7 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-07-03",
   "titulo": "GTA 6: Sony veste o PS5 de Vice City na pré-venda",
-  "resumo": "Na abertura da pré-venda, a PlayStation mudou a tela inicial, a loja e o app do PS5 com visual de GTA 6 e passou a dizer que o jogo joga melhor no PS5.",
+  "resumo": "Na pré-venda, a PlayStation vestiu o PS5, a loja e o app de GTA 6 e disse que o jogo roda melhor no console dela. Vou jogar no PS5 que tenho.",
   "tags": [
     "GTA 6"
   ],
@@ -14,17 +14,46 @@
       "url": "https://techradar.com/gaming/the-ps5-homepage-ps-store-and-ps-app-have-all-been-updated-with-a-new-gta-6-ui-as-pre-orders-begin"
     },
     {
-      "nome": "VGC",
-      "url": "https://videogameschronicle.com/news/playstation-5-consoles-taken-over-by-gta6-branding-as-pre-orders-open/"
-    },
-    {
       "nome": "TechRadar",
       "url": "https://techradar.com/gaming/playstation-says-gta-6-plays-best-on-ps5-and-is-giving-fans-a-freebie-if-they-pre-order-on-the-ps-store"
+    },
+    {
+      "nome": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/06/24/grand-theft-auto-vi-plays-best-on-ps5-november-19/"
+    },
+    {
+      "nome": "TheGamer",
+      "url": "https://www.thegamer.com/gta-6-plays-best-on-ps5-playstation-5-pro-rockstar-says/"
     }
   ],
   "assunto": "gta6-preco-e-pre-venda",
   "corpo": [
-    "Quando a pré-venda de GTA 6 abriu, em 25 de junho de 2026, a PlayStation transformou o PS5 em peça de campanha: a tela inicial, os vídeos animados e o logo mudaram, a PlayStation Store ganhou Jason e Lucia no fundo, e o ícone do app trocou o azul pelo pôr do sol com palmeiras de Vice City. A Sony também passou a dizer que GTA 6 joga melhor no PS5 e deu um mês de GTA+ a quem reservou pela PS Store.",
-    "Acrescento que o jogo roda muito mais liso no PS5 Pro, o que seria uma cutucada no Xbox. As fontes consultadas falam em jogar melhor no PS5 de forma geral e em engenheiros da Sony trabalhando com a Rockstar no PS5 e no PS5 Pro, sem dizer que o Pro seja a melhor versão. A campanha foi curta: o app voltou ao visual normal por volta de 3 de julho. Vou jogar no PS5 que tenho."
-  ]
+    "GTA 6 não é um jogo da Sony, mas quem ligou um PS5 na abertura da pré-venda podia jurar que era. A PlayStation vestiu o console inteiro de Vice City: ao ligar o aparelho, o logo do jogo ocupava a tela toda em animação e depois dava lugar a um anúncio na tela inicial. Eu acho uma jogada esperta demais para um game que também sai no Xbox.",
+    "A mudança não ficou só na abertura. Na PlayStation Store, o fundo ganhou Jason e Lucia, e a área de destaques passou a mostrar caixas roxas com a Edição Ultimate, os trailers, os bônus de pré-venda e o caminho para reservar. Até o aplicativo do PlayStation no celular trocou o ícone azul por um pôr do sol com palmeiras. É campanha em cada canto que o jogador toca.",
+    "Um dia antes, em 24 de junho de 2026, a Sony publicou no PlayStation Blog, junto com a Rockstar, que o GTA 6 vai rodar melhor no PS5. O texto fala de uma parceria entre as duas empresas para entregar uma experiência de um jogador bem imersiva no console.",
+    "Os argumentos são os recursos do aparelho: vibração háptica e gatilhos adaptáveis do DualSense, o alto-falante do controle, o áudio 3D Tempest e o SSD, que promete carregamento quase instantâneo. A publicação não traz número de resolução nem de quadros por segundo, então por enquanto é a palavra da fabricante.",
+    "A pré-venda abriu em 25 de junho, com a Edição Padrão a US$ 79,99 e a Ultimate a US$ 99,99. Quem reserva antes de 20 de novembro leva o Pacote Vintage Vice City, e quem faz isso pela PS Store ainda ganha um mês de GTA+, a assinatura do GTA Online.",
+    "O lançamento está marcado para 19 de novembro, no PS5 e no Xbox Series X|S, e o carregamento antecipado começa no dia 12. Um detalhe que pesa para quem gosta de coleção: a versão física vem sem disco, só com um código para baixar o jogo na caixa.",
+    "Para mim, o recado é claro: a Sony quer que o público ligue GTA 6 a PlayStation antes mesmo de o jogo sair, e é uma bela cutucada no Xbox. O TheGamer lê a frase como falando também do PS5 Pro e acha que o console da Sony deve ser o melhor lugar para jogar, ao menos até uma versão de PC. Eu aposto que no Pro ele vai rodar bem mais liso, mas isso só o jogo na mão vai provar.",
+    "Não vou trocar de aparelho por causa disso. Vou jogar no PS5 que tenho e estou feliz com ele. Controle vibrando no ritmo da cidade e carregamento rápido já me bastam. O que eu quero mesmo é chegar em novembro e me perder em Leonida."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O PS5 virou outdoor"
+    },
+    {
+      "antes": 3,
+      "texto": "Melhor no PS5, diz a Sony"
+    },
+    {
+      "antes": 5,
+      "texto": "Preços, bônus e datas"
+    },
+    {
+      "antes": 7,
+      "texto": "O que eu acho"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

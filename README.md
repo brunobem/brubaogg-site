@@ -179,7 +179,7 @@ O autor exibido nas matérias é definido por `AUTOR` em `_ferramentas/gerador/c
 - `status` só pode faltar (matéria aprovada) ou ser exatamente `"rascunho"`. Qualquer outro valor é recusado.
 - `formato`, `resumo` e `corpo` (lista de parágrafos não vazios) são obrigatórios; `tags` deve ser uma lista; `titulo`, se existir, não pode ser vazio.
 - Matéria aprovada com `[CONFERIR` pendente não publica.
-- `atualizado` (opcional, `"AAAA-MM-DD"`): o dia em que o texto foi refeito. A assinatura passa a mostrar "Atualizado em", e essa data vira o `dateModified` e o `lastmod` do sitemap. Publicação, endereço e ordem nas listas e na busca não mudam. Não pode ser anterior à publicação nem estar no futuro.
+- `atualizado` (opcional, `"AAAA-MM-DD"`): o dia em que o texto foi refeito. A assinatura mostra as duas datas ("Publicado em … · Atualizado em …"), e a do campo vira o `dateModified` e o `lastmod` do sitemap. Publicação, endereço e ordem nas listas e na busca não mudam. Não pode ser anterior à publicação nem estar no futuro.
 - Título com mais de 70 caracteres, resumo com mais de 160 e mais de 8 tags geram **aviso** no fim do `gerar`, sem impedir.
 - O arquivo pode ser salvo com ou sem BOM (o PowerShell 5.1 grava com).
 

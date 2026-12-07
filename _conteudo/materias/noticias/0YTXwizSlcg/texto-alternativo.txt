@@ -6,3 +6,4 @@ Card.png: Personagem mascarado e encapuzado agachado numa sacada, com uma adaga,
 Thumb.png: Personagem mascarado e encapuzado agachado numa sacada, com uma adaga, diante de uma janela e de uma torre com luz azul, com a logo de Dishonored. Texto na arte: "ARKANE LYON".
 img-1_playstation.com.jpg: Visão em primeira pessoa com a mão estendida numa rua em ruínas à luz de uma fogueira, com ratos no chão e um homem de casaco ao fundo.
 img-2_playstation.com.webp: Dois homens de cartola e colete numa rua de cidade antiga, um deles apontando uma pistola, sob luzes de neon e letreiros.
+img-3_store.steampowered.com.jpg: Em Deathloop, jogo da Arkane Lyon, uma mulher de blazer cinza ataca de frente, vista em primeira pessoa.

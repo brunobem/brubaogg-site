@@ -3,32 +3,47 @@
   "categoria": "noticias",
   "publicado": "2026-09-20",
   "titulo": "StarCraft vira shooter em mundo aberto e divide fãs",
-  "resumo": "A Blizzard anunciou na BlizzCon 2026 um novo StarCraft, um shooter de mundo aberto previsto para 2030 e dirigido por um ex-Far Cry.",
+  "resumo": "StarCraft volta como shooter de mundo aberto para 2030. Entendo a divisão entre os fãs: a franquia sai da estratégia.",
   "tags": [
     "StarCraft"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Stevivor",
-      "url": "https://stevivor.com/news/blizzard-reveals-new-starcraft-as-an-open-world-shooter-arriving-in-2030/"
-    },
-    {
-      "nome": "Hypebeast",
-      "url": "https://hypebeast.com/2026/9/blizzard-open-world-starcraft-sci-fi-shooter-2030-release-info-teaser-revealed"
-    },
-    {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/blizzard-reveals-open-world-starcraft-shooter-from-ex-far-cry-boss/"
-    },
-    {
       "nome": "Games.gg",
       "url": "https://games.gg/news/starcraft-open-world-shooter-blizzcon-2026/"
+    },
+    {
+      "nome": "Game Informer",
+      "url": "https://gameinformer.com/blizzcon-2026/2026/09/12/blizzard-reveals-starcraft-open-world-shooter-targeting-2030-launch"
+    },
+    {
+      "nome": "Wccftech",
+      "url": "https://wccftech.com/blizzard-starcraft-shooter-rejects-live-service-dan-hay/"
     }
   ],
   "corpo": [
-    "A Blizzard anunciou na BlizzCon 2026 um novo StarCraft que abandona a estratégia em tempo real e vira um shooter de mundo aberto, com história, previsto para 2030. O jogo se passa no Setor Koprulu cerca de 70 anos depois de StarCraft II: Legacy of the Void. O trailer é cinematográfico e não mostra jogabilidade, e a Blizzard diz que mostrará mais nos próximos anos.",
-    "Quem dirige o projeto é Dan Hay, ex-diretor de Far Cry 5 na Ubisoft. Digo que a Blizzard garante um jogo completo, sem live service, com lançamento no primeiro semestre de 2030; as fontes consultadas citam apenas 2030 e não confirmam o modelo de monetização. Descrevo o trailer como um marine terran treinando para enfrentar os zergs direto no combate, sem estratégia macro à vista.",
-    "Para quem cresceu jogando StarCraft competitivo, montando build orders e controlando exércitos, vejo a mudança como sair do gênero que definiu a franquia por mais de 20 anos. Pelo que vi, o anúncio já causa debate forte entre quem defende manter a essência estratégica e quem está aberto à reinvenção."
-  ]
+    "Para quem cresceu montando build order e controlando exército, ver StarCraft virar um jogo de tiro é um choque. A franquia que definiu a estratégia em tempo real por mais de 20 anos voltou, mas agora a câmera desce até o chão e você é um soldado no meio da guerra. Entendo quem torceu o nariz, e entendo também quem ficou animado. É o tipo de anúncio que ninguém recebe com indiferença.",
+    "A Blizzard revelou o jogo na abertura da BlizzCon 2026, em Anaheim, a primeira edição desde 2023. Ele se chama apenas StarCraft, é um shooter de mundo aberto com foco em história e mira lançamento em 2030. A trama acontece no Setor Koprulu, cerca de 70 anos depois de StarCraft II: Legacy of the Void. O Game Informer lista PC como plataforma. A empresa avisa que o desenvolvimento ainda está no começo, então muita coisa pode mudar.",
+    "O trailer é só cinemática, sem nada de jogabilidade. Ele acompanha um marine chamado Holt se preparando para lutar pelo Domínio e, mal desembarca, é atropelado por um ataque de zerglings. É um clima pesado, de propaganda militar contra a realidade do campo de batalha. Como tom, eu gostei, mas ainda não dá para saber como o jogo vai ser na mão. Cinemática bonita a Blizzard sempre soube fazer, e ela não responde nada sobre combate, mapa ou ritmo.",
+    "Quem comanda é Dan Hay, veterano de Far Cry que entrou na Blizzard em 2022. Em entrevista citada pelo Wccftech, ele deixou claro que não é um jogo de temporadas nem de serviço: é um produto fechado, com começo, meio e um final definitivo. O jogador cria e dá nome ao personagem, faz missões principais e secundárias, evolui e vasculha o mapa atrás de equipamento.",
+    "Essa parte me agrada bastante. Hoje parece que todo lançamento grande quer prender a gente para sempre, com passe e temporada, então ouvir que a história acaba é um alívio. E Hay tem experiência com mundo aberto. A dúvida é se um bom shooter ali vai ter cara de StarCraft ou apenas usar os zergs como inimigos da vez. O universo tem personagem, facção e política de sobra, e eu espero que isso apareça nas missões, não só no cenário.",
+    "Não é a primeira tentativa. StarCraft Ghost foi anunciado em 2002 e cancelado em 2006, depois de muitos atrasos. Outro projeto, de codinome Ares, parou em 2019, quando os recursos foram para Diablo 4 e Overwatch 2. Rumores sobre este terceiro shooter circulavam desde 2024. Com esse histórico, eu só acredito de verdade quando puder jogar. Anunciar com tanta antecedência também aumenta a cobrança.",
+    "Pelo que vi, o anúncio já provoca um debate forte entre quem defende a essência estratégica e quem está aberto à reinvenção. Eu acho que a Blizzard tem direito de experimentar, desde que não finja que isso substitui o RTS. Faltam anos até 2030, e a empresa promete mostrar mais com o tempo. Até lá, quero ver gameplay antes de comprar a ideia."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que foi anunciado"
+    },
+    {
+      "antes": 4,
+      "texto": "Sem temporadas"
+    },
+    {
+      "antes": 6,
+      "texto": "A terceira tentativa"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

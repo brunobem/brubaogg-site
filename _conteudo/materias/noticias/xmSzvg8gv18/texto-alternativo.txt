@@ -5,3 +5,5 @@
 Card.png: Logo do Burger Shot, um hambúrguer com molho escorrendo, sobre uma cidade desfocada ao pôr do sol, com a logo de GTA 6. Texto na arte: "BURGER SHOT".
 Thumb.png: Logo do Burger Shot, um hambúrguer com molho escorrendo, sobre uma cidade desfocada ao pôr do sol, com a logo de GTA 6. Texto na arte: "BURGER SHOT".
 img-1_tmc.com.br.jpg: Fachada do Burger Shot numa praça de alimentação, com o letreiro vermelho e o hambúrguer pintado numa coluna.
+img-2_rockstargames.com.jpg: Vista noturna de Vice City em GTA 6, com prédios iluminados, uma grande casa de eventos e uma roda-gigante ao fundo.
+img-3_rockstargames.com.jpg: Vista aérea de Vice City de dia em GTA 6, com prédios, palmeiras e uma quadra de basquete no terraço.

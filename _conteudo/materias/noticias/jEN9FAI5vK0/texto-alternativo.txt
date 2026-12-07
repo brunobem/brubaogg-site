@@ -1,0 +1,3 @@
+img-1_store.steampowered.com.jpg: Protagonista de Control Resonant enfrentando criaturas vermelhas na rua
+img-2_store.steampowered.com.jpg: Combate com uma lâmina de energia vermelha em Control Resonant
+img-3_store.steampowered.com.jpg: Golpe corpo a corpo contra inimigos em Control Resonant

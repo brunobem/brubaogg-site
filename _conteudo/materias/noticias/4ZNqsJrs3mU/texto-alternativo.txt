@@ -1,0 +1,3 @@
+img-1_paramountgames.com.jpg: Silhueta do Ronin com as armas nas costas contra um fundo vermelho
+img-2_paramountgames.com.png: Túnel de esgoto escuro com um arco de tijolos, imagem do teaser de The Last Ronin
+img-3_paramountgames.com.jpg: Arte da Paramount Games Studio com as Tartarugas Ninja e outras franquias da empresa

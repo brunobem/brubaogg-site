@@ -244,12 +244,11 @@ export default async function () {
     const assinaturas = h.match(/<p class="autoria"[^>]*>[\s\S]*?<\/p>/g) ?? [];
     if (assinaturas.length !== 1) { a.push(achado('alto', T, `${assinaturas.length} assinatura(s) no fim da materia (deve ter 1)`, rel)); continue; }
     const data = u ? u.membros[0].e.publicado : registro[idDaPagina.get(rel)]?.publicado;
-    // com "atualizado" no JSON a assinatura mostra essa data, e a busca segue ordenando pela publicacao (num <time> escondido)
+    // com "atualizado" no JSON a assinatura mostra as duas datas; a busca ordena pelo <time> da publicacao
     const atualizado = u ? null : d.atualizado;
     const busca = 'data-pagefind-sort="data[datetime]" data-pagefind-meta="data[datetime]" data-pagefind-ignore';
-    const quando = atualizado
-      ? `Atualizado em <time datetime="${atualizado}">${dataLonga(`${atualizado}T12:00:00-03:00`)}</time><time hidden ${busca} datetime="${data}"></time>`
-      : `${u ? 'Atualizado em' : 'Publicado em'} <time ${busca} datetime="${data}">${dataLonga(data)}</time>`;
+    const refeito = atualizado ? ` &middot; Atualizado em <time datetime="${atualizado}">${dataLonga(`${atualizado}T12:00:00-03:00`)}</time>` : '';
+    const quando = `${u ? 'Atualizado em' : 'Publicado em'} <time ${busca} datetime="${data}">${dataLonga(data)}</time>${refeito}`;
     const esperada = `<p class="autoria" data-pagefind-ignore><span class="avatar" aria-hidden="true">${AUTOR_FOTO ? `<img src="../${AUTOR_FOTO}" alt="" width="32" height="32">` : AUTOR[0]}</span><span>Por <b>${AUTOR}</b> &middot; ${quando}</span><a class="autoria-ia" href="../sobre">Texto com apoio de IA</a></p>`;
     if (assinaturas[0] !== esperada) a.push(achado('alto', T, 'a assinatura do fim da materia esta fora do formato (Por Bruno Bem, a data da materia e o apoio de IA com link para Sobre)', rel));
     const iA = h.indexOf('<p class="autoria"');

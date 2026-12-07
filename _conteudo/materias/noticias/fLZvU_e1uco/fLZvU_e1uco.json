@@ -3,33 +3,50 @@
   "categoria": "noticias",
   "publicado": "2026-05-15",
   "titulo": "Call of Duty: Modern Warfare 4 não sai para PS4",
-  "resumo": "A Activision confirmou que Modern Warfare 4 pula o PS4 e chega em 23 de outubro de 2026 a PS5, Xbox Series, PC e Switch 2.",
+  "resumo": "A Activision avisou que o próximo Call of Duty, o MW4 segundo vazamentos, não sai para PS4. Para mim, a geração antiga está ficando para trás.",
   "tags": [
     "Call of Duty"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "VGC",
-      "url": "https://videogameschronicle.com/news/modern-warfare-4-announced-this-years-call-of-duty-is-skipping-ps4-and-coming-to-switch-2"
+      "nome": "TechRadar",
+      "url": "https://www.techradar.com/gaming/activision-quashes-rumors-that-the-next-call-it-duty-will-launch-on-ps4-its-not-true"
     },
     {
-      "nome": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/05/warzone-to-be-delisted-taken-offline-on-ps4-as-modern-warfare-4-goes-current-gen-only"
-    },
-    {
-      "nome": "T-Break",
-      "url": "https://tbreak.com/modern-warfare-4-skip-ps4-switch-2/"
-    },
-    {
-      "nome": "Shacknews",
-      "url": "https://shacknews.com/article/149337/call-of-duty-warzone-ps4-xbox-one-support-ending"
+      "nome": "Digital Trends",
+      "url": "https://www.digitaltrends.com/gaming/ps4-players-just-got-the-call-of-duty-news-they-were-dreading/"
     }
   ],
   "assunto": "call-of-duty-fim-do-ps4",
   "corpo": [
-    "A Activision confirmou que Call of Duty: Modern Warfare 4 não será lançado para PS4 nem Xbox One, o primeiro Modern Warfare a pular a geração anterior. O jogo chega em 23 de outubro de 2026 para PS5, Xbox Series, PC e Switch 2, esta última com port feito pela Digital Legends, e será o primeiro Call of Duty em um console da Nintendo nesta década.",
-    "O Warzone também perde suporte nos consoles antigos: a partir de 4 de junho de 2026, a Activision começou a reduzir os serviços do jogo no PS4 e no Xbox One, com o fim do suporte previsto para o lançamento de Modern Warfare 4 e da primeira temporada do Warzone, ainda este ano.",
-    "Digo que, se você tem um PS4, não vai mais poder jogar as novas versões de Call of Duty, e que na época ainda eram rumores que o próximo jogo seria o Modern Warfare 4. Para mim, em meio aos rumores da próxima geração e ao projeto Xbox Helix, as desenvolvedoras estão abandonando as gerações antigas de consoles."
-  ]
+    "Se o seu videogame ainda é um PS4, a notícia não é boa: a sequência de Call of Duty no console acabou. O próximo jogo da série, que pelos vazamentos deve ser o Modern Warfare 4, não vai sair para ele. E dessa vez não é boato, porque a própria Activision veio a público falar.",
+    "No dia 4 de maio de 2026, a conta oficial de Call of Duty no X desmentiu um rumor de que o novo jogo estava sendo testado no PS4. A resposta foi direta: o próximo Call of Duty não está sendo desenvolvido para o console.",
+    "A mensagem não citou o Xbox One. É bem provável que ele fique de fora também, já que seria estranho largar um e manter o outro, mas isso ainda não foi confirmado com todas as letras. Se acontecer, será o primeiro Call of Duty da era PS5 e Xbox Series sem versão para a geração anterior.",
+    "O nome Modern Warfare 4 ainda não é oficial. É o que apontam os vazamentos mais recentes, que falam também numa história levando a Força-Tarefa 141 para a Coreia. Então trate como rumor até a Activision mostrar o jogo. Como a série costuma sair entre outubro e novembro, não deve demorar para sabermos mais.",
+    "Antes do comunicado, outros rumores já diziam que o jogo deixaria os consoles antigos para dar um salto técnico maior que o dos últimos. Isso também não está confirmado, mas faz sentido com o que veio depois.",
+    "A mudança é grande porque Call of Duty segurou o PS4 por muito tempo. Desde que o PS5 chegou, em 2020, Black Ops Cold War, Vanguard, Modern Warfare II, Modern Warfare III, Black Ops 6 e Black Ops 7 saíram também no console antigo.",
+    "E não é pouca gente. Um relatório da Sony de 2024 apontava cerca de 49 milhões de PS4 ativos por mês, o mesmo número de PS5. Em 2025 o PS5 já tinha passado na frente, mas o PS4 continuava sendo uma fatia grande do público. Quem pretendia pular direto para o PS6 fica numa saia justa, porque os rumores indicam que o próximo console da Sony pode demorar, talvez para 2028 ou depois.",
+    "Na prática, quem tem PS4 vai ter de escolher: continuar nos jogos que já saíram ou trocar de aparelho para jogar os novos. Não é uma decisão barata, ainda mais para quem só compra um ou outro jogo por ano e estava satisfeito com o que tem.",
+    "Para mim, em meio aos rumores da próxima geração e ao projeto Xbox Helix, as desenvolvedoras estão abandonando os consoles antigos. Eu entendo o lado técnico: fazer um jogo que rode em um aparelho de mais de dez anos segura o que dá para fazer no novo. Só acho que quem está no PS4 já pode começar a se planejar, porque dificilmente Call of Duty vai ser o único a fechar essa porta."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a Activision disse"
+    },
+    {
+      "antes": 4,
+      "texto": "O que ainda é vazamento"
+    },
+    {
+      "antes": 6,
+      "texto": "O tamanho da turma do PS4"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu penso disso"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

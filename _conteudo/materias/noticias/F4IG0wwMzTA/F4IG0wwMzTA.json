@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-05-31",
   "titulo": "Fable ainda dizia que enfrentaria o GTA 6 em 2026",
-  "resumo": "Em maio de 2026, a Playground Games ainda reafirmava Fable para 2026, no ano do GTA 6, antes de o jogo ser adiado para fevereiro de 2027.",
+  "resumo": "Em maio de 2026, a Playground Games ainda reafirmava Fable para este ano, o mesmo do GTA 6. Quero ver quem encara essa disputa.",
   "tags": [
     "Fable"
   ],
@@ -18,14 +18,35 @@
       "url": "https://games.gg/news/fable-set-to-launch-in-fall-2026/"
     },
     {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/after-being-delayed-to-2027-fable-finally-has-an-actual-release-date/"
+      "nome": "Xbox Wire em Português",
+      "url": "https://news.xbox.com/pt-br/2026/01/22/resumo-do-xbox-developer_direct-2026-tudo-o-que-foi-revelado-incluindo-um-novo-jogo-surpresa-da-double-fine/"
     }
   ],
   "assunto": "fable-adiamento",
   "corpo": [
-    "Em maio de 2026, a Playground Games ainda reafirmava que Fable chegaria em 2026, na janela de outono confirmada em janeiro, no Xbox Developer Direct, apesar de o GTA 6 estar marcado para 19 de novembro. A Playground repetiu a janela em uma publicação de recrutamento no LinkedIn, e o jogo recebeu classificação indicativa de 18 anos na Coreia do Sul, sinal de que partes importantes estavam prontas.",
-    "Destaco que o jogo, muito falado em janeiro e fevereiro, não fugiria do GTA. Com 4 ou 5 meses até novembro, começava uma corrida maluca entre os lançamentos para cativar os fãs, que têm dinheiro limitado para gastar. Segundo os diretores, Fable não sairia dessa disputa, e eu queria ver quais outros jogos enfrentariam o GTA de frente.",
-    "O plano mudou pouco depois: a Xbox adiou Fable para fevereiro de 2027 e, no Xbox Games Showcase de 7 de junho de 2026, confirmou o lançamento em 23 de fevereiro de 2027, para Xbox Series, PS5 e PC."
-  ]
+    "Muito jogo vai olhar para o calendário e sair da frente do GTA 6, mas Fable, pelo menos por enquanto, diz que não. Depois de ser muito falado em janeiro e fevereiro, o RPG da Playground Games continua prometido para 2026, o mesmo ano em que a Rockstar marcou o seu lançamento para 19 de novembro.",
+    "A confirmação mais recente veio de forma discreta. Em uma publicação de recrutamento no LinkedIn, logo depois do lançamento de Forza Horizon 6, o estúdio disse que o trabalho não acabou porque Fable ainda chega mais para o fim deste ano. Isso aconteceu enquanto crescia a especulação de que o jogo poderia escorregar para 2027. O momento é bom para o estúdio, já que Forza Horizon 6 teria chegado a 6 milhões de jogadores em uma semana de acesso antecipado. Fable é a chance de provar que a equipe vai além da corrida.",
+    "Outro sinal é a classificação indicativa de 18 anos que Fable recebeu na Coreia do Sul. Isso não confirma data nenhuma, mas costuma indicar que uma parte suficiente do conteúdo já está fechada para ser avaliada.",
+    "A janela foi anunciada em janeiro, no Xbox Developer Direct: entre setembro e novembro. O jogo sai para Xbox Series X|S, PC, Steam, nuvem e PlayStation 5, e entra no Game Pass Ultimate no primeiro dia. Sair no PS5 junto com as outras plataformas chama atenção em um jogo publicado pela Microsoft.",
+    "Naquela apresentação, a Playground mostrou como a história em Albion começa, a personalização do personagem, o novo sistema de moralidade, combates e uma população de personagens vivos. A proposta é recuperar as escolhas com consequências e o humor britânico da trilogia original.",
+    "É um recomeço para a série, o primeiro jogo principal desde Fable III, de 2010. O projeto foi anunciado em 2020, só ganhou uma demonstração mais substancial em 2023 e já foi adiado uma vez, saindo de 2025 para 2026.",
+    "Com poucos meses até novembro, eu vejo o começo de uma corrida maluca entre os lançamentos para conquistar os fãs. Todo mundo disputa o mesmo bolso, que é limitado. Quem vai pagar o preço cheio de um jogo novo perto do GTA precisa estar muito convencido.",
+    "Por outro lado, a presença no Game Pass ajuda Fable: quem assina o Ultimate pode jogar no lançamento sem fazer uma compra separada. Ainda assim, tempo também é limitado, e um RPG de mundo aberto pede muitas horas.",
+    "Ainda não existe dia marcado, e janela repetida não é data fechada. O Xbox Games Showcase de 7 de junho parece o lugar mais óbvio para a Microsoft mostrar mais e cravar o lançamento. Eu quero ver quais outros jogos vão enfrentar o GTA de frente, e Fable, hoje, está nessa lista."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Os sinais de maio"
+    },
+    {
+      "antes": 4,
+      "texto": "O que foi prometido em janeiro"
+    },
+    {
+      "antes": 7,
+      "texto": "A briga com o GTA 6"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

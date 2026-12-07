@@ -3,32 +3,51 @@
   "categoria": "noticias",
   "publicado": "2026-04-26",
   "titulo": "Bloodborne vai virar animação para maiores, da Sony",
-  "resumo": "A Sony Pictures anunciou no CinemaCon, em abril de 2026, um filme de animação de Bloodborne com classificação R, produzido por Jacksepticeye.",
+  "resumo": "Bloodborne vira animação para maiores com a Sony. Gosto da ideia, mas fico pensando se isso aproxima o Bloodborne 2.",
   "tags": [
     "Bloodborne"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/bloodborne-is-officially-returning-as-an-r-rated-animated-movie/"
-    },
-    {
-      "nome": "T-Break",
-      "url": "https://tbreak.com/bloodborne-movie-sony-animated-film/"
-    },
-    {
       "nome": "ARY News",
       "url": "https://arynews.tv/bloodborne-r-rated-anime-project-details-revealed/"
     },
     {
-      "nome": "Mezha",
-      "url": "https://mezha.ua/en/news/bloodborne-will-get-an-animated-movie-310317/"
+      "nome": "Siliconera",
+      "url": "https://www.siliconera.com/animated-bloodborne-movie-will-be-rated-r/"
+    },
+    {
+      "nome": "Wccftech",
+      "url": "https://wccftech.com/bloodborne-returns-animated-movie-jacksepticeye/"
     }
   ],
   "corpo": [
-    "A Sony Pictures anunciou no CinemaCon, em abril de 2026, um filme de animação de Bloodborne com classificação R, para adultos, desenvolvido com a PlayStation Productions. O produtor é o youtuber Seán McLoughlin, o Jacksepticeye, junto com a Lyrical Animation, estúdio fundado em novembro de 2025; a Lyrical Media, empresa-mãe, cofinancia o projeto. O presidente do grupo de cinema da Sony, Sanford Panitch, disse que o filme será muito fiel ao espírito de Bloodborne.",
-    "Não há enredo, data de lançamento nem trailer. As fontes consultadas não confirmam o envolvimento da FromSoftware nem de Hidetaka Miyazaki no filme. Chamo a obra de anime e digo que a animação pretende ser bem fiel ao original, com visual gore e para maiores de 17 anos.",
-    "Lembro que os fãs esperam há muito tempo um Bloodborne 2, que não sai se a FromSoftware não quiser desenvolver, mesmo com a pressão da Sony. Para mim, a empresa respeita Hidetaka Miyazaki, criador dos jogos da FromSoftware no gênero souls, e me pergunto se Miyazaki escolheria fazer o Bloodborne 2 se a animação fizer sucesso."
-  ]
+    "Quem esperava ouvir o nome de Bloodborne junto com a palavra remake ou continuação vai ter que se contentar, por enquanto, com outra coisa: um filme de animação para maiores. A Sony Pictures anunciou o projeto no CinemaCon 2026, em Las Vegas, e eu confesso que fiquei dividido. É ótimo ver a franquia se mexer de novo, mas não era exatamente esse o retorno que eu tinha na cabeça. Mesmo assim, é a primeira novidade grande da marca em muito tempo, e não dá para ignorar.",
+    "O filme está sendo desenvolvido com a PlayStation Productions e a Lyrical Animation, e a classificação é R, a faixa americana para adultos, que exige acompanhante para menores de 17 anos. Para Bloodborne, isso não é detalhe. O jogo é sangue, monstro e horror o tempo todo, e uma versão suavizada perderia a graça. Chamo de anime e espero um visual bem gore, fiel ao original.",
+    "O nome que mais chamou atenção foi o de Seán McLoughlin, o youtuber Jacksepticeye, que entra como produtor. Segundo o Wccftech, ele tem mais de 31 milhões de inscritos no YouTube e escreveu no Reddit de Bloodborne que esse é o jogo favorito dele, e que quer a melhor adaptação possível. Ele já tinha crédito de produtor em um documentário e foi anunciado como produtor executivo do filme de terror Godmother.",
+    "A Lyrical Animation é um estúdio novo, lançado pela Lyrical Media em novembro de 2025. Já a PlayStation Productions vinha apostando mais em atores de carne e osso, com Uncharted, Gran Turismo e Until Dawn. Escolher animação para Bloodborne me parece uma boa decisão: Yharnam, a cidade decadente onde o jogo se passa, e aquelas criaturas custariam uma fortuna para funcionar em live action. Em desenho, a equipe pode exagerar no sangue, nas proporções e no clima de pesadelo sem depender de efeito caro.",
+    "Agora, o que ainda não existe: não há enredo, elenco, diretor, trailer nem data de lançamento. O projeto está bem no começo. As fontes que li também não dizem que a FromSoftware, criadora do jogo, ou Hidetaka Miyazaki vão participar do filme. Então eu seguro a expectativa até aparecer a primeira imagem de verdade. Anúncio em evento de cinema é só o primeiro passo, e a gente já viu projeto ficar anos sem notícia.",
+    "Bloodborne saiu em 2015 para PlayStation 4 e continua preso lá. Não ganhou remaster nem continuação, enquanto a Sony vive revisitando outras franquias antigas. Os fãs pedem um Bloodborne 2 há muito tempo, e o anúncio mostra que a empresa sabe que a marca ainda tem força, mesmo cerca de dez anos depois. O jogo é da mesma casa de Dark Souls, Sekiro e Elden Ring, e muita gente ainda o coloca entre os favoritos do estúdio.",
+    "Só que eu acho que o Bloodborne 2 não sai se a FromSoftware não quiser fazer, por mais que a Sony pressione. Para mim, a empresa respeita demais o Miyazaki para empurrar isso goela abaixo. O que me deixa curioso é se um filme de sucesso mudaria a vontade dele. Se a animação for bem, a conversa sobre um novo jogo volta com força, e eu estarei na torcida."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Um filme para adultos"
+    },
+    {
+      "antes": 3,
+      "texto": "Jacksepticeye na produção"
+    },
+    {
+      "antes": 5,
+      "texto": "O que ainda não sabemos"
+    },
+    {
+      "antes": 6,
+      "texto": "E o Bloodborne 2?"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

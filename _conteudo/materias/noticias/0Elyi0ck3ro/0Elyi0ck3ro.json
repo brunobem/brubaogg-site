@@ -32,10 +32,38 @@
     }
   ],
   "corpo": [
-    "A Riot Games revelou o League of Legends New Dawn em 14 de novembro de 2026, durante a final do Mundial 2026, entre Gen.G e Bilibili Gaming. Foi um teaser de cerca de dois minutos, apresentado como uma espiada no rumo do jogo para 2027. É a atualização que antes era chamada de League Next, e a Riot a trata como o começo de uma nova era, pensada tanto para veteranos quanto para quem nunca jogou.",
-    "Apesar de muita gente falar em LoL 2, não é um jogo novo. Meddler (Andrei van Roon), chefe do estúdio do League, chamou o New Dawn de uma atualização enorme do jogo atual. Todos os campeões e skins continuam valendo, e o motor também é o mesmo: não vai haver troca de engine. Segundo ele, a ideia é que o League resista ao tempo e continue por muitos anos.",
-    "As mudanças começam pelo cliente, aquele de que todo mundo reclama. Pabro (Paul Bellezza), produtor executivo, admitiu que ele precisa ser melhor e prometeu um cliente modernizado. O teaser também mostra o Summoner's Rift redesenhado, o Barão Nashor refeito, efeitos de habilidade novos e modelos bem mais detalhados de campeões como Lux, Ahri, Jhin, Ekko, Sett, Leona e Blitzcrank. A gameplay vai mudar, com novas formas de jogar, mas a Riot ainda não explicou como.",
-    "As runas ficam, só que num sistema mais simples. Duas runas novas chegam na pré-temporada de 2027 e seguem no New Dawn, e a Kleptomancia volta em janeiro. O calendário é este: revelação completa em janeiro de 2027, no lugar do evento de início de temporada; testes com jogadores logo depois, com inscrição no site do New Dawn; e lançamento mais para frente no ano.",
-    "Ainda tem pouca coisa concreta, e o teaser não explica como o jogo vai funcionar. Pelo que eu vi, o gráfico ficou mais suave, com mais detalhe, cores mais vivas e um cenário com mais vida, com planta se mexendo. Falem o que quiserem do LoL: para mim, é um jogo que não vai deixar de existir, e a Riot teria que fazer muita besteira para isso acontecer. Esse update mostra que ela também pensa assim."
-  ]
+    "Para mim, o League of Legends é um jogo que não vai deixar de existir, e a Riot teria que fazer muita besteira para isso acontecer. O anúncio do League of Legends New Dawn mostra que a própria empresa está pensando no longo prazo: é uma reforma grande no jogo, prometida para 2027, em vez de abandonar o que existe e começar outro do zero.",
+    "A revelação veio em 14 de novembro de 2026, durante a final do Mundial entre Gen.G e Bilibili Gaming. Foi um teaser de cerca de dois minutos, apresentado como uma espiada no rumo do jogo para o ano que vem. É o projeto que antes era conhecido como League Next, e a Riot o trata como o começo de uma nova era, pensada para veteranos, novatos, quem joga ARAM e quem joga ranqueada.",
+    "Muita gente já está chamando de LoL 2, mas não é um jogo novo. Meddler (Andrei van Roon), chefe do estúdio do League, explicou que New Dawn é o nome de uma atualização gigante do jogo atual, e não um título separado. Todos os campeões e skins continuam valendo.",
+    "O motor também não muda. A Riot vai trabalhar em uma versão melhorada do motor Hextech, sem trocar para outro. Isso chama atenção porque o TFT foi para a Unreal Engine e sofreu com queda de quadros, travamentos e fechamentos. Segundo Meddler, a ideia é que o League continue firme por muitos anos.",
+    "A mudança que muita gente vai comemorar é o cliente. Pabro (Paul Bellezza), produtor executivo, admitiu que ele precisa ser melhor e confirmou um cliente modernizado, o primeiro novo em dez anos, segundo o Game Developer.",
+    "O teaser mostra o Summoner's Rift redesenhado, o Barão Nashor refeito, efeitos de habilidade novos e modelos bem mais detalhados de Lux, Ahri, Jhin, Ekko, Sett, Leona e Blitzcrank. A gameplay também vai evoluir, com novas formas de jogar, só que a Riot ainda não explicou como. A reação ficou dividida: teve quem elogiasse a iluminação e os modelos, e quem achasse cartunesco demais, parecido com o Wild Rift.",
+    "Houve boato de que as runas iam sumir, e Meddler negou. Você continua escolhendo runas, inclusive a principal, só que o sistema vai ficar um pouco mais enxuto. A Riot não quer deixar o LoL muito mais complexo do que ele já é.",
+    "Antes disso, janeiro já traz mudanças no jogo atual. A Kleptomancia volta como runa principal, chega uma nova chamada Titanborn, os itens de efeito ao acerto (on-hit) são refeitos e os Faelights saem do mapa. Na ranqueada, a Riot vai testar o Ranked Rush, em que o elo visível de todo mundo volta para o Ferro IV, mantendo o MMR.",
+    "O calendário do New Dawn é este: revelação completa em janeiro de 2027, no lugar do tradicional início de temporada, testes com jogadores logo depois, com inscrição no site do projeto, e lançamento mais para o fim do processo, ainda no ano que vem.",
+    "Ainda tem pouca coisa concreta. Pelo que eu vi, o gráfico ficou mais suave, com mais detalhe, cores mais vivas e um cenário com mais vida, com planta se mexendo. A última grande atualização visual foi em 2014, então já era hora. Quero ver em janeiro o quanto essa nova gameplay muda de verdade, porque é aí que o New Dawn vai mostrar se é uma repaginada ou uma nova fase."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A revelação no Mundial"
+    },
+    {
+      "antes": 3,
+      "texto": "Não é um LoL 2"
+    },
+    {
+      "antes": 5,
+      "texto": "Cliente, mapa e campeões"
+    },
+    {
+      "antes": 7,
+      "texto": "Runas e o que chega em janeiro"
+    },
+    {
+      "antes": 9,
+      "texto": "Calendário e o que eu achei"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

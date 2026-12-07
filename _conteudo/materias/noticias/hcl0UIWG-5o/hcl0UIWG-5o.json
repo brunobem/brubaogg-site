@@ -3,29 +3,45 @@
   "categoria": "noticias",
   "publicado": "2026-09-10",
   "titulo": "Black Flag Resynced no Switch 2: o que o vazamento mostra",
-  "resumo": "Uma loja francesa listou um controle de Switch 2 com tema de Black Flag Resynced. Vejo confiança média, e não há anúncio oficial.",
+  "resumo": "Uma loja francesa listou um controle de Switch 2 com tema de Black Flag Resynced. Dou confiança média: ainda não há anúncio oficial.",
   "tags": [
     "Assassin's Creed Black Flag Resynced"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2026/09/rumour-retail-listing-suggests-assassins-creed-black-flag-resynced-may-be-coming-to-switch-2"
+      "nome": "Instant Gaming News",
+      "url": "https://news.instant-gaming.com/en/articles/21680-assassin-s-creed-black-flag-resynced-could-come-to-switch-2-on-september-22"
     },
     {
-      "nome": "God Is a Geek",
-      "url": "https://godisageek.com/2026/09/black-flag-resynced-switch-2-controller-leak/"
-    },
-    {
-      "nome": "Gamereactor",
-      "url": "https://www.gamereactor.eu/french-store-reveals-assassins-creed-black-flag-resynced-themed-switch-2-controller-1765983/"
+      "nome": "Vidas Infinitas",
+      "url": "https://vidas-infinitas.com/2026/09/02/assassins-creed-black-flag-resynced-podria-llegar-a-nintendo-switch-2-segun-una-filtracion/"
     }
   ],
   "assunto": "assassins-creed-black-flag-resynced",
   "corpo": [
-    "A fonte do rumor é uma listagem da loja francesa E.Leclerc, que mostrava um controle de Switch 2 com o tema de Assassin's Creed Black Flag Resynced, feito pela Lexip sob licença da Ubisoft, com chegada prevista para 22 de setembro de 2026. O jogo foi lançado em 9 de julho para PS5, Xbox Series e PC, sem versão para Switch 2.",
-    "Classifico a confiança como média: é uma fonte de varejo, e não um vazamento de dentro da Ubisoft nem um documento completo. A favor, lojas costumam listar produtos licenciados que de fato vão existir, e o jogo já existe em outras plataformas, o que torna o port uma decisão de negócio provável. Contra, o acessório pode estar planejado para um anúncio futuro, e a imprensa lembra que um controle pode sair sem o jogo.",
-    "Até 10 de outubro de 2026, as fontes consultadas não mostram anúncio oficial da Ubisoft ou da Nintendo de uma versão para Switch 2. Para mim, dá para ficar animado, mas sem tratar o caso como confirmado."
-  ]
+    "Um controle não é um jogo, mas às vezes entrega o segredo antes da hora. É nesse pé que está a história de Assassin's Creed Black Flag Resynced no Nintendo Switch 2: a pista não veio da Ubisoft, e sim da prateleira virtual de uma loja. Dá para animar, desde que a gente olhe com calma para o que o vazamento mostra e para o que ele não mostra.",
+    "A rede francesa E.Leclerc colocou em pré-venda um controle sem fio para Switch 2 com o tema de Black Flag Resynced. O preço é de 47,90 euros e a data de disponibilidade é 22 de setembro de 2026. O acessório é da fabricante Lexip, um produto licenciado, e não um controle oficial da Nintendo.",
+    "A listagem fala em analógicos e gatilhos com efeito Hall, que reduzem o risco de drift, gatilhos ajustáveis, botões traseiros configuráveis, macros, turbo, iluminação RGB e entrada para fone. A mesma loja também lista uma versão desse controle sem o visual de Assassin's Creed, com a mesma data.",
+    "O remake saiu em 9 de julho para PS5, Xbox Series X|S e PC, sem versão para Switch 2. E foi muito bem: a Ubisoft informou 2 milhões de cópias em 24 horas e um pico de 99.451 jogadores ao mesmo tempo na Steam. Segundo o site Vidas Infinitas, o jogo passou de 3 milhões uma semana depois e chegou a 3,5 milhões em meados de julho.",
+    "Com um desempenho desses, levar o jogo para mais um console me parece uma decisão de negócio bem provável. Além disso, Assassin's Creed Shadows já roda no Switch 2, o que mostra que a Ubisoft não deixa a série de fora do aparelho. Também circula o rumor de uma apresentação da Nintendo neste mês de setembro, o que seria um palco natural para o anúncio, mas nada garante que Black Flag apareça por lá.",
+    "Classifico a confiança como média. A favor, lojas costumam listar produtos licenciados que de fato vão existir, e um controle temático para um console específico é um detalhe difícil de ignorar. Contra, é uma fonte de varejo, e não um documento da Ubisoft. Uma data de acessório não confirma a data de um jogo, e o controle pode muito bem chegar às lojas sozinho.",
+    "Também vale cuidado com a conta de que o jogo sairia no mesmo dia 22. Essa é uma leitura possível, mas nem a Ubisoft nem a Nintendo anunciaram versão para Switch 2, muito menos data ou preço.",
+    "Para mim, dá para ficar animado, sem tratar o caso como confirmado. Quem sonha em virar pirata no portátil faz bem em esperar o anúncio antes de comprar qualquer coisa só por causa do tema. Se a versão vier, a pergunta importante vai ser como o remake roda no Switch 2, e isso o vazamento não mostra."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A listagem na loja francesa"
+    },
+    {
+      "antes": 4,
+      "texto": "O jogo até aqui"
+    },
+    {
+      "antes": 6,
+      "texto": "Quanto dá para confiar"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -3,32 +3,44 @@
   "categoria": "noticias",
   "publicado": "2026-06-13",
   "titulo": "Star Wars: Zero Company chegou em 27 de agosto",
-  "resumo": "Star Wars: Zero Company, tática por turnos da Bit Reactor, saiu em 27 de agosto de 2026 e tem 85 a 86 no Metacritic.",
+  "resumo": "Star Wars: Zero Company ficou marcado para 27 de agosto. A tática por turnos nas Guerras Clônicas e o trailer de ação me animaram.",
   "tags": [
     "Star Wars: Zero Company"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Pure Xbox",
-      "url": "https://www.purexbox.com/news/2026/06/star-wars-zero-company-releases-for-xbox-in-august-2026-gameplay-revealed"
-    },
-    {
-      "nome": "TrueAchievements",
-      "url": "https://trueachievements.com/news/star-wars-zero-company-release-date"
-    },
-    {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/after-rave-reviews-zero-company-dev-says-it-would-love-to-make-more-star-wars-games/"
-    },
-    {
-      "nome": "80.lv",
-      "url": "https://80.lv/articles/star-wars-zero-company-is-a-stellar-evolution-of-the-xcom-formula/"
+      "nome": "Strategy and Wargaming",
+      "url": "https://strategyandwargaming.com/2026/06/11/everything-we-know-about-star-wars-zero-company-release-date-gameplay-and-story-details-with-a-skywalker-cameo/"
     }
   ],
   "corpo": [
-    "Star Wars: Zero Company, jogo de estratégia tática por turnos da Bit Reactor em colaboração com a Respawn, foi lançado em 27 de agosto de 2026 para PC, PS5 e Xbox Series, e não em 26, como cheguei a citar. A EA liberou o jogo globalmente às 8h no horário do Pacífico. A edição Standard custa US$ 49,99 nos consoles, e a Deluxe, US$ 69,99.",
-    "Ambientado no fim das Guerras Clônicas, o jogo põe o jogador no papel de Hawks, um ex-oficial da República que monta uma equipe de operativos para agir nas sombras da guerra. Destaco a história por trás das Guerras Clônicas e a estrutura política da época, e achei o trailer bem legal em termos de ação.",
-    "A data de 27 de agosto vazou um dia antes da apresentação de gameplay no Summer Game Fest e foi confirmada pelo trailer oficial. O jogo tem 85 a 86 no Metacritic, conforme o momento da consulta, e 88 no OpenCritic."
-  ]
+    "O que me pega em Star Wars: Zero Company é o lado das Guerras Clônicas que quase nunca vira jogo: a política, as operações escondidas e o que acontece longe do campo de batalha principal. Achei o trailer mostrado no Summer Game Fest bem legal em termos de ação, e agora a gente tem dia marcado para jogar.",
+    "O lançamento é em 27 de agosto de 2026, com publicação da Electronic Arts. A pré-venda já está aberta, com a edição padrão por US$ 49,99 no PC e US$ 59,99 nos consoles, além de uma edição Deluxe com pacotes de visuais. Quem reserva qualquer versão leva um pacote cosmético para os droides astromecânicos do esquadrão.",
+    "É um jogo para um jogador só, de tática por turnos, naquele molde que quem conhece XCOM reconhece na hora. A minha curiosidade é ver como essa fórmula mais pensada conversa com um universo que a gente associa a sabre de luz e correria.",
+    "A trama se passa no fim das Guerras Clônicas, entre o Episódio II e o Episódio III. O protagonista é Hawks, um ex-oficial da República que monta uma equipe com gente das margens da galáxia, a tal Zero Company. O alvo é Kundri Fathom, que lidera a Infinite Coil, um culto do lado sombrio capaz de desestabilizar tudo por baixo do pano. E tem personagem conhecido no caminho, incluindo Anakin Skywalker.",
+    "Eu gosto dessa escolha de sair da linha de frente. Em vez de mais um batalhão de clones avançando, a proposta é um grupo pequeno fazendo o serviço que a República não faria à vista de todos.",
+    "Em missão, a câmera fica de cima e cada membro tem pontos de ação para andar, buscar cobertura, atirar e usar habilidades. O risco é alto: dá para sofrer ferimentos que atrapalham nas missões seguintes, e existe morte permanente, com a história seguindo sem quem caiu. Quem luta junto várias vezes cria laços que liberam bônus e combos.",
+    "Entre uma missão e outra, a gente volta para a base, chamada The Den, e anda por ela em terceira pessoa, conversando com a equipe, resolvendo atritos e melhorando o arsenal. Dá para personalizar Hawks, os recrutas e as armas, montar o próprio droide e escolher entre várias classes. Para quem joga, isso quer dizer apego, e apego torna a morte permanente muito mais dolorida.",
+    "O desenvolvimento é da Bit Reactor, em parceria com a Respawn, de Star Wars Jedi: Survivor. A Bit Reactor foi fundada em 2022 por veteranos que saíram da Firaxis, e o diretor criativo, Greg Foertsch, foi diretor de arte de XCOM: Enemy Unknown e XCOM 2. Esse currículo é o que mais me deixa confiante. Mesmo assim, quero ver o jogo na mão antes de cravar qualquer coisa, porque trailer bonito mostra a ação, mas não o ritmo dos turnos."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Data, plataformas e preço"
+    },
+    {
+      "antes": 4,
+      "texto": "A história"
+    },
+    {
+      "antes": 6,
+      "texto": "Como se joga"
+    },
+    {
+      "antes": 8,
+      "texto": "Quem está fazendo"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

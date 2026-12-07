@@ -3,32 +3,48 @@
   "categoria": "noticias",
   "publicado": "2026-10-02",
   "titulo": "The Witcher 3 Remastered estreia com 94 no Metacritic",
-  "resumo": "O remaster de The Witcher 3, lançado em 29 de setembro de 2026, tem 94 no Metacritic, a maior nota do ano, com poucas análises ainda.",
+  "resumo": "The Witcher 3 Remastered estreou com 94 no Metacritic, no topo de 2026. Acho impressionante para um jogo de 2015, mas vou esperar mais notas.",
   "tags": [
     "The Witcher 3 Remastered"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/the-witcher-3-remastered-is-now-the-highest-scoring-game-of-2026-on-metacritic/"
-    },
-    {
       "nome": "LevelUp",
       "url": "https://www.levelup.com/en/news/new-release-becomes-top-rated-game-of-2026-and-strong-goty-contender-though-it-originally-released-years-ago/"
     },
     {
-      "nome": "Push Square",
-      "url": "https://www.pushsquare.com/reviews/ps5/the-witcher-3-wild-hunt-remastered"
+      "nome": "RPG Site",
+      "url": "https://www.rpgsite.net/feature/21473-the-witcher-3-remastered-ps5-pro-upgrade-ray-tracing-performance-impressions"
     },
     {
-      "nome": "Vulkk",
-      "url": "https://vulkk.com/2026/09/28/the-witcher-3-remastered-review/"
+      "nome": "ConsolePulse",
+      "url": "https://consolepulse.com/playstation/the-witcher/news/witcher-3-remastered-ps5-pro-60fps-ray-tracing-90fps"
     }
   ],
   "corpo": [
-    "The Witcher 3 Remastered, lançado em 29 de setembro de 2026 para PS5, Xbox Series, PC e Switch 2, estreou com 94 no Metacritic, a maior nota de um jogo de 2026 até então, segundo a VGC. A média vinha de apenas oito análises iniciais de PC, então pode mudar bastante. A versão original, de 2015, está em 92, e o upgrade é gratuito para quem já tem o jogo.",
-    "As análises elogiam a iluminação com ray tracing e path tracing, a câmera adaptativa que se ajusta à luta, as novas finalizações de combate e a árvore de habilidades reformulada. O principal ponto negativo é o desempenho: uma análise relata engasgos com ray tracing ligado, e na PS5 o ray tracing a 60 fps só aparece no PS5 Pro, enquanto no PS5 base fica em 30 fps.",
-    "Vou esperar mais notas antes de bater o martelo, mas acho impressionante que um jogo de 2015 esteja com a maior nota do ano. Para mim, é um jogão, de que muita gente gosta."
-  ]
+    "Um jogo de 2015 está no topo das notas de 2026, e isso diz muito sobre The Witcher 3. A versão remasterizada, lançada em 29 de setembro para PS5, Xbox Series, PC e Switch 2, estreou com média 94 no Metacritic. Acho impressionante. Para mim é um jogão, de que muita gente gosta, mas vou esperar mais notas antes de bater o martelo.",
+    "A cautela tem motivo: a média veio das primeiras análises e ainda pode mudar nos próximos dias. Segundo o LevelUp, o 94 empata com o indie Sektori como a maior nota do ano e deixa para trás nomes como Resident Evil Requiem, Pragmata, Pokémon Pokopia e Forza Horizon 6. O Witcher 3 original, de 2015, aparece com 92.",
+    "O site também faz uma ressalva que eu considero justa. Mesmo com a nota lá em cima, uma remasterização dificilmente vai disputar de verdade os grandes prêmios, como o The Game Awards. Ainda assim, ver um relançamento superar praticamente todos os jogos novos do ano é daquelas coisas que ninguém colocaria na aposta.",
+    "No pacote, a CD Projekt Red promete gráficos refeitos, desempenho mais suave, sistema de habilidades redesenhado, animações novas e inimigos com inteligência melhorada. Quem testou também notou mudanças na iluminação, na vegetação, nas cores, nos menus e nas fontes. Não é só um verniz na imagem: tem mexida no jeito de jogar.",
+    "No PS5 Pro, o modo com ray tracing mira 60 quadros por segundo, enquanto no PS5 comum o ray tracing fica em 30 e o modo desempenho roda a 60 sem ele. O Pro ainda tem um modo desempenho destravado, que pode chegar a cerca de 90 quadros, de preferência numa tela de 120 Hz com VRR. São metas informadas pela desenvolvedora, e não medições independentes.",
+    "Mikhail Madnani, do RPG Site, jogou no PS5 Pro e saiu bem impressionado, a ponto de considerar o ray tracing a 60 quadros motivo suficiente para jogar ali. Ele também avisa que em imagens paradas o salto pode não parecer enorme e que ligar os 120 Hz sem uma tela com VRR deixa a experiência ruim.",
+    "Para quem já tem o jogo ou a edição completa, a atualização é de graça no PC, no PS5 e no Xbox Series, com as expansões Hearts of Stone e Blood and Wine. A versão de Switch 2 é vendida à parte. Para quem vai comprar agora, o preço é de US$ 49,99. E ainda vem uma expansão nova de história, Songs of the Past, prevista para 2027.",
+    "O público respondeu rápido. As avaliações na Steam estão muito positivas e o pico no PC passou de 120 mil jogadores simultâneos, acima dos 103 mil da época em que a série da Netflix estreou. Para um jogo com mais de dez anos, é uma volta por cima que dá gosto de ver."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A nota e a ressalva"
+    },
+    {
+      "antes": 4,
+      "texto": "O que muda no jogo"
+    },
+    {
+      "antes": 7,
+      "texto": "Preço, upgrade e público"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

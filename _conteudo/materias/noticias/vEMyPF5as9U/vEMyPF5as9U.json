@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-07-18",
   "titulo": "Guns of Eschaton: o último jogo de Viktor Antonov",
-  "resumo": "Guns of Eschaton, soulslike em primeira pessoa num velho oeste sombrio, foi o último projeto de Viktor Antonov, de Half-Life 2 e Dishonored.",
+  "resumo": "Guns of Eschaton, FPS soulslike de velho oeste, é o último projeto de Viktor Antonov. Vejo no trailer o peso dos mundos que ele criou.",
   "tags": [
     "Guns of Eschaton"
   ],
@@ -14,17 +14,37 @@
       "url": "https://gameinformer.com/2026/06/30/guns-of-eschaton-is-a-western-soulslike-fps-envisioned-by-the-late-artist-of-half-life-2"
     },
     {
-      "nome": "Game Developer",
-      "url": "https://www.gamedeveloper.com/press-release/first-of-its-kind-souls-like-fps-guns-of-eschaton-announced-set-in-viktor-antonov-s-apocalyptic-dying-west"
-    },
-    {
-      "nome": "Gematsu",
-      "url": "https://www.gematsu.com/2026/06/mystical-western-soulslike-first-person-shooter-guns-of-eschaton-announced-for-ps5-xbox-series-and-pc"
+      "nome": "Wccftech",
+      "url": "https://wccftech.com/guns-of-eschaton-viktor-antonov-souls-like-western-shooter/"
     }
   ],
   "corpo": [
-    "Guns of Eschaton é um soulslike em primeira pessoa ambientado em um velho oeste sobrenatural, anunciado em 30 de junho de 2026 para PS5, Xbox Series e PC. É desenvolvido pela Eschatology Entertainment e publicado pela 4Divinity, e as fontes consultadas não trazem data de lançamento. O combate é deliberadamente lento, com defesas por parry, esquivas e munições especializadas, e o jogo aceita partidas solo e co-op online.",
-    "O visual foi concebido por Viktor Antonov, que morreu em 2025. Ele foi diretor de arte de Half-Life 2 e de Dishonored, e lembro que foi ele quem deu a City 17 o visual opressivo do regime e da Combine, definindo o estilo de FPS soviético que existe até hoje. Para mim, o trailer mostra elementos de todos os jogos de que Antonov participou.",
-    "O jogador controla um pistoleiro de vários braços em um século XIX distorcido, com horror oculto. Descrevo o jogo como um FPS soulslike de velho oeste, sombrio, com inimigos macabros."
-  ]
+    "Tem jogo que a gente nota pela mecânica, e tem jogo que chama atenção por quem imaginou aquele mundo. Guns of Eschaton, para mim, é o segundo caso. Ele é o último projeto com a visão de Viktor Antonov, artista que morreu em 2025, e isso muda o jeito como eu assisto ao trailer: cada prédio e cada criatura viram parte de uma despedida.",
+    "Antonov foi o diretor de arte de Half-Life 2 e de Dishonored, e criou a identidade visual dos dois. Quando eu penso em City 17, aquela cidade sufocante sob o domínio da Combine, penso no trabalho dele. Na minha visão, aquele clima de opressão com cara soviética marcou os jogos de tiro e ecoa até hoje.",
+    "No trailer de Guns of Eschaton, eu enxergo um pouco dos jogos de que ele participou: a arquitetura pesada, o mundo que parece ter história antes de a gente chegar e uma ameaça que está no próprio cenário. É impressão minha, mas é o tipo de assinatura que dá vontade de ficar parado olhando.",
+    "A ambientação é um velho oeste americano do século XIX reimaginado, tomado por um apocalipse e por horror oculto. A gente controla um pistoleiro solitário, de vários braços, que cruza um país moribundo do oeste até a costa leste. Os inimigos são macabros, e o tom é sombrio do começo ao fim.",
+    "O jogo é da Eschatology Entertainment, um estúdio novo e totalmente remoto, com 75 pessoas em oito países, e será publicado pela 4Divinity. O chefe do estúdio, Fuad Kuliev, contou que construiu aquele universo ao lado de Antonov desde o começo do desenvolvimento.",
+    "Apesar de ser em primeira pessoa, a referência de combate é o soulslike. O ritmo é lento de propósito, cada tiro precisa contar, e a defesa passa por aparar ataques e usar a esquiva na hora certa. Há munições especializadas e um códice que, ao estudar os inimigos, revela as fraquezas deles. Sair atirando em tudo não parece ser o caminho.",
+    "Dá para montar o pistoleiro do seu jeito, com armas de fogo, tipos de munição, poderes ocultos, talismãs, armadura, consumíveis e habilidades ativas e passivas. Quem preferir companhia vai ter cooperativo online, com progressão completa. O número máximo de jogadores ainda não foi informado.",
+    "O anúncio saiu em 30 de junho, para PS5, Xbox Series X|S e PC, sem data nem janela de lançamento. Eu fico curioso, porque misturar a exigência de um soulslike com tiro em primeira pessoa é arriscado: sem ver o personagem, medir distância para esquivar e aparar fica mais difícil. Se o estúdio acertar essa sensação e honrar o visual que Antonov deixou, tem tudo para ser um jogo com cara própria. Por enquanto, vale colocar na lista de desejos e esperar para ver mais."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Quem foi Antonov"
+    },
+    {
+      "antes": 4,
+      "texto": "Um oeste morrendo"
+    },
+    {
+      "antes": 6,
+      "texto": "Combate no estilo soulslike"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu espero"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

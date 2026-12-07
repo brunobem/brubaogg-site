@@ -1,0 +1,3 @@
+img-1_store.steampowered.com.jpg: Personagem de Cyberpunk 2077 apontando uma pistola em uma rua de Night City, ao entardecer
+img-2_store.steampowered.com.jpg: Vista aérea de uma cidade de Frostpunk 2 cercada por montanhas cobertas de neve
+img-3_store.steampowered.com.jpg: O protagonista de Dead Cells lutando contra inimigos em uma masmorra

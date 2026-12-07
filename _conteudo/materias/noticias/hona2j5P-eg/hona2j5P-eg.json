@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-04-12",
   "titulo": "The Last of Us Online estava 80% pronto, diz ex-diretor",
-  "resumo": "Vinit Agarwal, ex-diretor de The Last of Us Online, disse que o jogo estava perto de 80% e que soube do cancelamento um dia antes.",
+  "resumo": "Ex-diretor diz que The Last of Us Online estava 80% pronto ao ser cancelado. Eu nem queria multiplayer, mas acho bem triste.",
   "tags": [
     "The Last of Us"
   ],
@@ -14,21 +14,36 @@
       "url": "https://www.techradar.com/gaming/the-last-of-us-online-director-reveals-naughty-dog-had-to-choose-between-canceling-the-80-percent-completed-game-and-intergalactic-the-heretic-prophet-it-was-soul-crushing-to-find-out-that-it-was-getting-canceled-24-hours-before-it-was-announced-publicly"
     },
     {
-      "nome": "Dark Horizons",
-      "url": "https://www.darkhorizons.com/the-last-of-us-multiplayer-was-80-done/"
+      "nome": "GamingBolt",
+      "url": "https://gamingbolt.com/the-last-of-us-onlines-director-says-it-was-80-complete-before-being-cancelled"
     },
     {
-      "nome": "T-Break",
-      "url": "https://tbreak.com/last-us-online-cancelled-80-percent-complete"
-    },
-    {
-      "nome": "LevelUp",
-      "url": "https://www.levelup.com/en/news/the-last-of-us-online-cost-playstation-hundreds-of-millions-before-its-cancellation/"
+      "nome": "Naughty Dog",
+      "url": "https://www.naughtydog.com/blog/an_update_on_the_last_of_us_online"
     }
   ],
   "corpo": [
-    "Vinit Agarwal, ex-diretor do multiplayer de The Last of Us da Naughty Dog, disse que o jogo estava quase em 80% de conclusão e muito perto de ficar pronto quando foi cancelado, em dezembro de 2023. Ele contou que trabalhou sete anos no projeto e que soube do cancelamento 24 horas antes de o público saber, o que descreveu como de partir o coração e devastador.",
-    "A Naughty Dog disse na época que não queria se tornar um estúdio apenas de jogos de serviço. Na versão de Agarwal, o estúdio teve de escolher entre cancelar o jogo, já em estágio avançado, e Intergalactic: The Heretic Prophet. Outros relatos falam em quatro anos de desenvolvimento e uma equipe de centenas de pessoas, o que conflita com os sete anos citados.",
-    "Lembro que o desenvolvimento de um jogo costuma ficar muito mais pronto no final, e que o jogo estava quase entrando em modo gold. É bem triste: eu não queria um jogo multiplayer, mas, se tivesse, estaria por aí."
-  ]
+    "Trabalhar sete anos em um jogo e descobrir, um dia antes de todo mundo, que ele não vai existir. Foi isso que Vinit Agarwal, ex-diretor de The Last of Us Online, contou ter vivido. E o detalhe que mais pega é o tamanho do que foi para o lixo: segundo ele, o projeto estava com quase 80% de conclusão, muito perto de ficar pronto.",
+    "A conversa saiu no podcast de Lance E. Lee, gravado em Tóquio. Agarwal disse que soube do cancelamento 24 horas antes do anúncio público, que a empresa precisava fazer assim para controlar a mensagem e que a notícia foi devastadora para ele. O jogo, nas palavras dele, ia muito bem internamente. Vale lembrar que os 80% são a avaliação de quem dirigia o projeto, e não um número divulgado pelo estúdio.",
+    "Ele também explicou como o jogo ganhou força. Na pandemia, com todo mundo em casa querendo jogar com os amigos, o dinheiro correu para os jogos online e a Sony investiu pesado nisso. Depois as pessoas voltaram para a rotina, os gastos caíram e a torneira fechou. A leitura dele é de que houve empolgação demais e gasto além da conta.",
+    "No fim, o estúdio teve de escolher entre o multiplayer e o próximo jogo dirigido por Neil Druckmann, presidente da Naughty Dog, que viria a ser anunciado como Intergalactic: The Heretic Prophet. Agarwal disse que ficaram com aquilo que é o ganha-pão e a alma da casa, e deixaram de lado o jogo experimental dele, que ele acreditava que seria muito grande. Hoje Agarwal tem um estúdio próprio, em que trabalha em um jogo ainda guardado em segredo.",
+    "A versão oficial, publicada em dezembro de 2023, bate em boa parte com isso. A Naughty Dog escreveu que, quando o projeto entrou em produção completa, ficou claro que mantê-lo exigiria colocar o estúdio inteiro em conteúdo pós-lançamento por anos, prejudicando os jogos de um jogador. Entre virar um estúdio só de jogos de serviço e seguir nas histórias, escolheram as histórias. Também prometeu aproveitar a tecnologia criada nos próximos trabalhos.",
+    "Quem acompanha desenvolvimento sabe que um jogo costuma parecer muito mais pronto na reta final, quando as peças finalmente se encaixam. Por isso 80% assusta: dá a sensação de que faltava pouco para chegar ao modo gold. Só que, num jogo online, o lançamento é só o começo da conta, e era justamente o depois que o estúdio não queria pagar.",
+    "É bem triste. Eu mesmo não queria um The Last of Us multiplayer, prefiro a Naughty Dog contando história. Mas, se tivesse saído, estaria por aí, e muita gente que esperava desde o Factions teria o que jogar. Fico com pena principalmente de quem colocou anos de vida em algo que o público nunca vai poder experimentar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que o ex-diretor contou"
+    },
+    {
+      "antes": 4,
+      "texto": "A escolha da Naughty Dog"
+    },
+    {
+      "antes": 6,
+      "texto": "Faltava mesmo pouco?"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

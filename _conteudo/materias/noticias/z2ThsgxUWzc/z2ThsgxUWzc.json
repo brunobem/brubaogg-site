@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-04-06",
   "titulo": "PS5 fica mais caro no Brasil a partir de 2 de abril",
-  "resumo": "A Sony subiu os preços do PS5, do PS5 Pro e do PlayStation Portal no Brasil em 2 de abril de 2026; o PS5 foi a R$ 5.099,90.",
+  "resumo": "O PS5 subiu para R$ 5.099,90 em 2 de abril. Acho muito caro e desconfio que a Sony esteja contando com o GTA 6 para vender mesmo assim.",
   "tags": [
     "PlayStation 5"
   ],
@@ -27,8 +27,32 @@
     }
   ],
   "corpo": [
-    "A Sony aumentou os preços sugeridos de toda a linha PlayStation 5 no Brasil a partir de 2 de abril de 2026: o PS5 com leitor de disco passou de R$ 4.499,90 para R$ 5.099,90, a Edição Digital, de R$ 3.999,90 para R$ 4.599,90, o PS5 Pro, de R$ 6.999,90 para R$ 7.499,90, e o PlayStation Portal, de R$ 1.499,90 para R$ 1.899,90, o maior reajuste em porcentagem (26,67%).",
-    "A Sony citou pressões contínuas no cenário econômico global, e analistas apontam o custo de memória e armazenamento, puxado pela demanda de IA. É o terceiro aumento do PS5 desde o lançamento, em 2020. Os valores são sugeridos e podem variar por varejista.",
-    "Ao contrário da Nintendo, que baixou preços, a Sony aumentou os dela. Reconheço que o mercado tem problemas com processadores, mas acho o valor muito caro. Para mim, a Sony sabe que vai vender muito console por causa do GTA, que já está chegando, e talvez seja isso."
-  ]
+    "Quem estava juntando dinheiro para um PlayStation 5 agora precisa juntar mais. A Sony reajustou toda a linha no Brasil, com os novos valores valendo a partir de 2 de abril de 2026, e o modelo com leitor de disco passou da barreira dos R$ 5 mil. Eu acho muito caro, e acho que vale olhar os números um por um antes de discutir o motivo.",
+    "O PS5 com leitor de disco foi de R$ 4.499,90 para R$ 5.099,90. A Edição Digital subiu de R$ 3.999,90 para R$ 4.599,90. Nos dois casos são R$ 600 a mais, algo em torno de 13% no primeiro e 15% no segundo. O PS5 Pro foi de R$ 6.999,90 para R$ 7.499,90, um acréscimo de R$ 500.",
+    "Em porcentagem, quem mais sofreu foi o PlayStation Portal, o aparelho de jogo remoto: saiu de R$ 1.499,90 para R$ 1.899,90, quase 27% de aumento. São preços sugeridos pela fabricante, então cada loja pode cobrar um pouco diferente.",
+    "O reajuste não é só nosso. Estados Unidos, Europa, Reino Unido e Japão entraram na mesma leva. Nos Estados Unidos, o PS5 Digital passou a custar US$ 599,99 e o Pro, US$ 899,99, com aumentos que chegam a US$ 150. A explicação oficial fala em pressões contínuas no cenário econômico global, e a empresa diz que a medida foi necessária para continuar investindo na experiência de quem joga.",
+    "A Sony não detalhou essas pressões. A leitura que apareceu na imprensa é o custo de memória e armazenamento, que disparou com a demanda da inteligência artificial, porque o console disputa componentes parecidos com os dos grandes centros de dados. Entram na conta ainda a logística, a inflação e, aqui no Brasil, o câmbio e os impostos.",
+    "Segundo o Canaltech, este é o terceiro aumento do PS5 desde o lançamento, em 2020: houve um em 2022 e outro em 2025, que atingiu a Edição Digital e o Pro. Em gerações como a do PS3 e a do PS4, o costume era o console ficar mais barato com o tempo. Desta vez a gente está vendo o contrário, e anos depois da estreia.",
+    "Para quem já tinha decidido comprar, a recomendação que circulou antes da virada era procurar lojas que ainda tivessem estoque antigo e promoção abaixo do novo valor. Depois do dia 2, a tendência é que até as ofertas partam de um patamar mais alto, então eu compararia bastante antes de fechar.",
+    "Reconheço que o mercado de chips está complicado e que a Sony não é a única afetada por componente caro. Mesmo assim, é muito dinheiro por um aparelho que já está há anos nas prateleiras. Para mim, a empresa sabe que vai vender muito console por causa do GTA 6, que está chegando, e talvez seja isso que dá confiança para subir o preço agora. Muita gente que ainda não tem um PS5 vai querer jogar no lançamento, e essa vontade pesa na hora de pagar. É a minha desconfiança, não algo que a Sony tenha dito."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Os novos preços"
+    },
+    {
+      "antes": 4,
+      "texto": "Por que subiu"
+    },
+    {
+      "antes": 6,
+      "texto": "Não é a primeira vez"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu penso"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

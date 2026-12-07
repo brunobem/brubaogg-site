@@ -3,32 +3,52 @@
   "categoria": "noticias",
   "publicado": "2026-04-29",
   "titulo": "Charlie Cox jogou Clair Obscur e admite que não é bom",
-  "resumo": "Charlie Cox, voz de Gustave em Clair Obscur: Expedition 33, disse que jogou o jogo e que não é muito bom nele.",
+  "resumo": "Charlie Cox, voz de Gustave em Clair Obscur, jogou um pouco e disse que não é bom nisso. Eu zerei, e entendo: videogame não é para todo mundo.",
   "tags": [
     "Clair Obscur: Expedition 33"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Destructoid",
-      "url": "https://vip-develop.destructoid.com/?p=1206230"
-    },
-    {
       "nome": "Mein-MMO",
       "url": "https://mein-mmo.de/charlie-cox-endlich-clair-obscur-gespielt/"
     },
     {
-      "nome": "Nintendo Life",
-      "url": "https://www.nintendolife.com/news/2025/07/random-clair-obscur-expedition-33-actor-hasnt-played-a-video-game-since-super-mario-64"
+      "nome": "tbreak",
+      "url": "https://tbreak.com/charlie-cox-clair-obscur-fraud-fears/"
     },
     {
-      "nome": "PC Games",
-      "url": "https://www.pcgames.de/Clair-Obscur-Expedition-33-Spiel-75130/News/Hauptdarsteller-Charlie-Cox-will-das-Spiel-endlich-spielen-1478116/"
+      "nome": "VideoGamer",
+      "url": "https://www.videogamer.com/news/clair-obscur-expedition-33-charlie-cox-feels-like-a-total-fraud/"
     }
   ],
   "corpo": [
-    "Charlie Cox, o ator de Demolidor que deu voz a Gustave em Clair Obscur: Expedition 33, disse à GamesRadar, no BAFTA Games Awards de 2026, que finalmente jogou o jogo. Segundo ele, não é muito bom, porque é preciso ter habilidade, mas jogou. Um relato diz que ele andou pelas primeiras seções e achou que não era bom no jogo.",
-    "Em 2025, no GalaxyCon, Cox havia dito que gravou suas falas em cerca de quatro horas, que se sentia uma fraude e que o último jogo que provavelmente jogou foi Super Mario 64, e que precisaria comprar um console. Em 2026, ele também deve aparecer em um novo videogame, em um papel bem maior.",
-    "Digo que o jogo é hiperpremiado, que ganha todos os prêmios de cada festival de que participa, e que já zerei o jogo. Cox, pelo que entendi, tentou voltar ao jogo e gostou da experiência visual, mas jogou só a primeira hora; as fontes consultadas falam nas primeiras seções, sem citar o tempo. Resumo: videogame não é para todo mundo."
-  ]
+    "Videogame não é para todo mundo, e a prova pode estar dentro do próprio jogo. Charlie Cox, o Demolidor da série da Marvel, dá voz a Gustave em Clair Obscur: Expedition 33 e finalmente resolveu pegar no controle. O veredito dele sobre si mesmo foi sincero: não é muito bom nisso.",
+    "Em entrevista ao GamesRadar+, o ator contou que jogou um pedaço, mas não terminou. Ele andou pelas primeiras partes, conheceu os personagens e percebeu que o jogo pede uma habilidade que ele não tem. Pelo que entendi, gostou da experiência visual, e descreveu Clair Obscur como um filme do qual a gente participa. Meu entendimento é que foi mais ou menos a primeira hora, mas as fontes não falam em tempo.",
+    "Faz sentido. Cox não é gamer e não tinha console. Sobre a última vez que jogou, ele citou títulos antigos, como FIFA 98 e GoldenEye 007, e também Super Mario 64 como provável último jogo. É coisa de quase 30 anos atrás. Sair disso direto para um RPG como esse é um salto e tanto. Como nunca tinha jogado, ele chegou a achar por muito tempo que tinha dublado o chefe final.",
+    "A história fica melhor quando a gente volta a junho de 2025. Em um evento no estado de Washington, Cox disse que ficou no estúdio umas quatro horas, talvez. Como as pessoas não paravam de elogiar e dar parabéns, ele confessou que se sentia uma fraude completa, mesmo feliz pelo sucesso da desenvolvedora Sandfall Interactive.",
+    "Depois veio a indicação a melhor atuação no The Game Awards 2025, prêmio que acabou com Jennifer English, sua colega de elenco. Na ocasião, Cox fez questão de dividir o mérito com Maxence Cazorla, o ator francês responsável por quase toda a captura de movimentos de Gustave, e disse que a voz era só uma parte do processo. Sobre se ver no personagem, ele contou que não sentiu que era ele ali: enxergou o Gustave, e não a si mesmo.",
+    "Acho essa honestidade muito boa. Seria fácil dizer que amou, que virou fã e que terminou tudo. Ele preferiu falar a verdade, e isso não diminui o trabalho: quem dubla um personagem não precisa saber desviar e atacar na hora certa.",
+    "E o resultado montado é gigante. O jogo é hiperpremiado, ganha prêmio em tudo que é festival de que participa. Eu já zerei e entendo o barulho. Ver um dos nomes mais conhecidos do elenco admitindo que apanhou no começo chega a ser engraçado, e deve consolar muita gente que também travou nas primeiras lutas.",
+    "A experiência rendeu frutos para ele. Segundo o ator, Clair Obscur abriu um novo caminho profissional e levou a outro projeto de games, no qual está bem mais envolvido, ainda com poucos detalhes. Torço para que dê certo, mesmo que ele continue sem saber jogar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que Cox contou"
+    },
+    {
+      "antes": 4,
+      "texto": "O papel de quatro horas"
+    },
+    {
+      "antes": 6,
+      "texto": "Minha opinião"
+    },
+    {
+      "antes": 8,
+      "texto": "O que vem para ele"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

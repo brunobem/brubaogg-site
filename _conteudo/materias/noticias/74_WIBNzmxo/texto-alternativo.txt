@@ -1,0 +1,3 @@
+img-1_itch.io.jpg: Personagem armada de costas em um corredor escuro de Parasite Z
+img-2_itch.io.jpg: Personagem aponta a arma para uma criatura caída em uma sala de Parasite Z
+img-3_itch.io.jpg: Pátio cercado do presídio à noite, com o prédio ao fundo, em Parasite Z

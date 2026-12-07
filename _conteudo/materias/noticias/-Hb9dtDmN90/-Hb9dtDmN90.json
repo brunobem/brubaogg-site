@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-04-01",
   "titulo": "BLACK: Extraction Raiders chega ao Android no Brasil",
-  "resumo": "O extraction shooter gratuito BLACK: Extraction Raiders, da LILA Games, entrou em acesso antecipado no Android em março de 2026, inclusive no Brasil.",
+  "resumo": "BLACK: Extraction Raiders entrou em acesso antecipado no Android, com o Brasil. Acho uma boa chance de testar o gênero no celular, de graça.",
   "tags": [
     "BLACK: Extraction Raiders"
   ],
@@ -14,17 +14,37 @@
       "url": "https://www.mobilegamer.com.br/2026/03/black-extraction-raiders.html"
     },
     {
-      "nome": "Google Play",
-      "url": "https://play.google.com/store/apps/details?id=com.lilagames.black"
-    },
-    {
-      "nome": "TapTap",
-      "url": "https://www.taptap.io/app/33858512"
+      "nome": "PocketGamer.biz",
+      "url": "https://www.pocketgamer.biz/news/78404/lila-games-raises-10-million/"
     }
   ],
   "corpo": [
-    "BLACK: Extraction Raiders, da LILA Games, é um shooter de extração PvPvE gratuito para celular que entrou em acesso antecipado no Android em março de 2026, com o Brasil incluído, para aparelhos com Android 8.0 ou mais novo. O jogador escolhe um equipamento, cumpre missões por contrato, enfrenta inimigos e tenta extrair com o saque, ou perde tudo. O jogo é gratuito, com compras dentro do aplicativo, e a página do TapTap lista também uma versão para iOS.",
-    "Apresento o jogo como um novo extraction shooter feito para Android, com os nomes mais famosos do gênero no PC, que também pode ser testado no mobile. O acesso antecipado inclui o Brasil, e basta procurar o jogo na loja, se inscrever e jogar de graça. Em abril de 2026, a versão listada em um site de downloads era a 1.0.149, com 1,23 GB.",
-    "A Google Play mostrava mais de 10 mil downloads, e o TapTap, nota 6,1 de 10, com poucas avaliações."
-  ]
+    "Os nomes mais famosos de jogo de extração costumam ser lembrados no PC, e quem só joga no celular muitas vezes fica só assistindo. Agora tem mais uma porta de entrada: BLACK: Extraction Raiders, da LILA Games, está em acesso antecipado no Android, e o Brasil entrou na lista. Funciona em aparelhos a partir do Android 8.0, então dá para testar sem ter o celular mais novo do mercado.",
+    "A proposta é PvPvE, ou seja, na mesma partida a gente encara jogadores de verdade e inimigos controlados pelo computador. Você entra, cumpre objetivos, junta o que encontrar e precisa sair vivo do mapa. Se morrer antes de escapar, perde tudo o que estava carregando. É essa regra que dá o gosto do gênero, porque matar o adversário não adianta nada se o saque não chegar em casa.",
+    "As missões variam: tem proteção de carga, combate contra chefes robóticos, os Boss Bots, e outros objetivos espalhados pelo mapa. Antes de cada partida vem a decisão que mais me interessa nesse tipo de jogo: entrar bem equipado, com mais chance de ganhar a briga e muito mais a perder, ou ir leve e tentar lucrar arriscando pouco.",
+    "Os materiais que a gente traz das missões servem para evoluir. O jogo também tem um espaço social, onde dá para encontrar outros jogadores e exibir conquistas. Parece detalhe, mas num jogo em que se perde equipamento o tempo todo, ter algo que fica com você ajuda a querer voltar depois de uma partida ruim.",
+    "Para quem nunca jogou nada assim, o aviso é direto: o estilo é mais estratégico e mais punitivo que o de um jogo de tiro tradicional no celular. Não é aquele de morrer, renascer em três segundos e seguir correndo. Eu entraria nas primeiras partidas já esperando perder coisa até entender o mapa e o ritmo.",
+    "A LILA Games é um estúdio da Índia voltado para jogos gratuitos no celular. Em março de 2022, anunciou uma rodada de investimento de US$ 10 milhões, com participação de nomes como a Krafton e a Sequoia, para montar a equipe e fazer o primeiro jogo, um tiro com forte lado social. Na época, o jogo já era citado pelo nome de Black. Ou seja, é um projeto que vem sendo preparado há bastante tempo.",
+    "Eu acho que vale experimentar, principalmente porque o gênero ainda assusta muita gente e o celular é um jeito fácil de descobrir se ele é para você. Só é bom lembrar que acesso antecipado é fase de teste. Pode ter ajuste, correção e mudança antes do lançamento oficial, e eu não julgaria o jogo como produto pronto.",
+    "Para entrar, é procurar o nome na loja do Android e instalar. O que eu quero ver é se a tensão da extração, aquela hora de decidir se volta ou se procura só mais um saque, funciona com o controle na tela. Se funcionar, o celular ganha um concorrente interessante para quem quer algo além do tiro rápido."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Como funciona uma partida"
+    },
+    {
+      "antes": 4,
+      "texto": "Fora do combate"
+    },
+    {
+      "antes": 6,
+      "texto": "Quem está por trás"
+    },
+    {
+      "antes": 7,
+      "texto": "Vale testar?"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

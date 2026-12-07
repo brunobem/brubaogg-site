@@ -1,0 +1,3 @@
+img-1_store.steampowered.com.jpg: Herói de Fable a cavalo diante de um castelo em Albion
+img-2_store.steampowered.com.jpg: Personagem de Fable caminhando por uma praça de vilarejo com torre de relógio
+img-3_store.steampowered.com.jpg: Combate de espada contra um galo gigante em Fable

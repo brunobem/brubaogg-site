@@ -3,7 +3,7 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-09-24",
   "titulo": "GTA 6: Miami Beach aprova anúncios em cadeiras de praia",
-  "resumo": "Miami Beach aprovou, por 4 votos a 3, anúncios de GTA 6 em cadeiras e guarda-sóis de praia, de 15 de outubro a 31 de dezembro de 2026.",
+  "resumo": "Miami Beach aprovou, por 4 a 3, negociar anúncios de GTA 6 em cadeiras e guarda-sóis. Para mim, a Rockstar acertou em cheio nessa divulgação.",
   "tags": [
     "GTA 6"
   ],
@@ -16,11 +16,44 @@
     {
       "nome": "Dexerto",
       "url": "https://www.dexerto.com/gta/rockstar-is-paying-4-million-for-gta-6-ads-in-miami-but-the-city-wants-more-3408035/"
+    },
+    {
+      "nome": "GTA BOOM",
+      "url": "https://www.gtaboom.com/miami-beach-just-voted-to-put-gta-6-branding-on-its-beach-chairs-cd36"
     }
   ],
   "corpo": [
-    "A Comissão de Miami Beach, um governo separado da cidade de Miami, aprovou por 4 votos a 3, em 10 de setembro de 2026, que o gestor municipal negocie um acordo para divulgar GTA 6. A marca Vice City e o numeral VI aparecerão em cadeiras e guarda-sóis da Boucher Brothers, equipamentos privados, de 15 de outubro a 31 de dezembro, sem ocupar torres de salva-vidas nem outros espaços públicos.",
-    "A campanha foi programada para evitar o período do Art Basel, no começo de dezembro, e vai até o fim do ano, bem depois do lançamento do jogo, em 19 de novembro de 2026.",
-    "Uma comissária falou em cerca de US$ 4 milhões em publicidade, e outras fontes citam US$ 3 milhões; um comissário criticou, dizendo que não quer a marca da cidade associada ao jogo. A proposta da cidade de Miami, com até seis banners e envelopamentos de prédios no centro, ainda estava pendente. Digo que a Rockstar não é muito boa de marketing, mas que, pela reação da internet, acertou em cheio na divulgação do jogo."
-  ]
+    "Imagina estar deitado numa praia de Miami Beach e olhar para cima: no guarda-sol, em vez de marca de bebida, está escrito Vice City. É essa a divulgação que GTA 6 está perto de ganhar no mundo real, justamente na região que inspirou o cenário do jogo.",
+    "No dia 10 de setembro de 2026, a Comissão de Miami Beach, que é um governo separado da cidade de Miami, aprovou por 4 votos a 3 que o gestor municipal negocie o acordo. É bom frisar: o que passou foi a autorização para negociar, e os termos ainda podem mudar.",
+    "A proposta é discreta. O nome Vice City e o numeral VI iriam para as cadeiras e os guarda-sóis da Boucher Brothers, empresa privada que opera na praia. Nada de logo em torre de salva-vidas ou em cartão-postal público. A campanha vai de 15 de outubro a 31 de dezembro, passa pelo lançamento do jogo, em 19 de novembro, e fica de fora do período da feira Art Basel, no começo de dezembro.",
+    "Os valores variam conforme a fonte. A conta citada fica entre US$ 3 milhões e US$ 4 milhões, e a ideia é a cidade tentar puxar para o número mais alto. Quem apoia quer usar o dinheiro em melhorias, como a reforma de um campo de futebol americano.",
+    "Para uma campanha que se resume a cadeira e guarda-sol, é bastante coisa. Isso mostra o quanto a Rockstar quer ligar o jogo ao lugar de verdade, e o quanto o lugar sabe que essa ligação vale dinheiro.",
+    "A votação apertada diz muito. O comissário David Suarez exibiu cenas do jogo e de GTA 5 e disse que não quer a marca da cidade associada a ele, por nenhuma quantia. O argumento é que Miami Beach gastou esforço para limpar a própria imagem e não deveria agora abraçar um jogo de crime.",
+    "Do outro lado, a comissária Tanya Katzoff Bhatt defendeu que o jogo vai chegar a Miami Beach com ou sem a cidade, e que ignorar isso é perder a oportunidade. Laura Dominguez lembrou que é um videogame, não é real, e que a campanha tem data para começar e para acabar.",
+    "Vale não confundir as histórias. A cidade de Miami tem a própria proposta, com até seis banners e envelopamentos de prédios no centro, que ainda estava pendente. No condado de Miami-Dade, a ideia de transformar aeroporto, porto e transporte em Vice City encontrou forte resistência, inclusive da xerife, que disse que o condado não é Vice City.",
+    "Eu acho que a Rockstar não é muito boa de marketing, mas dessa vez, pela reação da internet, acertou em cheio. Ela não precisa gritar o nome do jogo: basta o VI num guarda-sol para todo mundo entender e sair fotografando. E gosto de a campanha ser pequena e em equipamento privado. Dá para quem é contra conviver com ela, e quem espera GTA 6 há anos ganha um pedacinho de Leonida na vida real."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que foi aprovado"
+    },
+    {
+      "antes": 4,
+      "texto": "Dinheiro na mesa"
+    },
+    {
+      "antes": 6,
+      "texto": "Quem foi contra e quem foi a favor"
+    },
+    {
+      "antes": 8,
+      "texto": "O resto de Miami"
+    },
+    {
+      "antes": 9,
+      "texto": "Minha opinião"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-09-16",
   "titulo": "Ocarina of Time Remake custa R$ 120 a menos que GTA 6",
-  "resumo": "No Brasil, o remake de Ocarina of Time custa R$ 329,90 no digital e GTA 6 custa R$ 449,90, e os dois saem em novembro de 2026.",
+  "resumo": "Ocarina of Time Remake sai por R$ 329,90 no digital e GTA 6 por R$ 449,90. Para quem só pode escolher um de cara, acho o Zelda a aposta mais segura.",
   "tags": [
     "The Legend of Zelda: Ocarina of Time Remake",
     "GTA 6"
@@ -28,8 +28,33 @@
     }
   ],
   "corpo": [
-    "O remake de The Legend of Zelda: Ocarina of Time sai em 5 de novembro de 2026, exclusivo para o Nintendo Switch 2, e GTA 6 chega duas semanas depois, em 19 de novembro, para PS5 e Xbox Series. No Brasil, o Ocarina custa R$ 329,90 no digital, e a edição física tem preço sugerido de R$ 439, com dublagem em português brasileiro já no lançamento.",
-    "GTA 6 custa R$ 449,90 na edição Standard e R$ 549,90 na Ultimate nas lojas digitais brasileiras, desde a abertura da pré-venda, em 25 de junho de 2026. A edição física, segundo o Tecmundo, vem em uma caixa com um código de download, sem disco.",
-    "Para mim, quem tem o orçamento apertado e precisa escolher só um dos dois de cara tem no Ocarina uma opção muito mais em conta, com a vantagem de ser um clássico revisitado: o jogador sabe exatamente que tipo de experiência vai ter. O GTA 6, com o hype imenso, ainda é um lançamento, e lembro do fantasma do Cyberpunk, que espero que não se repita."
-  ]
+    "Novembro de 2026 vai testar o bolso de muita gente, porque dois jogos enormes saem com duas semanas de diferença. De um lado, o remake de The Legend of Zelda: Ocarina of Time, no dia 5, exclusivo do Nintendo Switch 2. Do outro, GTA 6, no dia 19, para PS5 e Xbox Series. No digital, a diferença entre os dois no Brasil é de R$ 120, e isso pesa na hora de decidir.",
+    "A Nintendo listou o Ocarina por R$ 329,90 na versão digital, valor que apareceu no aplicativo Nintendo Today logo depois do Nintendo Direct especial dos 40 anos de Zelda, em 8 de setembro. É um preço abaixo do que outros exclusivos do Switch 2 vêm cobrando, e por isso chamou a atenção.",
+    "Quem faz questão de caixinha paga mais: a edição física tem preço sugerido de R$ 439. São quase R$ 110 acima do digital, e fica bem perto do que o GTA 6 cobra na versão mais barata. Ou seja, a vantagem grande do Zelda está mesmo na compra pela loja.",
+    "E não é só uma textura nova em cima do jogo de 1998, do Nintendo 64. O remake tem visual refeito, trilha orquestrada no lugar do áudio MIDI e cenas totalmente dubladas. Link agora pode pular, nadar e mergulhar, há áreas novas na cidade do Castelo de Hyrule, o tempo passa em todas as regiões e uma ferramenta chamada Threads of Time ajuda a acompanhar o progresso. Dá até para cantarolar ou assobiar as melodias da ocarina no microfone do Switch 2.",
+    "Outro ponto que pesa para nós: o jogo chega dublado em português do Brasil já no lançamento, com vozes para personagens como Navi, Saria, Zelda, Sheik, Impa, Ruto, Darunia e Ganondorf. Link continua sem falas, como sempre.",
+    "Já o GTA 6 custa R$ 449,90 na edição Standard e R$ 549,90 na Ultimate, com pré-venda aberta desde 25 de junho. A Ultimate traz veículos, armas, roupas, tatuagens e lojas exclusivas. Quem reserva leva o pacote Vintage Vice City, e a pré-venda ainda inclui um mês de GTA+.",
+    "Tem um detalhe que muita gente não gostou: a edição física do GTA 6 vem sem disco, só com um código de download dentro da caixa. As caixas chegam a partir de 12 de novembro, para o pessoal baixar o jogo antes. Para quem gosta de emprestar ou revender, é uma diferença enorme.",
+    "Para mim, quem está com o orçamento apertado e precisa escolher só um dos dois de cara tem no Ocarina uma opção muito mais em conta. E tem a vantagem de ser um clássico revisitado: você sabe exatamente que tipo de experiência vai ter. A história já foi testada por quase três décadas, e o que está em jogo é se a modernização ficou boa.",
+    "O GTA 6, com esse hype imenso, ainda é um lançamento. Eu quero muito que seja tudo o que prometem, mas lembro do fantasma do Cyberpunk, que chegou cercado de expectativa e decepcionou na estreia. Espero que isso não se repita. Se a grana só der para um agora, acho que não há problema em jogar Hyrule primeiro e deixar Leonida para quando sobrar, já sabendo como o jogo saiu."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Os preços do remake"
+    },
+    {
+      "antes": 4,
+      "texto": "O que o novo Ocarina muda"
+    },
+    {
+      "antes": 6,
+      "texto": "Quanto pede o GTA 6"
+    },
+    {
+      "antes": 8,
+      "texto": "Qual eu escolheria primeiro"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-04-25",
   "titulo": "The Division Resurgence chegou ao mundo todo em 31/03",
-  "resumo": "O jogo mobile gratuito The Division Resurgence foi lançado em todo o mundo em 31 de março de 2026 e chegou ao PC na Steam em agosto.",
+  "resumo": "The Division Resurgence saiu no mundo todo em 31/03, grátis no iOS e Android. Para mim, o melhor é que agora dá para testar sem depender de beta.",
   "tags": [
     "The Division Resurgence"
   ],
@@ -14,21 +14,41 @@
       "url": "https://engadget.com/gaming/the-long-delayed-the-division-resurgence-hits-ios-and-android-on-march-31-193905948.html"
     },
     {
-      "nome": "Notebookcheck",
-      "url": "https://www.notebookcheck.net/The-Division-Resurgence-receives-official-launch-date.1257051.0.html"
+      "nome": "Mobile Gamer",
+      "url": "https://www.mobilegamer.com.br/en/2026/03/the-division-resurgence-is-released-globally-for-android-and-ios.html"
     },
     {
-      "nome": "PC Gamer",
-      "url": "https://pcgamer.com/games/third-person-shooter/free-to-play-division-game-launches-on-steam-to-mixed-reviews-calling-it-slop-disrespects-actual-slop"
-    },
-    {
-      "nome": "Beebom",
-      "url": "https://beebom.com/the-division-resurgence-steam-launch-has-fans-calling-it-slop/"
+      "nome": "Pocket Gamer",
+      "url": "https://www.pocketgamer.com/the-division-resurgence/review/"
     }
   ],
   "corpo": [
-    "A Ubisoft lançou The Division Resurgence, jogo mobile gratuito no universo de The Division, no mundo todo em 31 de março de 2026, para iOS e Android, depois de testes fechados que ficaram restritos a regiões como os Estados Unidos. A data foi anunciada na mostra de 10 anos da franquia, em março. Digo que o jogo chegou em versão beta a algumas regiões e que agora está liberado para todo mundo que tem iOS e Android.",
-    "O jogo chegou depois ao PC: primeiro pela Ubisoft Connect, em acesso antecipado, e em 5 de agosto de 2026 na Steam, com a Temporada 2, crossplay e progressão cruzada entre celular e PC. A recepção na Steam foi ruim, com avaliações em grande parte negativas no lançamento e cerca de 46% positivas depois, e jogadores citaram microtransações, problemas de login e de progressão.",
-    "Basta procurar o jogo na loja de aplicativos, porque ele está disponível para qualquer pessoa baixar, jogar e instalar."
-  ]
+    "Durante muito tempo, The Division no celular foi aquele jogo que só alguns conseguiam testar. Essa fase acabou: desde 31 de março de 2026, The Division Resurgence está liberado no mundo todo, para iOS e Android, de graça. Quem tem o aparelho só precisa procurar na loja de aplicativos, baixar e jogar, sem torcer para a região entrar em algum beta.",
+    "A Ubisoft anunciou a data no começo de março, na apresentação dos 10 anos da franquia. Foi o fim de uma espera longa, porque o projeto vinha sendo falado há anos, acumulou adiamentos e passou por várias fases de teste, incluindo betas regionais na América Latina. Eu entendo quem já tinha desistido de acompanhar. Jogo de celular que demora tanto assim costuma fazer a gente achar que nunca vai sair.",
+    "O modelo é o gratuito para jogar, com compras opcionais dentro do aplicativo. A Ubisoft também preparou um agrado para quem vem de The Division 2, com equipamentos e roupas ao abrir o Resurgence, e prêmios no sentido contrário para quem for experimentar o jogo de PC e console depois.",
+    "A história é nova e se passa em Nova York durante os primeiros tempos da pandemia, entre o primeiro e o segundo jogo. A gente é um agente da Division tentando restaurar a ordem enquanto facções tomam conta das ruas. É um tiro em terceira pessoa com cobertura, mundo aberto, progressão de RPG e muito saque para melhorar o equipamento, ou seja, a base que a série sempre teve.",
+    "Dá para jogar sozinho ou em cooperativo, e a lista de conteúdo é grande para um celular: missões principais e secundárias, disputas em equipe, eventos e a Dark Zone, a área em que se enfrenta inimigos e outros jogadores atrás do melhor saque. A escolha da especialização do personagem também pesa bastante no jeito de jogar.",
+    "Os controles foram adaptados para a tela de toque, com botões que dá para reorganizar, e quem preferir pode usar um controle externo. A análise da Pocket Gamer, publicada nos primeiros dias, elogiou a movimentação, o tiro e a personalização. Para um jogo que depende tanto de mira e de posicionamento atrás de cobertura, eu considero essa a parte que decide se vale continuar.",
+    "A mesma análise faz ressalvas que eu levaria em conta antes de me empolgar. Dependendo do aparelho, o visual pode ficar bem datado. As missões mais difíceis pedem gente de verdade no time, porque sozinho o jogo aperta, e para isso é preciso uma conexão estável. Jogar no ônibus com internet móvel não parece ser o melhor cenário.",
+    "Para mim, a notícia boa é o acesso. Agora ninguém precisa depender de vídeo dos outros para saber como The Division funciona na palma da mão: é baixar e ver como roda no próprio celular. Por ser de graça, o risco é só o espaço e o tempo. Eu ficaria de olho em duas coisas nas primeiras semanas, o desempenho em aparelhos mais simples e o quanto as compras opcionais mexem na progressão, porque é isso que costuma separar um jogo gratuito que prende de um que cansa rápido."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Uma espera comprida"
+    },
+    {
+      "antes": 4,
+      "texto": "O que dá para fazer"
+    },
+    {
+      "antes": 6,
+      "texto": "Controles e aparelho"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu acho"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

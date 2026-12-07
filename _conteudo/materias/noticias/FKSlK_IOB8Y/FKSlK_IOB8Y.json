@@ -3,28 +3,40 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-10-09",
   "titulo": "GTA 6: Lucia e Jason estampam a revista LOVE",
-  "resumo": "A revista LOVE trouxe imagens inéditas de Lucia e Jason em GTA 6 e uma entrevista com roteiristas da Rockstar, que os descreveram como vulneráveis e durões.",
+  "resumo": "A revista LOVE trouxe imagens inéditas de Lucia e Jason e uma entrevista com a Rockstar. Para mim, Lucia está roubando a cena em GTA 6.",
   "tags": [
     "GTA 6"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Notebookcheck",
-      "url": "https://www.notebookcheck.net/GTA-6-New-screenshots-with-Pulp-Fiction-vibes-and-fresh-details-about-Jason-and-Lucia.1415109.0.html"
-    },
-    {
       "nome": "GTAIntel",
       "url": "https://gtaintel.com/news/gta-6-love-magazine-lucia-liberty-city-new-screenshots"
-    },
-    {
-      "nome": "TweakTown",
-      "url": "https://www.tweaktown.com/news/113901/gta-6s-lucia-has-big-shoes-to-fill-and-rockstars-writers-explain-their-confidence/index.html"
     }
   ],
   "corpo": [
-    "A revista LOVE publicou, na edição 27, que chegou às bancas em 5 de outubro de 2026, imagens inéditas de Lucia e Jason, com uma capa nova da Rockstar, quatro capturas de tela e uma longa entrevista com a equipe que escreveu e construiu o jogo. A trama passa pelos dois, e Lucia aparece como alguém determinada a criar uma vida melhor, mesmo com os obstáculos.",
-    "Segundo o Notebookcheck, as imagens têm poses de revista de moda, e não de gameplay, e fãs notaram referências a Pulp Fiction. Rob Nelson, da Rockstar North, e Rupert Humphries, de narrativa, estão entre os entrevistados.",
-    "A roteirista Elizabeth Gauvey-Kern disse que a equipe quis que Jason e Lucia fossem ao mesmo tempo vulneráveis e durões, capazes de errar e de aprender um com o outro. Sua colega Alexa D'Agostino contou que se inspirou na própria mãe, imigrante que cresceu em Newark, perto da Liberty City natal de Lucia, para escrever uma personagem completa, com desejos e imperfeições. Acho que Lucia está roubando a cena."
-  ]
+    "Lucia está roubando a cena, e a revista LOVE deixou isso ainda mais claro para mim. A publicação de moda e cultura colocou ela e Jason numa das seis capas da edição 27, que chegou às bancas em 5 de outubro de 2026, por 25 euros. A capa é uma arte nova da Rockstar, com Lucia de perfil atrás de Jason, e a chamada \"America's Most Wanted\".",
+    "Além da capa, a edição traz quatro capturas de tela inéditas e uma longa entrevista com quem escreveu e construiu o jogo. Numa delas, os dois se encaram numa lanchonete, cada um com uma pistola, numa cena que o GameSpot comparou à abertura de Pulp Fiction. Em outra, Jason está numa moto customizada enquanto Lucia passa com um cigarro e uma bolsa de couro.",
+    "As outras duas mostram o casal num salão de sinuca, sob luzes vermelhas, e uma cena em preto e branco, com Jason sentado numa cadeira dobrável tomando cerveja em frente a um trailer. Eu gosto porque cada imagem parece contar um pedacinho da relação dos dois, com um clima de filme de crime.",
+    "A parte mais interessante é sobre Lucia. A roteirista Alexa D'Agostino contou que a mãe cresceu em Newark, perto de Liberty City, a cidade natal da personagem, e que queria alguém capaz de ficar ao lado de Arthur Morgan e Niko Bellic, imperfeita na medida certa. É uma régua altíssima, e acho ótimo que a equipe mire nela.",
+    "A também roteirista Elizabeth Gauvey-Kern elogiou o trabalho da atriz que faz Lucia e disse que os dois protagonistas são vulneráveis, cheios de falhas e capazes de aprender um com o outro. A revista descreve Lucia como o motor da dupla e Jason como o freio. Ela quer uma vida melhor e não pretende deixar obstáculo nenhum parar esse plano.",
+    "Jason tem passagem pelo Exército antes de trabalhar para traficantes nas Keys. Rupert Humphries, chefe de narrativa, disse que a Rockstar não quis fazer nenhuma declaração com esse passado e que os crimes dele nascem das condições de vida, deixando para o jogador julgar. Ele também apresentou Raul Bautista como o mentor mais velho, que traz a experiência e os grandes assaltos que o jovem casal não tem.",
+    "A entrevista ainda fala do mundo. A Rockstar montou uma equipe de roteiro em Los Angeles só para as falas dos pedestres, e James Horton, diretor de roteiro, afirmou que ninguém que você encontra no jogo é figurante. Aaron Garbut lembrou viagens de pesquisa de Miami até Key West e um voo de helicóptero que acabou parado sobre um estádio durante um show da Beyoncé.",
+    "GTA 6 sai em 19 de novembro, para PS5 e Xbox Series X|S, sem versão de PC anunciada. Até lá, fico de olho em como a história vai dividir o espaço entre os dois. Pelo que li, Jason tem muito a mostrar, mas é Lucia que está me deixando mais curioso para começar a jogar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "As novas imagens"
+    },
+    {
+      "antes": 4,
+      "texto": "Quem é Lucia"
+    },
+    {
+      "antes": 6,
+      "texto": "Jason e o mundo de Leonida"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

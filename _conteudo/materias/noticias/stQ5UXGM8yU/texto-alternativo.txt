@@ -1,0 +1,3 @@
+img-1_blizzard.com.jpg: Arte oficial do novo StarCraft, com o logo diante de uma armadura vermelha de marine
+img-2_blizzard.com.jpg: Marine de capacete aberto entre outros soldados, sob luz vermelha
+img-3_blizzard.com.jpg: Visor de um marine refletindo uma criatura zerg

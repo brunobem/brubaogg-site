@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-09-11",
   "titulo": "Rockstar abre a beta do nopixel V, servidor oficial de RP",
-  "resumo": "A Rockstar anunciou o nopixel V, versão oficial do servidor de roleplay NoPixel, com beta fechada por convite desde 8 de setembro de 2026.",
+  "resumo": "A Rockstar abriu a beta fechada do nopixel V, servidor oficial de RP em GTA V. Para mim, mostra o tamanho que o roleplay ganhou.",
   "tags": [
     "GTA RP"
   ],
@@ -18,13 +18,33 @@
       "url": "https://www.gosugamers.net/entertainment/news/79088-rockstar-games-announces-official-gta-v-rp-beta-nopixel-v-launching-for-invited-creators-this-month"
     },
     {
-      "nome": "GameSpot",
-      "url": "https://gamespot.com/articles/rockstar-acquires-gta-role-playing-community-as-gta-6-continues-development/1100-6516790/"
+      "nome": "Engadget",
+      "url": "https://www.engadget.com/rockstar-recruits-the-team-behind-the-biggest-gta-v-roleplay-community-163911086.html"
     }
   ],
   "corpo": [
-    "A Rockstar anunciou o nopixel V, versão oficialmente apoiada do servidor de roleplay NoPixel para GTA V, com beta fechada desde 8 de setembro de 2026, pelo Rockstar Games Launcher. O acesso é só por convite: a lista inicial tinha 439 jogadores, e os demais podem apenas assistir pela Twitch. Durante anos, o roleplay em GTA dependeu de mods criados pela comunidade, sem apoio oficial de uma desenvolvedora.",
-    "A versão oficial traz um sistema de criação de personagens reformulado, a reforma de seis quarteirões de Cypress Flats e o Pixel Hotel & Casino. O servidor roda em separado do GTA Online. De todos os servidores de roleplay, a Rockstar escolheu o NoPixel, que já era referência antes de virar oficial, o que, para mim, mostra o tamanho do roleplay.",
-    "Lembro que a mudança já era esperada desde que a Rockstar comprou a Cfx.re, equipe por trás do FiveM e do RedM, em acordo anunciado em 11 de agosto de 2023. Especulo que algo parecido também possa aparecer no GTA 6."
-  ]
+    "O roleplay em GTA deixou de ser coisa só de fã: agora tem o carimbo da própria Rockstar. Durante anos, quem queria viver um personagem na cidade dependia de mods feitos pela comunidade. Com o nopixel V, a empresa passa a apoiar oficialmente um servidor, e escolheu justamente o NoPixel, que já era referência. Para mim, isso mostra o tamanho que o RP ganhou.",
+    "A beta fechada começou em 8 de setembro de 2026, pelo Rockstar Games Launcher. O acesso é só por convite, voltado a um grupo selecionado de criadores de conteúdo. A lista inicial tinha 439 jogadores segundo a Hitmarker, enquanto a GosuGamers fala em 448. De um jeito ou de outro, é pouca gente, e o público comum ainda não pode se inscrever.",
+    "Quem ficou de fora pode assistir pelas transmissões na Twitch. E tem recompensa: entre 8 e 30 de setembro, quem acompanha as lives da beta pode ganhar até GTA$ 1,5 milhão e resgatar um agasalho da Burger Shot. É um jeito esperto de colocar a galera que joga GTA Online de olho no que os criadores estão fazendo no servidor.",
+    "Esta é a quinta edição do servidor NoPixel. A parceria entre a Rockstar e a comunidade veio em 2025, e a Hitmarker descreve o projeto como algo de quase três anos de trabalho. Ele é construído sobre o GTA V e roda em separado do GTA Online tradicional, então não é uma atualização que vai aparecer para todo mundo de repente.",
+    "Entre as novidades estão um sistema de criação de personagem reformulado, com mais opções para cada um ficar único, visual renovado, novas formas de ganhar a vida dentro ou fora da lei e pedestres mais espertos e reativos. Na cidade, entram o Pixel Hotel & Casino e uma reforma de seis quarteirões em Cypress Flats, que servem de cenário para novas histórias.",
+    "A Rockstar também prometeu mais novidades, como uma sobreposição nova dentro do jogo no PC, eventos e a ampliação do acesso ao servidor. Ainda não há data para nada disso, nem para uma beta aberta ou para o lançamento completo. Se você quer entrar, por enquanto o jeito é esperar e acompanhar pelas lives.",
+    "A mudança não caiu do céu. Em agosto de 2023, a Rockstar anunciou que a Cfx.re, equipe por trás do FiveM, do GTA V, e do RedM, de Red Dead Redemption 2, passava a fazer parte da empresa. Na mesma época, ela ampliou a política de mods para incluir oficialmente as criações da comunidade de roleplay. O NoPixel, que roda no FiveM, já era um dos exemplos mais populares.",
+    "Com o GTA 6 marcado para 19 de novembro, a beta chega pouco mais de dois meses antes do lançamento. Eu especulo que algo parecido possa aparecer no jogo novo mais para frente, mas isso é palpite meu: não há anúncio nenhum sobre RP oficial no GTA 6. Mesmo assim, é difícil olhar para esse movimento e não pensar no futuro."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Quem pode jogar"
+    },
+    {
+      "antes": 4,
+      "texto": "O que tem de novo"
+    },
+    {
+      "antes": 7,
+      "texto": "O caminho até aqui"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

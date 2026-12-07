@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-03-31",
   "titulo": "Slime Rancher chegou ao celular em 26 de maio",
-  "resumo": "Slime Rancher chegou ao iOS e ao Android em 26 de maio de 2026, em compra única, por US$ 8,99, com 10% de desconto no lançamento.",
+  "resumo": "Slime Rancher chegou ao iOS e ao Android em 26 de maio de 2026, em compra única de US$ 8,99. Para mim, um sucesso do PC que combina com o celular.",
   "tags": [
     "Slime Rancher"
   ],
@@ -18,17 +18,37 @@
       "url": "https://www.pocketgamer.com/slime-rancher/out-now-on-mobile/"
     },
     {
-      "nome": "Prism News",
-      "url": "https://www.prismnews.com/hobbies/mobile-gaming/slime-rancher-debuts-on-mobile-with-cloud-saves-and"
-    },
-    {
-      "nome": "AppGefahren",
-      "url": "https://www.appgefahren.de/slime-rancher-neues-farbenfrohes-abenteuer-landet-als-premium-spiel-im-app-store-400169.html"
+      "nome": "GamingonPhone",
+      "url": "https://gamingonphone.com/news/playdigious-slime-rancher-heads-to-mobile-with-its-award-winning-sandbox-farm-life-sim-experience-on-may-26-2026"
     }
   ],
   "corpo": [
-    "Slime Rancher, da Monomi Park, chegou ao iOS e ao Android em 26 de maio de 2026, publicado pela Playdigious, com a adaptação feita pela Old Skull Games. O anúncio foi em 26 de março. É um jogo premium, de compra única: o preço é de US$ 8,99, com 10% de desconto de lançamento, ou US$ 7,99, até 2 de junho. No iPhone, exige iOS 18 ou mais novo, e alguns aparelhos antigos ficam de fora por falta de memória.",
-    "A versão mobile tem conquistas no Game Center e no Google Play Games, salvamento na nuvem entre aparelhos Android, três modos de jogo (Aventura, Casual e Rush), interface refeita e suporte a controles. Descrevo a mecânica: com uma espécie de bazuca, o jogador colhe os slimes e os trata junto com a fazendinha.",
-    "Lembro que o jogo fez muito sucesso no PC. Cito um preço de cerca de US$ 9, o que seria quase R$ 50 na conversão, e digo que o jogo estará disponível para a maioria dos celulares."
-  ]
+    "Cuidar de uma fazenda de bichinhos gosmentos no ônibus ou na fila agora é possível: Slime Rancher chegou ao celular. O jogo, que fez muito sucesso no PC, saiu para iOS e Android em 26 de maio de 2026, pelas mãos da publicadora Playdigious. A criação é da Monomi Park. Eu acho que é daqueles jogos que combinam demais com partidas curtas e tranquilas.",
+    "Você controla Beatrix LeBeau, que deixa a vida antiga para trás e vira fazendeira num lugar chamado Far, Far Range, a mil anos-luz da Terra. É um jogo de exploração em primeira pessoa, no estilo sandbox, que mistura simulador de fazenda com coleção de criaturas. Em vez de vaca e ovelha, o rebanho é de slimes alienígenas.",
+    "A mecânica é o charme. Com o vacpack, uma espécie de bazuca que aspira, você suga os slimes pelo caminho e leva todos para o rancho. Cada tipo tem seus gostos e suas necessidades, então não basta juntar um monte no mesmo curral. Também existem slimes híbridos, que deixam a coleção mais interessante.",
+    "O mapa tem regiões como o Dry Reef, o Moss Blanket e o Indigo Quarry, com tesouros escondidos para quem gosta de fuçar. No rancho, dá para plantar, criar galinhas, ampliar a casa e os currais e decorar o espaço. O dinheiro vem dos pedidos diários do Range Exchange e da venda de plorts no Plort Market, e ele volta para o rancho e para melhorar o equipamento.",
+    "São três modos de jogo. O Aventura é a experiência padrão, o Casual é mais relaxado e o Rush é para quem quer mais desafio. Gosto dessa divisão, porque tem gente que quer só passar o tempo olhando os bichinhos pularem e tem gente que quer correr para fazer o rancho render o máximo possível.",
+    "A versão de celular não é só o jogo do computador espremido numa tela pequena. A interface foi totalmente refeita, os controles são pensados para o toque e há salvamento na nuvem. Isso pesa bastante num jogo em que você vai construindo o rancho aos poucos e não quer perder o progresso.",
+    "Sobre o preço: é um jogo premium, de compra única, por US$ 8,99. Quem fez o pré-registro tinha 10% de desconto, pagando US$ 7,99, e a promoção de lançamento valia para compras até 2 de junho. Na minha conta, o valor cheio dá quase R$ 50 na conversão, sem considerar o preço que cada loja define no Brasil.",
+    "O anúncio da versão mobile saiu no fim de março, já com a data marcada e o pré-registro aberto no Google Play e na App Store. Para mim, é uma boa porta de entrada para quem nunca jogou no PC e uma desculpa para quem já conhece voltar ao rancho. Pagar uma vez e levar o jogo inteiro no bolso me parece um bom negócio para quem curte esse tipo de fazendinha."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Fazenda no espaço"
+    },
+    {
+      "antes": 4,
+      "texto": "O que fazer no rancho"
+    },
+    {
+      "antes": 6,
+      "texto": "A versão de celular"
+    },
+    {
+      "antes": 8,
+      "texto": "Vale para quem"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

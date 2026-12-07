@@ -3,32 +3,43 @@
   "categoria": "noticias",
   "publicado": "2026-06-15",
   "titulo": "The Wolf Among Us 2 é para 2027, com remaster em outubro",
-  "resumo": "A Telltale mostrou novo trailer de The Wolf Among Us 2, com janela em 2027, e o remaster do original sai em 29 de outubro de 2026.",
+  "resumo": "The Wolf Among Us 2 ficou para 2027 e o primeiro jogo ganha remaster no fim de 2026. Estou muito empolgado com a continuação.",
   "tags": [
     "The Wolf Among Us 2"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "VGC",
-      "url": "https://videogameschronicle.com/news/the-wolf-among-us-2-remaster-of-the-original-announced-summer-game-fest-2026/"
-    },
-    {
       "nome": "Shacknews",
       "url": "https://www.shacknews.com/article/149490/the-wolf-among-us-2-remastered-summer-game-fest-2026"
     },
     {
-      "nome": "Full Cleared",
-      "url": "https://fullcleared.com/news/the-wolf-among-us-returns-october-29-with-noir-mode/"
-    },
-    {
-      "nome": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/08/the-wolf-among-us-remastered-brings-back-a-telltale-classic-this-october-on-ps5"
+      "nome": "RPGFan",
+      "url": "https://www.rpgfan.com/2026/06/06/the-wolf-among-us-2-finally-2027/"
     }
   ],
   "corpo": [
-    "A Telltale mostrou no Summer Game Fest de junho de 2026 um novo trailer de The Wolf Among Us 2, com Bigby Wolf e Branca de Neve, e confirmou uma janela de lançamento em 2027. O jogo foi anunciado em 2022 e era esperado para 2023; depois ganhou uma janela de 2025, que também passou. A Telltale e a PM Studios aparecem como responsáveis pelo projeto.",
-    "Junto, a Telltale anunciou um remaster do primeiro jogo, que ganhou data na gamescom 2026: The Wolf Among Us Remastered sai em 29 de outubro de 2026, com os cinco episódios, visual retrabalhado, o Noir Mode e mais de uma hora de conteúdo extra. As fontes citam PC, PS5, Xbox e Switch.",
-    "Os jogos da Telltale são muito bons, principalmente pela história: não têm gameplay totalmente desenvolvida, de tiro ou ação, mas uma história bem construída e envolvente. Gosto muito, principalmente de The Walking Dead, que me rendeu as primeiras platinas, e estou muito empolgado com a continuação. O trailer trouxe bastante suspense."
-  ]
+    "Quem gosta de jogo de história sabe o quanto essa continuação virou lenda. The Wolf Among Us 2 reapareceu no Summer Game Fest com trailer novo e uma janela para 2027, e eu fiquei muito empolgado. O trailer veio carregado de suspense, daquele jeito que deixa a gente querendo saber quem está armando contra o Bigby antes mesmo de apertar o primeiro botão.",
+    "A Telltale desenvolve e divide a publicação com a PM Studios. A sequência está confirmada para PS5, Xbox Series X|S, Xbox One, Nintendo Switch e PC, pelo Steam e pela Epic Games Store. É uma espera comprida, com um estúdio que fechou no fim de 2018, reabriu em 2019 e ainda passou por demissões e problemas no desenvolvimento. Esperar até 2027 frustra um pouco, mas ter uma janela já é um alívio.",
+    "Na história, Bigby, o xerife da Cidade das Fábulas, é traído, incriminado e exilado, enquanto a Gangue de Oz ganha força e forças antigas agem nas sombras. A descrição oficial cita um suspense noir cheio de neon, mais exploração, combate cinematográfico e escolhas com consequências que ficam. Na prática, você vai investigar crimes, interrogar suspeitos e andar por uma Cidade das Fábulas rachada, no estilo da Telltale, em que o que você fala e faz muda o rumo da narrativa.",
+    "E o primeiro jogo vai voltar também. The Wolf Among Us Remastered foi anunciado para o fim deste ano, ainda sem dia marcado, nas mesmas plataformas e também no Switch 2. São os cinco episódios com personagens, animações, iluminação e cenários melhorados, taxa de quadros maior e mais opções de acessibilidade.",
+    "O pacote traz ainda mais de uma hora de bastidores, com comentários dos desenvolvedores, artes conceituais, entrevistas e cenas cortadas. Para quem nunca jogou, é a chance de começar pelo começo antes da sequência chegar. Para quem jogou lá atrás, é uma boa desculpa para lembrar quem é quem, porque muita coisa se perde na memória.",
+    "Os jogos da Telltale são muito bons, principalmente pela história. Não espere gameplay de tiro ou de ação totalmente desenvolvida: o forte é uma narrativa bem construída e envolvente, em que cada resposta atravessada pesa. Eu gosto muito, principalmente de The Walking Dead, que me rendeu as primeiras platinas. É o tipo de jogo para curtir com calma, prestando atenção em cada conversa, e depois comparar com os amigos o que cada um escolheu.",
+    "O que me deixa curioso é esse combate cinematográfico e a exploração maior. Se der mais coisa para fazer sem tirar o espaço dos diálogos e das escolhas, ótimo. Se virar jogo de ação, perde o que a série tem de especial. Pelo que apareceu até aqui, vou de remaster no fim do ano para chegar aquecido em 2027."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Quando sai e onde"
+    },
+    {
+      "antes": 4,
+      "texto": "O remaster do primeiro jogo"
+    },
+    {
+      "antes": 6,
+      "texto": "Por que eu gosto da Telltale"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

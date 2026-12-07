@@ -1,0 +1,3 @@
+img-1_playstation.com.jpg: Arte oficial de Bloodborne com o Caçador de costas em uma rua de Yharnam
+img-2_playstation.com.jpg: Caçador armando um arco em uma rua de Bloodborne
+img-3_playstation.com.jpg: Caçador diante de um rio de sangue e ruínas em Bloodborne

@@ -1,0 +1,3 @@
+img-1_rockstargames.com.jpg: Arte oficial de GTA 6 com Jason e Lucia armados num terraço, com a cidade em tons de roxo ao fundo
+img-2_rockstargames.com.jpg: Arte oficial de GTA 6 com Jason em pé e Lucia sentada num carro vermelho ao pôr do sol
+img-3_rockstargames.com.jpg: Letreiro de Vice City ao entardecer, com um avião passando por cima em GTA 6

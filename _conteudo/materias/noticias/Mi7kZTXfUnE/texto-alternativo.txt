@@ -1,0 +1,3 @@
+img-1_playstation.com.jpg: Console PlayStation 5 branco ao lado do controle DualSense
+img-2_playstation.com.jpg: Console PlayStation 4 preto em pé ao lado do controle DualShock 4
+img-3_playstation.com.jpg: Logo da PlayStation Store, uma sacola de compras azul com o símbolo da PlayStation

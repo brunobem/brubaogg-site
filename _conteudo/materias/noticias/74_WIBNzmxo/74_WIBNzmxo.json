@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-03-23",
   "titulo": "Parasite Z: terror gratuito no estilo Resident Evil clássico",
-  "resumo": "Parasite Z, jogo gratuito de sobrevivência inspirado em Resident Evil clássico, está em fase inicial no celular. As fontes só mostram Android.",
+  "resumo": "Parasite Z é um terror grátis no estilo Resident Evil clássico. Está no começo e tem bugs, mas vale testar no celular.",
   "tags": [
     "Parasite Z"
   ],
@@ -16,16 +16,30 @@
     {
       "nome": "Devlog",
       "url": "https://fyberaxe.itch.io/parasitez/devlog"
-    },
-    {
-      "nome": "FileHippo",
-      "url": "https://filehippo.com/android/download_parasite-z/"
     }
   ],
   "corpo": [
-    "Apresento o Parasite Z como uma opção gratuita para quem não tem console nem PC e quer jogar um jogo de zumbis depois do lançamento de Resident Evil Requiem, que joguei em live. Pelo que vi, o jogo já está disponível na loja de aplicativos, tanto para Apple quanto para Android, é totalmente em inglês e está em fase bem inicial.",
-    "As fontes consultadas mostram uma situação um pouco diferente: o Parasite Z é um jogo independente de sobrevivência e terror inspirado na jogabilidade dos Resident Evil clássicos, com página no itch.io que o descreve como uma demo, com o jogo completo em desenvolvimento.",
-    "Um diário de desenvolvimento de 1º de outubro de 2025 fala de um primeiro teste interno no Google Play, e outro, de janeiro de 2026, de uma demo inicial no ar. Um site de downloads listou, em maio de 2026, a versão 2.02 para Android, gratuita. As fontes não mostram uma versão para iOS.",
-    "Testei o jogo um pouco e há bugs, alguns bem engraçados, mas isso não é motivo para ficar de fora: é grátis."
-  ]
+    "Depois de Resident Evil Requiem, que joguei em live, muita gente ficou com vontade de enfrentar zumbis, mas nem todo mundo tem console ou um PC forte para isso. Foi pensando nessa galera que separei o Parasite Z, um terror de sobrevivência gratuito que dá para jogar no celular. Não espere um jogo de grande estúdio: a graça aqui é matar a vontade sem gastar nada. E é um tipo de jogo que combina bem com partidas curtas.",
+    "A inspiração é declarada: a página do jogo fala em jogabilidade no estilo dos Resident Evil clássicos. A história se passa em um enorme presídio abandonado, onde o surto de um parasita transformou detentos e guardas em monstros. Pelo caminho aparecem alas de celas, túneis subterrâneos, enfermaria, arsenal e salas de execução, tudo ligado a um experimento que deu errado. Descobrir o que aconteceu ali é o fio que puxa a campanha.",
+    "São dois sobreviventes jogáveis, um detetive e um advogado, com histórias que vão se cruzando aos poucos. A proposta traz aquilo que quem cresceu com o terror antigo reconhece na hora: munição contada, inventário em grade, gerenciamento de recursos e criação de itens. A página também destaca visuais feitos na Unreal Engine 5 e diz que as escolhas do jogador fazem diferença. Há suporte a controle, além de teclado e mouse, e legendas.",
+    "Por trás do jogo está um desenvolvedor independente, o fyberaxe, trabalhando sozinho. O Parasite Z ainda está em desenvolvimento, e o que dá para experimentar é uma versão inicial. Quem quiser apoiar pode doar, mas pagar não é obrigação: o preço é você quem escolhe, inclusive nada. Para um projeto de uma pessoa só, eu acho a ambição bem bacana. Segundo a página, uma sessão dura em média meia hora, o que já dá para sentir o clima sem grande compromisso.",
+    "O diário de desenvolvimento mostra o caminho até aqui. Em outubro de 2025 veio um primeiro teste interno no Google Play. Em janeiro de 2026 saiu a demo inicial, com o aviso de que o conteúdo era limitado e instável. Em fevereiro, uma nova versão para Android chegou com melhorias de desempenho, estabilidade e jogabilidade a partir dos testes. Esse ritmo me passa a impressão de alguém que está ouvindo quem joga e corrigindo o que aparece.",
+    "Sobre onde jogar: a página no itch.io lista Windows e Android, com link para o Google Play. Eu cheguei a apontar que ele também aparecia para aparelhos da Apple, mas nas fontes que consultei não há versão para iPhone, então não conte com isso. O jogo é todo em inglês, o que pode atrapalhar um pouco quem quer acompanhar a história.",
+    "Testei um pouco e encontrei bugs, alguns bem engraçados. Está claro que é um jogo em fase bem inicial, e quem entrar esperando acabamento vai se irritar. Mesmo assim, não vejo motivo para ficar de fora: é grátis, a proposta é honesta e pode render uns bons sustos no ônibus ou antes de dormir. Eu vou ficar de olho nas próximas atualizações."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Um presídio tomado por um parasita"
+    },
+    {
+      "antes": 4,
+      "texto": "Quem está fazendo"
+    },
+    {
+      "antes": 6,
+      "texto": "Onde jogar e o que esperar"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

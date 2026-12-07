@@ -12,10 +12,6 @@
   "spoiler": false,
   "fontes": [
     {
-      "nome": "IGN Brasil",
-      "url": "https://br.ign.com/grand-theft-auto-vi/157910/atriz-que-interpreta-mandy-em-gta-6-considera-a-fama-agridoce-pois-pessoas-continuam-se-passando-por"
-    },
-    {
       "nome": "Dexerto",
       "url": "https://www.dexerto.com/gta/gta-6s-mandy-actress-responds-to-the-internet-going-crazy-over-her-character-3430710/"
     },
@@ -37,10 +33,32 @@
     }
   ],
   "corpo": [
-    "A fama da Mandy, de GTA 6, está criando problema para a atriz que interpreta a personagem, e não é o problema que você está pensando. Para quem ainda não chegou lá, a Mandy aparece logo no começo da história: é inquilina do Brian em Key Lento, e o Jason vai cobrar o aluguel dela na missão Pipework. Ela dá muito em cima do Jason, que recusa pensando na Lucia. Quem não daria em cima também, né?",
-    "A Mandy nem apareceu nos trailers e, mesmo assim, bombou no dia do lançamento, em 19 de novembro de 2026. Os gráficos do jogo estão tão absurdos que a galera foi atrás de descobrir quem estava por trás dela. É a atriz Lexie Shoaibi, que confirmou num vídeo no Instagram que faz a voz e a captura de movimento da personagem. Ela passou cerca de dez dias no set e ainda fez personagens menores no jogo, como uma caixa de banco.",
-    "Só que aí começou a bagunça. Apareceu muita gente parecida com a Mandy dizendo ter feito a personagem, e não tinha. Surgiu até um perfil falso no X, o antigo Twitter, com o nome dela, e ela teve que correr para o Instagram para avisar que aquilo era falso e que ela nem tem conta no Twitter.",
-    "Ela falou disso numa live do streamer Hasan Piker na Twitch, na noite de 22 de novembro, a primeira vez que ela jogou GTA 6. Disse que gente fingindo ser ela é emocionante, pediu que parassem, admitiu que também é empolgante e resumiu tudo numa palavra: agridoce. Contou também que ganhou cerca de 150 mil seguidores no Instagram em poucos dias. E sobre a teoria dos fãs de que a Mandy seria uma serial killer, por pistas achadas na casa dela, disse que a Rockstar deu a ela todas as dicas, mas que não sabe com certeza.",
-    "Para mim, essa galera se passando por ela no fim só exalta mais a atriz, porque mostra o tamanho que a personagem ganhou. E o mais engraçado é que eu vi muita gente preferindo a Mandy no lugar da Lucia. Viagem, né? Eu sou time Lucia pra caramba."
-  ]
+    "Imagina acordar famoso e descobrir, no mesmo dia, que já tem um monte de gente fingindo ser você. É mais ou menos isso que está acontecendo com Lexie Shoaibi, a atriz por trás da Mandy de GTA 6. A personagem explodiu, e a fama veio com um pacote que ninguém pede: perfil falso, impostor e gente tentando tirar proveito do rosto dela.",
+    "Para quem ainda não chegou lá, a Mandy aparece logo no começo da história. Ela é inquilina do Brian em Key Lento, e o Jason vai cobrar o aluguel na missão Pipework. A pia está entupida, ela só quer saber do conserto antes de pagar e dá muito em cima do Jason, que recusa porque está esperando a Lucia sair da cadeia. A cena é curta, mas pegou de um jeito absurdo.",
+    "A confusão sobre quem era a atriz começou cedo. No próprio dia 19 de novembro de 2026, o Insider Gaming já avisava que várias pessoas na internet diziam ser a Mandy e que não era verdade: pelo elenco oficial, o papel é de Lexie Shoaibi. Ela mesma confirmou num vídeo no Instagram que faz a voz e a captura de movimento da personagem, e convidou os jogadores a avisarem quando a encontrassem.",
+    "Antes do GTA, ela tinha poucos trabalhos conhecidos. Segundo o The Direct, fez curtas como Paradise by the Dashboard Light, de 2016, e Atom, de 2021, passou pela série The Good Fight e dublou a vilã Dr. MedusaSaurus em Hamster & Gretel, da Disney. Em GTA 6, ela passou cerca de dez dias no set e ainda fez personagens menores, como uma caixa de banco e uma mulher armada.",
+    "Na noite de 22 de novembro, Lexie participou de uma live do streamer Hasan Piker, que também arrecadava para caridade, e jogou GTA 6 pela primeira vez. Foi ali que o assunto dos perfis falsos apareceu. Um deles, no X, usava o nome dela e parecia ser um golpe com criptomoeda.",
+    "Ela disse que gente fingindo ser ela é emocionante, pediu que parassem, admitiu que também é empolgante e resumiu tudo numa palavra: agridoce. Depois correu para o Instagram para avisar que aquilo era falso e que ela nem tem conta no Twitter. Na mesma live, contou que tinha ganhado uns 150 mil seguidores no Instagram, e o LADbible registrou quase 210 mil quando publicou a matéria.",
+    "Para mim, essa galera se passando por ela no fim só exalta mais a atriz, porque mostra o tamanho que a personagem ganhou. Ninguém perde tempo imitando quem não interessa. Claro que golpe é golpe, e ela está certíssima em denunciar, ainda mais quando tem dinheiro dos outros no meio. Se você topar com um perfil dela pedindo para investir em alguma coisa, passa longe.",
+    "E o mais engraçado é que eu vi muita gente preferindo a Mandy no lugar da Lucia. Viagem, né? Eu sou time Lucia pra caramba. Mesmo assim, dou o crédito: fazer uma participação tão pequena virar o assunto de um jogo desse tamanho é mérito de quem atuou. Espero que a Lexie aproveite o lado doce e consiga se livrar do amargo."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Quem é a Mandy no jogo"
+    },
+    {
+      "antes": 3,
+      "texto": "Quem é Lexie Shoaibi"
+    },
+    {
+      "antes": 5,
+      "texto": "A live e os perfis falsos"
+    },
+    {
+      "antes": 7,
+      "texto": "Minha opinião"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -22,19 +22,51 @@
       "url": "https://meduza.io/en/news/2026/11/09/russian-company-promises-a-day-off-to-employees-who-want-to-play-gta-vi-on-release-day-if-they-can-prove-they-own-a-console-with-the-game"
     },
     {
-      "nome": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/06/this-business-is-observing-a-day-off-for-gta-6-launch-and-it-wont-be-the-only-one"
-    },
-    {
       "nome": "VGTimes",
       "url": "https://vgtimes.com/gaming-news/174389-pocketpair-gives-employees-five-days-off-to-play-grand-theft-auto-vi.html"
+    },
+    {
+      "nome": "GameRiv",
+      "url": "https://gameriv.com/entire-company-gives-employees-a-day-off-for-gta-6-launch-day/"
+    },
+    {
+      "nome": "Yahoo Finance (Moneywise)",
+      "url": "https://finance.yahoo.com/media-advertising/articles/nearly-20-workers-plan-nov-103000741.html"
     }
   ],
   "corpo": [
-    "O lançamento de GTA 6, em 19 de novembro de 2026, mexeu até com a rotina de quem trabalha. Várias empresas liberaram o time para jogar, e eu juntei as que confirmaram. A primeira foi a Pocketpair, estúdio de Palworld e Craftopia, que deu cinco dias de licença especial, de 19 a 23 de novembro. No anúncio, chamou a folga de viagem de negócios urgente a Vice City e garantiu que as atualizações dos dois jogos seguiriam no cronograma.",
-    "Não foi a primeira vez: a Pocketpair já tinha liberado a equipe nos lançamentos de Elden Ring e Monster Hunter Wilds. A segunda da lista é a Logitech, que criou o Logi Game Day, um dia de folga para cerca de 7 mil funcionários no mundo jogarem o que quiserem, de efetivo a estagiário, que vale até o ano que vem. A CEO, Hanneke Faber, marcou o dela para o dia 19 e disse que está na hora de aposentar a ideia de que jogar é perda de tempo.",
-    "Fora dos games, a lista fica ainda mais curiosa. A Burger Motorsports, empresa americana de peças de tuning para carros, parou a operação inteira no dia do lançamento, com o aviso de que a equipe estaria em Vice City. Na Rússia, a Benza, fábrica de equipamentos para postos de combustível com cerca de 240 funcionários, deu folga extra no dia 19, mas só para quem provasse ter o console com o jogo.",
-    "Até o Exército dos Estados Unidos entrou na onda: a 3ª Divisão de Infantaria ofereceu um passe de quatro dias para jogar GTA 6 como incentivo a quem renovasse o serviço. Strauss Zelnick, CEO da Take-Two, já tinha brincado que muita gente ia dizer que estava doente no dia 19. No Brasil, a data ajudou: o lançamento caiu numa quinta-feira, véspera do feriado da Consciência Negra, e quem conseguiu a folga emendou até o domingo.",
-    "Para mim, isso mostra que GTA 6 não é só um lançamento, é um evento, com um impacto cultural que chega até o mercado de trabalho. Para quem está dentro do desenvolvimento de jogos, a folga faz todo o sentido, e é muito legal ver empresa tratando jogo como algo que vale um dia livre. Eu trabalho numa empresa de projetos, fora do mundo dos games, então não ganhei folga nenhuma: tive que pedir."
-  ]
+    "Quando um jogo consegue mexer na escala de trabalho das empresas, ele deixou de ser só um jogo. Foi o que aconteceu com GTA 6, lançado em 19 de novembro de 2026: teve estúdio, fabricante de periféricos, empresa de peças de carro e fábrica russa liberando gente para jogar. Eu juntei os casos, porque alguns são bons demais.",
+    "O mais generoso foi o da Pocketpair, estúdio de Palworld e Craftopia, que deu cinco dias de licença especial, de 19 a 23 de novembro. No anúncio, chamou a folga de uma viagem de negócios urgente a Vice City e garantiu que as atualizações dos dois jogos seguiriam no cronograma.",
+    "Como o período pega um fim de semana, na prática são três dias úteis livres: 19, 20 e 23. E não é novidade por lá, já que a Pocketpair tinha feito algo parecido nos lançamentos de Elden Ring e Monster Hunter Wilds.",
+    "A Logitech foi por outro caminho e criou o Logi Game Day: um dia de folga para os cerca de 7 mil funcionários no mundo, do efetivo ao estagiário, jogarem o que quiserem. O dia pode ser usado ao longo de um ano. A CEO, Hanneke Faber, marcou o dela para o dia 19 e disse que está na hora de aposentar a ideia de que jogar é perda de tempo.",
+    "Fora dos games, a lista fica ainda mais curiosa. A Burger Motorsports, empresa da Califórnia conhecida por peças de preparação de carros, avisou ainda em junho que pararia a operação inteira no dia do lançamento. Vários funcionários já tinham dito que estariam indisponíveis, inalcançáveis ou em Vice City, e a direção decidiu liberar todo mundo, avisando clientes de que poderia haver atraso em atendimento e envios.",
+    "Na Rússia, a Benza, fabricante de equipamentos para postos de combustível com cerca de 240 funcionários, deu um dia extra para quem quisesse passar o dia jogando. Só que tinha uma condição: provar que tem o console com o jogo. Achei justo, e engraçado.",
+    "Até o Exército dos Estados Unidos entrou na onda. A 3ª Divisão de Infantaria ofereceu um passe de quatro dias para jogar GTA 6 como incentivo a quem renovasse o serviço, e quase duas dúzias de soldados já tinham aderido.",
+    "Teve também quem não esperou a empresa. Um levantamento da BambooHR apontou que 18% dos assalariados pretendiam tirar o dia para o lançamento, número que sobe para 32% na geração Z. E um brasileiro de São Paulo, Guilherme Stephano, separou 10 dias de férias para o jogo.",
+    "No Brasil, a data ainda ajudou: o lançamento caiu numa quinta-feira, véspera do feriado da Consciência Negra, e quem conseguiu o dia 19 emendou até o domingo.",
+    "Para mim, isso mostra que GTA 6 é um evento, com um impacto cultural que chega até o mercado de trabalho. Para quem está dentro do desenvolvimento de jogos, a folga faz todo o sentido, e é muito legal ver empresa tratando jogo como algo que vale um dia livre. Eu trabalho numa empresa de projetos, fora do mundo dos games, então não ganhei folga nenhuma: tive que pedir."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Cinco dias na Pocketpair"
+    },
+    {
+      "antes": 4,
+      "texto": "O Logi Game Day"
+    },
+    {
+      "antes": 5,
+      "texto": "Carros, postos e Exército"
+    },
+    {
+      "antes": 8,
+      "texto": "Quem pediu o dia por conta própria"
+    },
+    {
+      "antes": 10,
+      "texto": "O que eu penso"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

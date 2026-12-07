@@ -3,16 +3,12 @@
   "categoria": "noticias",
   "publicado": "2026-07-20",
   "titulo": "Black Flag Resynced: nota 84, bugs e microtransações",
-  "resumo": "Assassin's Creed Black Flag Resynced tem 84 no Metacritic, mas o lançamento teve bugs e polêmica com microtransações. Eu aprovei o jogo.",
+  "resumo": "Black Flag Resynced tem 84 no Metacritic, mas estreou com bugs e polêmica por causa das microtransações. Eu aprovei: é um jogaço.",
   "tags": [
     "Assassin's Creed Black Flag Resynced"
   ],
   "spoiler": false,
   "fontes": [
-    {
-      "nome": "Metacritic",
-      "url": "https://legacy.prod.metacritic.com/game/playstation-5/assassins-creed-black-flag-resynced/critic-reviews"
-    },
     {
       "nome": "T-Break",
       "url": "https://tbreak.com/2-assassins-creed-black-flag-resynced/"
@@ -22,14 +18,37 @@
       "url": "https://insider-gaming.com/ubisoft-respond-assassins-creed-black-flag-resynced-microtransaction-backlash/"
     },
     {
-      "nome": "GameStar",
-      "url": "https://www.gamestar.de/artikel/assassins-creed-black-flag-resynced-update-106,3457479.html"
+      "nome": "MP1st",
+      "url": "https://mp1st.com/title-updates-and-patches/assassins-creed-black-flag-resynced-first-update-1-0-4-fixes-a-boatload-of-bugs-via-patch-1-003-028"
     }
   ],
   "assunto": "assassins-creed-black-flag-resynced",
   "corpo": [
-    "Assassin's Creed Black Flag Resynced, remake lançado em 9 de julho de 2026 para PS5, Xbox Series e PC, tem nota 84 no Metacritic: 84 na versão de PS5, com 88 críticas, e 84 na de PC, com 47. A crítica elogiou a recriação do Caribe de Edward Kenway. A Ubisoft informou que o jogo vendeu 2 milhões de cópias em 24 horas.",
-    "Para os jogadores, o início foi mais turbulento. Cito muitos bugs, e a Ubisoft lançou correções, como a atualização 1.0.6, segundo a GameStar. Também houve polêmica com mais de US$ 80 em microtransações e DLCs no lançamento, incluindo um pacote de mapa pago que revela locais secretos, e as avaliações da Steam ficaram mistas. A Ubisoft respondeu que os pacotes são opcionais e nunca um requisito para jogar ou completar o jogo.",
-    "Para mim, no fim das contas é um ótimo jogo, um jogaço. Digo que o jogo sempre foi assim, com os gráficos bonitos que existiam na época, e que, pelo menos na minha nostalgia, não mudou nada."
-  ]
+    "Para mim, Assassin's Creed Black Flag Resynced é um ótimo jogo, um jogaço. Só que o lançamento veio com duas pedras no caminho, os bugs e as microtransações, e vale separar uma coisa da outra antes de decidir se compensa. A nota da crítica é alta, a reclamação dos jogadores também fez barulho, e as duas contam partes diferentes da mesma história.",
+    "O remake saiu em 9 de julho de 2026 para PS5, Xbox Series X|S e PC e alcançou 84 no Metacritic, a melhor marca da série desde o Black Flag original. No OpenCritic ficou com 85, e a IGN deu 9 de 10. É um resultado muito forte para um jogo que muita gente já conhecia de ponta a ponta.",
+    "Nas vendas, a Ubisoft informou 2 milhões de cópias nas primeiras 24 horas. O jogo também foi o mais assistido da Twitch no dia da estreia e bateu 99.451 jogadores ao mesmo tempo na Steam, o maior pico de um Assassin's Creed na plataforma, segundo a própria empresa. Martin Schelling, chefe da marca, comemorou os números e os elogios da crítica.",
+    "A polêmica veio no mesmo dia. Jogadores reclamaram de quase US$ 90 em microtransações e conteúdos extras à venda, e as avaliações na Steam despencaram na estreia antes de se recuperarem um pouco, até \"majoritariamente positivas\". Um deles questionou o sentido da edição Deluxe quando ainda aparecem, dentro do jogo, mais de US$ 80 em itens que o comprador não tem.",
+    "A Ubisoft respondeu que a edição padrão é a experiência completa, com todas as missões, ilhas, a história e o mundo inteiro, sem nada retido. Segundo a empresa, os pacotes são extras totalmente opcionais, nunca um requisito para aproveitar ou terminar o jogo. Eu entendo o argumento, mas também entendo quem pagou mais caro e se incomodou ao dar de cara com uma vitrine cheia logo no primeiro dia.",
+    "Sobre os bugs, a primeira atualização, a 1.0.4, saiu em 16 de julho. Ela corrigiu problemas de salvamento, o travamento das cenas em 30 FPS no PC com gráficos personalizados, falhas de iluminação em interiores e cavernas e missões que podiam ficar impossíveis de concluir. Até o Jackdaw podia desaparecer depois de uma melhoria feita no porto. A lista é grande, o que mostra que a reclamação tinha fundamento, e também que a resposta veio rápido.",
+    "No fim das contas, continuo aprovando. Pelo menos na minha nostalgia, o jogo não mudou nada: ele sempre foi assim, com os gráficos bonitos que existiam na época. Essa é a graça de um bom remake para mim, entregar o jogo do jeito que a memória guardou. Se você vai entrar agora, instale a atualização antes de zarpar e lembre que os pacotes extras não são necessários para curtir a aventura de Edward Kenway."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Crítica e vendas"
+    },
+    {
+      "antes": 4,
+      "texto": "A polêmica das microtransações"
+    },
+    {
+      "antes": 6,
+      "texto": "Os bugs e a primeira correção"
+    },
+    {
+      "antes": 7,
+      "texto": "Meu veredito"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

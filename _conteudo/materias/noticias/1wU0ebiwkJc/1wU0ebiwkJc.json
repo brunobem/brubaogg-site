@@ -3,7 +3,7 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-10-16",
   "titulo": "GTA 6: dá para ouvir podcasts até fora do carro",
-  "resumo": "A Rockstar confirmou podcasts sob demanda em GTA 6, que podem ser ouvidos a pé, com fones ligados ao smartphone de Jason e Lucia, e dentro dos carros.",
+  "resumo": "GTA 6 terá podcasts sob demanda que Jason e Lucia ouvem de fone, até a pé. Achei a ideia ótima e agora quero saber se também vai ter TV.",
   "tags": [
     "GTA 6"
   ],
@@ -14,18 +14,38 @@
       "url": "https://flowgames.gg/gta-6-rockstar-da-detalhes-das-radios-podcasts-jogo/"
     },
     {
-      "nome": "VGC",
-      "url": "https://www.videogameschronicle.com/news/rockstar-reveals-some-of-gta-6s-radio-stations-says-players-can-now-listen-to-the-radio-and-podcasts-on-foot/"
-    },
-    {
       "nome": "TechRadar",
       "url": "https://www.techradar.com/gaming/listen-to-a-preview-of-gta-6s-in-game-radio-stations-right-now-as-rockstar-confirms-a-series-of-on-demand-podcasts-for-the-first-time-ever-in-game"
     }
   ],
   "assunto": "gta6-radios-e-podcasts",
   "corpo": [
-    "Dá para ouvir podcasts em GTA 6, e até fora do carro. A Rockstar contou em 8 de outubro de 2026 que Jason e Lucia têm fones de ouvido ligados aos smartphones, então as rádios e os podcasts podem ser ouvidos a pé e também dentro dos veículos. Segundo a cobertura, é a primeira vez que a série traz podcasts, que são sob demanda e feitos para os protagonistas.",
-    "A Rockstar ainda não revelou os nomes dos programas, os apresentadores nem os temas, então não dá para saber como o podcast vai funcionar na prática. O Flow Games também não cita canais de TV no jogo, nem há detalhes técnicos da função.",
-    "Para mim, é uma ideia muito boa, porque o podcast virou um jeito de se comunicar que todo mundo conhece, e a rádio deixou de ser o único meio de áudio. Além do áudio, tem o visual: falta saber se o jogo terá também canais de TV. Seria incrível se os podcasts fossem reais e atuais, mas isso é só uma teoria minha, sem nada confirmado."
-  ]
+    "Em GTA, ouvir alguma coisa sempre foi sinônimo de entrar num carro e girar o botão do rádio. Em GTA 6 isso muda: você vai poder andar a pé por Leonida com um podcast no ouvido. Para mim é aquele tipo de detalhe pequeno que combina demais com o jeito que a gente vive hoje.",
+    "A Rockstar contou a novidade em 8 de outubro de 2026. Jason e Lucia terão fones de ouvido ligados aos smartphones, e tanto as rádios quanto os podcasts poderão ser ouvidos dentro dos veículos ou caminhando. Não vai ser preciso roubar um carro só para continuar escutando.",
+    "Os podcasts são sob demanda, ou seja, em vez de pegar o que está passando na hora, como numa rádio, a ideia é escolher o que ouvir. A própria Rockstar diz que é a primeira vez que a série traz esse formato, e promete a maior e mais variada seleção de rádios e podcasts que já fez, indo do rock clássico às rádios de conversa.",
+    "No mesmo dia, a empresa mostrou seis estações. A Cocoteo FM toca música latina, a Back Country Radio fica com o country, a AfroBank FM com música africana, a The Chamber 106.6 com metal, a Flash FM com pop e a Dirty South Classics com rap e hip-hop. Na The Chamber, os apresentadores são Kerry King e Tom Araya, do Slayer. Já a Flash FM é uma velha conhecida de Vice City.",
+    "Dá para ouvir cerca de dois minutos de cada uma no site oficial do jogo. Essas seis são só uma amostra, e a lista completa ainda não saiu. A V-Rock, que muita gente guarda com carinho, não apareceu nessa leva. Em setembro, a Rockstar já tinha mostrado também o álbum do jogo, com 24 faixas originais e seis singles liberados.",
+    "Sobre os podcasts em si, a informação é pouca. A Rockstar não revelou os nomes dos programas, os apresentadores nem os temas. Também não explicou como a gente vai escolher um episódio, se ele pausa quando começa uma missão ou se continua de onde parou quando você sai do carro. São coisas que mudam bastante o uso na prática.",
+    "Eu acho a ideia muito boa porque o podcast virou um jeito de se comunicar que todo mundo conhece. A rádio deixou de ser o único meio de áudio. Muita gente ouve conversa no ônibus, na academia, lavando louça. Um jogo que tenta retratar a vida atual e deixasse isso de fora ia parecer parado no tempo. E ouvir a pé abre espaço para explorar o mapa sem silêncio e sem pressa.",
+    "Seria incrível se alguns podcasts fossem reais e atuais, com gente que a gente já escuta, mas isso é só uma teoria minha, sem nada confirmado. O que eu mais quero saber agora é da parte visual. Se o áudio ganhou tanta atenção, falta descobrir se o jogo também vai ter canais de TV para assistir. No anúncio das rádios, nada foi dito sobre isso."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Como vai funcionar"
+    },
+    {
+      "antes": 4,
+      "texto": "As rádios apresentadas junto"
+    },
+    {
+      "antes": 6,
+      "texto": "O que ainda não sabemos"
+    },
+    {
+      "antes": 7,
+      "texto": "Por que gostei da ideia"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

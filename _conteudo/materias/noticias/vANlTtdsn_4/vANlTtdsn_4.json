@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-09-09",
   "titulo": "Game Pass perdeu Cyberpunk 2077 e mais nove jogos",
-  "resumo": "Cyberpunk 2077 e outros nove jogos saíram do Xbox Game Pass em 15 de setembro de 2026. Digo quando a assinatura ainda compensa.",
+  "resumo": "Cyberpunk 2077 e mais nove jogos saem do Xbox Game Pass em 15 de setembro de 2026. Digo para quem a assinatura ainda compensa.",
   "tags": [
     "Game Pass",
     "Cyberpunk 2077"
@@ -17,11 +17,40 @@
     {
       "nome": "Windows Central",
       "url": "https://www.windowscentral.com/gaming/xbox/another-call-of-duty-title-joins-xbox-game-pass-as-cyberpunk-2077-leaves-it-for-septembers-first-wave-of-games-coming-and-exiting-the-service"
+    },
+    {
+      "nome": "Xbox Wire em Português",
+      "url": "https://news.xbox.com/pt-br/?p=24685"
     }
   ],
   "corpo": [
-    "Cyberpunk 2077 saiu do Xbox Game Pass em 15 de setembro de 2026, nas versões de console e nuvem, junto com outros nove jogos: Dead Cells, Spiritfarer, Superliminal, Frostpunk 2 (só no PC), Commandos: Origins, Cricket 24, Deep Rock Galactic: Survivor, Mullet MadJack e Train Sim World 5.",
-    "Levanto a dúvida sobre se a assinatura ainda compensa para quem paga o Game Pass Ultimate só para jogar grandes lançamentos. Lembro que o catálogo do Game Pass sempre foi vendido como o grande diferencial da assinatura, mas muda o tempo todo: jogos fortes entram, jogos fortes saem, e o assinante nunca sabe por quanto tempo vai poder jogar. Para quem usa o serviço para descobrir jogos novos sem precisar pagar por eles, digo que faz muito sentido assinar.",
-    "Para quem assina esperando manter um jogo específico disponível para sempre, acho que talvez valha mais a pena comprar o jogo direto. Não há resposta certa para todo mundo, porque cada jogador tem um cenário diferente."
-  ]
+    "Se você paga o Game Pass Ultimate só para jogar os grandes nomes, essa leva de saídas é um bom motivo para refazer a conta. Eu levanto essa dúvida porque o que está indo embora agora inclui um dos jogos mais fortes do catálogo, e o assinante não tem controle nenhum sobre isso.",
+    "Cyberpunk 2077 sai do serviço em 15 de setembro de 2026, nas versões de console e nuvem. A Microsoft confirmou a saída no dia 1º de setembro, junto com o anúncio da primeira leva de jogos do mês, o que deu duas semanas para quem ainda tinha campanha em andamento.",
+    "Além de Cyberpunk, saem Dead Cells, Spiritfarer, Superliminal, Commandos: Origins, Cricket 24, Deep Rock Galactic: Survivor, Mullet MadJack e Train Sim World 5, todos eles de nuvem, console e PC. Fecha a lista Frostpunk 2, que deixa apenas o catálogo de PC. São dez jogos de uma vez, e quem quiser continuar com algum deles precisa comprar.",
+    "Do outro lado, a primeira quinzena traz novidades como Shelldiver, Speedrunners 2: King of Speed, Dice a Million, Virtua Fighter 5 R.E.V.O. World Stage e RuneScape: Dragonwilds, este marcado para o próprio dia 15. O destaque é Call of Duty: Black Ops Cold War, de 2020, que entrou em 8 de setembro. A Windows Central avaliou que a leva é formada principalmente por indies e jogos menos conhecidos.",
+    "Vale lembrar o que mudou em abril. No Brasil, o Game Pass Ultimate caiu de R$ 119,90 para R$ 76,90 por mês, e o PC Game Pass foi de R$ 69,90 para R$ 59,99. Em compensação, os novos Call of Duty deixaram de entrar no serviço no lançamento e passam a chegar cerca de um ano depois, no fim do ano seguinte.",
+    "Ou seja, a mensalidade ficou mais leve, mas um dos maiores atrativos para quem queria lançamento grande no primeiro dia perdeu força. A Microsoft diz que os assinantes do Ultimate continuam com centenas de jogos, multiplayer online no console e grandes lançamentos no primeiro dia.",
+    "O catálogo sempre foi vendido como o grande diferencial da assinatura, mas ele muda o tempo todo. Jogos fortes entram, jogos fortes saem, e a gente nunca sabe por quanto tempo vai poder jogar. Isso pesa principalmente em um jogo longo como Cyberpunk, que muita gente começa, deixa de lado e pretende retomar depois.",
+    "Para quem usa o serviço para descobrir jogos novos sem precisar pagar por cada um, digo que faz muito sentido assinar. Com saves, curiosidade e vontade de testar coisa diferente, a rotação vira até vantagem.",
+    "Já para quem assina esperando ter um jogo específico disponível para sempre, acho que talvez valha mais a pena comprar direto. Não existe resposta certa para todo mundo, porque cada jogador tem um cenário diferente, e a conta depende de quanto você realmente joga por mês."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Quem está saindo"
+    },
+    {
+      "antes": 4,
+      "texto": "O que entra no lugar"
+    },
+    {
+      "antes": 5,
+      "texto": "Preço menor, com uma troca"
+    },
+    {
+      "antes": 7,
+      "texto": "Para quem ainda compensa"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

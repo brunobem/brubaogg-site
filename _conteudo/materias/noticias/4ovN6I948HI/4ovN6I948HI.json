@@ -3,7 +3,7 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-10-08",
   "titulo": "GTA 6: Game Informer descreve furacões e tempestades",
-  "resumo": "GTA 6 terá tempestades tropicais e furacões, com vento forte, chuva pesada e relâmpagos. A Rockstar não disse se o clima afetará missões.",
+  "resumo": "GTA 6 terá tempestades tropicais e furacões que mudam o visual de Leonida. Eu torço para o clima mexer também nas missões.",
   "tags": [
     "GTA 6"
   ],
@@ -19,8 +19,29 @@
     }
   ],
   "corpo": [
-    "GTA 6 terá clima dinâmico inspirado na Flórida, com furacões e tempestades tropicais de ventos fortes, chuvas pesadas e nuvens com relâmpagos andando pelo mapa. Segundo a Rockstar, o vento fará o cabelo e os detritos rodopiarem nos telhados, levantará ondulações na água e dobrará a grama dos pântanos, e a chuva é localizada, então dá para ver uma tempestade em outra área do mapa.",
-    "O chão molhado e as poças persistem onde choveu, mesmo se o jogador chegar depois que a nuvem passou. A Game Informer dá os detalhes visuais; a Rockstar não disse como o clima afetará a jogabilidade.",
-    "O que não está confirmado é se o clima mexerá na jogabilidade, e a Rockstar não detalhou como os eventos mais fortes funcionarão. Noto que a maioria dos canais fala do visual, e não de missões, mas acho que há chance: em Red Dead 2, o clima e a temperatura afetavam o personagem. Torço para ter missões afetadas por tempestades e até mudanças no mapa."
-  ]
+    "A maioria dos canais está falando de como as tempestades de GTA 6 são bonitas, mas o que eu quero saber é se elas vão atrapalhar a minha missão. Um furacão que só enfeita o céu é legal por uns minutos; um furacão que obriga a mudar o plano pode marcar o jogo inteiro.",
+    "A cobertura da Game Informer detalhou como a Rockstar está recriando o tempo instável da Flórida no estado de Leonida. Owen Shepherd, vice-presidente de arte para iluminação e renderização do estúdio, explicou que o sistema de clima foi refeito para ser muito mais localizado e persistente, com uma sensação de escala maior.",
+    "Na prática, nuvens dinâmicas vão atravessar o mapa, indo do céu limpo a formações enormes com relâmpagos. A chuva é localizada: você pode estar no sol e ver outra região levando um temporal. Depois que ela passa, o chão molhado e as poças continuam ali, mostrando onde choveu, mesmo para quem chegar depois. Com a luz certa, ainda aparecem arco-íris.",
+    "O vento também foi trabalhado. O sistema considera a brisa que muda depois do pôr do sol, o ar quente subindo e os prédios bloqueando a passagem. Segundo Shepherd, cabelo e detritos vão rodopiar nos telhados, rajadas vão formar ondulações na água e a grama dos pântanos vai se dobrar.",
+    "Nas tempestades tropicais e nos furacões, tudo isso sobe de nível, com nuvens pesadas, ventos fortes, aguaceiros, trovões e relâmpagos. Há descrições de água jorrando das beiradas dos telhados e dos postes enquanto o cenário fica encharcado.",
+    "A Rockstar não revelou com que frequência esses eventos acontecem nem como afetam as missões e a história. Também não há nada confirmado sobre mudança na dirigibilidade de carros, aviões e barcos. Um relato de 2023 falava em efeitos na direção e na física da água, e antigas vagas de emprego citavam destruição em larga escala, mas nada disso prova que um furacão vai derrubar prédios no jogo.",
+    "Eu acho que há chance, sim, de o clima ir além do visual. Em Red Dead Redemption 2, o tempo e a temperatura já afetavam o personagem, e seria estranho a Rockstar refazer o sistema inteiro e usar só como paisagem. Mas é uma aposta minha, não um anúncio.",
+    "O que eu torço para ver são missões afetadas por tempestades e até mudanças no mapa. O TweakTown imaginou como seria pilotar um avião pequeno no meio de um furacão ou andar de jet ski com o vento rugindo, e é exatamente esse tipo de situação que faria o clima virar história para contar. O site ainda levantou a teoria de uma tempestade de categoria 5 nas missões finais, mudando Leonida de vez, mas isso é pura especulação.",
+    "Se ficar só no visual, já parece um salto bonito. Se mexer na jogabilidade, vira um dos recursos que eu mais quero testar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Como o clima vai funcionar"
+    },
+    {
+      "antes": 5,
+      "texto": "Furacões e o que falta saber"
+    },
+    {
+      "antes": 7,
+      "texto": "O que eu espero"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

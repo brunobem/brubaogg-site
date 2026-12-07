@@ -4,3 +4,6 @@
 
 Card.png: Ilustração de uma cena de caos em Miami: carro azul com uma mulher de braços erguidos, homem com submetralhadora, jipe vermelho com pessoas e um ursinho de pelúcia e um paraquedista, entre prédios e palmeiras, com a logo de GTA 6. Texto na arte: "CAOS?".
 Thumb.png: Ilustração de uma cena de caos em Miami: carro azul com uma mulher de braços erguidos, homem com submetralhadora, jipe vermelho com pessoas e um ursinho de pelúcia e um paraquedista, entre prédios e palmeiras, com a logo de GTA 6. Texto na arte: "CAOS?".
+img-1_rockstargames.com.jpg: Pessoa remando um caiaque em um rio de Leonida, com uma ponte de ferro ao fundo, em GTA 6
+img-2_rockstargames.com.jpg: Pilotos disputando uma corrida de motos na terra em GTA 6
+img-3_rockstargames.com.jpg: Mergulhadores no fundo do mar entre corais e uma tartaruga em GTA 6
