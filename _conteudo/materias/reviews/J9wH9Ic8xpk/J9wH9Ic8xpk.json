@@ -27,18 +27,41 @@
     }
   ],
   "subtitulos": [
-    { "antes": 2, "texto": "A proposta do simulador" },
-    { "antes": 4, "texto": "O que dá para fazer" },
-    { "antes": 6, "texto": "Minha nota e o potencial" }
+    {
+      "antes": 2,
+      "texto": "A proposta do simulador"
+    },
+    {
+      "antes": 4,
+      "texto": "O começo da carreira"
+    },
+    {
+      "antes": 6,
+      "texto": "As lives e o que dá para fazer"
+    },
+    {
+      "antes": 9,
+      "texto": "Contratando outros streamers"
+    },
+    {
+      "antes": 11,
+      "texto": "Minha nota e o potencial"
+    }
   ],
   "corpo": [
-    "Dou nota 7,5 a Streamer Life Simulator 2, dentro da categoria dos simuladores, que gosto de jogar. Joguei cerca de seis horas em acesso antecipado na Steam, paguei cerca de R$ 28 e achei um jogo de zoeira, divertido e com potencial, que recomendo a quem gosta do gênero.",
-    "Por ser um simulador, o jogo é meio sem fim: o jogador bate as metas, compra tudo e continua jogando, se quiser. Me interessei depois de ouvir o pessoal do Flow Games falar do jogo, que ficou um pouco hypado.",
-    "A história começa com o jogador como garçom em um café, com pouco dinheiro e morando em um lugar bem ruim. Ele derruba tudo o que carregava, e o chefe o derruba na porrada. Furioso, o personagem invade a cafeteria do ex-chefe, rouba os equipamentos de computador e começa a fazer lives com as peças roubadas. De vez em quando, NPCs tocam a campainha, mas sem muita profundidade.",
-    "Os gráficos são bem de simulador. As lives podem ser de jogos, só de conversa (Just Chatting) ou com danças. No jogo dentro do jogo, há um Counter-Strike bem clássico, de uma versão antiga, anterior ao 1.6 pelo meu palpite: é contra bots, bem bugado, e quem apertar o mouse mais rápido mata o outro. Também dá para pegar carro ou moto e fazer entregas, mas tudo é limitado, porque o jogo está em acesso antecipado.",
-    "Passei seis horas jogando porque gosto de simuladores, mas lembro que daria para só ligar a live e fazer outras coisas enquanto as doações caem. Depois de desbloquear habilidades, como falar melhor, o jogador ganha mais doações, pode trocar de casa e contratar outros streamers, ficando com uma parte do que eles ganham. Cheguei a contratar uma streamer e montei o espaço dela; é preciso comprar cama e comida e gerir tudo para o negócio crescer.",
-    "Entre os simuladores que joguei, é um dos mais completinhos, talvez atrás de Gas Station Simulator, que é mais complexo no que há para fazer e gerir. A nota 7,5 vale dentro da categoria e não é comparável à de gêneros diferentes. Vejo potencial: se as avaliações da Steam forçarem os desenvolvedores a atualizar e polir o jogo, ele pode ficar bem mais gostoso de jogar.",
-    "Streamer Life Simulator 2 é da Cheesecake Dev e entrou em acesso antecipado na Steam em janeiro de 2025. Segundo o Flow Games, em menos de uma semana o jogo já tinha avaliações Muito Positivas, com elogios à proposta e às atividades, mas com um sistema de lives considerado um pouco repetitivo.",
-    "No fim das contas, recomendo o jogo a quem gosta de simuladores e topa um acesso antecipado com bugs e conteúdo limitado, pelo preço baixo."
-  ]
+    "Dou nota 7,5 a Streamer Life Simulator 2, dentro da categoria dos simuladores, que gosto muito de jogar. Joguei cerca de seis horas em acesso antecipado na Steam, paguei em torno de R$ 28, se não me engano, e achei um jogo de zoeira, divertido e com potencial, que recomendo a quem gosta do gênero.",
+    "O jogo ficou um pouco hypado. Acompanho o Flow Games como portal de notícias, ouvi o David Jones falar dele e quis dar uma chance, justamente porque sou fã de simulador. A gameplay completa, com as minhas seis horas, está no meu outro canal, o BRUBAOFGP, dedicado só a gameplays completas.",
+    "Costumo avaliar os jogos olhando história, jogabilidade e gráficos, mas em um simulador não dá para abordar esses pontos do mesmo jeito. É um jogo meio sem fim: você bate todas as metas, compra tudo e, se quiser, continua jogando. Mesmo assim, vale passar por cada um.",
+    "A história começa com você trabalhando de garçom em um café, com poucos recursos, pouco dinheiro e morando em um lugar bem ruinzinho. Sem querer, você derruba todos os cafés que estava levando e prejudica o chefe, que responde derrubando você na porrada. É isso mesmo.",
+    "Furioso, o personagem decide fazer algo diferente de dentro de casa: invade a cafeteria do antigo chefe, rouba todos os equipamentos de computador e começa a fazer lives com as peças roubadas. De vez em quando, alguns NPCs tocam a campainha para falar alguma coisa, mas sem muita profundidade. A partir daí, a vida é seguir fazendo streaming. Os gráficos são bem de simulador mesmo.",
+    "A jogabilidade depende do tipo de live que você escolhe. Dá para transmitir jogos, fazer só Just Chatting, ou seja, apenas conversa, e até fazer algumas danças.",
+    "Para as lives de game, há um Counter-Strike bem clássico, que acho que nem é o 1.6, e sim uma versão ainda anterior. Ele é bem zoadinho: não tem multiplayer, você joga contra bots, é bugado e tem um sistema meio de RPG, bem parado. Dá para ficar trocando bala com o bot, e quem aperta o mouse mais rápido mata o outro.",
+    "Também existem outras coisinhas, como pegar um carro ou uma moto e fazer entregas, mas tudo muito limitado, já que o jogo ainda está em acesso antecipado. Passei seis horas ali porque gosto desse tipo de jogo. A verdade é que você poderia simplesmente ligar a live, ficar parado e fazer outras coisas enquanto os donates caem, porque não há tanto o que fazer.",
+    "Depois de um tempo, com mais dinheiro, você desbloqueia habilidades, como falar melhor, que fazem as doações aumentarem. Também pode trocar de casa e contratar outros streamers para trabalhar para você, ficando com uma parcela dos donates que eles ganham. É como montar um escritóriozinho.",
+    "Cheguei até esse ponto: contratei uma streamer, montei todas as peças para ela e ela começou a fazer lives para mim. É preciso comprar cama, comida e outras coisas e ir administrando tudo para crescer e ganhar ainda mais dinheiro. É assim que o jogo funciona.",
+    "Entre os simuladores que joguei, este é um dos mais completinhos, talvez perdendo para o Gas Station Simulator, que é bem mais complexo no que você precisa fazer e gerir. Vale lembrar que a minha nota 7,5 vale dentro da categoria de simuladores. Não faz sentido comparar com a nota que dou a jogos de gêneros diferentes.",
+    "Vejo um potencial bem legal. Se as avaliações na Steam forçarem os desenvolvedores a continuar atualizando e melhorando o jogo, dá para fazer várias coisas ali dentro, deixar tudo mais polido e muito mais gostoso de jogar. Por ser baratinho, recomendo: se você gosta de simulador, dê uma chance, sabendo que é um jogo zoadinho, feito para se divertir.",
+    "Streamer Life Simulator 2 é da Cheesecake Dev e entrou em acesso antecipado na Steam em janeiro de 2025. Segundo o Flow Games, em menos de uma semana o jogo já tinha avaliações Muito Positivas, com elogios à proposta e às atividades, mas com um sistema de lives considerado um pouco repetitivo."
+  ],
+  "atualizado": "2026-12-07"
 }

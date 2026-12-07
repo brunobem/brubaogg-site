@@ -3,7 +3,7 @@
   "categoria": "reviews",
   "publicado": "2024-12-18",
   "titulo": "The Plucky Squire (O Escudeiro Valente): minha nota é 4",
-  "resumo": "Zerei The Plucky Squire, o Escudeiro Valente, em cerca de 8 horas. Acho o jogo fofo, mas repetitivo na segunda metade, e dou nota 4.",
+  "resumo": "Zerei The Plucky Squire em cerca de 8 horas: é fofo e tem uma boa ideia de entrar e sair do livro, mas cansa de tão repetitivo. Nota 4.",
   "tags": [
     "The Plucky Squire"
   ],
@@ -29,18 +29,38 @@
     }
   ],
   "subtitulos": [
-    { "antes": 2, "texto": "A proposta e a jogabilidade" },
-    { "antes": 4, "texto": "Onde o jogo cansa" },
-    { "antes": 6, "texto": "Para quem é o jogo" }
+    {
+      "antes": 2,
+      "texto": "Como cheguei ao jogo"
+    },
+    {
+      "antes": 4,
+      "texto": "A jogabilidade, dentro e fora do livro"
+    },
+    {
+      "antes": 6,
+      "texto": "Onde o jogo cansa"
+    },
+    {
+      "antes": 8,
+      "texto": "Aviso para quem quer platinar"
+    },
+    {
+      "antes": 9,
+      "texto": "Para quem é o jogo"
+    }
   ],
   "corpo": [
-    "Dou nota 4 em 10 a The Plucky Squire, chamado no Brasil de O Escudeiro Valente. Zerei o jogo em cerca de 8 horas e o considero um joguinho legal para passar um tempo, mas que cansa: a partir da metade, a repetição pesou mais do que o charme. Para mim, há jogos melhores no que o título se propõe, o de aventura com plataforma.",
-    "A proposta é fofa e tem jeito de livro infantil. O jogador controla Pontinho, um escudeiro valente que vive dentro de um livro, e a ideia é escrever a própria história, com um mago no caminho. Acho a premissa legal, porque motiva as crianças que leem o livro de maneira positiva, e ela amarra bem com a jogabilidade, já que a ação acontece sempre dentro dele.",
-    "Dentro do livro, o jogo é em 2D, com a ação de pular, rolar e esmagar botão, sem muito desafio e com pequenos momentos contra chefes que considero legais. Fora do livro, a visão passa a 3D: o personagem anda sobre uma mesa, enfrenta inimigos e usa ferramentas para resolver puzzles de entrar e sair do livro. Acho essa mecânica legalzinha e o gráfico bonitinho.",
-    "O problema veio na segunda metade. Depois das duas primeiras horas, quando já tinha liberado todas as lâmpadas e golpes, senti que os inimigos e as estruturas se repetiam e que a história ficava chata, a ponto de só querer pegar as conquistas. Admito que o cansaço pode ter vindo de jogar tudo de uma vez, mas não sei se voltaria ao jogo, e talvez até o largasse, se o tivesse dividido em sessões curtas.",
-    "Para quem gosta de platinar, aviso que há um troféu perdível. Deixei passar a arte 41, por volta do capítulo oito, e por isso não consegui a platina sem rejogar tudo. Recomendo consultar um guia antes de começar.",
-    "Quem gosta de jogos de aventura com pequenos puzzles e plataforma deve curtir. Cheguei ao jogo depois de ver elogios no Flow Games, e a nota 4 vem da repetição e de alternativas melhores no gênero.",
-    "The Plucky Squire foi lançado em 17 de setembro de 2024 para PC, PlayStation 5, Xbox Series X|S e Nintendo Switch. É um jogo da All Possible Futures, publicado pela Devolver, totalmente traduzido para o português do Brasil, com dublagem e narração de Mauro Ramos. No The Game Awards 2024, foi indicado a Melhor Jogo Família e a Melhor Estreia Indie.",
-    "No fim das contas, vejo em O Escudeiro Valente um jogo bonitinho e simpático, com uma mecânica legal de entrar e sair do livro, que perde força quando começa a se repetir."
-  ]
+    "Dou nota 4 em 10 a The Plucky Squire, chamado no Brasil de O Escudeiro Valente. Zerei o jogo em cerca de 8 horas e o considero um joguinho legal para passar um tempo, mas que cansa: a partir da metade, a repetição pesou mais do que o charme. Para mim, há jogos melhores no que ele se propõe a fazer, que é plataforma.",
+    "The Plucky Squire é um indie de 2024 que joguei no PlayStation 5. Comecei principalmente porque vi o pessoal do Flow Games falar muito bem dele e quis dar uma chance. A gameplay completa está no meu outro canal, onde publico o jogo inteiro em um vídeo só. Aqui quero falar do que senti, passando por três pontos: história, jogabilidade e gráficos.",
+    "A historinha é bem legal, fofinha e com cara de coisa para criança. Era uma vez um escudeiro valente chamado Pontinho, tem um mago no caminho, e é preciso deter esse mago para todo mundo ter um final feliz. Tudo acontece em um livro, em que você escreve a própria história. A ideia motiva de maneira positiva as crianças que estão lendo e já se amarra muito com a gameplay.",
+    "Dentro do livro, o jogo geralmente é em 2D, com algumas mesclas dependendo da fase. A jogabilidade é bem simples: pular, rolar e esmagar botão, sem muito desafio. Há também alguns momentos pequenos contra chefes, que achei legais.",
+    "Quando o personagem sai do livro, a visão passa a ser 3D. Os comandos continuam os mesmos, mas agora você anda por cima da mesa onde o livro está apoiado, mata os inimigos e vai descobrindo o que há pelo caminho. Ali entram ferramentas bem legais para resolver puzzles de entrar e sair do livro. Essa é a mecânica de que gostei, e o gráfico é bem bonitinho.",
+    "O problema é que, da metade para a frente, comecei a querer que o jogo acabasse. A historinha fica meio maçante e a repetição aparece. Depois de umas duas horas, quando você já pegou todas as lampadinhas e desbloqueou todos os golpes, não surge nada novo: os inimigos se repetem, as estruturas do que você faz se repetem, e isso cansa. No fim, eu só queria pegar as conquistas.",
+    "Pode ser que o cansaço tenha pesado porque joguei tudo de uma paulada só. Mesmo assim, não sei se seria diferente em sessões de uma hora: talvez eu nem voltasse para o jogo, ou até o largasse no meio, porque as coisas não me prenderam. Como a segunda metade repete muito do que já foi visto, falta um motivo para continuar.",
+    "Para quem gosta de platinar, fica o alerta: há um troféu perdível. Deixei passar uma arte, a 41, que fica por volta do capítulo 8, e por isso não consegui a platina. Para completar, seria preciso rejogar tudo e pegar todas as artes. Vale olhar um guia antes ou durante a jornada para não passar pelo mesmo.",
+    "Se você gosta de jogos de aventura com pequenos puzzles e plataforma, é capaz de curtir. A proposta é bem infantil, a história é simpática e a brincadeira de sair do livro funciona. Só vá sabendo que o desafio é baixo e que a variedade acaba cedo. A nota 4 vem da minha experiência: a repetição me cansou e existem opções melhores no gênero.",
+    "The Plucky Squire foi lançado em 17 de setembro de 2024 para PC, PlayStation 5, Xbox Series X|S e Nintendo Switch. É um jogo da All Possible Futures, publicado pela Devolver, totalmente traduzido para o português do Brasil, com dublagem e narração de Mauro Ramos. No The Game Awards 2024, foi indicado a Melhor Jogo Família e a Melhor Estreia Indie."
+  ],
+  "atualizado": "2026-12-07"
 }

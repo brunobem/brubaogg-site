@@ -2,8 +2,8 @@
 //   thumb.jpg                       a miniatura do video: entra no lugar da capa do player (jpg, png ou webp). Num Short, e a imagem VERTICAL (9:16).
 //   card.jpg                        a imagem HORIZONTAL (16:9) dos cartoes, do carrossel e da previa de compartilhamento. Sem card.jpg: materia horizontal usa a thumb;
 //                                   Short fica com a miniatura do YouTube (a thumb vertical seria cortada no cartao).
-//   img-1_arkade.com.br.jpg         a imagem 1. Noticia e lancamento: aparece DEPOIS do 1o paragrafo, img-2_... depois do 2o, e assim por diante (no lancamento cada paragrafo e um jogo).
-//                                   Review: UMA IMAGEM A CADA DOIS PARAGRAFOS (img-1 depois do 2o paragrafo, img-2 depois do 4o...). Veja PARAGRAFOS_POR_IMAGEM.
+//   img-1_arkade.com.br.jpg         a imagem 1. Noticia curta e lancamento: aparece DEPOIS do 1o paragrafo, img-2_... depois do 2o, e assim por diante (no lancamento cada paragrafo e um jogo).
+//                                   Review e noticia longa: o numero so da a ORDEM; as imagens se espalham pelo texto inteiro (posicoesDasImagens).
 //                                   "img", o numero da posicao, "_" e o SITE DA FONTE (o dominio, como arkade.com.br); a extensao e jpg, png ou webp.
 // Se o arquivo existe, aparece na pagina; se nao existe, nao aparece. A fonte sai do nome do arquivo (legenda "Imagem: arkade.com.br"; vira link se o site for de uma das
 // fontes da materia). Imagem de materia sem a fonte no nome NAO e aceita: o gerador para e diz qual arquivo renomear.
@@ -31,22 +31,20 @@ export const ARQUIVO_DE_ENVIADAS = '_conteudo/imagens-enviadas.json';
 export const registroPeloGit = () => process.env.IMAGENS_DO_REGISTRO === '1' || process.env.GITHUB_ACTIONS === 'true';
 /** as imagens que ja estao no R2 (lista de chaves "m/<id>/<nome>-<largura>.webp", gravada pelo enviar-imagens.mjs) */
 export function lerEnviadas(site) { try { return new Set(JSON.parse(fs.readFileSync(path.join(site, ARQUIVO_DE_ENVIADAS), 'utf8'))); } catch { return new Set(); } }
-// A imagem de numero N aparece depois do paragrafo N x (paragrafos por imagem do TIPO da materia). Notícia e lançamento: 1 (uma imagem por paragrafo; no lancamento cada paragrafo e um jogo);
-// review: 2 (uma imagem a cada dois paragrafos: a 1 depois do 2o, a 2 depois do 4o...). Tipo que nao esta aqui usa 1.
-export const PARAGRAFOS_POR_IMAGEM = { reviews: 2 };
-export const paragrafosPorImagem = (tipo) => PARAGRAFOS_POR_IMAGEM[tipo] ?? 1;
-// NOTICIA LONGA (07/12/2026): noticia com 450 palavras ou mais no "corpo" nao usa a regra do numero: a 1a imagem fica depois do paragrafo 1 e as outras se espalham em
+// Em geral a imagem de numero N aparece depois do paragrafo N (noticia curta, lancamento e wiki; no lancamento cada paragrafo e um jogo).
+// REVIEW (sempre) e NOTICIA LONGA, com 450 palavras ou mais no "corpo" (07/12/2026), nao usam o numero: a 1a imagem fica depois do paragrafo 1 e as outras se espalham em
 // partes iguais pelo resto do texto (a k-esima de K, contando de 0, depois do paragrafo 1 + arredondado(k x (P-1) / K), com P paragrafos). Assim nenhuma cai depois do
-// ultimo, a nao ser que haja tantas imagens quanto paragrafos. Noticia menor, review, lancamento e wiki seguem a regra do numero.
+// ultimo nem duas ficam seguidas, a nao ser que haja tantas imagens quanto paragrafos.
 export const PALAVRAS_DA_NOTICIA_LONGA = 450;
+const espalha = (tipo, corpo) => tipo === 'reviews' || (tipo === 'noticias' && corpo.join(' ').split(/\s+/).filter(Boolean).length >= PALAVRAS_DA_NOTICIA_LONGA);
 /** Depois de qual paragrafo (1 a P) entra cada imagem. `numeros` = os N dos arquivos img-N, em ordem; devolve uma lista do mesmo tamanho. */
 export function posicoesDasImagens(tipo, corpo, numeros) {
   const P = corpo.length, K = numeros.length;
-  if (tipo === 'noticias' && corpo.join(' ').split(/\s+/).filter(Boolean).length >= PALAVRAS_DA_NOTICIA_LONGA) {
+  if (espalha(tipo, corpo)) {
     let anterior = 0;
     return numeros.map((_, k) => (anterior = Math.min(P, Math.max(anterior + 1, 1 + Math.round((k * (P - 1)) / K)))));
   }
-  return numeros.map((n) => Math.min(P, n * paragrafosPorImagem(tipo))); // a que passaria do fim vai depois do ultimo
+  return numeros.map((n) => Math.min(P, n)); // a que passaria do fim vai depois do ultimo
 }
 // pasta publicada da materia: o ID em minusculas (a regra do site e arquivo publicado todo em minusculas; o ID do YouTube tem maiusculas)
 const pastaPublicada = (id) => id.toLowerCase();

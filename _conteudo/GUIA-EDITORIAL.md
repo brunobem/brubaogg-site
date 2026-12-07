@@ -128,10 +128,11 @@ Cada matéria tem a **própria pasta** (`_conteudo/materias/<tipo>/<ID>/`, ao la
 | Tipo | Regra | `img-1` | `img-2` | `img-3` |
 |---|---|---|---|---|
 | **Notícia** (`noticias`, inclui GTA 6) | uma imagem por parágrafo | depois do 1º parágrafo | depois do 2º | depois do 3º |
-| **Review** (`reviews`) | **uma imagem a cada dois parágrafos** | depois do 2º parágrafo | depois do 4º | depois do 6º |
+| **Review** (`reviews`) | **as imagens se espalham pelo texto inteiro** | depois do 1º parágrafo | perto de 1/3 do texto | perto de 2/3 do texto |
 | **Lançamento** (`lancamentos`) | uma imagem por parágrafo (cada parágrafo é um jogo) | depois do 1º jogo | depois do 2º | depois do 3º |
 
-- A imagem que cairia **depois do último parágrafo** (número alto demais para o texto) aparece depois do último. Não precisa preencher todas as posições: a que não existe como arquivo simplesmente não aparece.
+- Na **review** o número só dá a **ordem**: a posição depende de quantos parágrafos e imagens há (nenhuma fica depois do último parágrafo nem duas seguidas).
+- Na notícia e no lançamento, a imagem que cairia **depois do último parágrafo** (número alto demais para o texto) aparece depois do último. Não precisa preencher todas as posições: a que não existe como arquivo simplesmente não aparece.
 - **Exemplos de nome:** review: `img-1_ign.com.br.jpg`, `img-2_techtudo.com.br.jpg`; lançamento: `img-1_arkade.com.br.jpg` (o jogo do 1º parágrafo), `img-2_savestate.com.br.jpg` (o do 2º). Notícia: `img-1_arkade.com.br.jpg`, `img-2_techtudo.com.br.jpg`.
 - **Lançamento com imagens (os indies do mês, um jogo por bloco) — REGRA DE ESTRUTURA:**
   1. **Introdução** (item 1 do `corpo`, **sem imagem**): 2 a 4 frases, **até ~90 palavras**, com o contexto do mês (quantos jogos, a ordem, o que eu considero indie, o que entrou ou saiu da lista). **Não fala de nenhum jogo em particular.** Fica **centralizada** na página.
@@ -141,7 +142,7 @@ Cada matéria tem a **própria pasta** (`_conteudo/materias/<tipo>/<ID>/`, ao la
   5. **Fechamento** (último item do `corpo`, **sem imagem**): 1 a 3 frases, **centralizado**, **conclusivo**. Aqui **pode e deve haver pergunta ao público** ("Qual desses você vai jogar primeiro?", "Faltou algum jogo na lista?"). Evite "neste vídeo". Se o fechamento tiver 2 trechos, separe com linha em branco.
   6. **Tamanho total:** não há teto rígido. A lista de 21 jogos tem ~1.400 palavras. O que precisa continuar leve é **cada parágrafo** (a introdução e o fechamento curtos; cada jogo no tamanho do item 3).
   7. Item **sem imagem** no meio da lista (por exemplo, um aviso) fica centralizado, como a introdução e o fechamento.
-- A regra mora em `PARAGRAFOS_POR_IMAGEM` (`_ferramentas/gerador/imagens.mjs`); tipo que não está lá usa 1.
+- A regra mora em `posicoesDasImagens` (`_ferramentas/gerador/imagens.mjs`).
 
 - O nome é **`img-<posição>_<site da fonte>.<jpg, png ou webp>`**. O site da fonte é o domínio (`arkade.com.br`, `techtudo.globo.com`), em qualquer caixa: o site lê tudo em minúsculas.
 - **A fonte sai do nome do arquivo.** Embaixo da imagem aparece "Imagem: arkade.com.br". Se esse site for o de uma das `fontes` da matéria, a legenda vira link para o texto dela; se não for, aparece só o nome.

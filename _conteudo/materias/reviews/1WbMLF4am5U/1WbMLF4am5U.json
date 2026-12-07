@@ -3,7 +3,7 @@
   "categoria": "reviews",
   "publicado": "2024-12-11",
   "titulo": "Astro's Playroom vale a pena? Minha nota é 5",
-  "resumo": "Voltei ao PS5 para platinar Astro's Playroom, plataforma curta que vem no console. Acho bem feito e divertido, mas dou nota 5: não é o meu gênero.",
+  "resumo": "Dou nota 5 a Astro's Playroom: plataforma curta, bem feita e divertida, que vem no PS5, mas de um gênero que não é o meu.",
   "tags": [
     "Astro's Playroom"
   ],
@@ -30,13 +30,44 @@
     }
   ],
   "corpo": [
-    "Dou nota 5 em 10 a Astro's Playroom, um jogo mediano, até um pouco abaixo disso. O motivo não é a execução: acho o jogo bem feito e divertido para o que se propõe, mas não gosto tanto de jogos de plataforma.",
-    "Voltei ao PlayStation 5 depois de um tempo sem ligar o console, motivado por um amigo que comprou o aparelho e por uma vontade nova de platinar jogos. Astro's Playroom foi o primeiro da lista. Eu já tinha jogado de 30 a 40 minutos tempos atrás e largado, porque queria jogar outros títulos, como The Last of Us e jogos de PlayStation 4.",
-    "Não há história no jogo. No lugar dela, aparecem homenagens à PlayStation: robozinhos vestidos como personagens e referências a franquias, como Kratos e Atreus dentro de um barco.",
-    "A jogabilidade é de plataforma simples. O personagem pula, quase plana com um propulsor no pé e gira batendo com o quadrado, e os controles praticamente se resumem a isso. Em trechos pontuais, aparecem uma metralhadora que atira bolinhas e um arco. Um dos troféus exige bloquear com uma flecha o projétil disparado por um inimigo, e achei difícil fazer isso sem consultar guia. As ideias de cada recurso, na minha avaliação, são bem legais.",
-    "O visual é de plataforma, nada realista, mas bonitinho, com cara de desenhado e construído. O jogo tem quatro cenários e termina com uma luta de chefe. Dá no máximo quatro horas para platinar, e menos que isso para só zerar.",
-    "Quem curte plataforma vai achar o jogo muito bem feito. Eu mesmo não gosto muito desse tipo de jogo, e é por isso que a nota ficou em 5.",
-    "Astro's Playroom foi lançado em 12 de novembro de 2020, junto com o PlayStation 5, e vem instalado no console. É um jogo gratuito da Sony feito para mostrar os recursos do controle DualSense, como a resposta tátil.",
-    "No fim das contas, vejo em Astro's Playroom um jogo que cumpre o que promete, mas não foi feito para o meu gosto. Minha ideia era seguir para a platina e os troféus."
-  ]
+    "Dou nota 5 em 10 a Astro's Playroom, um jogo mediano para mim, até um pouquinho menos que isso. O motivo não é a execução: acho que ele é bem feito e divertido para o que se propõe, só que eu não gosto tanto de jogos de plataforma.",
+    "Voltei ao PlayStation 5 depois de um tempinho sem ligar o console. Um amigo comprou o aparelho recentemente, e isso me motivou. Também fui mordido pelo bichinho da platina e resolvi começar a platinar outros jogos. Astro's Playroom foi o primeiro que fiz, e foi bem simples.",
+    "Não era o meu primeiro contato com ele. Lá atrás eu tinha jogado uns 30 ou 40 minutos e largado. Fazia muito tempo que eu não tinha um PlayStation, e o que eu queria mesmo era jogar outras coisas, como The Last of Us e jogos de PlayStation 4.",
+    "Astro's Playroom foi lançado em 12 de novembro de 2020, junto com o PlayStation 5, e vem instalado no console. É um jogo gratuito da Sony feito para mostrar os recursos do controle DualSense, como a resposta tátil. Nesta volta, o uso que o jogo faz do controle me surpreendeu.",
+    "História, esse jogo não tem. O que ele tem no lugar são easter eggs, vamos chamar assim: bonequinhos e objetos que homenageiam a PlayStation, com os robozinhos vestidos como personagens.",
+    "Você vai encontrando uma galera pelo caminho, como o Kratos e o Atreus dentro de um barco. Para mim, explorar atrás dessas referências e das mecânicas escondidas valeu a pena.",
+    "A jogabilidade é de plataforma e é legalzinha. O personagem pula e quase plana, porque tem um propulsor no pé, tipo um laser. O quadrado serve para bater e, segurando o botão, ele gira. Os controles se resumem praticamente a isso, sem precisar de muito mais.",
+    "A variação aparece em momentos pontuais. Em um dos mapas, e só por um pedacinho dele, você pega uma metralhadora que atira bolinhas. Em outra parte aparece um arco. As ideias que usaram para aproveitar cada recurso são bem legais, e achei bem bacana a forma como entram no jogo.",
+    "O arco também vale um troféu, e esse eu achei bem difícil de fazer do nada, sem sair consultando guia. Um bichinho dispara um projétil em você, e a ideia é bloquear com uma flecha: acertar o projétil que está vindo na sua direção. Fazendo isso, o troféu é seu.",
+    "Nos gráficos, não espere nada realista. É visual de jogo de plataforma, tudo bem bonitinho, com cara de desenhado e construído. Ficou bacana e combina com a proposta.",
+    "O tamanho do jogo é de quatro cenários, mais algumas coisinhas e, no fim, uma luta de chefe. Para platinar são no máximo quatro horas. Se a intenção for só zerar, dá para terminar em menos tempo ainda. Gravei a gameplay toda, platinando e pegando os troféus.",
+    "Quem curte plataforma vai encontrar um jogo muito bem feito, curto e divertidinho. A minha nota leva em conta a experiência que eu tive e o meu gosto: não é o tipo de jogo que me prende, e por isso ele fica no 5, mesmo cumprindo bem o que promete."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "De volta ao PS5"
+    },
+    {
+      "antes": 4,
+      "texto": "Um jogo que vem no console"
+    },
+    {
+      "antes": 5,
+      "texto": "Homenagens no lugar da história"
+    },
+    {
+      "antes": 7,
+      "texto": "Jogabilidade simples"
+    },
+    {
+      "antes": 10,
+      "texto": "Visual e duração"
+    },
+    {
+      "antes": 12,
+      "texto": "Para quem é"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

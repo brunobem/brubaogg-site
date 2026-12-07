@@ -28,18 +28,40 @@
     }
   ],
   "subtitulos": [
-    { "antes": 2, "texto": "A trama em Dharma" },
-    { "antes": 4, "texto": "Personagens e gráficos" },
-    { "antes": 6, "texto": "Jogabilidade e nota" }
+    {
+      "antes": 2,
+      "texto": "Dharma depois do tirano"
+    },
+    {
+      "antes": 4,
+      "texto": "Mais história, mais personagens"
+    },
+    {
+      "antes": 6,
+      "texto": "Gráficos e neon"
+    },
+    {
+      "antes": 8,
+      "texto": "Por que a gameplay ficou pesada"
+    },
+    {
+      "antes": 11,
+      "texto": "Nota e um possível terceiro"
+    }
   ],
   "corpo": [
-    "Dou nota 6 em 10 a Ghostrunner 2. Eu já tinha gostado do primeiro jogo pelo frenesi de videogame puro e senti que a sequência perdeu isso: ficou mais pesada, mais lenta e mais linear. Para mim, o jogo tentou ficar maior e não focou em ampliar o que o primeiro tinha de melhor.",
-    "A trama se passa em Dharma, uma cidade dentro de uma torre, num futuro distópico em que a humanidade já colonizou outros planetas e guerras destruíram a estrutura da Terra. Depois de derrubar o tirano no primeiro jogo, o protagonista, um ghostrunner, mistura de androide e humano, e assassino ninja futurista com katana, se vê no meio de grupos que disputam o poder; ele faz parte de um mais rebelde.",
-    "Outros ghostrunners, chamados de azuras, também acordam com a queda do tirano. A perda de memória do protagonista serve de justificativa para o jogador ter perdido as habilidades do primeiro jogo.",
-    "Desta vez, os desenvolvedores quiseram dar mais background aos personagens, em especial aos NPCs que ajudam o jogador e aos quatro vilões. Não gostei tanto dessa expansão: para mim, o jogo tentou fazer várias coisas e esqueceu o que era o Ghostrunner.",
-    "Os gráficos evoluíram: a cidade e a estrutura de neon estão mais bonitas e lisas. Em uma parte do jogo, fora de Dharma, o ambiente é mais desolado e, na minha visão, menos bonito, como se tivessem apenas jogado blocos na tela.",
-    "A jogabilidade tenta emular o frenesi do original, com parkour e a maioria dos inimigos, menos os chefes, morrendo em um golpe, assim como o jogador. Senti o personagem mais pesado e mais lento, com menos corrida, e os objetivos mais devagar. Agora é possível aparar golpes e há mais formas de se defender, o que reduz a necessidade de acrobacias que deixavam o primeiro tão rápido e frenético. Os caminhos parecem mais lineares.",
-    "Por isso a nota fica em 6, abaixo da que dei ao primeiro. Se sair um terceiro jogo, vou dar uma chance também, porque sempre existe a possibilidade de os desenvolvedores voltarem a pensar no que fez o primeiro funcionar.",
+    "Ghostrunner 2 fica com 6 em 10 porque perdeu justamente o que me ganhou no primeiro: o frenesi. A sequência me pareceu mais pesada, mais lenta e mais linear. Já contei aqui minha experiência com o primeiro jogo, e a comparação com ele é inevitável.",
+    "Para quem não conhece, é um futuro distópico, numa sociedade muito evoluída. A história ainda se passa na Terra, mas a população já colonizou outros planetas, e guerras dizimaram a estrutura daqui. Tudo acontece em Dharma, uma cidade que é uma torre. No primeiro jogo você tira um tirano do poder e espera que tudo fique em paz, só que não é bem assim: vários grupos passam a disputar o comando, uns mais agressivos, outros mais autoritários.",
+    "O protagonista é um Ghostrunner, um androide misturado com humano, uma espécie de assassino ninja futurista com uma katana muito foda. Ele faz parte de um grupo mais rebelde, que vem conseguindo conquistar Dharma, até aparecerem outros como ele. A queda do tirano fez com que outros runners acordassem, chamados de azuras, e são eles que movem a trama. A falta de memória que vem do primeiro jogo serve de justificativa para você ter perdido as habilidades.",
+    "Se o primeiro era muito mais gameplay, aqui os desenvolvedores quiseram focar na história e dar mais contexto, principalmente aos NPCs que ajudam você. Tem até uma parte em que você entra numa sala, vê todos eles e pode interagir. É uma tentativa clara de expandir o jogo.",
+    "Não gostei tanto disso. Senti que tentaram dar muito passado aos vilões, que são quatro, e fazer várias coisas ao mesmo tempo, enquanto esqueciam o que era Ghostrunner.",
+    "Nos gráficos houve evolução, como era de esperar com o tempo e as novas tecnologias. A cidade foi muito bem expandida, e a estrutura de neon, enquanto você pula de um lado para o outro, está muito mais bonita e mais lisa.",
+    "A exceção é um trecho em que você sai de Dharma e vai para um ambiente mais desolado. Ali o visual não me agradou: parece que só jogaram blocos e coisas na tela. Dentro da cidade, tomada de neon, tudo faz mais sentido, inclusive para os seus movimentos.",
+    "O jogo tenta trazer de volta o frenesi do original: correr, fazer parkour e matar. A maioria dos inimigos, tirando os chefes, morre com um golpe, e você também. Por isso é preciso traçar no mapa um caminho para chegar em cada um. Quando você morre, ele te recoloca rápido para uma nova tentativa, para a repetição não pesar.",
+    "Mesmo assim, senti o personagem mais pesado e mais lento, com menos corrida, e os objetivos também ficaram mais devagar. As habilidades têm parte nisso. Agora você consegue aparar golpes e tem mais formas de se defender, sem depender tanto das acrobacias que deixavam o primeiro tão rápido quando você precisava delas.",
+    "Para mim, essa mudança foi ruim. Existem vários caminhos possíveis, mas a sensação é de um jogo mais linear. E aqui é percepção minha mesmo: quiseram deixar tudo muito maior e não se preocuparam tanto em aumentar os pontos positivos do primeiro.",
+    "Minha nota é 6, abaixo da que dei ao primeiro Ghostrunner. O que tinha me deixado empolgado era ser frenético, ser videogame, e dessa vez não fiquei assim. Se sair um terceiro, vou dar uma chance, porque sempre existe a possibilidade de repensarem o que aconteceu no primeiro.",
     "Ghostrunner 2 foi lançado em 26 de outubro de 2023, da One More Level, e concorreu a Melhor Jogo de Ação no The Game Awards 2023, prêmio que ficou com Armored Core 6. Em 26 de dezembro de 2024, foi um dos jogos gratuitos da Epic Games Store."
-  ]
+  ],
+  "atualizado": "2026-12-07"
 }

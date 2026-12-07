@@ -3,7 +3,7 @@
   "categoria": "reviews",
   "publicado": "2024-12-02",
   "titulo": "Black Myth: Wukong vale a pena? Minha nota é 9",
-  "resumo": "Dou nota 9 a Black Myth: Wukong: não inova, mas reaproveita bem God of War e Elden Ring e tem gráficos absurdos.",
+  "resumo": "Dou nota 9 a Black Myth: Wukong: não inova, mas junta muito bem ação linear e exploração, com gráficos absurdos e sensação de épico.",
   "tags": [
     "Black Myth: Wukong"
   ],
@@ -32,17 +32,39 @@
     }
   ],
   "subtitulos": [
-    { "antes": 2, "texto": "Campanha e exploração" },
-    { "antes": 4, "texto": "Gráficos e defeitos" },
-    { "antes": 5, "texto": "Indicação ao Jogo do Ano" }
+    {
+      "antes": 3,
+      "texto": "Seguindo a trilha principal"
+    },
+    {
+      "antes": 5,
+      "texto": "Quando se resolve explorar"
+    },
+    {
+      "antes": 7,
+      "texto": "Gráficos e defeitos"
+    },
+    {
+      "antes": 9,
+      "texto": "Jogo do Ano de 2024"
+    },
+    {
+      "antes": 11,
+      "texto": "Ficha do jogo"
+    }
   ],
   "corpo": [
-    "Dou nota 9 em 10 a Black Myth: Wukong. Faço questão de dizer que não é uma review técnica, e sim a visão de quem estava jogando videogame, e que o jogo não é inovador: reaproveita muita coisa que já existe, num sentido muito bom. Para mim, um 10 pediria mais inovação, e ele tem só uma pintadinha dela.",
-    "Quem segue a história do jeito que o jogo conduz, sem olhar para os lados, encontra uma trilha linear, com pouca informação na tela e uma jogabilidade de esmagar botão que eu comparo à de God of War. O jogo vai contando uma historinha, entre fábulas, e a experiência é legal para quem só quer isso. Os cenários enormes e os momentos épicos ajudam a dar escala.",
-    "Para quem quer olhar para os lados, o jogo tem outra cara. As missões secundárias explicam, por exemplo, por que um personagem na areia enlouqueceu ou por que há um tigre no meio do sangue, e isso ajuda também na jogabilidade. Nesses momentos, senti um pouco de Souls-like e o mesmo feeling de Elden Ring. Para mim, o jogo pega grandes estruturas de jogos que fizeram sucesso e junta tudo; quem explora tudo ainda chega a um final diferente.",
-    "Os gráficos são absurdos. Há uma sensação de enormidade, de épico, de pertencer a um mito, embora às vezes algo pareça pequeno para a situação. O jogo tem problemas, como todo mundo já sabe, e cito as paredes invisíveis: eu batia a cabeça nelas ao explorar, mas elas não me incomodaram. Concordo que é um defeito para quem se incomodou, mas para mim foi tranquilo.",
-    "Achei super merecido o jogo concorrer ao Jogo do Ano de 2024 no The Game Awards. Lembro que seria ruim ver vencer um jogo de baralho, uma DLC ou remakes, entre os indicados, porque isso mandaria aos executivos a mensagem de investir só em remakes. Mas não é por isso que torço pelo jogo, e sim porque tive uma experiência muito boa jogando.",
-    "Black Myth: Wukong é um jogo de ação da Game Science, baseado no romance chinês Jornada ao Oeste, lançado em 20 de agosto de 2024 para PlayStation 5 e PC. No The Game Awards 2024, concorreu a Jogo do Ano com Astro Bot, Balatro, Elden Ring: Shadow of the Erdtree, Final Fantasy VII Rebirth e Metaphor: ReFantazio. O prêmio ficou com Astro Bot, em 12 de dezembro de 2024.",
-    "No fim das contas, considero Black Myth: Wukong uma experiência muito boa: ação linear e épica, com gráficos absurdos, que não inova, mas reúne bem o que deu certo em outros títulos."
-  ]
+    "Dou nota 9 em 10 a Black Myth: Wukong porque ele faz muito bem o que se propõe a fazer: não inova, mas reaproveita o que já existe num sentido muito bom e entrega gráficos absurdos. Para ser um 10, faltou algo a mais em inovação, que ele tem só em uma pintadinha.",
+    "Não trato este texto como uma review técnica. É só um gordinho jogando videogame e contando o que sentiu, passando por três pontos: gameplay, história e gráficos. Comecei a jogar depois do dia a dia de trabalho, e a gameplay completa está no meu outro canal. É uma ação com mitologia chinesa ao fundo que me prendeu bastante.",
+    "Se você segue a história do jeito que o jogo mostra, sem olhar para os lados nem explorar muito, ele não enche a tela de informações: vai te conduzindo por uma trilha. A gameplay vira de esmagar botão, em uma linearidade que a gente já viu em outros lugares, como em God of War.",
+    "Não estou dizendo que God of War é só esmagar botão. A semelhança que vejo está na forma de conduzir: o jogo conta a sua historinha, com fábulas, e coloca momentos épicos em que aparece alguma coisa enorme na tela. Para quem só quer isso, é uma experiência muito boa. Nos dias em que eu estava cansado e queria apenas seguir, a sensação era essa.",
+    "Mas, se você começa a olhar para os lados e a querer entender o que está acontecendo, o jogo mostra outro lado. Quem é aquele cara na areia? Por que ele ficou maluco? Por que há um tigre no meio de todo aquele sangue? As missões secundárias explicam o motivo, e isso também ajuda na gameplay.",
+    "Quando eu estava mais disposto a explorar e entender a história, tive um pouco daquele feeling de Souls-like, de Elden Ring. Para mim, o jogo pega grandes estruturas que fizeram sucesso, não necessariamente se baseando só nesses dois, e consegue juntar tudo na mesma experiência. E explorar tem peso: quem vai atrás de tudo sai do caminho imposto e consegue até um final diferente, que não vou detalhar.",
+    "Os gráficos são absurdos. O jogo passa uma sensação de enormidade, de épico, de que você pertence a algum mito. Em outros momentos, você se sente pequeno diante da situação como um todo. É muito bom.",
+    "O jogo tem os seus problemas, e todo mundo já sabe. As paredes invisíveis são o exemplo: eu explorava e batia a cabeça nelas, mas não me incomodou mesmo. Teve gente que se incomodou, e concordo que é um defeito, só que para mim foi tranquilo.",
+    "Para mim, faz super sentido Black Myth: Wukong concorrer ao Jogo do Ano de 2024 no The Game Awards, e acharia super merecido se ganhasse. Também seria complicado ver um jogo de baralho, uma DLC ou remakes levarem o prêmio, pela mensagem que isso passaria para os próximos anos.",
+    "O meu medo é um executivo engravatado, que não entende de videogame, olhar para isso, concluir que é assim que a galera gosta e investir para sempre em remakes. Ainda assim, não é por esse motivo que eu torço pelo jogo, e sim porque tive uma sensação e uma experiência muito boas jogando.",
+    "Black Myth: Wukong é um jogo de ação da Game Science, baseado no romance chinês Jornada ao Oeste, lançado em 20 de agosto de 2024 para PlayStation 5 e PC. No The Game Awards 2024, concorreu a Jogo do Ano com Astro Bot, Balatro, Elden Ring: Shadow of the Erdtree, Final Fantasy VII Rebirth e Metaphor: ReFantazio. O prêmio ficou com Astro Bot, em 12 de dezembro de 2024."
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -689,7 +689,7 @@ function capaDoPlayer(ctx, m) {
 // o subtitulo so nomeia o que os paragrafos seguintes ja dizem. O contrato (contrato.mjs) confere o formato.
 const subtituloAntes = (m, n) => { const s = (m.subtitulos ?? []).find((x) => x?.antes === n); return s ? `        <h2 class="art-sub">${esc(s.texto)}</h2>` : null; };
 // Os paragrafos do texto, com as imagens (img-N_<site da fonte>.jpg) entre eles. Depois de qual paragrafo entra cada uma: posicoesDasImagens (imagens.mjs): em geral a img-N
-// depois do paragrafo N (2N na review); na noticia longa elas se espalham pelo texto. Sem arquivo, nao aparece nada.
+// depois do paragrafo N; na review e na noticia longa elas se espalham pelo texto inteiro. Sem arquivo, nao aparece nada.
 function corpoComImagens(ctx, m, pasta, anuncioNoMeio = false) {
   const reg = ctx.imagens?.get(m.id);
   const fotos = [...(reg?.fotos ?? [])].sort((a, b) => a[0] - b[0]);

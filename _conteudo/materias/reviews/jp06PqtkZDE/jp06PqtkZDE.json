@@ -3,7 +3,7 @@
   "categoria": "reviews",
   "publicado": "2025-12-17",
   "titulo": "Battlefield 6, campanha: vale a pena? Minha nota é 7",
-  "resumo": "Joguei a campanha de Battlefield 6 no PS5: 6 horas, polida, mas batida. Dou nota 7 e não recomendo comprar o jogo só por ela.",
+  "resumo": "Dou nota 7 à campanha de Battlefield 6: cerca de 6 horas, polida e batida. Vale para quem já tem o jogo, não para comprar só por ela.",
   "tags": [
     "Battlefield 6"
   ],
@@ -27,18 +27,44 @@
     }
   ],
   "subtitulos": [
-    { "antes": 2, "texto": "A história da campanha" },
-    { "antes": 4, "texto": "Gráficos e preço" },
-    { "antes": 6, "texto": "Para quem é a nota 7" }
+    {
+      "antes": 2,
+      "texto": "Por que fui para a campanha"
+    },
+    {
+      "antes": 4,
+      "texto": "A história"
+    },
+    {
+      "antes": 6,
+      "texto": "Jogabilidade"
+    },
+    {
+      "antes": 8,
+      "texto": "Gráficos e polimento"
+    },
+    {
+      "antes": 10,
+      "texto": "Preço: vale a pena?"
+    },
+    {
+      "antes": 12,
+      "texto": "Ficha do jogo"
+    }
   ],
   "corpo": [
-    "Dou nota 7 em 10 à campanha de Battlefield 6, que joguei por cerca de seis horas no PlayStation 5. Não sou fã de Battlefield nem de Call of Duty e não jogo multiplayer, e queria um jogo diferente das plataformas e dos soulslikes que costumo jogar, já que ando jogando muito CS. A campanha é extremamente curta, mas bem feita.",
-    "A história acompanha missões de uma equipe que não aparece no mapa, sempre com a prerrogativa de salvar os Estados Unidos. Para mim, é extremamente óbvia e segue a mesma ideia e estrutura das campanhas de Battlefield e de Call of Duty, mas isso não quer dizer que seja ruim. As primeiras missões são bem legais, como a primeira, em que o jogador e seus parceiros enfrentam uma incursão, e a ação o tempo todo na tela dá uma certa emoção.",
-    "A jogabilidade é a padrão de FPS em primeira pessoa: o quadrado recarrega, o R2 atira, e há mira e pulo. Dependendo da missão, o jogador usa gadgets, como visão noturna, e dirige carro, quadriciclo e tanque. Existem personagens de tipos diferentes que habilitam funções distintas, como um mais focado em tecnologia, com drone. É batido e repetitivo, mas muito bem feito.",
-    "Os gráficos são o que sempre se atualiza. Os personagens ainda são um pouco bonecões, sem o nível de detalhe de empresas como a Rockstar, mas o jogo tem montanhas e cenários lindos, física coerente quando se atira, boa textura e bom polimento. Não é inovador, mas faz sentido jogar a campanha.",
-    "O ponto que pesa é o custo. Como um Call of Duty, o jogo sai quase todo ano por cerca de R$ 300, e a galera compra para o multiplayer. Tenho o jogo por uma conta compartilhada com o meu cunhado, que gosta de jogar com os amigos, e resolvi aproveitar para jogar a campanha. Para mim, comprar o jogo só pela campanha não vale a pena de jeito nenhum.",
-    "A nota 7 vale para quem está na mesma linha que eu, de querer um joguinho para passar o tempo, sem se prender. Defino o jogo como extremamente polido e bem feito, replicando os clichês do gênero.",
-    "Battlefield 6 foi lançado em 10 de outubro de 2025 para PlayStation 5, Xbox Series X|S e PC, pela EA. Na campanha, que dura cerca de seis horas, o conflito é entre a Pax Armata, uma empresa militar privada, e a Otan.",
-    "No fim das contas, dou nota 7 à campanha de Battlefield 6, bem feita e batida, mas não acho que valha comprar o jogo só por ela."
-  ]
+    "Dou nota 7 em 10 à campanha de Battlefield 6 porque ela repete todos os clichês desse tipo de jogo, mas faz isso muito bem, com bastante polimento. Joguei no PlayStation 5, em umas seis horinhas, e é uma campanha extremamente curta.",
+    "Cheguei até ela porque queria sair um pouco do que costumo jogar, como jogos de plataforma e soulslikes, e experimentar algo diferente. Como ando jogando muito CS, pensei: por que não jogar o modo campanha do BF6? A gameplay completa está no meu canal secundário, o BRUBAOFGP, onde faço as lives.",
+    "Vale deixar claro de onde vem a minha opinião. Não sou fã de Battlefield nem de Call of Duty, não jogo o multiplayer deles e Battle Royale também não é algo que me prende. Sou mais do CS. Entrei na campanha como quem procura um joguinho para passar o tempo.",
+    "A história acompanha missões de uma equipe que não aparece no mapa, sempre com a prerrogativa de salvar os Estados Unidos da América. Sem entrar em spoiler, é uma trama extremamente óbvia. As campanhas de Battlefield, e as do próprio Call of Duty, costumam girar em torno da mesma ideia e da mesma estrutura.",
+    "Isso não quer dizer que seja ruim. As primeiras missões são bem legais, como a primeira, em que você e seus parceiros enfrentam uma incursão de inimigos, e dá uma certa emocionada. A ação o tempo todo na tela, contando a história, é algo repetitivo, mas bem feito aqui. Não é inovador nem exige esforço para entender o que está acontecendo, mas é legal.",
+    "A jogabilidade é a padrão de FPS em primeira pessoa e segue a mesma lógica da história. No controle, o quadrado recarrega, o R2 atira, você abre a mira, pula, e é isso: porrada, tiro e bomba.",
+    "O que varia são as situações. Dependendo da missão, é preciso usar gadgets, como a visão noturna, e dirigir carro, quadriciclo ou tanque. Também se joga com tipos diferentes de personagem, cada um com funções próprias, como um mais focado em tecnologia, que tem um drone. Tudo isso é extremamente batido e repetitivo, mas muito bem feito, e no fim a gameplay é muito boa.",
+    "Os gráficos, esses sim, vêm sempre se atualizando. Você chega em um mapa e vê montanhas e cenas lindas, que causam impacto. Os personagens, por outro lado, ainda são um pouco bonecões. Não é aquele nível de definição de empresas como a Rockstar, em que dá para ver os poros, e é difícil esperar isso aqui.",
+    "Também não é ruim. Existe uma física coerente quando você atira, as movimentações fazem sentido, a textura é legal e o polimento está bom. Não há nada de inovador, mas o conjunto é bem feitinho, e faz sentido jogar a campanha.",
+    "O que pesa é o custo. O jogo é vendido quase todo ano, como um Call of Duty da vida, e sempre vem por R$ 300. A galera compra para jogar o multiplayer. No meu caso, tenho acesso por uma conta compartilhada com o meu cunhado, que gosta de jogar com os amigos, e aproveitei para pegar a campanha.",
+    "Nessa situação, em que o jogo já está ali, vale super a pena. Agora, comprar Battlefield 6 só para jogar o modo campanha, nem a pau: não vale. Se você é como eu e quer apenas passar o tempo, sem ficar preso no jogo o tempo todo, acho que o 7 em 10 está de bom tamanho.",
+    "Battlefield 6 foi lançado em 10 de outubro de 2025 para PlayStation 5, Xbox Series X|S e PC, pela EA. Na campanha, o conflito é entre a Pax Armata, uma empresa militar privada, e a Otan."
+  ],
+  "atualizado": "2026-12-07"
 }

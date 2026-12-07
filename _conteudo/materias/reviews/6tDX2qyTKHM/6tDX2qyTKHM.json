@@ -3,7 +3,7 @@
   "categoria": "reviews",
   "publicado": "2024-12-25",
   "titulo": "Kena: Bridge of Spirits vale a pena? Minha nota é 7",
-  "resumo": "Zerei Kena: Bridge of Spirits em cerca de 10 horas. Elogio o visual e o parry, sinto falta de mais história da protagonista e dou nota 7.",
+  "resumo": "Zerei Kena: Bridge of Spirits em cerca de 10 horas. Gostei do visual e do parry, senti falta de mais história da protagonista e dou nota 7.",
   "tags": [
     "Kena: Bridge of Spirits"
   ],
@@ -29,20 +29,41 @@
     }
   ],
   "subtitulos": [
-    { "antes": 2, "texto": "O visual" },
-    { "antes": 3, "texto": "Kena e as histórias dos espíritos" },
-    { "antes": 5, "texto": "Jogabilidade e ponto fraco" },
-    { "antes": 8, "texto": "Lançamento e plataformas" }
+    {
+      "antes": 2,
+      "texto": "Gráficos e ambientação"
+    },
+    {
+      "antes": 4,
+      "texto": "Kena e os espíritos"
+    },
+    {
+      "antes": 7,
+      "texto": "Jogabilidade e dificuldade"
+    },
+    {
+      "antes": 10,
+      "texto": "O que faltou"
+    },
+    {
+      "antes": 12,
+      "texto": "Lançamento e veredito"
+    }
   ],
   "corpo": [
-    "Dou nota 7 em 10 a Kena: Bridge of Spirits. Zerei o jogo em cerca de 10 horas, que passaram rápido demais, e gostei bastante: para mim, é um jogo simples e bonito que só deixou a desejar na história da protagonista, e é por isso que a nota não ficou maior.",
-    "O visual é o ponto mais fácil de elogiar. Descrevo um jogo bem bonito, de temática colorida e traço mais cartunesco, em que detalhes como a madeira da floresta lembram desenho e anime, ao estilo dos desenhos do TV Globinho. A ambientação é boa dentro do que o jogo se propõe e ajuda a amarrar a história com a jogabilidade.",
-    "Kena é uma guia espiritual que perdeu o pai, que também era guia. Pelo nome do jogo, ela é a ponte que leva ao além os espíritos com assuntos mal resolvidos, e a trama gira em torno disso. Pelo caminho, conta com os Rot, pequenas criaturas que ajudam nos puzzles.",
-    "O foco são três histórias de espíritos: a dos meninos, no primeiro capítulo; uma história de amor, no segundo; e a dor de um líder, no terceiro, que também é o chefe final e se cruza com as demais. Um guia ajuda a contar tudo isso, e entrei de cabeça nessas histórias.",
-    "Na jogabilidade, a ideia é bater e esmagar botão, com um pouco de dificuldade. Joguei no modo normal, que considero um normal de verdade, o padrão pensado pelo desenvolvedor, e não um normal facilitado. Morri duas ou três vezes em dois chefes e senti dificuldade quando ainda não tinha pegado algum item ou arma. Kena tem bastão, arco, bomba e um escudo, que serve para se proteger ou para aparar e causar dano mais crítico. Para mim, o parry é legal e não é difícil.",
-    "O ponto fraco, para mim, é a própria Kena. Senti falta de aprofundar quem ela é e quem é o pai, que o jogador nem chega a ver, e fiquei com um gostinho de quero mais: com mais tempo, a história dela poderia se cruzar melhor com a dos espíritos. Depois ponderei que talvez seja proposital, já que ela é a ponte e está ali para assistir às histórias dos outros, e acho isso bom.",
-    "Entre os jogos de proposta parecida que joguei pouco antes, como Escudeiro Valente e Astro's Playroom, Kena é o melhor, na minha opinião.",
+    "Dou nota 7 em 10 a Kena: Bridge of Spirits. É um jogo simples, bonito e de que gostei de verdade, mas algumas coisas poderiam ser melhores, principalmente a história da protagonista, e por isso a nota não ficou maior. Escrevo logo depois de zerar, com tudo bem fresco na memória. Foram umas 10 horas que passaram muito rápido.",
+    "Começo pelos gráficos, a parte mais fácil de falar. É um joguinho bem bonito, com uma temática colorida e, em algumas coisas, mais cartunesca. Andando pela floresta, há detalhes, como o da madeira, que parecem anime, aquele desenho que você assistia na TV Globinho. Para o que o jogo se propõe, ficou bem legal.",
+    "A ambientação também faz sentido com o tema. A história fala de espíritos e de passagem para o além, o visual acompanha essa ideia, e isso acaba amarrando um pouco com a jogabilidade.",
+    "Kena é uma guia espiritual que perdeu o pai, que também era guia. O nome do jogo fala em ponte, e é isso que ela faz: ajuda a passar para o além os espíritos que ainda têm assuntos mal resolvidos. A história toda se baseia nisso. No caminho, os Rot, pequenas criaturas, ajudam nos puzzles.",
+    "O foco são três histórias, que chamo de capítulos. No primeiro, você conhece a dos menininhos; no segundo, uma história de amor; no terceiro, a dor de um líder. Esse último é meio que o chefe final, então a história dele acaba se cruzando com a de todo mundo.",
+    "Há também um guia que vai contando o que aconteceu, e você entra de cabeça nessas histórias. Mesmo sem um grande mergulho na protagonista, o jogo consegue colocar você num papel de empatia, pensando na dor de quem está passando por ali.",
+    "Na jogabilidade, é bater e esmagar botão. A Kena usa o bastão para bater, tem um arco, ganha uma bomba e conta com um escudo. Com ele, você pode só se proteger ou fazer o parry, aparando o golpe para causar um dano mais crítico no inimigo.",
+    "Achei isso muito legal, e o parry deste jogo não é difícil. Existem até inimigos em que você precisa aparar para conseguir matar, mas é bem tranquilo.",
+    "Tem um pouco de dificuldade. Passei mal em dois chefes e morri umas duas ou três vezes, no máximo. Joguei no modo normal, e acredito que aqui é um normal de verdade, o padrão que o desenvolvedor pensou, e não aquele normal facilitado que se vê muito em outros jogos. Em alguns momentos o aperto vem porque você ainda não pegou algum item ou alguma arma para ela.",
+    "Senti que o jogo não dá muita profundidade à personagem que você controla. Ela tem um passado simples, ligado ao pai, e para por aí. Eu queria entender mais quem ela é e quem era ele, que você nem chega a ver, para simpatizar com a dor dela e deixar o jogo ainda mais envolvente. Fiquei com um gostinho de quero mais.",
+    "Pensando melhor, talvez os desenvolvedores não tenham aprofundado a história dela justamente porque ela é a ponte. Ela não precisa ser a protagonista da história: está ali para assistir às histórias dos outros. E acho isso bom.",
     "Kena: Bridge of Spirits é um jogo de ação e aventura em terceira pessoa da Ember Lab. Foi lançado em 21 de setembro de 2021 para PlayStation 4, PlayStation 5 e PC, inicialmente pela Epic Games Store. Chegou à Steam em 27 de setembro de 2022 e ao Xbox em agosto de 2024.",
-    "No fim das contas, vejo em Kena um jogo legal, bonito e bem-feito, que vale pelo visual e pelas histórias dos espíritos, e que só deixou a desejar na profundidade da protagonista."
-  ]
+    "No fim das contas, gostei bastante. Dentro do segmento e do que propõe, é um jogo legal. Entre os desse estilo que joguei pouco antes, como Escudeiro Valente e Astro's Playroom, para mim Kena é o melhor."
+  ],
+  "atualizado": "2026-12-07"
 }

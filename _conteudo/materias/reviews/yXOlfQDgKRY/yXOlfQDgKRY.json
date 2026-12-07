@@ -3,7 +3,7 @@
   "categoria": "reviews",
   "publicado": "2026-03-26",
   "titulo": "A.I.L.A vale a pena? Minha nota é 7",
-  "resumo": "Joguei A.I.L.A, terror brasileiro da Pulsatrix, e dou nota 7: bonito, com puzzles ótimos e boa premissa, mas combate travado. Custa cerca de R$ 80.",
+  "resumo": "Dou nota 7 a A.I.L.A, terror brasileiro da Pulsatrix: bonito, com puzzles ótimos e boa premissa, mas com combate travado. Recomendo.",
   "tags": [
     "A.I.L.A"
   ],
@@ -31,21 +31,57 @@
     }
   ],
   "subtitulos": [
-    { "antes": 2, "texto": "Samuel e a A.I.L.A" },
-    { "antes": 4, "texto": "Cenários e puzzles" },
-    { "antes": 6, "texto": "Combate travado e preço" },
-    { "antes": 8, "texto": "O estúdio e o lançamento" }
+    {
+      "antes": 2,
+      "texto": "Terror feito no Brasil"
+    },
+    {
+      "antes": 3,
+      "texto": "Samuel e a A.I.L.A"
+    },
+    {
+      "antes": 6,
+      "texto": "Cenários e gráficos"
+    },
+    {
+      "antes": 9,
+      "texto": "Combate em cada fase"
+    },
+    {
+      "antes": 11,
+      "texto": "Puzzles em destaque"
+    },
+    {
+      "antes": 12,
+      "texto": "O combate travado"
+    },
+    {
+      "antes": 14,
+      "texto": "Narrativa e level design"
+    },
+    {
+      "antes": 16,
+      "texto": "Preço, duração e veredito"
+    }
   ],
   "corpo": [
-    "Dou nota 7 em 10 a A.I.L.A. Descrevo o jogo como um terror indie brasileiro da Pulsatrix, com apoio do youtuber MaxMRM, e uma inteligência artificial sádica que tenta assustar o jogador de todas as maneiras. Levei muito susto, inclusive durante a live, e recomendo.",
-    "O protagonista é Samuel, um beta tester de games que vive em 2035 em um apartamento bem tecnológico. Ele recebe de uma empresa uma ferramenta de inteligência artificial generativa, a A.I.L.A, que cria jogos diferentes para cada pessoa com base nos medos e traumas dela, inclusive da família e da infância. Por isso, a história gira em torno do que Samuel viveu.",
-    "A A.I.L.A acaba sendo invasiva e entra até na casa de Samuel, porque quer entendê-lo, que é o objetivo para o qual foi criada. Gostei da premissa, mas senti falta de aprofundamento nas dores de Samuel e queria mais impacto na virada de chave do jogo.",
-    "Os cenários mudam: o jogo começa com um visual pixelado, inspirado em Minecraft, e depois vêm uma sala fechada, uma fase medieval e outra com alienígenas. Tudo roda na Unreal Engine 5, e me surpreendi positivamente com a qualidade dos assets e das texturas em um jogo brasileiro, embora reconheça que o motor gráfico facilitou muita coisa.",
-    "A jogabilidade varia com o cenário. Na sala fechada e na fase medieval, o combate é corpo a corpo, com machado, espada, arco e besta; na parte dos alienígenas, aparece uma arma de fogo, com inspiração em Resident Evil. Os puzzles são o ponto forte: vários são muito bem elaborados, como o das espadas, em que é preciso contar.",
-    "A jogabilidade é o ponto mais baixo. Achei travada, parecida com a dos jogos de ação do fim do PlayStation 3 e começo do PlayStation 4. No corpo a corpo, não há parry nem peso na arma, e no tiro o inimigo parece uma esponja de dano, sem impacto no corpo. Acredito que o estúdio está evoluindo em relação a Fobia.",
-    "Gostei do level design, que faz sentido, e da narrativa, que poderia ser explorada de outras formas. O gráfico é bonito. O jogo custa cerca de R$ 80, em qualquer console e no PC, e dura cerca de 12 horas, e acho o preço bom.",
-    "Para mim, a Pulsatrix, que já fez Fobia, tem um futuro legal: a construção de narrativa já mostrou que tem, e basta encaixar uma jogabilidade melhor. Para um jogo brasileiro, A.I.L.A promete muito.",
-    "A.I.L.A foi lançado em 25 de novembro de 2025 para PlayStation 5, Xbox Series X|S e PC, com publicação da Fireshine Games e preço de R$ 79,95 no Brasil, o mesmo em todas as plataformas. A direção criativa é de MaxMRM, e o jogo é sucessor de Fobia – St. Dinfna Hotel. Os desenvolvedores falaram em 15 a 20 horas de campanha; eu levei cerca de 12.",
-    "No fim das contas, recomendo A.I.L.A como um terror brasileiro que promete, e dou nota 7, muito bem paga pelo preço."
-  ]
+    "Dou nota 7 em 10 a A.I.L.A, um terror indie brasileiro bonito, com ótimos puzzles e uma boa premissa, que só não vai mais longe porque a jogabilidade é travada. Tem uma inteligência artificial bem sádica, que tenta te assustar de todas as maneiras, e eu me assustei demais.",
+    "O jogo é da Pulsatrix, a mesma desenvolvedora de Fobia, e contou com o apoio do youtuber MaxMRM, que ajudou na construção e trouxe bastante elemento do gamer brasileiro. Para analisar, olho para história, gráficos e jogabilidade, e depois digo se vale o seu tempo e o seu dinheiro.",
+    "O protagonista é Samuel, um beta tester de games, ou seja, alguém que ganha dinheiro para testar jogos. Ele vive por volta de 2035, sem uma data exata, em um apartamento bem tecnológico, num futuro em que a inteligência artificial é muito usada.",
+    "Samuel recebe o contato de uma empresa para testar um jogo feito com uma ferramenta de inteligência artificial generativa, a A.I.L.A. A proposta dela é gerar um jogo diferente para cada pessoa, com cenários inspirados no que o jogador sente.",
+    "Tudo gira em torno disso: quais são os medos de Samuel, o que ele já enfrentou na vida antes de ser beta tester, as questões com a família. Imagine estar num jogo em que a máquina usa os seus traumas de infância para montar as fases. Achei essa premissa bem legal, e não vou além para não dar spoiler.",
+    "Os cenários são bem diversos. No começo, o visual é pixelado, inspirado em Minecraft, provavelmente porque Samuel jogou algo nesse estilo. Depois a A.I.L.A traz ambientes mais provocativos: uma sala toda fechada, uma estrutura medieval e uma parte com alienígenas, sempre puxando algo da história do próprio Samuel.",
+    "O visual varia conforme a fase, mas o motor é sempre a Unreal Engine 5. Os assets, que são os elementos usados no jogo, são muito bonitos, com texturas legais. Me surpreendi positivamente em ver um jogo brasileiro com esse nível de qualidade.",
+    "Desenvolver jogo exige muito dinheiro, e isso pesa para o cenário daqui. Imagino também que o motor gráfico facilitou bastante coisa. De qualquer forma, o resultado na tela é bonito.",
+    "A jogabilidade muda um pouco de cenário para cenário. A sala fechada funciona como um escape room e se parece com a parte medieval: é combate de perto, você encontra um machado e até uma arma, mas a ideia é conseguir escapar.",
+    "Na fase medieval, o corpo a corpo fica ainda mais forte, com espada e besta. Já no cenário dos alienígenas você consegue de fato uma arma de fogo, e é nessa parte que a inspiração em Resident Evil aparece com mais força.",
+    "No geral, a estrutura é simples, alternando combates curtos e puzzles. E os puzzles são o grande destaque. Existem vários ao longo do jogo, muito inteligentes, alguns bem elaborados, como o das espadas, em que é preciso contar. Curti muito, até porque gosto de jogos como Resident Evil, com quebra-cabeças mais complexos.",
+    "O combate é o ponto mais baixo. Achei travado, parecido com o dos jogos de ação do fim do PlayStation 3 e começo do PlayStation 4. Sinto que o estúdio está evoluindo, provavelmente em relação a Fobia, mas tem coisa que já poderia estar ali.",
+    "Um parry na parte medieval seria muito bem-vindo. No corpo a corpo, você basicamente bate e toma dano, sem sentir peso na arma. No tiro acontece algo parecido: você atira sem parar, o inimigo parece uma esponja de dano e o corpo não mostra impacto. Mais reação dos inimigos faria diferença, e imagino que não seja fácil de fazer.",
+    "Gostei muito do level design, que faz sentido, e achei a narrativa incrível, embora pudesse ser explorada de outras formas. A A.I.L.A vai ficando invasiva e entra até na casa de Samuel, porque quer entendê-lo, que é o objetivo para o qual foi criada.",
+    "Senti falta de aprofundamento nas dores de Samuel. No final, uma das cenas faz você entender o porquê, mas eu queria um impacto maior. A virada de chave do jogo também poderia ser mais trabalhada.",
+    "A.I.L.A foi lançado em 25 de novembro de 2025 para PlayStation 5, Xbox Series X|S e PC, com publicação da Fireshine Games. Custa em média R$ 80, tanto no console quanto no computador, e tem mais ou menos 12 horas de jogo, com vários sustos pelo caminho. Alguns eu tomei ao vivo, em live. Acho o preço bom.",
+    "Para um jogo brasileiro, promete muito, e eu recomendo. A Pulsatrix tem um futuro bem legal: ninguém parte do zero, eles aproveitaram a estrutura de Fobia e provavelmente vão aproveitar a de A.I.L.A no próximo. A construção de narrativa eles já mostraram que têm. É só encaixar uma jogabilidade melhor."
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -258,7 +258,10 @@ export default async function () {
     ['noticia longa com numeros salteados conta pela ordem', 'noticias', 10, 500, [2, 9], [1, 6]],
     ['noticia longa com uma imagem so', 'noticias', 7, 500, [1], [1]],
     ['noticia longa com uma imagem a menos que paragrafos', 'noticias', 4, 500, [1, 2, 3], [1, 2, 3]],
-    ['review longa nao muda', 'reviews', 10, 900, [1, 2, 3], [2, 4, 6]],
+    ['review espalha as imagens', 'reviews', 10, 900, [1, 2, 3], [1, 4, 7]],
+    ['review de 17 paragrafos chega na 2a metade', 'reviews', 17, 1500, [1, 2, 3], [1, 6, 12]],
+    ['review curta tambem espalha', 'reviews', 6, 300, [1, 2, 3], [1, 3, 4]],
+    ['review com numeros salteados conta pela ordem', 'reviews', 12, 900, [2, 9], [1, 7]],
     ['lancamento longo nao muda', 'lancamentos', 10, 900, [1, 2, 3], [1, 2, 3]],
     ['wiki longa nao muda', 'wiki', 10, 900, [1, 2, 3], [1, 2, 3]],
   ];

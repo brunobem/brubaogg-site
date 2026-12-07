@@ -118,10 +118,10 @@ export default async function () {
     if (g4.status !== 0 || html() !== original) a.push(achado('alto', T, `sem imagens a pagina devia voltar a ser identica a original (gerador ${g4.status === 0 ? 'ok' : `falhou: ${g4.saida.slice(-150)}`})`, pagina));
     // (o site real pode ter thumbs de outras materias em _r2/m: so confere a pasta desta materia)
     if (fs.existsSync(path.join(tmp, '_r2/m', ID.toLowerCase()))) a.push(achado('medio', T, `sem nenhuma imagem sobrou a pasta _r2/m/${ID.toLowerCase()} (a limpeza devia apagar o que o gerador criou)`));
-    // 5) a regra por tipo: review = uma imagem a cada 2 paragrafos; lancamento = uma por paragrafo (cada paragrafo e um jogo); fora do alcance vai depois do ultimo
-    // esperado: depois de quais paragrafos (1 a N) aparece figura; a que cai depois do ultimo vai para o fim
+    // 5) a regra por tipo: review = imagens espalhadas pelo texto inteiro (o numero so da a ordem); lancamento = uma por paragrafo (cada paragrafo e um jogo), fora do alcance vai depois do ultimo
+    // esperado: depois de quais paragrafos (1 a N) aparece figura; sem `depois` (review) vale a formula 1 + arredondado(k x (P-1) / K)
     const porTipo = [
-      { id: '-1t9Wuw7_QI', tipo: 'review', imgs: [1, 2, 3, 9], depois: [2, 4, 6, 'fim'] },
+      { id: '-1t9Wuw7_QI', tipo: 'review', imgs: [1, 2, 3, 9] },
       { id: '2aSQPI59sic', tipo: 'lancamento', imgs: [1, 3, 11], depois: [1, 3, 11] },
     ];
     for (const caso of porTipo) {
@@ -138,7 +138,8 @@ export default async function () {
       const corpo5 = (h5.match(/<div class="art-body">([\s\S]*?)\n      <\/div>/) ?? [])[1] ?? '';
       const seq = [...corpo5.matchAll(/<p>|<figure class="art-foto">/g)].map((m) => (m[0] === '<p>' ? 'P' : 'F')).join('');
       const nP = (corpo5.match(/<p>/g) ?? []).length;
-      const certo = (() => { const r = []; for (let n = 1; n <= nP; n++) { r.push('P'); r.push(...caso.depois.filter((d) => d === n || (n === nP && d === 'fim')).map(() => 'F')); } return r.join(''); })();
+      const depois = caso.depois ?? caso.imgs.map((_, k) => 1 + Math.round((k * (nP - 1)) / caso.imgs.length));
+      const certo = Array.from({ length: nP }, (_, i) => `P${'F'.repeat(depois.filter((d) => d === i + 1).length)}`).join('');
       if (g5.status !== 0 || seq !== certo) a.push(achado('alto', T, `${caso.tipo}: com imagens ${caso.imgs.join(', ')} o texto devia ser ${certo} e deu "${seq}" (gerador ${g5.status === 0 ? 'ok' : `falhou: ${g5.saida.slice(-150)}`})`, pag2));
       for (const f of fs.readdirSync(pasta2)) if (f !== `${caso.id}.json`) fs.rmSync(path.join(pasta2, f));
       if (gerar(tmp).status !== 0 || fs.readFileSync(path.join(tmp, pag2), 'utf8') !== antes2) a.push(achado('alto', T, `${caso.tipo}: tirando as imagens a pagina devia voltar a ser igual a original`, pag2));

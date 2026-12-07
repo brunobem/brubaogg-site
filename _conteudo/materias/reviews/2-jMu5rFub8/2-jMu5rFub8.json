@@ -29,19 +29,45 @@
     }
   ],
   "subtitulos": [
-    { "antes": 2, "texto": "A escolha do jogo e a trama" },
-    { "antes": 4, "texto": "História, visual e dublagem" },
-    { "antes": 5, "texto": "Jogabilidade e poderes" },
-    { "antes": 7, "texto": "Sobre a expansão" }
+    {
+      "antes": 2,
+      "texto": "Por que comecei por este"
+    },
+    {
+      "antes": 4,
+      "texto": "Billie Lurk e o Estranho"
+    },
+    {
+      "antes": 6,
+      "texto": "Visual, level design e dublagem"
+    },
+    {
+      "antes": 8,
+      "texto": "Furtividade, poderes e puzzles"
+    },
+    {
+      "antes": 11,
+      "texto": "Nota e recomendação"
+    },
+    {
+      "antes": 13,
+      "texto": "Sobre a expansão"
+    }
   ],
   "corpo": [
-    "Dou nota 4 em 10 a Dishonored: Death of the Outsider. Comecei a série por ele, sem ter jogado nenhum Dishonored, e reconheço que talvez tenha sido a ordem errada, mas achei a história rasa, os gráficos ruins para um jogo de 2017 e a dublagem em português ruim. Ainda assim, o jogo não é ruim: só não pegou para mim.",
-    "Joguei no PlayStation 5, onde o jogo estava de graça na PlayStation Plus, e lembro que também estava no Game Pass. Escolhi esse título pela data de lançamento, 2017, imaginando uma jogabilidade não tão distante dos jogos que vinha jogando, e porque, pela sinopse, ele funciona quase como uma crônica, mesmo com referências aos anteriores. A ideia era zerar os outros se gostasse.",
-    "O jogador controla Billie Lurk, que tem um passado ligado aos outros jogos. Ela fazia parte de um grupo de assassinos liderado por Daud, teve desavenças com ele, que quase a matou, mas a perdoou. Billie descobre que Daud foi capturado por uma organização que protege o Estranho, entidade que dá poderes aos assassinos, e, ao ir atrás dele, encontra o Estranho, que troca a mão dela por uma mão do vazio e lhe dá um olho com habilidades.",
-    "Achei tudo muito raso: senti pouca empatia por Billie, pouco me importei com Daud e, mesmo lendo tudo para entender melhor, não me envolvi. No visual, o gráfico é muito ruim para um jogo de 2017, com jogos do mesmo ano muito melhores, e ao olhar para o horizonte dá para perceber que é um videogame. O level design é agradável. A dublagem em português também me deixou distante, em especial a voz da protagonista.",
-    "A jogabilidade é de furtividade em primeira pessoa: a cada missão o jogador parte de um navio, e há missões secundárias por contratos de assassinato. Os elementos de parkour, para mim, não são bons. O melhor são os poderes de Billie: teletransporte com pré-visualização, tomar o rosto de um inimigo abatido para enganar os outros e uma visão esotérica para ver inimigos e itens e achar lugares escondidos. Há muitos puzzles, alguns ligados a um final secreto, que exige decifrar números de um baú.",
-    "No fim do jogo, já queria rushar, desisti das secundárias e fui direto para a missão final, porque pouco me importava com o Estranho. Por isso, dou nota 4. Ainda assim, recomendo dar uma chance: o jogo é muito bem avaliado, estava de graça na Plus e no Game Pass, e pode pegar para outra pessoa.",
-    "Dishonored: Death of the Outsider é uma expansão independente de Dishonored 2, desenvolvida pela Arkane e publicada pela Bethesda. Foi lançada em 15 de setembro de 2017 para PlayStation 4, Xbox One e PC, e pode ser jogada sem ter terminado Dishonored 2.",
-    "No fim das contas, acho que talvez tenha começado errado, e que um jogo anterior poderia ter me envolvido mais, mas vejo a expansão como uma boa chance para quem quiser testar de graça."
-  ]
+    "Dou 4 em 10 a Dishonored: Death of the Outsider, a morte do Estranho, porque achei a história rasa, os gráficos ruins para um jogo de 2017 e a dublagem em português muito fraca. Não é um jogo ruim para todo mundo: ele só não pegou para mim.",
+    "Joguei no PlayStation 5, de graça pela PlayStation Plus, e ele também está disponível no Game Pass. Ele pode ser considerado o terceiro da franquia, e os anteriores também estavam na Plus. Eu nunca tinha jogado nenhum Dishonored, então talvez começar por aqui não tenha sido a melhor decisão. Vi o jogo no catálogo, muito bem avaliado, feito pela Arkane, publicado pela Bethesda e com uma comunidade bem legal.",
+    "Escolhi este pela data de lançamento, 2017, imaginando que a gameplay não estaria tão distante do que tenho jogado ultimamente. Pela sinopse, vi que ele é quase uma crônica, mesmo com referências aos anteriores, e eu não tomaria tanto spoiler. A estratégia era simples: se gostasse, voltaria para zerar todos os outros.",
+    "Você controla Billie Lurk, protagonista deste jogo e com um passado ligado aos anteriores. A introdução é bem simples, imagino que pensada para quem já conhece a série. Billie fazia parte de um grupo de assassinos liderado por Daud, teve desavenças com ele e quase foi morta, mas ele perdoou os erros dela, e ela foi embora.",
+    "Depois ela descobre que Daud foi pego por uma organização que protege o Estranho, uma entidade que dá poderes aos assassinos. O jogo explica, de um jeito meio ruim, que bastava estar perto de Daud para ganhar esses poderes. Ao ir atrás dele, Billie encontra o Estranho, que troca a mão dela por uma mão do vazio e lhe dá um olho com várias outras habilidades. No caminho você ainda pega um armamento diferente.",
+    "Achei tudo muito raso, e pode ser culpa da minha escolha de começar por este. Senti pouca empatia pela Billie, não consegui entender a dor dela e pouco me importei com Daud. Tentei mergulhar, lendo tudo o que aparecia para entender melhor, e não funcionou.",
+    "O gráfico é muito ruim para um jogo de 2017, e há jogos do mesmo ano muito melhores. Você olha para o horizonte e percebe na hora que está num videogame: é descarado e mal polido. O level design é agradável e o que o jogo propõe nas missões é legal, mas faltou capricho visual para ambientar melhor. A dublagem em português me afastou ainda mais, principalmente a da protagonista. Cheguei a pensar em trocar.",
+    "Na prática, é um jogo furtivo em primeira pessoa. Você sempre começa num navio e parte para uma missão específica, com missões secundárias na forma de contratos de assassinato. Ele tenta trazer elementos de parkour que, para mim, não são bons.",
+    "O mais legal são os poderes de Billie. Você se teletransporta usando uma pré-visualização do destino e consegue abater um inimigo e pegar o rosto dele, para os outros confundirem você com ele. Também há uma visão esotérica para olhar em volta e saber onde estão inimigos e itens.",
+    "Em alguns momentos, o jogo pede que você use essa visão para achar lugares escondidos e resolver puzzles, que aparecem bastante. Alguns definem até um final secreto: é preciso decifrar os números específicos de um baú para consegui-lo.",
+    "Perto do fim eu já queria rushar. Desisti das secundárias e fui direto para a missão final, porque pouco me importava com o Estranho. Talvez eu tenha começado na ordem errada, e o primeiro jogo, mesmo com gráficos piores, me introduzisse melhor na história e me prendesse mais. Do jeito que foi, não gostei, e a nota é 4.",
+    "Ainda assim, recomendo que você dê uma chance, ainda mais se tiver PlayStation Plus ou Game Pass, onde ele estava disponível quando joguei. É um jogo muito bem avaliado, e o que não funcionou comigo pode funcionar com você.",
+    "Dishonored: Death of the Outsider é uma expansão independente de Dishonored 2, desenvolvida pela Arkane e publicada pela Bethesda. Foi lançada em 15 de setembro de 2017 para PlayStation 4, Xbox One e PC, e pode ser jogada sem ter terminado Dishonored 2."
+  ],
+  "atualizado": "2026-12-07"
 }
