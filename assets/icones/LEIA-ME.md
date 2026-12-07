@@ -17,7 +17,7 @@ Coloque aqui os ícones em **SVG**. Cada arquivo vira um ícone embutido no HTML
 ## Ícones que já estão aqui
 - Interface: [Lucide](https://lucide.dev) (licença ISC): `rocket`, `star`, `scissors`, `newspaper`, `radio`, `search`, `external-link`, `frown`, `search-x`, `tag`, `calendar-days`, `clock`, `house`, `menu`, `x`, `book-open`, `triangle-alert`, `message-circle`, `send`, `link`, `share-2` (estes quatro são os botões de compartilhar da matéria), `play` (o botão da fachada do player).
 - Redes: [Simple Icons](https://simpleicons.org) (licença CC0): `youtube`, `tiktok`, `instagram`, `twitch`, `discord`.
-- `kick`: o logo que está na biblioteca do canal (`biblioteca\assuntos\empresas-e-produtos\kick\logos\`). A cor da marca (verde) vem do CSS (`.social-bar` em `style.css`), não do arquivo.
+- `kick`: o logo que está na biblioteca do canal (`biblioteca\assuntos\empresas-e-produtos\kick\logos\`). As cores de marca das redes (acendem no mouse, no foco e no toque) vêm do CSS (`.social-bar` em `style.css`), não dos arquivos.
 
 Para trocar um deles, substitua o arquivo mantendo o mesmo nome.
 

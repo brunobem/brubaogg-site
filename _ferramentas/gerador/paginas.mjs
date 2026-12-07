@@ -834,7 +834,7 @@ function conviteHtml({ icone }, atributos = '') {
   return `      <div class="convite"${atributos}>
         <span class="convite-ico">${icone('youtube')}</span>
         <p class="convite-texto"><b>Siga o canal BRUBAOGG</b><span>Notícias, reviews, lançamentos e cortes de games em vídeo.</span></p>
-        <a class="btn primary" href="${(SOCIAIS.find((s) => s.nome === 'YouTube') ?? SOCIAIS[0]).url}?sub_confirmation=1" target="_blank" rel="noopener">Inscreva-se no canal<span class="sr-only"> (abre o YouTube em nova aba)</span></a>
+        <a class="btn primary" href="${SOCIAIS[0].url}?sub_confirmation=1" target="_blank" rel="noopener">Inscreva-se no canal<span class="sr-only"> (abre o YouTube em nova aba)</span></a>
       </div>`;
 }
 

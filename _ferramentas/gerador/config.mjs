@@ -66,12 +66,12 @@ export const abas = [
 ];
 
 export const SOCIAIS = [
-  { nome: 'YouTube', icone: 'youtube', url: 'https://youtube.com/@brubaogg', handle: '@brubaogg' },
+  { nome: 'YouTube do BRUBAOGG', icone: 'youtube', etiqueta: 'GG', url: 'https://youtube.com/@brubaogg', handle: '@brubaogg' }, // canal principal: tem de ser o 1o da lista (botao de inscricao)
   { nome: 'TikTok', icone: 'tiktok', url: 'https://www.tiktok.com/@brubaogameplay', handle: '@brubaogameplay' },
   { nome: 'Instagram', icone: 'instagram', url: 'https://www.instagram.com/brubaogg', handle: '@brubaogg' },
   { nome: 'Twitch', icone: 'twitch', url: 'https://www.twitch.tv/brubaogg', handle: '@brubaogg' },
   { nome: 'Kick', icone: 'kick', url: 'https://kick.com/brubaogg', handle: '@brubaogg' },
-  { nome: 'BRUBAOFGP no YouTube', icone: 'youtube', url: 'https://www.youtube.com/@brubaofgp', handle: '@brubaofgp' }, // segundo canal: o nome 'YouTube' sozinho fica com o principal (botao de inscricao)
+  { nome: 'YouTube do BRUBAOFGP', icone: 'youtube', etiqueta: 'FGP', url: 'https://www.youtube.com/@brubaofgp', handle: '@brubaofgp' },
   { nome: 'Discord', icone: 'discord', url: 'https://discord.gg/tQkkXMqAnU', handle: 'Comunidade' },
 ];
 

@@ -57,6 +57,19 @@
   --radius: 16px;
   --footer: #26232b;
   --black: #000;
+  /* Redes: o apagado e o claro de apoio do canal; as outras sao as cores originais de cada marca */
+  --rede-apagada: #a99bbd;
+  --rede-youtube: #ff0000;
+  --rede-twitch: #9146ff;
+  --rede-discord: #5865f2;
+  --rede-kick: #53fc18;
+  --rede-tiktok-ciano: #25f4ee;
+  --rede-tiktok-rosa: #fe2c55;
+  --rede-insta-1: #feda75;
+  --rede-insta-2: #fa7e1e;
+  --rede-insta-3: #d62976;
+  --rede-insta-4: #962fbf;
+  --rede-insta-5: #4f5bd5;
   --white: #fff;
   --text-soft: #e0dde6;
   --text-soft-2: #e6e3ee;
@@ -183,25 +196,35 @@ input, button, select, textarea { font-family: inherit; }
   border-radius: 50%;
   display: grid;
   place-items: center;
-  color: var(--muted);
+  position: relative;
+  color: var(--rede-apagada); /* apagado: claro de apoio do canal, junto da borda e do fundo da paleta */
   background: var(--surface);
   border: 2px solid var(--border);
   transition: transform .15s, background .15s, color .15s, border-color .15s;
 }
-.social-bar a:hover {
+.social-bar .ico { width: 18px; height: 18px; }
+/* Etiqueta que separa os dois canais do YouTube: pendurada na borda de baixo, fora do fluxo (nao empurra nada) */
+.social-tag { position: absolute; bottom: -8px; left: 50%; transform: translateX(-50%); min-width: 22px; text-align: center; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); font-size: .56rem; font-weight: 700; line-height: 1.4; letter-spacing: .3px; transition: border-color .15s; }
+/* Acende no mouse, no teclado e no toque, na cor original de cada marca (logo de empresa nao usa a paleta). Fundo preto para a cor ler */
+.social-bar a:hover, .social-bar a:focus-visible, .social-bar a:active {
   text-decoration: none;
-  color: var(--on-accent);
-  background: var(--accent);
-  border-color: var(--accent);
+  color: var(--cor-rede);
+  background: var(--black);
+  border-color: var(--cor-rede);
   transform: translateY(-2px);
 }
-.social-bar .ico { width: 18px; height: 18px; }
-/* Logo de empresa fica na cor dela: verde da Kick; no hover o fundo e preto (o verde some sobre o amarelo) */
-.social-bar a[aria-label="Kick"] { color: #53fc18; }
-.social-bar a[aria-label="Kick"]:hover { color: #53fc18; background: #000; border-color: #53fc18; }
+.social-bar a:hover .social-tag, .social-bar a:focus-visible .social-tag, .social-bar a:active .social-tag { border-color: var(--cor-rede); background: var(--black); }
+.social-bar a[data-rede="youtube"] { --cor-rede: var(--rede-youtube); }
+.social-bar a[data-rede="twitch"] { --cor-rede: var(--rede-twitch); }
+.social-bar a[data-rede="discord"] { --cor-rede: var(--rede-discord); }
+.social-bar a[data-rede="kick"] { --cor-rede: var(--rede-kick); }
+.social-bar a[data-rede="tiktok"] { --cor-rede: var(--white); }
+.social-bar a[data-rede="tiktok"]:is(:hover, :focus-visible, :active) .ico { filter: drop-shadow(-1.5px -1px 0 var(--rede-tiktok-ciano)) drop-shadow(1.5px 1px 0 var(--rede-tiktok-rosa)); }
+/* Instagram: o degrade da marca no fundo, com o desenho em branco */
+.social-bar a[data-rede="instagram"] { --cor-rede: var(--rede-insta-3); }
+.social-bar a[data-rede="instagram"]:is(:hover, :focus-visible, :active) { color: var(--white); border-color: transparent; background: linear-gradient(45deg, var(--rede-insta-1), var(--rede-insta-2) 25%, var(--rede-insta-3) 50%, var(--rede-insta-4) 75%, var(--rede-insta-5)) border-box; }
 /* Alvo de toque de 44px (UX-08): o icone nao muda de tamanho; a area clicavel cresce por fora (::before) e o espaco entre os icones segue o tamanho do icone para as areas nao se sobreporem */
 @media (max-width: 480px), (pointer: coarse) {
-  .social-bar a { position: relative; }
   .social-bar a::before { content: ""; position: absolute; inset: calc((44px - 100%) / -2); }
 }
 @media (max-width: 820px) {

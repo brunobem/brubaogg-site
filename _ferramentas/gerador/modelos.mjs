@@ -66,7 +66,7 @@ ${JSON.stringify(obj, null, 2)}
   const trilha = (itens) => ({ '@type': 'BreadcrumbList', itemListElement: itens.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.nome, ...(it.url ? { item: it.url } : {}) })) });
 
   const redesHtml = () =>
-    `<div class="social-bar">${SOCIAIS.map((s) => `<a href="${s.url}" target="_blank" rel="noopener" aria-label="${s.nome}" title="${s.nome}">${icone(s.icone)}</a>`).join('')}</div>`;
+    `<div class="social-bar">${SOCIAIS.map((s) => `<a href="${s.url}" target="_blank" rel="noopener" aria-label="${s.nome}" title="${s.nome}" data-rede="${s.icone}">${icone(s.icone)}${s.etiqueta ? `<span class="social-tag" aria-hidden="true">${s.etiqueta}</span>` : ''}</a>`).join('')}</div>`;
 
   function formBusca(base) {
     return `<form class="search" role="search" action="${base}busca.html" method="get" data-base="${base}">
