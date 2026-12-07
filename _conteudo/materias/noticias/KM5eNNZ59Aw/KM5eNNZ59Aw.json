@@ -1,0 +1,71 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-07",
+  "publicar_em": "2026-12-08T11:00:00-03:00",
+  "titulo": "Marvel's Iron Man ganha trailer e chega em 2027",
+  "resumo": "O Iron Man da EA Motive ganhou trailer de 3 minutos e sai em 2027. Senti muito do Wolverine, e meu medo é um herói que voa preso num corredor.",
+  "tags": [
+    "Marvel's Iron Man",
+    "Marvel's Wolverine"
+  ],
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Flow Games",
+      "url": "https://flowgames.gg/marvels-iron-man-ganha-trailer-anuncia-estreia-2027/"
+    },
+    {
+      "nome": "Game Informer",
+      "url": "https://gameinformer.com/2026/12/02/marvels-iron-man-locks-in-2027-release-with-first-trailer"
+    },
+    {
+      "nome": "GamingBible",
+      "url": "https://www.gamingbible.com/news/marvel-iron-man-ea-motive-trailer-revealed-862067-20261203"
+    },
+    {
+      "nome": "Wccftech",
+      "url": "https://wccftech.com/marvels-iron-man-first-trailer-january-20-direct-2027-launch/"
+    },
+    {
+      "nome": "80.lv",
+      "url": "https://80.lv/articles/marvel-s-iron-man-gets-its-first-official-trailer/"
+    },
+    {
+      "nome": "KitGuru",
+      "url": "https://www.kitguru.net/gaming/matthew-wilson/marvels-wolverine-is-launching-to-disappointing-reviews/"
+    },
+    {
+      "nome": "Tech4Gamers",
+      "url": "https://tech4gamers.com/wolverine-insults-players-intelligence-way-too-accessible/"
+    }
+  ],
+  "corpo": [
+    "Marvel's Iron Man ganhou o primeiro trailer em 3 de dezembro de 2026 e tem lançamento marcado para 2027, ainda sem data. O jogo é da EA Motive, o estúdio da Electronic Arts em Montreal, em parceria com a Marvel Games, e sai para PS5, Xbox Series X|S e PC. Eu assisti aos pouco mais de 3 minutos do trailer e saí com uma dúvida que não me larga: esse jogo vai parecer mais com o Homem-Aranha ou com o Wolverine?",
+    "O trailer mistura cinemática e jogabilidade, com combate, voo, exploração e personalização da armadura. A história é original e mostra o começo da carreira do Tony Stark até ele virar herói, com Chicago como cenário principal. Aparecem Obadiah Stane, o Dínamo Escarlate, a Madame Máscara, o Ultron, o Rhodey, a Pepper e a Vespa. A Motive resume o jogo em três pilares: voar, lutar e forjar, com a armadura montada no laboratório ao lado do J.A.R.V.I.S.",
+    "A diferença entre os dois jogos da comparação é grande. O Marvel's Spider-Man é de mundo aberto, com Nova York inteira para atravessar. O Marvel's Wolverine, lançado em 15 de setembro de 2026 pela Insomniac, é linear, guiado do começo ao fim, com fases estreitas. E, pelo trailer, eu senti muito do Wolverine no Iron Man, não só pelo visual, mas pela sensação de caminho fechado.",
+    "Esse é o meu medo. O Wolverine tirou 78 no Metacritic, abaixo dos outros jogos da Insomniac, e as críticas foram de combate repetitivo e, principalmente, de guiar demais o jogador: uma trilha de cheiro azul que não dá para desligar, sequências de botão que não dá para errar e várias ajudas ligadas por padrão. A comunidade passou a brincar que o jogo é acessível demais.",
+    "Vale explicar a piada, porque ela confunde muita gente. Acessibilidade é permitir que quem tem dificuldade motora, visual ou auditiva consiga jogar, com legenda, contraste ou botões remapeados. Facilidade é outra coisa: é o desafio do jogo. O problema do Wolverine não foi ter opções de acessibilidade, foi deixar o jogo fácil e guiado demais para todo mundo, sem escolha.",
+    "Só que o Iron Man voa, e um herói que voa pede cidade aberta. Imagina voar com a armadura e estar tudo roteirizado, sem liberdade para ir para onde quiser: seria estranho. Alguns sites já falam em mundo aberto pelo que o trailer mostra, e o produtor executivo Olivier Proulx diz que o Tony é um Vingador global, que não fica preso a uma cidade. Mas a EA não confirmou se o jogo é aberto ou linear.",
+    "A resposta deve vir logo. A Marvel marcou o Marvel's Iron Man Direct, uma apresentação só do jogo, com gameplay, para 20 de janeiro de 2027, no YouTube e no Disney+.",
+    "Para mim, a conta é simples. Se for aberto, pode ser incrível, porque voar por Chicago com a armadura é o tipo de coisa que um jogo do Homem de Ferro tem que entregar. Se for corredor, vira um Wolverine de armadura. Eu quero muito gostar desse jogo, só não quero me iludir de novo. Até o Direct, eu fico com a dúvida."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "Homem-Aranha ou Wolverine?"
+    },
+    {
+      "antes": 5,
+      "texto": "Acessível ou fácil demais"
+    },
+    {
+      "antes": 6,
+      "texto": "Um herói que voa pede cidade aberta"
+    },
+    {
+      "antes": 8,
+      "texto": "Minha opinião"
+    }
+  ]
+}

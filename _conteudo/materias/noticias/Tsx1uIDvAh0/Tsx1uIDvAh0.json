@@ -1,0 +1,70 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-07",
+  "titulo": "Fortnite no Linux: beta pelo Proton, sem Steam Deck",
+  "resumo": "A Epic liberou o Fortnite no Linux em beta, pelo Proton e com anti-cheat novo. Para mim é boa notícia, mas com letra miúda e sem Steam Deck.",
+  "tags": [
+    "Fortnite",
+    "Steam Deck"
+  ],
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "GamingOnLinux",
+      "url": "https://gamingonlinux.com/2026/12/fortnite-arrives-on-linux-in-beta-but-not-for-steamos-yet"
+    },
+    {
+      "nome": "PCWorld",
+      "url": "https://www.pcworld.com/article/3304095/fortnite-works-in-linux-now-but-not-steamos.html"
+    },
+    {
+      "nome": "Critical Hits",
+      "url": "https://criticalhits.com.br/games/fortnite-chega-ao-linux-mas-ainda-nao-funciona-no-steam-deck/"
+    },
+    {
+      "nome": "It's FOSS",
+      "url": "https://itsfoss.com/news/epic-games-linux-anti-cheat-fortnite/"
+    },
+    {
+      "nome": "Dexerto",
+      "url": "https://www.dexerto.com/fortnite/epic-confirms-fortnite-is-coming-to-linux-but-steam-deck-support-isnt-guaranteed-3418986/"
+    },
+    {
+      "nome": "GamingOnLinux (2022)",
+      "url": "https://gamingonlinux.com/2022/02/epic-games-ceo-says-a-clear-no-to-fortnite-on-steam-deck"
+    },
+    {
+      "nome": "Wikipedia: Proton",
+      "url": "https://en.wikipedia.org/wiki/Proton_(software)"
+    }
+  ],
+  "corpo": [
+    "O Fortnite agora roda no Linux, mas calma, porque tem letra miúda. Em 2 de dezembro de 2026, a Epic liberou o jogo no sistema em beta, ou seja, ainda não é a versão final, e não existe data para ela sair. Para quem não conhece, o Linux é um sistema de computador gratuito, uma alternativa ao Windows, e é a base do SteamOS, o sistema do Steam Deck.",
+    "Para entender por que isso demorou tanto, vale voltar um passo. Quase todo jogo de PC é feito para o Windows, e a parte gráfica costuma usar o DirectX, que é da Microsoft e só existe lá. No Linux, o jogo simplesmente não entende onde está. E fazer uma versão própria para Linux é caro para o estúdio, já que, na pesquisa da Steam de novembro de 2026, o Linux tinha 4,18% dos usuários, contra 93,57% do Windows.",
+    "É aí que entra o Proton, uma camada de compatibilidade criada pela Valve, lançada em 2018. Eu gosto de explicar como um tradutor ao vivo: o jogo fala a língua do Windows, e o Proton traduz na hora para o Linux, sem o jogo perceber. É ele que faz o Steam Deck rodar jogos de Windows. E o Fortnite que chegou agora é exatamente isso: o Fortnite de Windows rodando pelo Proton, não uma versão feita para Linux.",
+    "Se o Proton já existia, o que faltava? O anti-cheat, aquele programa que pega trapaceiro. Muitos jogos online usam anti-cheat que entra na parte mais protegida do Windows, o kernel, e o Proton não consegue imitar isso. O curioso é que o anti-cheat do Fortnite, o Easy Anti-Cheat, é da própria Epic e já funcionava no Linux desde 2021, mas cada estúdio precisava ligar. A Epic nunca ligou no Fortnite.",
+    "Em 2022, o Tim Sweeney, chefe da Epic, disse que não confiava que daria para combater trapaça em escala com tantas configurações diferentes de Linux. Faz sentido: no Linux cada um monta o sistema do seu jeito. A resposta veio com o Easy Anti-Cheat Linux v2, anunciado em outubro de 2026. Ele não entra no kernel. Em vez disso, usa as travas de segurança que o próprio computador já tem, o Secure Boot e o TPM 2.0, para garantir que o sistema não foi mexido.",
+    "Na prática, você instala pelo launcher da Epic, que também está numa versão de teste, e o computador precisa estar com essas travas ativas. A Epic testou em cinco versões de Linux: Bazzite, CachyOS, Fedora, Omarchy e Ubuntu. Nas outras, talvez precise de ajuste. Se a máquina não atender, aparece um erro, não um banimento. E os torneios não funcionam no Linux por enquanto.",
+    "A parte que mais pesa é a do Steam Deck. Ele não roda o Fortnite, e nem a Steam Machine. Segundo a Epic, os aparelhos da Valve não têm o Secure Boot que o novo anti-cheat exige, e a empresa disse que a bola está com a Valve. Ninguém falou em nunca: por enquanto, depende dela.",
+    "Para mim, a notícia é boa, e a explicação é o que mais interessa. Ela mostra que o problema dos jogos online no Linux raramente é tecnologia: quase sempre é o anti-cheat e a decisão do estúdio. Só acho irônico o Fortnite chegar ao Linux e deixar de fora justamente o Steam Deck, que é o Linux mais famoso que existe. Agora a Epic diz que o Fortnite é o teste do anti-cheat novo, e que depois ele fica disponível para outros jogos. Se isso der certo, quem ganha é quem joga no Linux."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Por que tantos jogos não rodam no Linux"
+    },
+    {
+      "antes": 4,
+      "texto": "O anti-cheat era o problema"
+    },
+    {
+      "antes": 6,
+      "texto": "O que é preciso para jogar"
+    },
+    {
+      "antes": 8,
+      "texto": "Minha opinião"
+    }
+  ]
+}

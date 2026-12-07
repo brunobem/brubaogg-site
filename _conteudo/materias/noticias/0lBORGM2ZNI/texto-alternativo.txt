@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Cena do trailer de Divinity: um orc de orelhas pontudas e presas, sem camisa, ergue uma caneca de madeira diante de uma tenda clara ao pôr do sol, com o logo de Divinity e o selo BGG no canto. Texto na arte: "CADA UM POR SI" e "BRUBAOGG".
+Thumb.png: Versão vertical com o orc do trailer de Divinity de boca aberta em close, o logo de Divinity em destaque e o selo BGG. Texto na arte: "CADA UM POR SI" e "BRUBAOGG".
+img-1_larian.com.jpg: Logo de Divinity, com uma esfera vermelha atravessada por uma lâmina dourada, sobre fundo escuro.
+img-2_steampowered.com.jpg: Grupo de quatro personagens de Baldur's Gate 3 no alto de um morro, olhando um vale com montanhas.
+img-3_larian.com.jpg: Vista aérea de uma cidade de Divinity à beira de um rio, com castelo, torres e montanhas ao fundo.

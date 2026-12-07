@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Cena do trailer de Divinity: uma estrutura gigante de galhos e corpos retorcidos, com um núcleo em brasa no centro, se ergue sobre um vilarejo de torres pontudas num céu enfumaçado cheio de pássaros, com o logo de Divinity e o selo BGG. Texto na arte: "RITUAL E CRENÇA" e "BRUBAOGG".
+Thumb.png: Versão vertical com a estrutura de galhos e corpos em brasa do trailer de Divinity, o logo de Divinity em destaque e o selo BGG. Texto na arte: "RITUAL E CRENÇA" e "BRUBAOGG".
+img-3_steampowered.com.jpg: Cena de Divinity: Original Sin 2 com um arco de pedra no alto de um rochedo diante do mar.
+img-1_larian.com.jpg: Moradores de um vilarejo dançam e bebem em uma festa enfeitada com flores, no trailer de Divinity.
+img-2_larian.com.jpg: Figura de túnica clara ergue o braço à noite, cercada por uma multidão com tochas, no trailer de Divinity.

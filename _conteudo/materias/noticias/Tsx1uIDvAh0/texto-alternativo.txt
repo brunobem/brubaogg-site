@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Arte do Fortnite com a ilha vista do alto, lagos, florestas e estradas, e três personagens num morro ao lado de uma picape azul, com o pinguim Tux do Linux e o selo BGG no canto. Texto na arte: "NÃO É NATIVO" e "BRUBAOGG".
+Thumb.png: Versão vertical com a ilha do Fortnite vista do alto, um personagem de costas com uma metralhadora giratória, o pinguim Tux do Linux e o selo BGG. Texto na arte: "NÃO É NATIVO" e "BRUBAOGG".
+img-1_playstation.com.jpg: Restaurante flutuante em forma de navio, com velas e proa de peixe, no mapa atual do Fortnite.
+img-2_playstation.com.jpg: Vilarejo de praia do Fortnite com torre, casas e barcos à beira do mar.
+img-3_steamdeck.com.jpg: Pessoa dentro de uma banheira de hidromassagem joga em um Steam Deck, com o jogo na tela.

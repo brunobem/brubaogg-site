@@ -1,0 +1,10 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# Descreva o que aparece na imagem e o texto escrito nela, em uma ou duas frases, sem repetir "imagem de".
+
+Card.png: Teaser do SOUL: um objeto oval iluminado em tons de azul, verde e laranja, com um pequeno logo em C no alto e a palavra SOUL no meio. Texto na arte: "MUDA SEU FUTURO?" e "BRUBAOGG", com o logo do The Game Awards.
+Thumb.png: Detalhe do teaser do SOUL, o objeto oval colorido com as letras O e U, em formato vertical. Texto na arte: "THE GAME AWARDS", "MUDA SEU FUTURO?" e "BRUBAOGG".
+# img-1, img-2 e img-3: escrever quando o garimpo gravar as imagens (ver modelo-imagens.txt).
+img-1_news.xbox.com.jpg: Estatueta e logo do The Game Awards
+img-2_news.xbox.com.jpg: Estatueta do The Game Awards em tom laranja
+img-3_steampowered.com.jpg: Três heróis de Highguard, um deles montado em um urso

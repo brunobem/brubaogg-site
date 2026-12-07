@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Arte de Elden Ring: um cavaleiro de armadura prateada com espada montado num cavalo-cabra de chifres, num campo de grama alta, com castelos na névoa ao fundo, o logo de Elden Ring e o selo BGG. Texto na arte: "JOGO NOVO DA FROM?" e "BRUBAOGG".
+Thumb.png: Versão vertical com o cavaleiro de Elden Ring montado no cavalo-cabra de chifres, um penhasco ao fundo, o logo de Elden Ring e o selo BGG. Texto na arte: "JOGO NOVO DA FROM?" e "BRUBAOGG".
+img-1_news.xbox.com.jpg: Troféu do The Game Awards ao lado do logo da premiação e da data de 10 de dezembro.
+img-2_steampowered.com.jpg: Dois mechas de Armored Core VI trocam tiros no ar, sobre uma estrutura industrial.
+img-3_nintendo.com.jpg: Personagens de The Duskbloods lutam numa rua à noite, diante de uma torre com relógio.

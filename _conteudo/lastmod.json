@@ -4,8 +4,8 @@
   "d": "2026-10-24"
  },
  "arquivo.html": {
-  "m": "52987a0aca3e",
-  "d": "2026-12-06"
+  "m": "dd85fda6d0bb",
+  "d": "2026-12-07"
  },
  "arquivo/2024-12.html": {
   "m": "e466686a9d72",
@@ -80,11 +80,11 @@
   "d": "2026-12-03"
  },
  "arquivo/2026-12.html": {
-  "m": "ff6b0ce53292",
-  "d": "2026-12-06"
+  "m": "fe4a9156cbdd",
+  "d": "2026-12-07"
  },
  "busca.html": {
-  "m": "db3d59c2143e",
+  "m": "24760c7aa88c",
   "d": "2026-12-07"
  },
  "cortes.html": {
@@ -472,7 +472,7 @@
   "d": "2026-12-07"
  },
  "index.html": {
-  "m": "464af3a7fa4b",
+  "m": "34f12dac0fbb",
   "d": "2026-12-07"
  },
  "lancamentos.html": {
@@ -556,7 +556,7 @@
   "d": "2026-10-24"
  },
  "noticias.html": {
-  "m": "da1a9bb1e306",
+  "m": "044ac50b4f83",
   "d": "2026-12-07"
  },
  "noticias/1666-amsterdam-chegou-ao-acesso-antecipado-em-25-de-agosto.html": {
@@ -787,6 +787,10 @@
   "m": "01d8d8bd4ad8",
   "d": "2026-12-07"
  },
+ "noticias/divinity-faz-baldur-s-gate-3-parecer-linear-diz-larian.html": {
+  "m": "d8b8950fda47",
+  "d": "2026-12-07"
+ },
  "noticias/dlss-5-causa-caos-e-memes-minha-opiniao.html": {
   "m": "88241d832b2a",
   "d": "2026-12-07"
@@ -897,6 +901,10 @@
  },
  "noticias/fortnite-da-skin-dourada-gratis-no-fim-dos-capitulos.html": {
   "m": "d67332d5d81d",
+  "d": "2026-12-07"
+ },
+ "noticias/fortnite-no-linux-beta-pelo-proton-sem-steam-deck.html": {
+  "m": "dc1923f6a8e2",
   "d": "2026-12-07"
  },
  "noticias/fortnite-salve-o-mundo-vira-gratuito-em-16-de-abril.html": {
@@ -1136,7 +1144,11 @@
   "d": "2026-12-07"
  },
  "noticias/od-de-kojima-tera-sistema-para-quem-tem-medo-de-continuar.html": {
-  "m": "fccba59292c0",
+  "m": "b878d9a766f6",
+  "d": "2026-12-07"
+ },
+ "noticias/od-kojima-brinca-com-fralda-na-edicao-especial-do-jogo.html": {
+  "m": "d59e441fb8ad",
   "d": "2026-12-07"
  },
  "noticias/onimusha-way-of-the-sword-e-antecipado-para-4-de-setembro.html": {
@@ -1240,7 +1252,7 @@
   "d": "2026-12-07"
  },
  "noticias/projeto-roda-game-pass-no-linux-e-no-steam-deck.html": {
-  "m": "27f3af67f170",
+  "m": "515b61cb2694",
   "d": "2026-12-07"
  },
  "noticias/ps5-fica-mais-caro-no-brasil-a-partir-de-2-de-abril.html": {
@@ -2064,7 +2076,7 @@
   "d": "2026-12-07"
  },
  "tag/fortnite.html": {
-  "m": "334649d3f395",
+  "m": "3dd729f51bfe",
   "d": "2026-12-07"
  },
  "tag/game-pass.html": {
@@ -2109,6 +2121,10 @@
  },
  "tag/nintendo.html": {
   "m": "9ae21cf673fd",
+  "d": "2026-12-07"
+ },
+ "tag/od.html": {
+  "m": "6ccc24f3d21e",
   "d": "2026-12-07"
  },
  "tag/onimusha-way-of-the-sword.html": {
@@ -2171,6 +2187,10 @@
   "m": "18415fbdb727",
   "d": "2026-12-07"
  },
+ "tag/steam-deck.html": {
+  "m": "6d8eae4506d1",
+  "d": "2026-12-07"
+ },
  "tag/steam.html": {
   "m": "6d08fc6dd674",
   "d": "2026-12-07"
@@ -2224,8 +2244,8 @@
   "d": "2026-12-07"
  },
  "tags.html": {
-  "m": "7da0028a933b",
-  "d": "2026-12-06"
+  "m": "8fdfe3aaf1af",
+  "d": "2026-12-07"
  },
  "termos-tiktok.html": {
   "m": "c1a0d43dd9c1",

@@ -1,0 +1,73 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-07",
+  "publicar_em": "2026-12-09T15:00:00-03:00",
+  "titulo": "Ghostlights: rumor de souls com mecha da FromSoftware",
+  "resumo": "Vazador diz que a FromSoftware mostra no The Game Awards um jogo a pé com mechas pelo mapa. Nada confirmado, mas me deu vontade de olhar.",
+  "tags": [
+    "The Game Awards",
+    "Armored Core",
+    "The Duskbloods"
+  ],
+  "assunto": "the-game-awards-2026",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Flow Games",
+      "url": "https://flowgames.gg/the-game-awards-2026-pode-revelar-jogo-fromsoftware/"
+    },
+    {
+      "nome": "Vice",
+      "url": "https://vice.com/en/article/fromsoftware-ghostlights-game-awards-rumor/"
+    },
+    {
+      "nome": "Wccftech",
+      "url": "https://wccftech.com/the-game-awards-2026-announcements-fromsoftware-ghostlights-rumor/"
+    },
+    {
+      "nome": "Critical Hits",
+      "url": "https://criticalhits.com.br/games/vazamento-aponta-ghostlights-no-the-game-awards-2026/"
+    },
+    {
+      "nome": "ComicBook",
+      "url": "https://comicbook.com/gaming/news/new-fromsoftware-game-ghostlights-leak/"
+    },
+    {
+      "nome": "Insider Gaming",
+      "url": "https://insider-gaming.com/watch-the-game-awards-2026-date/"
+    },
+    {
+      "nome": "Wccftech (Duskbloods)",
+      "url": "https://wccftech.com/fromsoftware-the-duskbloods-2027-delay/"
+    },
+    {
+      "nome": "Game Developer",
+      "url": "https://gamedeveloper.com/business/armored-core-vi-blasts-past-3-million-units-sold"
+    }
+  ],
+  "corpo": [
+    "E se o próximo jogo da FromSoftware tiver mecha? Um vazador chinês conhecido como Longqi Bangbangtang publicou no Bilibili que o estúdio de Elden Ring vai mostrar um jogo novo, chamado GHOSTLIGHTS, no The Game Awards 2026. A premiação é na quinta-feira, 10 de dezembro, às 21h30 de Brasília. Antes de tudo, um aviso: é rumor. A FromSoftware, a Bandai Namco e a Kadokawa, dona do estúdio, não comentaram, e o Geoff Keighley não deu dica nenhuma.",
+    "Segundo o vazador, GHOSTLIGHTS seria o nome das armaduras mecha do jogo, uma propriedade nova, para um jogador só, em várias plataformas, com lançamento no fim de 2027 ou no começo de 2028. O diretor seria o Masaru Yamamura, que comandou o Armored Core VI: Fires of Rubicon. O rumor se espalhou pelo Reddit e pelas redes, e as matérias lembram que o mesmo vazador já teria acertado coisas do Elden Ring, sem dar exemplo que dê para conferir.",
+    "Para entender por que isso chama a atenção, vale lembrar o Armored Core. É a série de robô gigante da FromSoftware, e nos jogos principais você fica sempre dentro do mecha, montando peça por peça. O rumor fala de outra coisa: dessa vez você anda a pé, explorando e lutando como num Dark Souls ou num Elden Ring, e pega as armaduras mecha espalhadas pelo mundo para atravessar o mapa e enfrentar chefes gigantes, que seriam os maiores que o estúdio já fez.",
+    "Ainda segundo o rumor, o jogo mistura fantasia medieval com tecnologia futurista e tem um visual mais claro e colorido do que o costume do estúdio. Há quem ligue o GHOSTLIGHTS a um projeto multiplataforma de codinome FMC, que vazou em julho de 2025 e não era o The Duskbloods. Ninguém confirmou essa ligação.",
+    "Eu gosto muito dos jogos da FromSoftware, principalmente de Dark Souls e de Elden Ring. Mas, para mim, mecha nunca pegou tanto aqui no Brasil. É uma impressão minha, sem número que prove: o Armored Core VI passou de 3 milhões de cópias e vendeu bem fora da Ásia também. Mesmo assim, sinto que os robôs são o tipo de jogo que muita gente por aqui deixa passar.",
+    "Por isso o rumor me interessa. Se for verdade, são os robôs que muita gente ignorou virando um souls, e isso pode trazer uma abordagem bem maluca. Pelo menos para mim, muda um pouco a vontade de olhar para um jogo de mecha. Mas lembre: ninguém confirmou nada, é um vazador falando, e a resposta vem na noite do The Game Awards.",
+    "E a FromSoftware ainda tem outro jogo na fila. O The Duskbloods, exclusivo do Nintendo Switch 2, foi adiado para 2027, sem data, segundo anúncio do estúdio em 29 de outubro de 2026. Para mim, isso não faz o menor sentido: um jogo da FromSoftware preso num videogame só, longe do público que fez o sucesso de Dark Souls e Elden Ring no PC, no PlayStation e no Xbox.",
+    "Se o GHOSTLIGHTS for mesmo para várias plataformas, como diz o rumor, pelo menos esse erro não se repete. Até quinta, fica a curiosidade, e o pé no chão."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "A pé, com mechas pelo mapa"
+    },
+    {
+      "antes": 5,
+      "texto": "Minha opinião"
+    },
+    {
+      "antes": 7,
+      "texto": "O The Duskbloods ficou para 2027"
+    }
+  ]
+}

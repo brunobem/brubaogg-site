@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Tony Stark de barba, com o capacete da armadura vermelha e prateada do Homem de Ferro aberto no rosto, diante de luzes azuis desfocadas, com o logo Marvel Iron Man e o selo BGG no canto. Texto na arte: "SERÁ UM WOLVERINE?" e "BRUBAOGG".
+Thumb.png: Versão vertical com o rosto de Tony Stark dentro do capacete aberto da armadura vermelha, o logo Marvel Iron Man em destaque e o selo BGG. Texto na arte: "SERÁ UM WOLVERINE?" e "BRUBAOGG".
+img-1_steampowered.com.jpg: Homem de Ferro voando sobre a cidade ao entardecer em Marvel's Iron Man
+img-2_playstation.com.jpg: Wolverine de uniforme amarelo em combate em Marvel's Wolverine
+img-3_steampowered.com.jpg: Laboratório Stark com a armadura e a torre de armaduras em Marvel's Iron Man

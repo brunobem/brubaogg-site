@@ -1,0 +1,10 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# Descreva o que aparece na imagem e o texto escrito nela, em uma ou duas frases, sem repetir "imagem de".
+
+Card.png: Quatro heróis do Divinity num portão de ferro com tochas acesas, entre eles um lagarto de armadura dourada e cabeça vermelha, e um castelo ao fundo. Texto na arte: "É SOBRE LAGARTOS" e "BRUBAOGG", com o logo do Divinity.
+Thumb.png: Um mago de máscara e um lagarto de armadura dourada e cabeça vermelha, personagens do Divinity, em formato vertical. Texto na arte: "DIVINITY", "É SOBRE LAGARTOS" e "BRUBAOGG".
+# img-1, img-2 e img-3: escrever quando o garimpo gravar as imagens (ver modelo-imagens.txt).
+img-1_larian.com.jpg: Arte oficial de Divinity com a estátua em chamas do anúncio
+img-2_steampowered.com.jpg: Personagem de armadura em Baldur's Gate 3, da Larian
+img-3_steampowered.com.jpg: Tela do criador de personagem de Baldur's Gate 3 com um draconato vestido

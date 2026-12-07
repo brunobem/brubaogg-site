@@ -1,0 +1,60 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-07",
+  "publicar_em": "2026-12-09T11:00:00-03:00",
+  "titulo": "Divinity: o criador de personagem vai longe nos lagartos",
+  "resumo": "A Larian promete opções próprias de cada espécie no criador do Divinity, partes íntimas dos lagartos incluídas. Para mim, é capricho de estúdio.",
+  "tags": [
+    "Divinity"
+  ],
+  "assunto": "divinity",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "GAMES.GG",
+      "url": "https://games.gg/news/divinity-lizard-genital-customization/"
+    },
+    {
+      "nome": "Game Developer",
+      "url": "https://www.gamedeveloper.com/art/building-an-inclusive-character-creator-for-the-fantasy-world-of-baldur-s-gate-3"
+    },
+    {
+      "nome": "Larian Studios",
+      "url": "https://larian.com/"
+    },
+    {
+      "nome": "Steam (Baldur's Gate 3)",
+      "url": "https://store.steampowered.com/app/1086940/"
+    }
+  ],
+  "corpo": [
+    "Alguém tem esse emprego: decidir como ficam as partes íntimas de um lagarto num videogame. Divinity, o próximo RPG da Larian, o mesmo estúdio de Baldur's Gate 3, vai ter um criador de personagem com opções próprias de cada espécie, e os lagartos entram nessa conta. A promessa apareceu no documentário da Larian exibido no PC Gaming Show: Most Wanted 2026, divulgado em 3 de dezembro de 2026, e virou notícia nos sites de games no dia seguinte.",
+    "Quem falou foi Alena Dubrovina, diretora de arte de personagens da Larian. Segundo ela, nos lagartos do Divinity a equipe finalmente pode fazer o que quiser no design, e o criador vai ter escolhas que mudam de uma espécie para outra. Ela resumiu a ideia dizendo que a escolha do jogador é muito importante para o estúdio.",
+    "Foi aí que a notícia ganhou o mundo: entre as opções dos lagartos estariam até as partes íntimas, e os sites de games resumiram a promessa exatamente assim. Não achei a frase literal da Alena sobre esse detalhe, então fico com o que está claro: opções próprias de cada espécie, com os lagartos no centro da conversa. Sobre as outras espécies, a Larian não detalhou nada.",
+    "Vale lembrar que o Divinity ainda é promessa. O jogo foi anunciado no The Game Awards 2025 e segue sem data de lançamento e sem plataformas confirmadas. Então tudo isso é o que a Larian diz que vai fazer, e não algo que já dá para ver funcionando.",
+    "Quem cuida disso é a equipe de arte de personagens, a mesma que faz a modelagem de todo mundo que aparece no jogo. E eu fico imaginando essa reunião: alguém levanta a mão e fala que precisa de mais uma opção, e o time inteiro passa a discutir cor e detalhe de lagarto com a maior cara séria do mundo. Imagina a pauta.",
+    "Não é a primeira vez que a Larian vai por esse caminho. No Baldur's Gate 3, lançado em 2023, a própria Alena, na época artista-chefe de personagens, explicou como funcionava. As partes íntimas eram escolhidas entre opções prontas, sem barras de ajuste. Corpo, voz e partes íntimas não dependiam um do outro, e o estúdio deixou claro que, no jogo, nada disso define o gênero do personagem.",
+    "O detalhe que eu mais gosto vem dessa mesma conversa. O BG3 começou com só duas opções, e a equipe foi acrescentando variações de forma e de pelos. A Alena disse que teria colocado ainda mais, se desse, mas o prazo da produção chegou. Prazo vencendo a criatividade: um clássico de qualquer trabalho, até desse.",
+    "Ela também admitiu que essa escolha quase não muda a jogabilidade. Mesmo assim, para muita gente, poder escolher é importante, e foi por isso que a equipe gastou tempo com algo que a maioria dos jogadores nem vai ver de novo depois de sair do criador. No mesmo trabalho, a Larian chamou consultores e animadores de fora para acertar os penteados afro.",
+    "Para mim, isso mostra muito o capricho do estúdio. Pode parecer piada, e a situação é engraçada mesmo, mas uma empresa que gasta reunião com detalhe de lagarto que quase ninguém vai olhar está levando a sério a ideia de deixar cada jogador montar o personagem do seu jeito. Depois do que vi no Baldur's Gate 3, eu acredito que o criador do Divinity vem caprichado."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a Larian prometeu"
+    },
+    {
+      "antes": 5,
+      "texto": "Quem cuida disso na Larian"
+    },
+    {
+      "antes": 7,
+      "texto": "Duas opções e um prazo"
+    },
+    {
+      "antes": 9,
+      "texto": "O capricho do estúdio"
+    }
+  ]
+}

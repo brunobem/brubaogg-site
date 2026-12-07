@@ -1,0 +1,10 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# Descreva o que aparece na imagem e o texto escrito nela, em uma ou duas frases, sem repetir "imagem de".
+
+Card.png: Jason, do GTA 6, de costas e sem camisa, remando num caiaque laranja ao pôr do sol, com casas e palmeiras na margem. Texto na arte: "QUINTA ÀS 22H" e "BRUBAOGG", com o logo do Grand Theft Auto VI.
+Thumb.png: Jason, do GTA 6, de costas remando num caiaque laranja ao pôr do sol, em formato vertical. Texto na arte: "QUINTA ÀS 22H" e "BRUBAOGG", com o logo do Grand Theft Auto VI.
+# img-1, img-2 e img-3: escrever quando o garimpo gravar as imagens (ver modelo-imagens.txt).
+img-1_rockstargames.com.jpg: Lucia e Jason em um carro conversível em GTA 6
+img-2_steampowered.com.jpg: Os personagens de Clair Obscur: Expedition 33 reunidos
+img-3_news.xbox.com.jpg: Arte oficial do The Game Awards 2026 com a data de 10 de dezembro

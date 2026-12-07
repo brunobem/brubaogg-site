@@ -1,0 +1,80 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-07",
+  "publicar_em": "2026-12-08T07:00:00-03:00",
+  "titulo": "Divinity terá história de terror folk, diz a Larian",
+  "resumo": "A Larian diz que a história de Divinity bebe do terror folk de O Homem de Palha, com o jogador como herói. Eu não esperava isso de um RPG dela.",
+  "tags": [
+    "Divinity"
+  ],
+  "assunto": "divinity",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Matrix News (citando o PC Gamer)",
+      "url": "https://web.matrixnews.in/news/bzppa4r5oztom/larians-divinity-will-draw-on-folk-horror-and-dark-fantasy"
+    },
+    {
+      "nome": "Gagadget",
+      "url": "https://gagadget.com/en/737055-larians-divinity-will-have-more-dialogue-than-baldurs-gate-3/"
+    },
+    {
+      "nome": "Atarita",
+      "url": "https://www.atarita.com/divinity-larian-yeni-detaylar/"
+    },
+    {
+      "nome": "IG News",
+      "url": "https://news.instant-gaming.com/en/articles/23350-larian-discusses-its-lofty-ambitions-for-the-new-divinity"
+    },
+    {
+      "nome": "Larian Studios (comunicado)",
+      "url": "https://www.mynewsdesk.com/uk/bastion-uk/pressreleases/larian-studios-announces-divinity-the-next-major-game-from-the-developers-behind-baldurs-gate-3-3421371"
+    },
+    {
+      "nome": "PCGamesN",
+      "url": "https://www.pcgamesn.com/divinity/guide"
+    },
+    {
+      "nome": "Multiplayer.it",
+      "url": "https://multiplayer.it/notizie/il-primo-trailer-di-divinity-e-oscuro-e-brutale-per-una-ragione-ben-precisa.html"
+    },
+    {
+      "nome": "Wikipedia: Folk horror",
+      "url": "https://en.wikipedia.org/wiki/Folk_horror"
+    }
+  ],
+  "corpo": [
+    "A história do próximo Divinity vai ter muito de terror. Quem disse foi o Adam Smith, diretor de escrita da Larian Studios, o estúdio de Baldur's Gate 3, num documentário do PC Gaming Show exibido em 3 de dezembro de 2026. Segundo ele, é uma história que toca em muitos elementos de fantasia sombria e de terror, e uma das grandes influências é o terror folk dos anos 60 e 70.",
+    "Terror folk, ou terror folclórico, é aquele medo que nasce de vilarejo isolado, de ritual e de crença. O horror costuma vir mais das pessoas e da fé delas do que do sobrenatural: comunidades rurais, superstição, sacrifício e, muitas vezes, um forasteiro que chega no lugar errado. É um subgênero que voltou à moda nos últimos anos com filmes como Midsommar.",
+    "O Smith citou nomes de peso. O Homem de Palha, de 1973, mostra um policial que vai a uma ilha isolada da Escócia procurar uma menina desaparecida e descobre uma comunidade pagã. O fim é famoso: ele vira o sacrifício, queimado vivo dentro de um gigante de palha. O Caçador de Bruxas, de 1968, acompanha um homem que percorre vilarejos ingleses torturando acusados de bruxaria. Ele também lembrou de The Devils, de 1971, que foi proibido em vários países.",
+    "E não ficou só nos clássicos. O Smith disse que A Bruxa, de 2015, do Robert Eggers, é uma influência enorme. No filme, uma família puritana isolada numa fazenda vai se desfazendo em paranoia e culpa religiosa diante de um mal que vem da floresta.",
+    "Quem viu o trailer de anúncio, no The Game Awards 2025, já sentiu o clima. Uma festa de vilarejo vira ritual, um homem acorrentado é queimado como sacrifício enquanto a multidão comemora, mascarados se açoitam e, no fim, alguma coisa sai do corpo queimado e uma corrupção se espalha pela terra. É praticamente a cena final de O Homem de Palha. O texto oficial do anúncio resume: os deuses estão em silêncio, Rivellon sangra e novos poderes despertam.",
+    "Só que a Larian não quer só escuridão. Segundo o Smith, a história também é de fantasia heroica: a do personagem do jogador, ou dos personagens no co-op, que sobe de um ponto bem baixo até muitos pontos altos. Ele já tinha dito, numa sessão de perguntas no Reddit em janeiro de 2026, que a ideia é dar ao jogador a chance de ser a luz nessa escuridão, sem impedir que ele deixe o mundo ainda mais corrupto.",
+    "O jogo se passa em Rivellon, o mesmo mundo da série, depois de Divinity: Original Sin 2, e a Larian quer explicar o que aconteceu com os personagens daquele jogo. Mesmo assim, não é preciso ter jogado os anteriores. E é o primeiro jogo do estúdio chamado só Divinity, sem Original Sin no nome. Ainda não há data de lançamento.",
+    "Para mim, isso muda bastante a expectativa. Eu esperava mais um RPG de fantasia grande, e a Larian está falando de terror, ritual e crença. Pelo trailer, parece ainda mais pesado do que o Baldur's Gate 3, mas a própria Larian não disse que o jogo terá mais violência: isso é impressão minha.",
+    "O que mais me anima é a mistura. O mundo é de terror, e você é o herói que tenta ser a luz, quase a velha lenda do herói que nasce do nada. Eu não esperava uma história assim de um RPG da Larian, e é justamente por isso que estou muito curioso para ver o que vem."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que é terror folk"
+    },
+    {
+      "antes": 3,
+      "texto": "Os filmes citados pela Larian"
+    },
+    {
+      "antes": 5,
+      "texto": "O trailer já mostrava o clima"
+    },
+    {
+      "antes": 6,
+      "texto": "Terror no mundo, herói no jogador"
+    },
+    {
+      "antes": 8,
+      "texto": "Minha opinião"
+    }
+  ]
+}
