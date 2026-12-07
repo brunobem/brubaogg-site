@@ -14,20 +14,37 @@
       "url": "https://arcraiders.com/pt-BR/news/frozen-trail-2-0-update"
     },
     {
-      "nome": "PC Gamer",
-      "url": "https://www.pcgamer.com/games/third-person-shooter/arc-raiders-2-0-is-here-and-you-can-finally-turn-those-lights-on-your-backpack-off/"
-    },
-    {
       "nome": "Beebom",
       "url": "https://beebom.com/arc-raiders-frozen-trail-update-patch-notes/"
     }
   ],
   "corpo": [
-    "A Embark Studios lançou em 8 de outubro de 2026 a Frozen Trail, a atualização 2.0 do ARC Raiders, que a própria desenvolvedora chama de a maior desde o lançamento do jogo. A principal novidade é o Pendola Pass, um mapa novo nas montanhas congeladas, com um sistema experimental, a Dynamic Loot Zone: o valor do loot de algumas áreas muda de uma partida para outra, mas o tipo continua o mesmo, e uma área residencial continua residencial.",
-    "Chegou a escalada: correndo por uma encosta íngreme, dá para subir por um tempo curto. Também entrou um gancho novo, o Grappling Hook, enquanto o Snap Hook ficou mais fraco, com alcance de 20 m para 18 m e mais gasto de durabilidade e energia. Entre os itens novos estão câmera, detector e até banjo e gaita, e, segundo o PC Gamer, agora dá para apagar as luzes das mochilas que têm iluminação.",
-    "Entraram três inimigos ARC, Bully, Skulker e Hydra, e duas armas novas, a Bantam e a Stiletto. A Embark também recalibrou o dano explosivo: armas como a Hullcracker causam mais dano em placas de armadura e menos em partes frágeis.",
-    "A progressão mudou. O Reward Pass substitui os Raider Decks, e o Frozen Trail Pass tem 60 níveis, com trilha grátis e premium. A árvore de habilidades foi refeita, com escolhas no meio e no fim de cada ramo, e chegou o Outpost, uma base pessoal que se destrava com um projeto, com 100 designs de mobília para decorar. São 22 missões novas.",
-    "Entre as correções, a Embark passou a restringir contas com muitos itens duplicados e a remover esses itens dos inventários, para corrigir a economia do jogo.",
-    "Para mim, o ARC Raiders fez uma coisa incrível: prendeu a galera. É um jogo de extração, em que caio no mapa sozinho ou com dois amigos, pego recurso e tento sair vivo para evoluir, e a progressão é boa, mesmo que descrita assim não pareça. Roda no PC e nos consoles e, na minha opinião, vale muito a pena. Por ser um jogo pago, a minha surpresa de ele ter prendido tanta gente é ainda maior."
-  ]
+    "O que me impressiona no ARC Raiders é a capacidade de prender gente, e a Embark Studios acabou de dar mais um monte de motivo para isso. Em 8 de outubro de 2026 saiu a Frozen Trail, a atualização 2.0, que a própria desenvolvedora trata como a maior desde o lançamento. Mexe em mapa, movimento, inimigo, arma, progressão e até no lugar onde você guarda as suas coisas.",
+    "A estrela é o Pendola Pass, um mapa novo nas montanhas congeladas. Ele estreia um teste chamado Dynamic Loot Zone: o valor do loot de uma área muda de uma partida para outra, mas o tipo continua o mesmo. Na prática, você ainda sabe o que procurar ali, só não sabe se vai ser um dia bom. Chegaram também duas condições de mapa, Frigate e Redirection.",
+    "No movimento, entrou a escalada: correndo por uma encosta íngreme, dá para subir por um tempo curto. Há um gancho novo, o Grappling Hook, enquanto o Snap Hook ficou mais fraco. O alcance caiu de 20 m para 18 m e ele passou a gastar mais energia e durabilidade. Entre os itens novos estão câmeras, um detector, a granada Yank e até banjo e gaita. E agora dá para apagar as luzes das mochilas que têm iluminação.",
+    "Três inimigos ARC estreiam na atualização, Bully, Skulker e Hydra, junto de duas armas, a Bantam e a Stiletto. A Embark também recalibrou o dano explosivo contra as máquinas: armas como a Hullcracker passam a causar mais de 50% a mais de dano em placas de armadura e cerca de 30% a menos em partes frágeis.",
+    "Quem joga carregando escudo pesado ganhou um alívio, porque ele desgasta menos e a penalidade de movimento caiu de 15% para 10%. Já a opção de entrar sozinho contra esquadrões saiu do matchmaking, e a empresa diz que vai reavaliar. E contas com muitos itens duplicados entraram na mira, com a remoção desses itens para proteger a economia do jogo.",
+    "Na progressão, o Reward Pass substitui os Raider Decks. O primeiro é o Frozen Trail Pass, com 60 níveis divididos entre trilha grátis e premium, e quem tinha Deck não perde o que já ganhou. A árvore de habilidades foi refeita: o meio de cada ramo agora pede uma escolha entre duas habilidades. São 22 missões novas, e completar missões e objetivos passa a dar experiência.",
+    "Chegou também o Outpost, uma base pessoal que você libera ao completar um projeto. Dá para ampliar com módulos, usar uma bancada de pesquisa e decorar com móveis. São 100 projetos de mobília, e 73 deles estão espalhados na superfície, esperando alguém encontrar. O baú também cresceu em dois níveis.",
+    "Para mim, o ARC Raiders fez uma coisa incrível: prendeu a galera. É um jogo de extração, em que caio no mapa sozinho ou com dois amigos, pego recurso e tento sair vivo para evoluir. Descrito assim não parece grande coisa, mas a progressão é boa, e agora ainda tem uma base para dar destino ao que você traz. Roda no PC e nos consoles e, na minha opinião, vale muito a pena. Por ser um jogo pago, a minha surpresa de ele ter prendido tanta gente é ainda maior."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Pendola Pass e o jeito de se mover"
+    },
+    {
+      "antes": 4,
+      "texto": "Inimigos, armas e equilíbrio"
+    },
+    {
+      "antes": 6,
+      "texto": "Progressão e a base própria"
+    },
+    {
+      "antes": 8,
+      "texto": "Por que o jogo prende"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

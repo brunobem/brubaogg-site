@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-26",
   "titulo": "Game Pass deve passar por uma grande reformulação",
-  "resumo": "Segundo a Fortune, a Microsoft planeja um Game Pass à la carte, com assinatura base mais barata. Não é oficial. Para mim, vale a cautela.",
+  "resumo": "Segundo a Fortune, a Microsoft planeja um Game Pass à la carte, com recursos pagos à parte. Não é oficial. Para mim, vale a cautela.",
   "tags": [
     "Game Pass"
   ],
@@ -16,14 +16,36 @@
     {
       "nome": "TBreak",
       "url": "https://tbreak.com/xbox-game-pass-a-la-carte-overhaul/"
+    },
+    {
+      "nome": "Estado de Minas",
+      "url": "https://www.em.com.br/tecnologia/2026/04/7402947-xbox-game-pass-reduz-preco-no-brasil-apos-alta-polemica.html"
     }
   ],
   "assunto": "game-pass-reformulacao",
   "corpo": [
-    "A CEO do Xbox, Asha Sharma, ganhou um perfil na revista Fortune em 20 de outubro de 2026, e a reportagem diz que a Microsoft planeja reformular o Game Pass. Quem afirma isso são pessoas familiarizadas com a estratégia, não a própria Sharma. Ela disse apenas que o Xbox está aqui para ser a empresa de entretenimento número 1.",
-    "O plano seria uma assinatura base mais barata, com recursos escolhidos à la carte. Coisas como nuvem, multiplayer online e jogos exclusivos de console virariam complementos pagos, numa estrutura por níveis. Algumas coberturas falam na possibilidade de lançamentos no primeiro dia também virarem complemento, mas isso não está confirmado.",
-    "Isso está longe de ser confirmado: não há data, preços nem lista do que muda, e a Microsoft não anunciou nada. As parcerias também podem mudar, segundo a Omelete. Hoje o Game Pass traz benefícios de EA, Ubisoft e de jogos da Riot, como o League of Legends, e o que acontece com isso é só possibilidade. A Fortune cita a Blizzard como prioridade da Sharma e o World of Warcraft: Forever, mas não diz em quais plataformas ele sai.",
-    "O contexto é de pressão. Segundo a Fortune, o negócio do Xbox vale cerca de US$ 21 bilhões, com margem de lucro em torno de 3%, e as demissões chegam a 1.868 de um plano de 3.200. No Brasil, o Game Pass custa hoje R$ 76,90 no Ultimate, R$ 59,90 no Premium e R$ 43,90 no Essential por mês.",
-    "Para mim, a dúvida é se são notícias para se preocupar ou em que dá para confiar. É uma reportagem séria, de uma revista grande, mas baseada em fontes anônimas: dá para levar a sério, mas não como certeza. Parece que vêm muitas mudanças, principalmente nas parcerias, e quem joga LoL, ou queria Warcraft no Xbox, talvez seja impactado. O ponto agora é esperar um anúncio oficial."
-  ]
+    "É notícia para se preocupar ou dá para esperar com calma? Essa foi a minha dúvida quando li que o Game Pass pode virar uma assinatura montada por partes, em que cada um paga pelos recursos que usa. A ideia pode até baratear para alguns, mas também pode deixar mais caro para quem aproveita o pacote inteiro.",
+    "A informação vem de um perfil da CEO do Xbox, Asha Sharma, publicado pela Fortune em 20 de outubro de 2026. Quem fala do plano são pessoas que conhecem a estratégia e não quiseram se identificar. Segundo elas, haveria uma estrutura por níveis e, por cima dela, complementos para jogos exclusivos de console, jogo na nuvem e multiplayer.",
+    "A Microsoft não anunciou nada. Não há preço, data, lista de planos nem informação sobre quais países recebem a mudança. A Omelete ainda levanta a possibilidade de franquias grandes, como Call of Duty, virarem complemento, e lembra que o serviço hoje inclui parcerias como EA Play, Ubisoft+ e skins de jogos da Riot. O que acontece com esses benefícios ninguém sabe.",
+    "Uma mudança já está confirmada e vai na mesma direção. A partir de novembro, cada plano passa a ter um limite mensal de horas na nuvem: 5 no Essential, 10 no Premium e 15 no Ultimate. Hoje, quem tem direito ao streaming joga sem limite. Quando as horas acabarem, vai dar para comprar mais pela loja do Xbox.",
+    "Segundo ex-funcionários ouvidos pela Fortune, o Game Pass construiu um negócio de assinatura, mas também comeu venda dos jogos mais caros da casa, principalmente no lançamento. A revista fala em uma margem de lucro em torno de 3% para a divisão. Cobrar à parte pelo que custa mais seria um jeito de fechar essa conta, embora a reportagem não diga que essa é a intenção.",
+    "Aqui no Brasil o serviço já passou por um vaivém forte. Em outubro de 2025, o Ultimate dobrou e chegou a R$ 119,90 por mês. Em abril de 2026, caiu para R$ 76,90, e o PC Game Pass foi para R$ 59,99. Junto com o corte, os novos Call of Duty deixaram de entrar no catálogo no dia do lançamento.",
+    "Para mim, é uma reportagem séria, de uma revista grande, mas baseada em fontes anônimas: dá para levar a sério, só não como certeza. Parece que vêm muitas mudanças, e eu olho principalmente para as parcerias. Quem joga LoL e aproveita os brindes, ou assina por causa do EA Play, pode sentir mais do que quem só baixa os jogos do catálogo.",
+    "O meu receio com o modelo à la carte é aquele pacote que parece barato na vitrine e encarece a cada item somado. Se o preço base cair de verdade e der para tirar o que eu não uso, ótimo. Antes de renovar um ano inteiro ou trocar de plano por causa disso, eu esperaria o anúncio oficial."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a Fortune publicou"
+    },
+    {
+      "antes": 4,
+      "texto": "O limite na nuvem"
+    },
+    {
+      "antes": 6,
+      "texto": "Preço no Brasil e a minha opinião"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

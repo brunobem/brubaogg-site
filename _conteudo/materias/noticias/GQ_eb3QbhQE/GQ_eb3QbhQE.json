@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-27",
   "titulo": "Resident Evil de Zach Cregger chega ao digital",
-  "resumo": "O filme chega em 3 de novembro para compra e aluguel, 45 dias após o cinema, com US$ 363 milhões de bilheteria. Eu vou esperar o streaming.",
+  "resumo": "Resident Evil de Zach Cregger chega ao digital em 3 de novembro, para compra e aluguel, 45 dias após o cinema. Eu vou esperar a assinatura.",
   "tags": [
     "Resident Evil"
   ],
@@ -16,14 +16,40 @@
     {
       "nome": "TheWrap",
       "url": "https://www.thewrap.com/creative-content/movies/zach-cregger-resident-evil-box-office-success/"
+    },
+    {
+      "nome": "Netflix",
+      "url": "https://about.netflix.com/en/news/netflix-and-sony-pictures-entertainment-enter-new-global-pay-1-deal"
     }
   ],
   "assunto": "resident-evil-filme",
   "corpo": [
-    "O novo filme de Resident Evil, dirigido por Zach Cregger, chega às plataformas digitais em 3 de novembro de 2026 para compra e aluguel, cerca de 45 dias depois da estreia nos cinemas, segundo a Omelete, em notícia de 22 de outubro. A data foi noticiada pela imprensa, mas a Sony ainda não a confirmou oficialmente para todos os mercados, então pode mudar.",
-    "O filme fez cerca de US$ 363 milhões no mundo, com orçamento de US$ 75 milhões, e é a maior bilheteria da franquia. Tem 96% de aprovação da crítica no Rotten Tomatoes e 90% do público. A direção é de Zach Cregger, o mesmo de Noites Brutais e A Hora do Mal, o roteiro é de Shay Hatten, e o elenco tem Austin Abrams, que vive um entregador de material médico preso num surto de criaturas infectadas, Paul Walter Hauser, Kali Reis, Zach Cherry e Johnno Wilson.",
-    "Atenção: 3 de novembro é compra e aluguel, não assinatura. Nos Estados Unidos, pelo acordo da Sony com a Netflix, a primeira janela de assinatura deve ser na Netflix, sem data anunciada. Uma estimativa, com base em outro filme da Sony, fala em meados de dezembro, mas não é oficial. No Brasil, não há informação confirmada sobre qual streaming vai receber.",
-    "A disputa entre Warner e Netflix que existiu foi pelos direitos do filme, quando o reboot foi anunciado, e a Sony levou o projeto, pela Columbia Pictures. É o segundo reboot da franquia no cinema, depois de Bem-Vindo a Raccoon City, de 2021.",
-    "A tendência é essa: os filmes que saem no cinema chegam cada vez mais rápido às plataformas. Para mim, o filme teve sucesso, e, sendo sincero, vou esperar chegar ao streaming por assinatura, o que deve demorar mais que 3 de novembro."
-  ]
+    "Está cada vez mais curta a espera entre a sala de cinema e o sofá de casa, e o novo Resident Evil é mais um exemplo. O filme de Zach Cregger chega às plataformas digitais em 3 de novembro de 2026, apenas 45 dias depois de estrear nas telonas, segundo o anúncio da Sony noticiado em 22 de outubro.",
+    "Um detalhe importante antes de se animar: essa data é para compra e aluguel digital. Não é a chegada a um serviço de assinatura, em que o filme entra no pacote que você já paga todo mês. Quem quiser ver em 3 de novembro vai precisar desembolsar à parte.",
+    "E a pressa não é por falta de público. Nos Estados Unidos, o filme abriu com US$ 60 milhões e, no mundo, com US$ 108,3 milhões no primeiro fim de semana. Foi a maior estreia da franquia, bem acima dos US$ 26,6 milhões de Resident Evil 4: Recomeço, de 2010, que detinha a marca. Antes das críticas, a previsão era de 40 a 45 milhões no mercado americano.",
+    "Até o anúncio da data digital, a bilheteria mundial já somava cerca de US$ 363 milhões, para um orçamento de US$ 75 milhões. A recepção ajudou: o Omelete registrou 96% de aprovação da crítica e 90% do público no Rotten Tomatoes. Para uma adaptação de jogo, é um resultado e tanto, e mostra que a aposta num diretor com assinatura própria funcionou.",
+    "Cregger, de Noites Brutais e A Hora do Mal, fez um filme enxuto, de 95 minutos, sem os personagens dos jogos e quase sem a mitologia da série. A história acompanha um entregador de material médico, vivido por Austin Abrams, que fica preso no meio de um surto de criaturas infectadas. O roteiro é de Shay Hatten, e o elenco tem ainda Paul Walter Hauser, Kali Reis, Zach Cherry e Johnno Wilson.",
+    "É um recomeço para a franquia nos cinemas, o segundo reboot, depois de Bem-Vindo a Raccoon City, de 2021. Quando o projeto foi anunciado, houve disputa entre estúdios, com Warner e Netflix entre os interessados, e quem levou foi a Sony, pela Columbia Pictures.",
+    "Sobre a assinatura, a pista que existe é um acordo anunciado em janeiro de 2026: os filmes da Sony vão para a Netflix depois das janelas de cinema e de venda digital. Ele já valia em países como os Estados Unidos e se expande aos poucos pelo mundo até o começo de 2029. Para o Brasil, não vi data nem confirmação para este filme.",
+    "Para mim, o filme teve sucesso, e a tendência é essa mesmo: o que sai no cinema chega cada vez mais rápido em casa. Sendo sincero, vou esperar o streaming por assinatura, mesmo sabendo que isso deve demorar mais do que 3 de novembro. Com tanta coisa para assistir e jogar, não me importo de segurar um pouco a curiosidade."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Compra e aluguel, não assinatura"
+    },
+    {
+      "antes": 3,
+      "texto": "Sucesso de bilheteria"
+    },
+    {
+      "antes": 5,
+      "texto": "O filme de Cregger"
+    },
+    {
+      "antes": 7,
+      "texto": "E o streaming?"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

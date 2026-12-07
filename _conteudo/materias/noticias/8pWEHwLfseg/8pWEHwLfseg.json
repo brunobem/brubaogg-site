@@ -10,24 +10,46 @@
   "spoiler": false,
   "fontes": [
     {
-      "nome": "IGN Brasil",
-      "url": "https://br.ign.com/grand-theft-auto-vi/156975/nao-existe-uma-unica-pessoa-que-tenha-tudo-isso-na-cabeca-desenvolvedores-de-gta-6-tiveram-liberdade"
-    },
-    {
       "nome": "Gfinity Esports",
       "url": "https://www.gfinityesports.com/article/rockstar-opened-an-entire-studio-to-work-on-gta-6s-npcs"
     },
     {
       "nome": "Dexerto",
       "url": "https://www.dexerto.com/gta/gta-6-is-giving-players-more-freedom-to-complete-missions-their-own-way-3416453/"
+    },
+    {
+      "nome": "GTA BOOM",
+      "url": "https://www.gtaboom.com/not-even-rockstar-games-top-executives-know-everything-in-gta-6-3813"
     }
   ],
   "assunto": "gta6-mundo-vivo",
   "corpo": [
-    "Segundo Aaron Garbut, cochefe da Rockstar North e diretor de arte, não existe uma pessoa que tenha o GTA 6 inteiro na cabeça. A fala está na reportagem de Jason Schreier, da Bloomberg, publicada em 14 de outubro de 2026, e foi repercutida pela IGN Brasil por volta de 19 e 20 de outubro. Garbut descreveu o jogo como camadas e camadas e camadas de detalhe.",
-    "O motivo é a cultura do estúdio: cada desenvolvedor tem certa autonomia para incluir detalhes que acha legais, sem estar numa lista oficial de funcionalidades e sem ordem da chefia. O exemplo clássico é o dos cavalos de Red Dead Redemption 2, que têm anatomia realista e reagem ao frio. Ninguém pediu isso: um desenvolvedor achou que seria legal e fez.",
-    "O GTA 6 é muito maior. A Rockstar tem cerca de 4.711 funcionários em 12 escritórios, contra 2.441 no lançamento de Red Dead 2, em 2018, e há artistas no projeto desde 2015. A empresa criou um estúdio só para escrever e animar os personagens que povoam o mundo, e numa única boate cada frequentador foi animado e roteirizado antes de entrarem bebida, música e iluminação.",
-    "Garbut contou também que as ruas ficaram bem mais estreitas que as do GTA V, o que exige mais prédios e mais trabalho, e que esse tipo de coisa volta para morder a equipe depois. Phil Hooker, outro chefe de desenvolvimento, disse que dava para cumprir o prazo antigo, mas não seria o jogo que a equipe quer fazer. Jason Schreier, que visitou o estúdio, espera muitos vídeos sobre detalhes escondidos.",
-    "Para mim, faz sentido falar disso de novo, porque esse mundo vivo é o que mais vai pesar no GTA 6. Sai notícia atrás de notícia sobre o mapa ser populado e detalhado como o de Red Dead, e aqui a diferença é ouvir os próprios desenvolvedores. O jogo sai em 19 de novembro de 2026, para PS5 e Xbox Series X|S."
-  ]
+    "Imagina trabalhar num jogo por anos e, mesmo comandando a equipe, não saber tudo o que está lá dentro. É mais ou menos isso que Aaron Garbut, um dos chefes da Rockstar North e veterano da direção de arte, disse sobre o GTA 6: não existe uma única pessoa que tenha o jogo inteiro na cabeça.",
+    "A frase apareceu num vídeo que o jornalista Jason Schreier publicou em 19 de outubro de 2026, com material que não entrou na reportagem dele para a Bloomberg. A explicação está no jeito de trabalhar do estúdio: cada pessoa tem um pouco de autonomia para colocar detalhes e recursos que acha legais, sem que tudo precise estar numa lista oficial.",
+    "O exemplo citado é de Red Dead Redemption 2. Aquela história de os testículos dos cavalos encolherem no frio não estava em lista nenhuma: alguém achou que seria um bom detalhe, teve tempo e fez. Schreier já prevê uma enxurrada de vídeos mostrando os detalhes que todo mundo deixou passar no GTA 6.",
+    "O tamanho do trabalho ajuda a entender. Alguns artistas estão no projeto desde 2015, se não antes. Garbut contou que as ruas são bem mais estreitas que as do GTA 5, o que significa mais prédios e mais construção, e que esse tipo de decisão volta para morder a equipe depois.",
+    "Com os moradores a situação é parecida. Rob Nelson, outro chefe da Rockstar North, disse que a projeção de quantos personagens precisariam ser escritos e animados era assustadora. A saída foi montar um estúdio em Los Angeles, com roteiristas, produtores e diretores cuidando só deles. A Gfinity fala em mais de 600 mil animações únicas, com reações ao que o jogador está fazendo.",
+    "A liberdade aparece também nas missões. Em entrevista à IGN, Nelson disse que a equipe se esforçou para abrir caminhos onde dava. Numa fuga da polícia existe a rota indicada, mas ignorar o caminho não impede de escapar, e o prédio mostrado na prévia tem mais de uma saída. Ele ressalta que a história ainda precisa passar por certos momentos, porque liberdade demais pode derrubar a qualidade.",
+    "Para mim, faz sentido voltar a esse assunto, porque o mundo vivo é o que mais vai pesar no GTA 6. Sai notícia atrás de notícia sobre um mapa populado e detalhado no nível de Red Dead, e a diferença desta é ouvir os próprios desenvolvedores explicando de onde vem esse detalhe. Quando quem faz o jogo ainda pode ser surpreendido, imagina quem vai jogar.",
+    "Eu só tomo cuidado para a expectativa não passar do ponto: muito detalhe não garante missão boa, e isso a gente só vai saber jogando. O lançamento está marcado para 19 de novembro, no PS5 e no Xbox Series X|S, depois de dois adiamentos."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Autonomia para colocar detalhes"
+    },
+    {
+      "antes": 4,
+      "texto": "O tamanho do mundo"
+    },
+    {
+      "antes": 6,
+      "texto": "Missões com mais de um caminho"
+    },
+    {
+      "antes": 7,
+      "texto": "O que eu espero"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

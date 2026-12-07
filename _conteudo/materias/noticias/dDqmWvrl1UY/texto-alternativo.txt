@@ -4,3 +4,6 @@
 
 Card.png: Controle de PS5 branco com detalhes azuis e estampa de GTA 6 sobre um fundo rosa, com a logo do jogo. Texto na arte: "SONY?".
 Thumb.png: Controle de PS5 branco com detalhes azuis e estampa de GTA 6 sobre um fundo rosa, com a logo do jogo. Texto na arte: "SONY?".
+img-1_blog.playstation.com.jpg: Arte de capa de GTA 6 em mosaico, com Jason, Lucia, carros, lanchas, um jacaré e o logo Grand Theft Auto VI ao centro.
+img-2_blog.playstation.com.jpg: Controle DualSense de edição limitada de GTA 6, escuro com detalhes roxos e luz azul, com o símbolo VI no touchpad, em fundo branco.
+img-3_rockstargames.com.jpg: Jason pilota uma moto com Lucia armada na garupa, perseguidos por uma viatura e um helicóptero em Vice City.

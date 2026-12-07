@@ -34,15 +34,32 @@
   ],
   "subtitulos": [
     {
+      "antes": 2,
+      "texto": "O que a CD Projekt respondeu"
+    },
+    {
       "antes": 4,
-      "texto": "Salto gráfico, mas outro público"
+      "texto": "Treze anos de intervalo, dos dois lados"
+    },
+    {
+      "antes": 6,
+      "texto": "No gráfico eu acredito"
+    },
+    {
+      "antes": 8,
+      "texto": "Salto parecido, público diferente"
     }
   ],
   "corpo": [
-    "Em 24 de novembro de 2026, na reunião de resultados do terceiro trimestre com investidores, a CD Projekt ouviu a pergunta que estava no ar: o salto do GTA 5 para o GTA 6 vai se repetir do The Witcher 3 para o The Witcher 4? Michał Nowakowski, co-CEO da empresa, respondeu que eles acreditam num salto comparável. Lembrou que já são 11 anos desde o Witcher 3 e disse que o time quer o jogo muito mais bonito e melhor em praticamente todos os aspectos.",
-    "Ele não quis fazer uma análise completa de GTA 5 contra GTA 6, mas contou que o time olhou o jogo da Rockstar, e brincou que a reunião era sobre a CD Projekt, não sobre a Rockstar. Também falou de dinheiro: os jogos grandes da empresa são movidos pela ambição, e ninguém entra num projeto assim com um valor fixo de gasto, embora o dinheiro importe. Segundo ele, a ambição e o orçamento do Witcher 4 e do Cyberpunk 2 não mudaram depois do lançamento do GTA 6.",
-    "O The Witcher 4 é feito na Unreal Engine 5, e não mais no motor próprio da empresa, tem a Ciri como protagonista e está previsto para 2028. Foi anunciado no The Game Awards de 2024. O calendário até ajuda a comparação: o Witcher 3 saiu em 2015, Cyberpunk 2077 em 2020, e o Witcher 4 deve chegar uns 13 anos depois do 3. O GTA V é de 2013, Red Dead Redemption 2 de 2018, e o GTA 6 saiu em 19 de novembro de 2026, também uns 13 anos depois.",
-    "Nesse salto gráfico eu acredito. Se fosse outra empresa, talvez eu achasse que é só hype pegando carona no GTA 6, mas é a CD Projekt Red, e dá para confiar. Vejo o mesmo caminho nas duas séries: o GTA 6 se parece muito mais com Red Dead 2 do que com o GTA V, e acho que o Witcher 4 vai se parecer mais com Cyberpunk, que já deu uma escalada em imersão, do que com o Witcher 3.",
-    "Outra coisa é o tamanho do barulho. Para mim, RPG ainda é um nicho dentro dos games, e olha que o Witcher 3 é gigante: já vendeu 65 milhões de cópias. Mesmo assim, acho que ele não entra na casa de todo jogador como o GTA entra. A maioria gosta e respeita o jogo, mas nem todo mundo gosta de jogar The Witcher. São públicos de tamanhos diferentes. Dito isso, estou ansioso para ver esse salto no The Witcher 4."
-  ]
+    "O The Witcher 4 quer repetir o salto que o GTA 6 deu, e essa é uma régua bem alta para alguém se colocar. A pergunta apareceu em 24 de novembro de 2026, na reunião da CD Projekt com investidores sobre o terceiro trimestre, poucos dias depois do lançamento do jogo da Rockstar: a distância entre o GTA 5 e o GTA 6 pode se repetir entre o Witcher 3 e o Witcher 4?",
+    "Michał Nowakowski, co-CEO da empresa, respondeu que eles acreditam num salto comparável. Ele evitou fazer uma análise de GTA 5 contra GTA 6 e brincou que a conversa ali era sobre a CD Projekt, não sobre a Rockstar, mas contou que o time olhou o jogo e viu as diferenças. Lembrou que já se passaram 11 anos desde o Witcher 3 e disse que o novo está sendo feito para ser muito mais bonito e melhor em praticamente todos os aspectos.",
+    "Também veio o assunto dinheiro. Segundo Nowakowski, o lançamento do GTA 6 não mudou a ambição nem o orçamento do Witcher 4 e do Cyberpunk 2. Os jogos grandes da casa são guiados pela ambição, sem um teto fixo de gasto, embora o dinheiro não seja infinito. Ele chamou o GTA 6 de inspiração, por mostrar até onde dá para chegar, mas descartou copiar o marketing da Rockstar, porque são jogos diferentes.",
+    "O calendário ajuda a comparação. O Witcher 3 saiu em 2015 e o Witcher 4 está previsto para 2028, um intervalo de 13 anos. É o mesmo tempo que separa o GTA 5, de 2013, do GTA 6. No meio do caminho, a CD Projekt lançou o Cyberpunk 2077, em 2020, que estreou cheio de problemas e depois foi recuperado com atualizações e com a expansão Phantom Liberty.",
+    "Outra mudança grande é o motor: o novo jogo é feito na Unreal Engine 5, no lugar do REDengine que a empresa usava. Só vale um cuidado. O que a CD Projekt mostrou nesse motor foi uma demonstração técnica, não o gameplay final, e a resposta aos investidores é uma meta, não uma lista de recursos garantidos. Ainda falta ver o jogo de verdade.",
+    "Nesse salto gráfico eu acredito. Se fosse outra empresa, talvez eu achasse que é só hype pegando carona no GTA 6, mas é a CD Projekt Red, e dá para confiar. Vejo o mesmo caminho nas duas séries: o GTA 6 se parece muito mais com Red Dead 2 do que com o GTA 5.",
+    "Com o Witcher acho que vai ser igual. O novo jogo deve se parecer mais com Cyberpunk, que já deu uma escalada em imersão, do que com o Witcher 3. É esse passo, de um mundo bonito para um mundo em que você se sente dentro, que eu espero ver.",
+    "Outra coisa é o tamanho do barulho. Para mim, RPG ainda é um nicho dentro dos games, e olha que o Witcher 3 é gigante: bateu 65 milhões de cópias vendidas, número divulgado em maio, 5 milhões a mais que um ano antes. Ainda vai ganhar a expansão Songs of the Past, prevista para 2027.",
+    "Mesmo assim, acho que ele não entra na casa de todo jogador como o GTA entra. A maioria gosta e respeita, mas nem todo mundo gosta de jogar The Witcher. São públicos de tamanhos diferentes. Dito isso, estou ansioso para ver esse salto no The Witcher 4."
+  ],
+  "atualizado": "2026-12-07"
 }

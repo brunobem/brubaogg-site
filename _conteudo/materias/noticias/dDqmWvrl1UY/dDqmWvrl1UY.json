@@ -3,7 +3,7 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-10-18",
   "titulo": "GTA 6: trailer reforça a campanha da Sony pelo PS5",
-  "resumo": "O trailer de lançamento de GTA 6 abre com o logo do PlayStation e foi gravado no PS5. Para mim, a parceria entre a Rockstar e a Sony é muito bem pensada.",
+  "resumo": "O trailer de lançamento de GTA 6 foi capturado no PS5 e tem cara de PlayStation. Para mim, a parceria da Sony é muito bem pensada.",
   "tags": [
     "GTA 6",
     "PlayStation"
@@ -33,18 +33,35 @@
     {
       "nome": "MP1st",
       "url": "https://mp1st.com/news/sony-emails-ps4-owners-upgrade-ps5-play-gta-6"
-    },
-    {
-      "nome": "Push Square",
-      "url": "https://www.pushsquare.com/news/2026/04/ps5-already-winning-gta-6-battle-as-playstation-drives-64percent-of-gta-online-spend"
     }
   ],
   "assunto": "gta6-trailer-de-lancamento",
   "corpo": [
-    "A Rockstar lançou o trailer de lançamento de GTA 6 sem aviso prévio, em 15 de outubro de 2026, no YouTube e nas redes do estúdio. Tem cerca de 1min30, abre com o logo do PlayStation e, segundo o TechRadar, foi capturado inteiramente no jogo, num PS5. O HotHardware conclui que são gráficos do PS5 base. Para mim, a Sony participou totalmente dessa campanha: logo no primeiro segundo já é muito PlayStation, e ela volta no final.",
-    "A parceria não é nova: em 24 de junho de 2026, a Sony anunciou em um post no PlayStation Blog o acordo com a Rockstar e disse que o GTA 6 vai jogar melhor no PS5, e cinco dias depois a Rockstar passou a usar o selo Plays Best on PS5 no marketing do jogo.",
-    "Em maio de 2026, a Sony também mandou e-mails e mensagens a donos de PS4 sugerindo o upgrade para o PS5 para o lançamento de 19 de novembro; segundo o MP1st, os e-mails iam para quem tinha o GTA 6 na lista de desejos. O GTA 6 não sai no PS4, e a Sony sabe que esta é a maior chance de virar a base para a geração atual.",
-    "Segundo dados vazados da Rockstar, o PlayStation responde por mais de 64% da receita semanal do GTA Online, conforme o Push Square; o TweakTown lê o mesmo vazamento como 53% só no PS5. Os números não foram verificados, mas ajudam a explicar o interesse da Sony. O jogo sai em 19 de novembro de 2026 no PS5 e no Xbox Series X|S.",
-    "Para mim, essa parceria é muito grande e muito bem pensada. O GTA 6 é o maior lançamento da década, e quem estiver ao lado dele vende console."
-  ]
+    "Logo no primeiro segundo, o trailer de lançamento de GTA 6 já é muito PlayStation: o logo abre o vídeo, e a marca volta no final. Para mim, a Sony participou totalmente dessa campanha. Quem assiste termina com o jogo na cabeça e, junto dele, o console em que a Rockstar quer que você pense na hora de jogar.",
+    "O trailer saiu sem aviso prévio em 15 de outubro de 2026 e tem cerca de um minuto e meio. Foi capturado inteiramente no jogo, em um PS5. O TechRadar aponta o PS5 base, e o HotHardware conclui o mesmo, já que não há menção ao PS5 Pro. É um recado forte: o que aparece ali seria o que o console comum entrega.",
+    "No conteúdo, o foco cai bastante em Jason e no passado dele no exército, com Lucia ligando da prisão. Há assalto a banco, helicóptero batendo em prédio e um salto do casal para dentro de uma piscina. A sinopse conta que um golpe fácil dá errado e os dois precisam confiar um no outro. A música é \"Flower in a Hurricane\", do Justice, com Tame Impala, SZA e King Gizzard & The Lizard Wizard.",
+    "A parceria vem de antes. Em 24 de junho de 2026, a Sony anunciou o acordo no PlayStation Blog e passou a dizer que o jogo roda melhor no PS5, citando o retorno tátil e os gatilhos adaptáveis do DualSense, o alto-falante do controle, o áudio 3D e o SSD. Cinco dias depois, a Rockstar adotou o selo \"Plays Best on PS5\" nos próprios canais.",
+    "A marca do jogo também se espalhou pela casa da Sony: loja, interface do PS5 e aplicativo no celular, além de uma animação especial ao ligar o console. Antes disso, em maio, donos de PS4 começaram a receber e-mails e mensagens sugerindo a troca. Uma delas, citada pelo MP1st, lembrava que GTA 6 estava na lista de desejos da pessoa e sugeria garantir um PS5 para o lançamento.",
+    "Não é difícil entender o motivo. GTA 6 chega em 19 de novembro de 2026 para PS5 e Xbox Series X|S, sem versão de PS4. Para muita gente que ficou na geração anterior, esse é o empurrão que faltava. O MP1st também observou que, numa apresentação financeira da Sony, ele era o único jogo de outra empresa no slide ao lado dos grandes exclusivos.",
+    "Para mim, é uma parceria enorme e muito bem pensada. A Sony não precisa ter o jogo só para ela: basta que, na cabeça do público, GTA 6 e PlayStation andem juntos. Cada trailer, cada selo e cada e-mail repetem essa associação. É o maior lançamento da década, e quem estiver colado nele vende console. O Xbox também recebe o jogo no mesmo dia, mas a conversa já está sendo conduzida do outro lado."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que o trailer mostra"
+    },
+    {
+      "antes": 4,
+      "texto": "A parceria antes do trailer"
+    },
+    {
+      "antes": 6,
+      "texto": "Por que a Sony aposta tanto"
+    },
+    {
+      "antes": 7,
+      "texto": "Minha leitura"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

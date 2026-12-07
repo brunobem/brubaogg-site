@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-11-12",
   "titulo": "App do Xbox no PC fica até 60% mais rápido",
-  "resumo": "A Microsoft deixou o app do Xbox no PC até 60% mais rápido e com visual novo, por ora só para Insiders. Para mim, o problema é o consumo.",
+  "resumo": "A Microsoft diz que o app do Xbox no PC abre até 60% mais rápido na versão nova, por ora só para Insiders. Para mim, o problema maior é o consumo.",
   "tags": [
     "Xbox",
     "PC"
@@ -24,9 +24,28 @@
     }
   ],
   "corpo": [
-    "A Microsoft atualizou o app do Xbox no PC, e diz que ele abre até 60% mais rápido. Num vídeo publicado por Asha Sharma, CEO do Xbox, a versão nova abre em 5,2 segundos, enquanto a antiga levava mais de 15. As páginas de Início, Loja e Game Pass carregam até 50% mais rápido. Os números são da própria Microsoft, e nenhum teste independente os confirmou até onde vi.",
-    "A interface também mudou: os amigos foram para a navegação principal, a busca encontra jogos, DLCs e pessoas, e a biblioteca ganhou mais formas de organizar os jogos. O Flow Games diz que o visual ficou mais próximo do Xbox Cloud Gaming no navegador e nas TVs. Por enquanto, a atualização está só para quem participa do Xbox Insider; o Flow Games fala em chegar a todos nas próximas semanas, mas, segundo o TBreak, a Microsoft não deu data.",
-    "Para mim, a interface nova lembra muito a da Steam, e faz sentido: no PC, todos os launchers perdem para ela, então o jeito é seguir o líder. Entendo também por que o Xbox quer melhorar o app, pensando no Xbox Cloud Gaming: deixar a porta de entrada mais leve faz todo sentido.",
-    "Minha crítica é outra. O problema desses apps, tanto o do Xbox quanto o da Epic, nunca foi só abrir rápido: é que eles são muito intrusivos, ficam rodando em segundo plano, consomem muito e deixam o PC lento. A Steam também roda em segundo plano, mas, na minha experiência, com todos abertos no gerenciador de tarefas, o consumo dos outros é bem maior. As melhorias divulgadas falam de velocidade de abertura e de navegação, não de consumo, então não sei se o app ficou menos pesado. Se ficar, aí sim, da hora."
-  ]
+    "Abrir mais rápido é ótimo, mas nunca foi a minha maior bronca com o app do Xbox no PC. O que me incomoda é o quanto esses launchers pesam depois de abertos. Por isso olhei para a atualização nova da Microsoft com um pé atrás: os números impressionam, só que falam de uma parte do problema.",
+    "A versão redesenhada começou a chegar em 5 de novembro de 2026 para quem participa do Xbox Insider. A promessa é de abertura até 60% mais rápida. Num vídeo publicado por Asha Sharma, CEO do Xbox, o app novo carrega em 5,2 segundos, contra 15,6 da versão atual. Ela mesma tratou o resultado como uma melhora importante, mas com muita coisa ainda por fazer.",
+    "A Microsoft fala também em páginas de Início, Loja e Game Pass carregando até 50% mais rápido, e em janelas internas abrindo até 65% mais rápido. Vale lembrar que são testes da própria empresa, que avisa: o resultado varia conforme o aparelho, a internet, a configuração e o uso. Esses 60% são o teto, não uma garantia para o seu computador.",
+    "O visual mudou bastante. O app ficou mais escuro, a barra lateral grande virou uma coluna só de ícones e os jogos aparecem em cartões maiores. Os amigos foram para a navegação principal, com acesso mais fácil a conversas e convites para grupo. A busca passa a encontrar jogos instalados, conteúdos adicionais e pessoas, e a biblioteca ganhou filtros e novas formas de organizar tudo.",
+    "A mudança acompanha o novo visual do Xbox Cloud Gaming no navegador, que a empresa pretende liberar para mais gente nas semanas seguintes, e que começa a aparecer também em TVs e headsets de realidade virtual. Já o app de PC continua sem data para sair do programa de testes: há quem fale em poucas semanas, mas a Microsoft não marcou o dia.",
+    "Para mim, a interface nova lembra muito a da Steam, e faz sentido. No PC, todos os launchers perdem para ela, então o jeito é seguir o líder. Entendo também o interesse do Xbox pensando na nuvem: se o app é a porta de entrada para o Game Pass e para o streaming, deixar essa porta mais leve é o mínimo.",
+    "Minha crítica é outra. O problema desses apps, tanto o do Xbox quanto o da Epic, é que são muito intrusivos: ficam rodando em segundo plano, consomem muito e deixam o PC lento. A Steam também fica ali no fundo, mas, na minha experiência, olhando o gerenciador de tarefas com todos abertos, o consumo dos outros é bem maior.",
+    "As melhorias divulgadas falam de velocidade para abrir e navegar, não de memória nem de processador, então não sei se o app ficou menos pesado. É isso que eu quero ver quando a versão chegar para todo mundo. Se o consumo cair junto, aí sim, da hora. Se for só abrir mais rápido para continuar ocupando espaço enquanto eu jogo, a mudança fica pela metade."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Os números da Microsoft"
+    },
+    {
+      "antes": 4,
+      "texto": "O que muda no visual"
+    },
+    {
+      "antes": 6,
+      "texto": "Minha crítica ao app"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

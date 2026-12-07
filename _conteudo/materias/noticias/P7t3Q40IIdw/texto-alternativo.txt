@@ -4,3 +4,6 @@
 
 Card.png: Rosto de um robô com máscara de gás e olhos azuis brilhantes, com a logo de ARC Raiders: Frozen Trail. Texto na arte: "FROZEN TRAIL".
 Thumb.png: Rosto de um robô com máscara de gás e olhos azuis brilhantes, com a logo de ARC Raiders: Frozen Trail. Texto na arte: "FROZEN TRAIL".
+img-1_arcraiders.com.jpg: Arte conceitual de ARC Raiders: Frozen Trail com uma enorme estrutura coberta de neve no alto de uma montanha, entre pinheiros e névoa.
+img-2_arcraiders.com.jpg: Um robô ARC branco, com peças amarelas e uma luz azul no topo, avança em meio à neve e a arbustos congelados.
+img-3_arcraiders.com.jpg: Um raider de mochila grande, de costas, observa uma torre de metal no meio de pinheiros e paredões de rocha, em ARC Raiders.

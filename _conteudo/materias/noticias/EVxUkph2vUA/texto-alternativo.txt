@@ -6,3 +6,4 @@ Card.png: Biblioteca de jogos da Epic Games Store aberta num monitor, com capas 
 Thumb.png: Biblioteca de jogos da Epic Games Store aberta num monitor, com capas como Control Resonant, Crimson Desert e ARC Raiders. Texto na arte: "EPIC > STEAM??".
 img-1_pousadamoderna.com.br.webp: Logos da Steam e da Epic Games Store sobre a grade de ventilação verde de um Xbox Series X, com o símbolo do Xbox.
 img-2_adrenaline.com.br.webp: Tela da biblioteca da Epic Games Store com coleções de jogos, como Spooky season, Game night e Indie gems, e a lista de amigos à direita.
+img-3_partner.steamgames.com.jpg: Ilustração do site da Steamworks: bonecos pretos trabalhando em três salas de laboratório marcadas como LAB 01, LAB 02 e LAB 03, com computadores, máquinas e um quadro de conexões.

@@ -4,7 +4,7 @@
   "publicado": "2026-11-02",
   "publicar_em": "2026-11-05T11:00:00-03:00",
   "titulo": "Tim Sweeney diz que a Valve atrasou os games",
-  "resumo": "O CEO da Epic acusa a Valve de prender jogos de PC na Steamworks. Para mim, a Steam é mais simples, e a crítica vem de quem é concorrente.",
+  "resumo": "O CEO da Epic diz que a Valve prende os jogos de PC na Steamworks. Para mim, a crítica vem de um concorrente, e a Steam é bem mais simples de usar.",
   "tags": [
     "Epic Games",
     "Steam"
@@ -25,10 +25,28 @@
     }
   ],
   "corpo": [
-    "Tim Sweeney, CEO da Epic Games, disse no X que a Valve atrasou os games por anos ao prender os jogos de PC dos desenvolvedores no jardim murado social da Steamworks, o conjunto de ferramentas da Steam para amigos, conquistas, multiplayer e chat. Segundo ele, isso impede os jogadores de conversar entre plataformas, como celular, Xbox, PlayStation, Switch e outras lojas de PC.",
-    "A discussão começou com críticas de Kiaran Ritchie, ex-programador da Epic, que disse que dá para fazer uma alternativa à Steam com IA em uma semana e que ela só se mantém pela rede de usuários, como se ainda fosse 2024. Ritchie também criticou os 30% que a Steam cobra; a Epic fica com 12%. Sweeney respondeu concordando.",
-    "Depois, ele admitiu que a Valve não obriga ninguém a usar a Steamworks, mas disse que, na prática, é impossível para os desenvolvedores não usar. A alternativa que a Epic oferece é o Epic Online Services, gratuito e que funciona fora da loja da Epic. A Valve não respondeu. Chet Faliszek, ex-desenvolvedor da Valve, disse que Sweeney estava meio surtando por causa da Steam, e há quem lembre dos exclusivos temporários da própria Epic.",
-    "Para mim, é a concorrente falando mal, e a Epic tem o próprio launcher. Admito que sou meio fã da Steam, mas discordo de pontos dela, como qualquer um. Chamam a Steam de coisa de 2024, mas são só dois anos, e as coisas não mudam tão rápido assim.",
+    "Quando o dono de uma loja diz que a loja concorrente atrasou os games, eu já escuto com um pé atrás. Foi o que fez Tim Sweeney, CEO da Epic Games, no fim de outubro de 2026. No X, ele escreveu que a Valve segurou a indústria por anos ao prender os jogos de PC no jardim murado social da Steamworks.",
+    "A Steamworks é o pacote de ferramentas que a Steam oferece a quem faz jogo: matchmaking, conquistas, placares, rede para o multiplayer e recursos sociais. Para Sweeney, o problema é que, dentro dela, o jogador não consegue conversar com quem está no iOS, no Android, no Xbox, no PlayStation, no Switch ou até em outra loja de PC.",
+    "Tudo começou com Kiaran Ritchie, ex-programador de animação da Epic, que reclamou dos 30% que a Valve fica das vendas. Segundo ele, daria para montar uma alternativa à Steam com IA em uma semana, e o que sobra de valor na plataforma é a rede de usuários. Ele também perguntou por que a Valve não cobra separado por cada serviço. Sweeney respondeu concordando.",
+    "Uma nota da comunidade colada na publicação lembrava que muitos jogos usam a Steamworks só para autenticação e fazem o resto por conta própria. Sweeney chamou a nota de falsa e, no dia seguinte, admitiu que a Valve não sequestra ninguém para obrigar o uso, mas disse que, na prática, é inviável não usar. A Epic oferece o Epic Online Services, gratuito, que funciona fora da loja dela.",
+    "A briga não é nova. Em março de 2023, Sweeney já dizia que a Valve usava a maior fatia do mercado para estimular jogos que chegavam quebrados em outras lojas, porque os recursos de multiplayer da Steam não funcionavam nelas. A própria Epic exige crossplay entre lojas de PC nos jogos que publica.",
+    "Existem contrapontos. O Player.One lembrou que o serviço de rede da Valve, o Steam Datagram Relay, pode atender jogadores de fora da Steam, dentro das exigências da empresa, embora isso não resolva lista de amigos nem conversa entre plataformas. Já a PC Gamer reconheceu que os 30% são pesados, mas apontou que os desenvolvedores continuam lá porque a Steam é de longe a loja dominante.",
+    "Para mim, é a concorrente falando mal, e a Epic tem o próprio launcher. Admito que sou meio fã da Steam, mas discordo de pontos dela, como qualquer um. Falam como se ela fosse coisa de 2024, só que são dois anos, e as coisas não mudam tão rápido assim.",
     "A gente joga na Steam porque é fácil: instalou, não deu problema, e ela quase nem aparece no meu computador. Na Epic, toda hora preciso abrir mais um launcher. Não sei qual é o launcher dos sonhos que ele defende, e pela minha experiência de usuário a Steam é bem mais simples. Tento ser imparcial, mas talvez não consiga."
-  ]
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que Sweeney criticou"
+    },
+    {
+      "antes": 5,
+      "texto": "Uma briga antiga"
+    },
+    {
+      "antes": 7,
+      "texto": "Onde eu fico nessa"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

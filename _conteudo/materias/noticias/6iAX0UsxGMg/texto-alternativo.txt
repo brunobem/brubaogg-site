@@ -5,3 +5,5 @@
 Card.png: Soldado de armadura N7 e uma mulher de capa roxa lado a lado, com a logo da BioWare e da EA. Texto na arte: "F - FECHOU".
 Thumb.png: Soldado de armadura N7 e uma mulher de capa roxa lado a lado, com a logo da BioWare, "A division of EA". Texto na arte: "XODUS NEXUS".
 img-1_eurogamer.pt.webp: Duas imagens lado a lado: um soldado de armadura N7 diante de chamas e uma personagem de pele clara, com adornos dourados e olhar sério.
+img-2_store.steampowered.com.jpg: Close do comandante Shepard, de armadura, em Mass Effect Legendary Edition.
+img-3_store.steampowered.com.jpg: Três personagens de Dragon Age: The Veilguard em pose de combate, com espadas e magia, numa rua à noite.

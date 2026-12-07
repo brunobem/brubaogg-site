@@ -4,7 +4,7 @@
   "publicado": "2026-11-27",
   "publicar_em": "2026-11-29T12:00:00-03:00",
   "titulo": "GTA 6: o JoySystem tem jogos que parecem completos",
-  "resumo": "A Rockstar montou um time só para os jogos do JoySystem, o videogame de dentro do GTA 6. Passei umas duas horas no de zumbi e gostei muito.",
+  "resumo": "A Rockstar montou um time só para os jogos do videogame de dentro do GTA 6. Passei umas duas horas no de zumbi e achei muito bom.",
   "tags": [
     "GTA 6"
   ],
@@ -16,15 +16,38 @@
       "url": "https://www.adrenaline.com.br/games/gta-6-teve-um-time-completo-dedicado-a-produzir-seus-jogos-internos/"
     },
     {
-      "nome": "Kotaku",
-      "url": "https://kotaku.com/gta-6-arcade-games-console-rob-nelson-vice-city-interview-gta6-2000757904"
+      "nome": "Insider Gaming",
+      "url": "https://insider-gaming.com/gta-6-arcade-game/"
     }
   ],
   "corpo": [
-    "Pouca gente deve ter reparado, mas o GTA 6 tem um videogame dentro dele: o JoySystem, quase um PlayStation do próprio GTA. Eu tenho passado um bom tempo nos joguinhos dele, e eles não são minigames bobos. Têm cenas, menus próprios, várias fases e cara de jogo que você compraria separado. Tudo isso dentro de um jogo que já é gigante.",
-    "Os três que eu mais joguei são bem diferentes entre si. Time Jackers: Rewind é um jogo de ação de ficção científica com visão de cima, e é muito legal. Street Trash 3: DeZombifier é um shooter de zumbi que, para mim, lembra bastante Vampire Survivors, só que muito mais bonito e em 3D. E tem o Tenebrae Lux, um quebra-cabeça em primeira pessoa que é uma viagem louca.",
-    "O Tenebrae Lux é uma sátira dos jogos indie mais artísticos. O Kotaku compara com The Witness, de Jonathan Blow, e o criador fictício do jogo aparece toda hora nos créditos, numa piada com os diretores-autores. Para mim, parece muito uma versão de sátira do Alan Wake. Segundo Rob Nelson, chefe de produção da Rockstar, ele virou um dos favoritos no escritório do estúdio e foi feito com respeito e admiração pelo gênero.",
-    "Por trás disso tem um time dedicado. Nelson contou ao Kotaku que a Rockstar tem um time de desenvolvimento interno, dentro do time de desenvolvimento, só para criar esses jogos. A equipe pensou em trazer os fliperamas do GTA 5, como Go Go Space Monkey e Let's Get Ready to Bumble, mas a tecnologia mudou e seria preciso refazer tudo do zero. Então fizeram jogos novos. Fora do JoySystem ainda tem o Bang For Your Buck, de caça com arma de plástico, nos fliperamas de bar.",
-    "Na minha opinião, ficou muito bom. Os gráficos desses joguinhos batem muito jogo que está à venda na Steam. O que eu mais joguei foi o de zumbi: passei umas duas horas nele achando que ia ser uma fasezinha e pronto, e não foi. Tem várias fases, chefe e build para montar. É o tipo de detalhe que mostra o tamanho do GTA 6."
-  ]
+    "Eu fui testar um joguinho dentro do GTA 6 achando que seria uma fasezinha de piada e acabei perdendo a noção do tempo. O videogame fictício de dentro do jogo, o JoySystem, que parte da imprensa chama de JoyStation, é quase um PlayStation do próprio GTA. E o que roda nele tem cara de jogo que daria para vender separado.",
+    "Street Trash 3: Dezombifier é um jogo de tiro com zumbis no estilo roguelike, que para mim lembra bastante Vampire Survivors, só que muito mais bonito e em 3D. O Insider Gaming também enxerga ali um pouco de Dead Nation no tema. Time Jackers: Rewind é ação de ficção científica com visão de cima, rápida, em que você precisa continuar matando para sobreviver e chegar ao próximo checkpoint.",
+    "O terceiro é o Tenebrae Lux, um quebra-cabeça em primeira pessoa que é uma viagem louca, cheio de diálogo e narrativa abstrata. Para mim, parece muito uma sátira de Alan Wake. Já o Insider Gaming lê como uma homenagem, em tom de deboche, ao trabalho de Hideo Kojima. O fato de cada um puxar uma referência diferente mostra como a brincadeira funciona.",
+    "Os três do console aparecem primeiro na casa do Jason. Street Trash 3 e Tenebrae Lux são apresentados durante uma missão principal, e depois dela também dá para jogar Time Jackers nos consoles das casas e apartamentos do Jason e da Lucia. O de zumbi ainda tem máquinas de fliperama espalhadas por Vice City.",
+    "Existe um quarto jogo, o Bang For Your Buck, um tiro sobre trilhos em que você é um caçador atrás de veados. Esse só roda em máquina física pelo mapa, o que faz sentido, já que usa uma arma de plástico. Para quem gosta daquele fliperama antigo de mirar na tela, é uma parada que vale procurar.",
+    "Isso não saiu como sobra. Rob Nelson, chefe de produção da Rockstar, contou ao Kotaku que existe uma equipe de desenvolvimento interna, dentro da própria equipe do jogo, encarregada de desenhar e criar essas experiências. Segundo ele, os minigames do capítulo anterior da série não podiam ser adaptados com facilidade, e a saída foi fazer tudo novo. Opções cooperativas antigas, como Street Crimes: War Games, ficam por enquanto com o GTA V e o GTA Online.",
+    "Nelson também disse que o Tenebrae Lux está entre os favoritos que o estúdio criou. Ele nasceu como uma grande sátira dos jogos independentes com pretensões artísticas, mas feito com muito respeito por quem produz esse tipo de obra. A Rockstar já tinha colocado jogo dentro de GTA antes, só que agora há cenas, menus próprios e uma duração considerável.",
+    "Na minha opinião, ficou muito bom. Os gráficos desses joguinhos batem muito jogo que está à venda na Steam. O que eu mais joguei foi o de zumbi: passei umas duas horas nele, e não era só uma fase e pronto. Tem várias fases, chefe e build para montar, daquele tipo que faz você querer tentar mais uma vez.",
+    "É o tipo de detalhe que mostra o tamanho do GTA 6. Dá para largar a história do Jason e da Lucia de lado, sentar no sofá deles e jogar outra coisa, e essa outra coisa se sustenta sozinha."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Os três que eu mais joguei"
+    },
+    {
+      "antes": 4,
+      "texto": "Onde encontrar"
+    },
+    {
+      "antes": 6,
+      "texto": "Um time dentro do time"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu achei"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

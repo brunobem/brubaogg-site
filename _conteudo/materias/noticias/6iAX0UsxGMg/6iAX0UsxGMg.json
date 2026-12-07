@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-26",
   "titulo": "A BioWare fechou as portas depois de mais de 30 anos",
-  "resumo": "A BioWare anunciou o próprio fechamento em 21 de outubro de 2026, e o próximo Mass Effect acabou junto. É um estúdio lendário: máximo respeito.",
+  "resumo": "A BioWare anunciou o fechamento em 21 de outubro de 2026, e o próximo Mass Effect acabou junto. É um estúdio lendário: máximo respeito.",
   "tags": [
     "BioWare"
   ],
@@ -24,10 +24,32 @@
   ],
   "assunto": "fechamento-da-bioware",
   "corpo": [
-    "No dia 21 de outubro de 2026, a própria BioWare anunciou o fechamento no X: depois de mais de três décadas de aventuras compartilhadas, o estúdio está fechando, e o comunicado diz que não é fácil escrever essas palavras. O desenvolvimento inicial do próximo Mass Effect foi encerrado junto. Quis tratar isso mais como um anúncio de despedida do que como notícia comum, porque é muito triste.",
-    "A decisão faz parte de um corte de cerca de 400 vagas na EA, perto de 3% da empresa, segundo a Bloomberg. Na BioWare, ficaram umas 40 ou 50 pessoas: as fontes divergem, com cerca de 50 pela Bloomberg e cerca de 40 pelo cofundador Trent Oster. A EA falou em análise aprofundada do negócio, e a cobertura liga o corte de custos à compra da empresa por investidores liderados pelo fundo saudita PIF, o que é leitura da imprensa.",
-    "No comunicado, a BioWare diz que o foco agora é a equipe incrivelmente talentosa que colocou o coração nesses jogos e em se apoiar na transição, e deixa uma frase para os fãs: eles foram a parte mais significativa da história do estúdio. Sobre Dragon Age, não há informação oficial sobre o futuro da franquia, e os jogos já lançados continuam existindo.",
-    "A BioWare foi fundada em 1995 em Edmonton, no Canadá, por Ray Muzyka, Greg Zeschuk e Augustine Yip, que eram médicos, e começou com seis pessoas. Fez Baldur's Gate, em 1998, Knights of the Old Republic, em 2003, Mass Effect, em 2007, e Dragon Age, a partir de 2009. O último jogo lançado foi Dragon Age: The Veilguard, em 2024.",
-    "O prefeito de Edmonton, Andrew Knack, disse que a indústria de games é o que é hoje por causa da BioWare e que ela nunca poderá ser substituída. Para mim, é um estúdio lendário. Máximo respeito a todo mundo que passou por lá."
-  ]
+    "Tem notícia que eu prefiro tratar como despedida, e esta é uma delas. A BioWare, de Mass Effect e Dragon Age, está fechando as portas. O próprio estúdio confirmou no X, em 21 de outubro de 2026, que depois de mais de três décadas de aventuras compartilhadas chegou ao fim, e que o desenvolvimento inicial do próximo Mass Effect termina junto.",
+    "No comunicado, a equipe disse que não é fácil escrever aquelas palavras e que o foco agora é apoiar na transição as pessoas que colocaram o coração nesses jogos. Também agradeceu aos fãs que jogaram, discutiram as escolhas, se apaixonaram pelos personagens e fizeram daqueles mundos uma casa. Para o estúdio, eles foram a parte mais importante da história.",
+    "A decisão é da EA, dona da BioWare desde 2007. A empresa avisou os funcionários por carta, chamou a BioWare de estúdio lendário que ajudou a definir o gênero de RPG e disse que a escolha não foi tomada de ânimo leve. Segundo Jason Schreier, da Bloomberg, o corte atinge cerca de 400 vagas na EA, umas 50 delas na BioWare.",
+    "A reorganização vem dois meses depois de concluída a compra da EA por US$ 55 bilhões, liderada pelo fundo saudita PIF, com a Silver Lake e a Affinity Partners. O negócio deixou a empresa com uma dívida de cerca de US$ 20 bilhões. A EA diz que vai se concentrar em menos jogos, entre eles Battlefield, Apex Legends, um novo Star Wars Jedi e The Sims.",
+    "A BioWare foi fundada em 1995, em Edmonton, no Canadá, por três médicos: Ray Muzyka, Greg Zeschuk e Augustine Yip. O primeiro jogo foi Shattered Steel. Depois vieram Baldur's Gate, Neverwinter Nights, Star Wars: Knights of the Old Republic e Jade Empire. Já sob a EA, a trilogia Mass Effect se consolidou e Dragon Age estreou em 2009. É uma lista que explica o peso do nome para quem gosta de RPG.",
+    "Os últimos anos foram bem mais difíceis. Mass Effect: Andromeda teve um lançamento desastroso, Anthem fracassou e perdeu o suporte, e Dragon Age: The Veilguard, o último jogo do estúdio, passou por um desenvolvimento conturbado e vendeu abaixo do que a EA esperava. A equipe já tinha encolhido bastante antes do anúncio. O TechSpot aponta que mudanças de rumo, muitas impostas pela própria EA, falta de recursos e problemas com o motor Frostbite pesaram nesse período.",
+    "O futuro das duas franquias continua sem resposta. A EA não disse se tentou vender o estúdio ou as marcas, nem se a série de TV de Mass Effect com a Amazon segue de pé. Os jogos já lançados continuam aí para quem quiser conhecer ou voltar.",
+    "Para mim, é um estúdio lendário, e é muito triste ver essa história acabar assim. Máximo respeito a todo mundo que passou por lá."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A despedida do estúdio"
+    },
+    {
+      "antes": 3,
+      "texto": "Os cortes na EA"
+    },
+    {
+      "antes": 5,
+      "texto": "Trinta anos de história"
+    },
+    {
+      "antes": 7,
+      "texto": "O que fica em aberto"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

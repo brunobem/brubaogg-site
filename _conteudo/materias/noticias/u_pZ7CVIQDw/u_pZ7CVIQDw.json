@@ -3,7 +3,7 @@
   "categoria": "gta6-novidades",
   "publicado": "2026-11-27",
   "titulo": "GTA 6 não tem internet: por que a Rockstar tirou os sites",
-  "resumo": "Para a Rockstar, sites não eram necessários no GTA 6, e o celular ficou com apps. Eu sinto falta da bolsa e das compras pela internet do GTA 5.",
+  "resumo": "A Rockstar achou que sites não eram necessários no GTA 6 e apostou em apps. Eu sinto falta da bolsa e das compras pela internet do GTA 5.",
   "tags": [
     "GTA 6"
   ],
@@ -15,19 +15,45 @@
       "url": "https://flowgames.gg/gta-6-desenvolvedores-explicam-falta-internet-jogo"
     },
     {
-      "nome": "Kotaku",
-      "url": "https://kotaku.com/no-websites-in-gta-6-vice-city-rockstar-rob-nelson-interview-2000757890"
-    },
-    {
       "nome": "Insider Gaming",
       "url": "https://insider-gaming.com/gta-6-devs-didnt-feel-the-internet-was-necessary/"
+    },
+    {
+      "nome": "TheGamer",
+      "url": "https://www.thegamer.com/gta-6-dev-explains-why-internet-removed/"
+    },
+    {
+      "nome": "Gfinity",
+      "url": "https://www.gfinityesports.com/article/gta-6-how-to-use-the-mobile-phone-social-media"
     }
   ],
   "corpo": [
-    "O GTA 6 não tem navegador de internet no celular, e a própria Rockstar explicou por quê. Em entrevista ao Kotaku publicada em 18 de novembro de 2026, Rob Nelson, chefe de produção da Rockstar, disse que a internet não pareceu necessária para a equipe. A ideia foi apostar nos aplicativos e criar vários deles. Por isso o celular do Jason e da Lucia virou a porta de entrada para apps e redes sociais, no lugar dos sites.",
-    "O mais curioso é como a decisão aconteceu. Nelson contou que perguntou ao Stu Petri, chefe de 2D e interface do estúdio, se fazia sentido colocar sites no jogo. A resposta foi outra pergunta: para quê? Para que você precisa disso? E a discussão parou ali. Segundo ele, nunca houve uma ordem de cima proibindo sites; a escolha foi acontecendo naturalmente ao longo do desenvolvimento.",
-    "A diferença para o GTA 5 é grande. Lá, a internet fazia parte da história: dava para comprar quase tudo por site, havia o buscador Eyefind, o Lifeinvader, paródia do Facebook, e o Bleeter, paródia do Twitter. No GTA 6, segundo a Rockstar, os sites não serviam à narrativa do mesmo jeito. O Jason e a Lucia começam roubando lojinhas e casas de penhor e vão crescendo até os golpes grandes, sem precisar de site para comprar as coisas.",
-    "Mas a porta ficou aberta. Nelson disse que os sites podem voltar em jogos futuros da Rockstar, só não entraram neste. Algumas coberturas falaram em volta numa atualização do próprio GTA 6, mas não foi isso o que ele disse na entrevista original.",
-    "Confesso que eu sinto um pouco de falta. Eu gostava de operar a bolsa no GTA 5 e de procurar e comprar imóvel pela internet do jogo. Pelo que vi, os aplicativos do GTA 6 cobrem parte disso, mas não é a mesma coisa. Entendo a escolha da Rockstar e o foco nos apps, só que, para mim, aquela internet cheia de paródia era uma das partes mais divertidas de viver em Los Santos."
-  ]
+    "Eu passei um bom tempo no GTA 5 mexendo na bolsa e procurando imóvel pela internet do jogo, então já aviso: senti o golpe. No GTA 6 não existe navegador no celular, nem aqueles sites cheios de paródia. A explicação veio de Rob Nelson, chefe de desenvolvimento da Rockstar, em entrevista ao Kotaku em novembro de 2026: a equipe achou que isso não era necessário.",
+    "Segundo Nelson, a ideia desde o começo foi apostar nos aplicativos e criar vários deles. Ele também contou que a internet não faz parte da narrativa como fazia no GTA 5, e que o estúdio quis colocar o jogador no que importa, fazendo coisas no mundo aberto, em vez de ficar navegando numa tela fazendo compra.",
+    "Faz sentido com a história. Jason e Lucia sobem aos poucos, de roubo em lojinha até os golpes grandes, passando pelo corre do dia a dia. Nas palavras dele, os dois não precisam de site para sair comprando um monte de coisa, e tudo cresce de forma bem orgânica.",
+    "O mais curioso é como a decisão aconteceu. Nelson disse que nunca houve uma ordem de cima proibindo sites. Ele lembra de perguntar ao Stu Petri, chefe de 2D e interface, sobre o assunto, e ouvir de volta: para quê, para que você precisa disso? E ficou por isso mesmo.",
+    "A série vinha fazendo o contrário. No GTA 4, o Niko entrava em lan house para conversar e navegar, e o GTA 5 levou isso para o celular e ampliou muito: praticamente toda compra passava por um site. Tinha o buscador Eyefind, o Lifeinvader tirando sarro do Facebook e o Bleeter fazendo o mesmo com o Twitter.",
+    "O celular não ficou vazio. Tem o BuckMe, que é o banco, o WhatUp para mensagens e missões, o Vice City Real Estate para imóveis, o Scooter Bros para chamar o seu veículo, além de câmera, galeria, notícias, previsão do tempo e um app que acompanha a forma física do personagem.",
+    "E tem o Snapmatic, a rede social no estilo Instagram e TikTok, com posts de moradores, famosos, artistas e gangues de Leonida. Jason e Lucia não podem postar, porque são procurados, mas dá para curtir e assistir aos vídeos, e isso às vezes leva a uma missão, um lugar novo ou um acontecimento no mapa. Ou seja, a sátira da internet continua lá, só mudou de endereço.",
+    "Nelson ainda disse que os sites podem voltar em jogos futuros da Rockstar. Eu entendo a escolha e acho que rede social combina muito mais com 2026 do que uma tela de navegador. Pelo que vi, os apps cobrem parte do que eu fazia, mas não é a mesma coisa. Para mim, aquela internet cheia de bobagem era uma das partes mais divertidas de viver em Los Santos, e eu queria ver o que a Rockstar faria com ela hoje."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A explicação da Rockstar"
+    },
+    {
+      "antes": 5,
+      "texto": "Como era antes"
+    },
+    {
+      "antes": 6,
+      "texto": "O que o celular tem agora"
+    },
+    {
+      "antes": 8,
+      "texto": "Os sites podem voltar?"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

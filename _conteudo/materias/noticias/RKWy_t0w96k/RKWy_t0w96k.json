@@ -14,21 +14,41 @@
       "url": "https://flowgames.gg/xbox-testa-cobranca-por-hora-para-jogar-na-nuvem/"
     },
     {
-      "nome": "Pure Xbox",
-      "url": "https://www.purexbox.com/news/2026/10/three-price-tiers-revealed-as-xbox-rolls-out-cloud-playtime-to-insiders"
+      "nome": "Xbox Wire (teste com Insiders)",
+      "url": "https://news.xbox.com/en-us/2026/10/21/cloud-playtime-now-available-to-test-with-xbox-insiders/"
     },
     {
-      "nome": "Windows Central",
-      "url": "https://windowscentral.com/gaming/xbox/microsoft-reveals-its-new-hourly-xbox-cloud-gaming-playtime-pass-prices"
+      "nome": "Xbox Wire (mudanças na nuvem)",
+      "url": "https://news.xbox.com/en-us/2026/09/03/xbox-cloud-gaming-changes/"
     }
   ],
   "assunto": "game-pass-reformulacao",
   "corpo": [
-    "A Microsoft começou a testar com Xbox Insiders, em 21 de outubro de 2026, pacotes de horas para jogar na nuvem sem Game Pass. São 10 horas por US$ 3,99, 25 por US$ 7,99 e 50 por US$ 11,99, em preço introdutório. Os pacotes tiram os anúncios, diminuem a fila e liberam streaming em alta qualidade, e as horas não vencem. A cobrança chega a todos em novembro de 2026, e os valores são em dólar.",
-    "No Brasil, os pacotes apareceram com preço em real dentro de jogos compatíveis, numa conta sem Game Pass: R$ 6,90 por 10 horas, R$ 14,90 por 25 e R$ 21,90 por 50, também introdutórios. Não está confirmado oficialmente se os Insiders brasileiros já têm o teste completo.",
-    "O detalhe que muda tudo é que as horas não dão acesso ao catálogo do Game Pass. Servem para jogar na nuvem jogos que já são do jogador, com suporte a nuvem, ou jogos gratuitos. E, a partir de novembro, até o Game Pass terá limite mensal de nuvem: 15 horas no Ultimate, 10 no Premium e 5 no Essential, e passou disso, compra os mesmos pacotes.",
-    "O limite vale primeiro para assinaturas novas, a Microsoft promete avisar com pelo menos 60 dias quem já assina, e estima que a mudança afeta cerca de 4% dos assinantes. Jogo instalado no console ou no PC não gasta essas horas.",
-    "O Xbox Cloud Gaming roda o jogo num servidor da Microsoft e entrega como um vídeo interativo. Dá para jogar no celular, na TV, no PC, no navegador e em portáteis, sem console, com internet boa e estável e controle. O teste não é grátis para o jogador: é a Microsoft testando o modelo de cobrança com os Insiders. Um teste gratuito separado existe desde 23 de julho de 2026, com anúncio de cerca de 30 segundos e sessões de uma hora.",
-    "Para mim, a notícia é meio absurda e não faz muito sentido: pagar para jogar um jogo que já é seu. Também acho estranho cobrar num período de teste, que costuma ser gratuito. É um serviço pouco conhecido, e por isso quis explicar como funciona."
-  ]
+    "Pagar por hora para jogar um jogo que você já comprou: é essa a ideia que o Xbox começou a testar, e ela merece ser explicada com calma. Na nuvem, o jogo roda num servidor da Microsoft e chega ao seu aparelho por streaming, então não precisa instalar nada nem ter o console mais novo. A novidade é que dá para fazer isso sem assinar o Game Pass, desde que você compre o tempo.",
+    "O teste começou em 21 de outubro de 2026 para os Xbox Insiders, o pessoal que experimenta as funções antes. São três pacotes, com preço de lançamento: 10 horas por US$ 3,99, 25 horas por US$ 7,99 e 50 horas por US$ 11,99. Eles vêm sem anúncio, com espera menor na fila e streaming em alta qualidade, e o tempo fica na conta até ser usado. A liberação para mais gente está prevista para novembro.",
+    "Tem um detalhe que muda a conta. Pela descrição oficial, para comprar é preciso ter um jogo compatível com a nuvem ou acessar certos jogos gratuitos. Quando anunciou a mudança, em setembro, o Xbox falou em jogar na nuvem os títulos elegíveis que a pessoa já tem. Ou seja, o pacote vende tempo de servidor, não vende catálogo. A empresa ainda avisa que disponibilidade, jogos e opções de compra podem variar de mercado para mercado.",
+    "E quem assina não fica de fora. A partir de novembro, os planos do Game Pass passam a ter uma cota mensal de nuvem: 15 horas no Ultimate, 10 no Premium e 5 no Essential. Hoje os assinantes jogam sem esse limite. Quem estourar a cota poderá comprar mais tempo na Xbox Store.",
+    "A Microsoft calcula que a mudança afeta cerca de 4% dos assinantes. Parece pouco, mas são justamente as pessoas que mais usam o serviço. Quem joga uma hora por dia na nuvem já passa das 15 horas do plano mais caro no meio do mês.",
+    "O argumento oficial é que o custo da nuvem sobe conforme o uso, e que o limite permite manter o serviço e investir em estabilidade e desempenho. O próprio Xbox reconhece que, para alguns jogadores, isso vai sair mais caro. Ele também cita um ponto a favor: dono de Xbox One consegue jogar pela nuvem títulos feitos para o Series X|S sem trocar de aparelho. Antes disso, em julho, a empresa já tinha liberado para Insiders um teste de nuvem de graça com anúncios.",
+    "Para mim, a notícia é meio absurda e não faz muito sentido: pagar para jogar um jogo que já é seu. Entendo que servidor custa dinheiro, e para quem não tem console pode quebrar um galho num fim de semana. Mas também acho estranho cobrar num período de teste, que costuma ser gratuito. É um serviço pouco conhecido, e antes de colocar o cartão eu olharia quantas horas por mês realmente jogaria assim."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Os pacotes e os preços"
+    },
+    {
+      "antes": 4,
+      "texto": "Quem assina também ganha limite"
+    },
+    {
+      "antes": 6,
+      "texto": "A justificativa do Xbox"
+    },
+    {
+      "antes": 7,
+      "texto": "Por que não me convence"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -6,3 +6,4 @@ Card.png: PS5 branco ao lado de um monitor com a biblioteca da Steam aberta, com
 Thumb.png: PS5 branco ao lado de um monitor com a biblioteca da Steam aberta, com capas como Cyberpunk 2077, God of War e Hades, e o logo do PS5. Texto na arte: "PLAYDEN: PS5 TO STEAM".
 img-1_adrenaline.com.br.webp: PS5 e controle DualSense diante de uma TV com a biblioteca de jogos do Playden, com os logos de Steam, Wine e Vulkan à esquerda.
 img-2_pcguia.pt.jpg: Foto de uma TV com a tela do aplicativo Playden no PS5, com o botão "Play Game" e uma arte colorida de fantasia ao fundo.
+img-3_github.com.png: Tela da biblioteca do Playden, com capas de jogos como Cuphead, Dead Cells, Hades e Hollow Knight e as abas Home, Library, Downloads e Settings.

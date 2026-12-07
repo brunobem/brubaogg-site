@@ -10,24 +10,43 @@
   "spoiler": false,
   "fontes": [
     {
-      "nome": "IGN Brasil",
-      "url": "https://br.ign.com/grand-theft-auto-vi/156898/um-playtest-de-gta-6-saiu-completamente-dos-trilhos-2-horas-depois-eu-ainda-estava-a-quilometros-de"
-    },
-    {
       "nome": "IBTimes",
       "url": "https://www.ibtimes.co.uk/gta-6-playtest-developer-convenience-store-robbery-1825692"
     },
     {
       "nome": "Insider Gaming",
       "url": "https://insider-gaming.com/gta-6-is-never-completed-settled-rockstar-reveals/"
+    },
+    {
+      "nome": "GamingBolt",
+      "url": "https://gamingbolt.com/grand-theft-auto-6s-npc-interaction-system-was-prototyped-all-the-way-back-in-2014"
     }
   ],
   "assunto": "gta6-mundo-vivo",
   "corpo": [
-    "Phil Hooker, veterano da Rockstar e um dos chefes de desenvolvimento do GTA 6, contou que passou cerca de duas horas num teste do jogo sem chegar à missão da história. O relato está na reportagem de Jason Schreier, da Bloomberg, sobre os bastidores do jogo, publicada em 14 de outubro de 2026 e repercutida por outros sites. Não foi vazamento: quem contou foi o próprio Hooker, numa visita com acesso ao estúdio.",
-    "Ele ia para uma missão quando bateu em outro carro. O motorista revidou batendo de volta e gritou com ele, e os dois pararam para resolver. Com pouca vida, Hooker entrou numa loja de conveniência para pegar itens de cura. Lá dentro, outro NPC o insultou, rolou uma briga e ele roubou o caixa, que estava vazio.",
-    "Com a polícia atrás, largou o carro, roubou outro e quase foi atropelado. Seguiu um veículo, achou um complexo, roubou mercadorias e foi vender num receptador, que ainda deu outra pista. Duas horas depois, ainda não tinha chegado à missão, e ele lembrou da pura diversão daquilo.",
-    "Para mim, isso mostra o tamanho do GTA 6, e fico muito feliz com isso. Um mundo em que os NPCs reagem ao jogador e uns aos outros, sem roteiro, é o que a gente quer de um GTA. A Rockstar criou um estúdio em Los Angeles só para NPCs, o que ajudou a explicar o adiamento, e esse relato mostra o resultado.",
-    "Sobre a duração, algumas notícias falam em 80 horas para zerar. Essa conta veio de Rob Nelson, cochefe da Rockstar North, ao New York Times em 27 de agosto de 2026: foi o tempo que ele levou na história principal mais objetivos opcionais, um relato pessoal e não uma estimativa oficial. Para comparar, o GTA IV levava cerca de 27 horas só na história, e o GTA V cerca de 32. O GTA 6 sai em 19 de novembro de 2026, para PS5 e Xbox Series X|S."
-  ]
+    "Sabe quando você liga o jogo para fazer uma missão e, quando vê, não fez nada do que planejou? Isso aconteceu com um dos próprios chefes do GTA 6. Phil Hooker, um dos líderes de desenvolvimento da Rockstar, contou a Jason Schreier, da Bloomberg, que passou cerca de duas horas num teste do jogo sem chegar à missão da história. Não é vazamento: o relato é dele, em reportagem publicada em outubro de 2026.",
+    "Hooker estava a caminho da missão quando bateu em outro carro. O motorista não deixou barato, bateu de volta, gritou com ele, e os dois encostaram para resolver. Com a vida baixa, ele foi até uma loja de conveniência atrás de itens para se recuperar.",
+    "No caminho, outro NPC começou a xingá-lo, e a coisa virou briga. Na loja, não havia ninguém no caixa, e ele resolveu levar o dinheiro. Aí veio a polícia. Hooker fugiu, largou o carro e achou outro que valia uma boa grana.",
+    "Enquanto levava o carro para vender, quase foi atingido por um veículo com som alto. Em vez de ignorar, foi atrás, chegou a um complexo cheio de coisas para roubar, vendeu tudo a um receptador e ainda recebeu a dica de outra atividade. A missão? Continuava lá, esperando. Ele disse que se lembra da pura diversão daquilo e que todos saíram daquela revisão animados.",
+    "Esse tipo de corrente não nasce do nada. Segundo a reportagem, a quantidade de NPCs planejada era grande demais para a equipe que existia, e a Rockstar abriu um estúdio em Los Angeles só para cuidar deles.",
+    "A ideia também é antiga. De acordo com o que Schreier contou depois, um primeiro protótipo do sistema de interação com os NPCs, em que dá para cumprimentar ou provocar quem passa, foi feito entre 2014 e 2015 e ganhou corpo em Red Dead Redemption 2.",
+    "É bom lembrar o limite do relato: ele mostra o que aconteceu numa sessão, não garante que toda saída de casa vai render duas horas de confusão. Também foi contado por quem fez o jogo, antes de o público colocar as mãos nele.",
+    "Hooker ainda falou sobre os adiamentos. Segundo ele, não houve um grande drama: várias peças simplesmente não se encaixaram no prazo, e a equipe até poderia cumprir o calendário antigo, mas não entregaria o jogo que queria fazer. Ele disse também que o time continuava mudando coisas nos últimos meses. O GTA 6 está marcado para 19 de novembro de 2026, no PS5 e no Xbox Series X|S.",
+    "Para mim, essa história mostra o tamanho do GTA 6, e fico muito feliz com isso. Um mundo em que as pessoas reagem ao que eu faço, e em que uma batidinha de trânsito vira assalto, perseguição e negócio com receptador, é o que eu quero de um GTA. Se o jogo final conseguir me fazer esquecer a missão desse jeito, sem parecer um roteiro disfarçado, vai ser daqueles em que a gente perde a noção da hora."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A missão que ficou para depois"
+    },
+    {
+      "antes": 5,
+      "texto": "O que está por trás dos NPCs"
+    },
+    {
+      "antes": 8,
+      "texto": "Adiamentos e o que esperar"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -5,3 +5,5 @@
 Card.png: Homem lutando com um zumbi numa floresta, com a logo de Dying Light: The Beast. Texto na arte: "SEM UPDATE".
 Thumb.png: Homem lutando com um zumbi numa floresta, com a logo de Dying Light: The Beast. Texto na arte: "SEM UPDATE".
 img-1_flowgames.gg.jpg: Personagem de costas numa floresta, olhando uma cidade ao longe com zumbis, com a logo de Dying Light: The Beast.
+img-2_store.steampowered.com.jpg: Visão em primeira pessoa de Dying Light: The Beast: o jogador empunha um facão no alto, acima de uma horda de zumbis iluminada por fogo à noite.
+img-3_store.steampowered.com.jpg: Visão em primeira pessoa de Dying Light: The Beast: braço com relógio no pulso diante de uma rua com casas antigas, carros abandonados e zumbis.

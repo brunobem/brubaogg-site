@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-11-20",
   "titulo": "Cyberpunk 2077 ganha mod de NPCs estilo Red Dead 2",
-  "resumo": "O mod Immersive NPCs deixa cumprimentar, flertar e brigar com NPCs no Cyberpunk 2077, como no Red Dead 2. Para mim, deixa o mundo mais vivo.",
+  "resumo": "O mod gratuito Immersive NPCs deixa flertar, provocar e brigar com NPCs no Cyberpunk 2077. Para mim, deixa Night City mais viva.",
   "tags": [
     "Cyberpunk 2077",
     "Mods"
@@ -15,14 +15,37 @@
       "url": "https://flowgames.gg/cyberpunk-2077-ganha-mod-que-melhora-muito-os-npcs/"
     },
     {
-      "nome": "PC Games Hardware",
-      "url": "https://www.pcgameshardware.de/Cyberpunk-2077-Spiel-20697/News/Mod-Immersive-NPCs-Begleiter-rekrutieren-1558568/"
+      "nome": "Gaming Bible",
+      "url": "https://www.gamingbible.com/news/platform/pc/cyberpunk-2077-free-immersive-npc-gameplay-expansion-831942-20261106"
     }
   ],
   "corpo": [
-    "O mod gratuito Immersive NPCs muda o jeito de lidar com os pedestres de Night City, no Cyberpunk 2077. Ao chegar perto de um NPC, aparecem opções de cumprimentar, flertar, provocar, desafiar para uma briga de soco, que não é letal, e acalmar a situação. Tudo usa o sistema de diálogo do próprio jogo, sem menu extra. O Flow Games, que repercutiu o mod em 7 de novembro de 2026, o compara ao Red Dead Redemption 2 pelas interações.",
-    "Na versão 1.1, dois flertes bem-sucedidos transformam o NPC num companheiro, que segue o V e luta ao lado dele, e alguns inimigos podem ser recrutados durante a luta. A opção \"Goodbye\" libera o companheiro. Há limites: não funciona com crianças, lojistas e NPCs importantes da história, policiais não podem ser flertados nem convertidos, e alguns pedestres não podem ser recrutados por limitação do comportamento dos NPCs do jogo. Há também um bug conhecido: em ataque furtivo, as novas opções podem cobrir a de dominar o alvo, e um usuário ainda relatou isso na versão 1.1.",
-    "O mod não mexe na rotina dos NPCs; essa é a minha comparação com o Red Dead 2. Lá, tem gente que segue um NPC para vê-lo acordar, cuidar do sítio, ir à cidade e voltar para fazer comida na fogueira, e é esse tipo de coisa que faz um mundo aberto parecer de verdade. O Cyberpunk, lançado em 2020, sempre teve uma Night City linda, mas com pouca interação com os pedestres.",
-    "Para mim, é mais um mod que mostra o tamanho da comunidade do jogo, que abraçou o Cyberpunk e leva funções de um jogo para o outro, como já aconteceu com o mod do sistema Nemesis no Red Dead 2. Acho que é engenharia reversa do Red Dead 2, mas é palpite meu: as fontes não dizem como o mod foi feito. A CD Projekt Red ainda lança atualizações, como o 2.5 de Edgerunners 2, em 22 de outubro, mas, na minha leitura, o que a galera mais pede vem da comunidade."
-  ]
+    "No Red Dead Redemption 2, tem gente que segue um NPC só para ver o sujeito acordar, cuidar do sítio, ir à cidade e voltar para fazer comida na fogueira. É esse tipo de coisa que faz um mundo aberto parecer de verdade. Em Night City eu sempre senti falta disso: a cidade é linda, mas os pedestres pouco respondem. Um mod novo mexe justamente aí.",
+    "Chama Immersive NPCs, é de graça, foi criado por Adriansito e saiu no Nexus Mods em 26 de outubro de 2026. Ao chegar perto de alguém, aparecem opções para conversar, flertar, provocar, acalmar, desafiar e se despedir. Nada de menu extra: tudo usa o próprio sistema de interação do Cyberpunk 2077, no teclado ou no controle.",
+    "A conversa é o básico: o V cumprimenta, a pessoa responde em voz e segue andando. A provocação já tem consequência. Um civil pode se render ou fugir, enquanto inimigo e policial podem partir para a briga. Se passar do ponto, a opção de acalmar serve para apagar o incêndio. E o desafio vira uma luta de soco, sem morte, que ainda pode render uns eddies.",
+    "O flerte é o que mais chama atenção. Em duas etapas, dá para transformar o NPC em seguidor, inclusive um antigo inimigo, que passa a lutar do seu lado. A despedida dispensa o companheiro e devolve a pessoa à facção de origem. Com policial isso não funciona, ninguém muda de lado.",
+    "Ficam de fora crianças, vendedores, personagens ligados a missões e quem está desmaiado ou morto, o que ajuda a não quebrar a campanha. É um mod só para PC e pede outros instalados antes, como Cyber Engine Tweaks, RED4ext e V Voice Framework.",
+    "Também não está redondo. Houve relatos de travamento e de problema com o controle, além de conflito com os golpes furtivos. O mod já recebeu atualizações com mais falas, melhorias nos aliados e correções, e passava de 7.600 downloads únicos no começo de novembro. Eu esperaria um pouco antes de jogar em cima do meu save principal.",
+    "Vale separar as coisas: o mod não dá rotina aos NPCs como no Red Dead 2. A semelhança está nas interações, em poder cumprimentar ou arrumar confusão com quem passa na rua. Mesmo assim, é um passo para a cidade deixar de ser só cenário.",
+    "Para mim, é mais um mod que mostra o tamanho da comunidade do jogo, que abraçou o Cyberpunk e leva funções de um jogo para o outro, como já aconteceu com o mod do sistema Nemesis no Red Dead 2. Acho que tem engenharia reversa do Red Dead 2 aí, mas é palpite meu: as fontes não dizem isso. Um jogo de 2020 ganhando novidade assim, feita por fã, é muito legal de ver."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que o mod faz"
+    },
+    {
+      "antes": 4,
+      "texto": "Flerte que vira aliado"
+    },
+    {
+      "antes": 5,
+      "texto": "Limites e problemas"
+    },
+    {
+      "antes": 7,
+      "texto": "Chega perto do Red Dead 2?"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

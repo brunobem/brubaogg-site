@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-11-20",
   "titulo": "Steam verifica idade sem documento: e no Brasil?",
-  "resumo": "Na Austrália, a Steam verifica a idade com cartão ou conta antiga, sem documento. Com o ECA Digital aqui, prefiro mil vezes esse modelo a mandar o rosto.",
+  "resumo": "Na Austrália, a Steam verifica a idade por cartão de crédito ou conta antiga, sem documento. Para mim, é melhor do que mandar o rosto para terceiros.",
   "tags": [
     "Steam"
   ],
@@ -24,13 +24,40 @@
     {
       "nome": "Olhar Digital",
       "url": "https://olhardigital.com.br/2026/06/12/games-e-consoles/playstation-exigira-verificacao-de-idade/"
+    },
+    {
+      "nome": "Microsoft",
+      "url": "https://news.microsoft.com/source/latam/noticias-da-microsoft/microsoft-introduz-nova-verificacao-de-idade-para-usuarios-de-lojas-de-aplicativos-no-brasil/?lang=pt-br"
     }
   ],
   "corpo": [
-    "A verificação de idade pode chegar na sua Steam aqui no Brasil? Olha o que aconteceu na Austrália. As regras de lá passaram a exigir confirmação de idade para jogos classificados para maiores de 18, e, por volta de setembro de 2026, a Steam australiana começou a pedir essa verificação. Quem não verificava simplesmente deixava de ver esses jogos na loja, como Doom, sem aviso prévio.",
-    "E a Steam resolveu do jeito dela. No começo, a conta era considerada verificada se tivesse um cartão de crédito cadastrado. Em novembro de 2026, a Valve acrescentou outra saída: contas com pelo menos nove anos e e-mail ou dados de cobrança consistentes passam a contar como verificadas. Nada de documento, nada de foto do rosto. Outras lojas fazem diferente, com escaneamento de documento ou do rosto por empresas como a Yoti, e a Microsoft Store usa a VerifyMy.",
-    "O método tem um furo, e a própria Valve admite que nem todo australiano consegue se verificar assim. Fica de fora quem não tem cartão e tem conta com menos de nove anos. Para mim, que vejo o cartão de crédito como algo que vem junto com a conta no banco, isso soou estranho, mas lá o uso é menor e há relatos de gente que recebe auxílio do governo e não consegue um.",
-    "Aqui no Brasil, o ECA Digital está valendo desde março de 2026 e pode exigir verificação de idade em serviços digitais. O PlayStation e o Xbox já anunciaram verificação para comprar jogo para maiores de 18, e a Riot restringiu jogos para menores. Já da Steam, eu não vi nada específico para o Brasil até agora. Se chegar, será que vai ser do mesmo jeito da Austrália?",
-    "Eu prefiro mil vezes o modelo da Steam, que pede o mínimo, do que mandar documento e rosto para uma empresa terceira. Isso combina com o que a gente sempre vê da Valve: ela fala em limitar os dados que coleta e guarda, não quer correr o risco de vazamento e quer ser só um lugar para você comprar e jogar. Para mim, faz todo o sentido."
-  ]
+    "Se um dia a Steam pedir para você provar a idade aqui no Brasil, o que ela vai querer: documento, foto do rosto ou nada disso? A pista mais interessante vem da Austrália, onde a Valve escolheu um caminho que não passa por nenhum dos dois primeiros.",
+    "Por causa das regras de segurança online de lá, lojas de aplicativos precisaram adotar a checagem de idade a partir de setembro de 2026. De uma hora para outra, quem não estava verificado deixou de ver na Steam as páginas de jogos com as classificações mais altas. Entraram nessa lista títulos como Doom, Cyberpunk 2077, Resident Evil Requiem e The Last of Us Part 2.",
+    "A primeira solução da Valve foi simples: ter um cartão de crédito ligado à conta contava como prova de que a pessoa é adulta. Em novembro veio uma segunda porta. A Steam passou a considerar verificada, automaticamente, a conta com pelo menos nove anos e com e-mail ou dados de cobrança consistentes. Nada de enviar documento e nada de escanear o rosto.",
+    "O método tem furos. No começo, nem conta criada em 2004 escapava se não houvesse cartão, e apareceram australianos dizendo que simplesmente não usam crédito, além de pessoas que recebem auxílio por deficiência e não conseguem um. Para mim, que vejo o cartão como algo que vem junto com a conta no banco, isso soou estranho, mas lá o uso é menor.",
+    "A própria Valve admitiu que nem todo australiano consegue se verificar com as opções atuais e disse procurar outras formas de cumprir a lei limitando os dados que coleta e guarda. Em outras lojas existem alternativas como leitura de documento ou estimativa pelo rosto, feitas por empresas especializadas como a Yoti.",
+    "Aqui, o ECA Digital entrou em vigor em março de 2026 e cada empresa reagiu de um jeito. A Riot passou a exigir consentimento dos responsáveis para menores, e a Rockstar suspendeu a venda digital na loja própria no país. A Sony avisou em junho que a PlayStation Store vai pedir verificação para comprar jogos para maiores de 18, e uma das formas é por SMS no celular.",
+    "A Microsoft anunciou em agosto a mesma exigência para a Microsoft Store e a loja do Xbox, com várias opções: documento, CPF, e-mail, estimativa facial ou cartão de crédito, com parceiras como Yoti e Verifymy. Já da Steam eu não vi nenhum anúncio específico para o Brasil até agora, então não dá para afirmar que o modelo australiano vem para cá.",
+    "Se vier, eu prefiro mil vezes que seja assim. Um cartão que já está cadastrado ou uma conta de quase uma década pedem muito menos de mim do que mandar documento e rosto para uma empresa terceira. Quanto menos dado sensível circulando, menor o risco de eu ter dor de cabeça com vazamento.",
+    "E isso combina com o jeito da Valve, que quer ser o lugar onde você compra e joga sem juntar mais informação do que precisa. Só gostaria que existisse uma saída para quem tem conta nova e não tem cartão, porque proteger privacidade não pode virar deixar adulto do lado de fora."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que aconteceu na Austrália"
+    },
+    {
+      "antes": 4,
+      "texto": "Quem ficou de fora"
+    },
+    {
+      "antes": 6,
+      "texto": "Como está no Brasil"
+    },
+    {
+      "antes": 8,
+      "texto": "O modelo que eu prefiro"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

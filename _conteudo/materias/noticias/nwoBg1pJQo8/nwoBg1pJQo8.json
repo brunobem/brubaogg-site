@@ -3,26 +3,52 @@
   "categoria": "noticias",
   "publicado": "2026-11-20",
   "titulo": "Anbernic RG DDS: o portátil que cria jogos com IA",
-  "resumo": "O Anbernic RG DDS, portátil de duas telas no estilo 3DS, cria jogos simples com IA a partir de uma descrição. Para mim, é o começo de algo muito interessante.",
+  "resumo": "O Anbernic RG DDS, portátil de duas telas no estilo 3DS, promete criar jogos com IA a partir de um texto. Para mim, é o começo de algo bem interessante.",
   "tags": [
     "Anbernic RG DDS"
   ],
   "spoiler": false,
   "fontes": [
     {
-      "nome": "Time Extension",
-      "url": "https://timeextension.com/news/2026/11/start-by-describing-the-game-you-want-to-create-anbernics-3ds-style-rg-dds-lets-you-vibe-code-games-using-ai"
-    },
-    {
       "nome": "Pocket Tactics",
       "url": "https://www.pockettactics.com/anbernic-rg-dds"
+    },
+    {
+      "nome": "Anbernic",
+      "url": "https://anbernic.com/blogs/news/rg-dds-ai-game-workshop-dual-screen-control"
+    },
+    {
+      "nome": "Retro Handhelds",
+      "url": "https://retrohandhelds.gg/anbernics-rg-dds-is-getting-weirder-and-more-interesting-by-the-week/"
     }
   ],
   "corpo": [
-    "Já pensou num videogame que cria o próprio jogo? Ele existe. É o RG DDS, sigla de Dream Dual Screen, um portátil da Anbernic, fabricante chinesa conhecida pelos aparelhos de emulação retrô. Ele tem duas telas, igualzinho a um 3DS, um botão dedicado de inteligência artificial e uma função chamada AI Game Workshop, que transforma um pedido seu em jogo.",
-    "Funciona assim: você descreve o jogo que quer, com as regras, os controles e o estilo, e a IA cria um jogo em HTML5 que roda ali mesmo, no aparelho. Você pede e joga logo em seguida. Segundo a Anbernic, a função usa modelos de IA na nuvem e no próprio portátil, mas a empresa não disse qual. Claro, são jogos simples: não espere um GTA saindo do prompt.",
-    "A IA aparece em outras funções também. Tem um assistente que pesquisa na internet quando você trava num jogo e uma tradução automática do texto da tela. No hardware, a tela de cima tem 4,7 polegadas, a de baixo tem 4 polegadas, o processador é o Snapdragon G2 Gen 2 e a bateria tem 6.000 mAh. Não tem 3D sem óculos. A pré-venda está no site da Anbernic, a partir de US$ 284,99, com lançamento previsto para dezembro de 2026.",
-    "Nem todo mundo se animou. Parte da imprensa especializada recebeu a ideia com ceticismo, e a Anbernic já arrumou polêmica ao mostrar, num vídeo promocional, uma versão não oficial do emulador de 3DS Azahar. A equipe do Azahar disse que não vai dar suporte ao aparelho.",
-    "Mesmo assim, para mim, isso é muito interessante. Imagina pedir um joguinho retrô, no estilo 8-bit, de nave ou de plataforma, e jogar dois minutos depois. Hoje são jogos simples, mas eu vejo aqui o comecinho de algo que pode crescer bastante."
-  ]
+    "Imagina ter uma ideia de joguinho no sofá, escrever como ele funciona e, pouco depois, estar jogando no mesmo aparelho. É essa a promessa que me chamou atenção no RG DDS, sigla de Dream Dual Screen, o novo portátil de duas telas da Anbernic. Ele lembra muito o New Nintendo 3DS e vem com uma função de inteligência artificial que transforma um pedido seu em jogo.",
+    "A função se chama AI Game Workshop. Você começa descrevendo o que quer, e o texto define as regras, os controles e o estilo de jogo. A partir daí, modelos de IA na nuvem e no próprio aparelho criam um jogo em HTML5 que roda direto no portátil. A empresa não diz, no anúncio, quais modelos usa.",
+    "Em um vídeo de demonstração, o pedido foi um jogo competitivo de air hockey visto de cima, com uma descrição bem detalhada, e logo depois ele aparece rodando na tela de cima. O site Retro Handhelds ponderou que isso já dá para fazer com Gemini, Claude ou ChatGPT, e que falta testar o resultado e o tempo entre o pedido e o jogo.",
+    "O botão de IA não serve só para isso. Tem um assistente que reconhece o que está na tela, pesquisa na internet e procura o detonado quando você trava, além de tradução em tempo real dos textos do jogo. Há ainda um comando de voz para abrir jogos, mexer no brilho e no volume e trocar o modo de desempenho. Quem não quiser nada disso poderá configurar o botão para outra função.",
+    "No hardware, a tela de cima tem 4,7 polegadas e resolução de 1200×720, e a de baixo tem 4 polegadas, com 960×720. O processador é o Snapdragon G2 Gen 2 e a bateria tem 6.000 mAh. O formato de concha copia bem o 3DS, com um analógico a mais do lado direito, mas não existe o 3D sem óculos.",
+    "Na pré-venda, o modelo com 8 GB de memória e 128 GB de armazenamento sai por US$ 284,99, contra US$ 299,99 do preço cheio. A versão com 12 GB e 256 GB custa US$ 349,99. A entrega está prevista para começar em dezembro de 2026. É um valor alto, ainda mais convertido para real.",
+    "Nem todo mundo gostou. O botão de IA gerou reclamação quando o aparelho foi mostrado, e entre os comentários teve gente dizendo que só quer um portátil para jogar, sem essas funções. Eu entendo. Se o que você procura é emulação, a criação de jogos dificilmente vai ser o motivo da compra.",
+    "Mesmo assim, para mim isso é muito interessante. Claro que são jogos simples, ninguém vai tirar um GTA de um texto. Mas pedir um joguinho retrô, no estilo 8-bit, de nave ou de plataforma, com as regras que eu inventar, já é uma brincadeira que eu queria testar. Vejo aqui o comecinho de algo que pode crescer bastante, desde que funcione fora do vídeo de divulgação."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Como funciona a criação de jogos"
+    },
+    {
+      "antes": 4,
+      "texto": "As outras funções de IA"
+    },
+    {
+      "antes": 5,
+      "texto": "Telas, preço e entrega"
+    },
+    {
+      "antes": 7,
+      "texto": "O que eu acho"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

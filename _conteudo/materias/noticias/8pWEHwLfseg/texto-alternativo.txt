@@ -5,3 +5,5 @@
 Card.png: Lucia e Jason, de GTA 6, lado a lado diante de uma loja numa rua, com a logo do jogo. Texto na arte: "LIBERDADE".
 Thumb.png: Lucia e Jason, de GTA 6, lado a lado diante de uma loja numa rua, com a logo do jogo. Texto na arte: "LIBERDADE".
 img-1_adrenaline.com.webp: Lucia e Jason, de GTA 6, vistos de baixo e armados, sob uma luz de neon azul e uma lâmpada branca no teto.
+img-2_rockstargames.com.jpg: Multidão dançando numa casa noturna decorada com plantas e luzes verdes e azuis, em GTA 6.
+img-3_rockstargames.com.jpg: Vilarejo à beira d'água em GTA 6, com casas sobre palafitas, um barco passando e uma caixa-d'água ao fundo.

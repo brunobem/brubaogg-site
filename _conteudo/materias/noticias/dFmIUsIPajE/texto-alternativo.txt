@@ -6,3 +6,4 @@ Card.png: Cena de Cyberpunk 2077: uma mulher de máscara metálica no rosto, de 
 Thumb.png: Cena de Cyberpunk 2077: uma mulher de máscara metálica no rosto, de frente para uma personagem de cabelo escuro, com o logo do jogo. Texto na arte: "NPCS ESTILO RED DEAD" e "BRUBAOGG".
 img-1_cbr.com.webp: Johnny Silverhand, de Cyberpunk 2077, de óculos escuros, colete e braço mecânico, com os braços abertos numa sala de luz amarela.
 img-2_ovicio.com.br.webp: V, de Cyberpunk 2077, de casaco longo e óculos escuros, apontando uma pistola dourada numa rua de Night City à noite, com carros de polícia atrás.
+img-3_store.steampowered.com.jpg: Rua de Night City, de Cyberpunk 2077, de dia, com carros, palmeiras e prédios sob sol forte.

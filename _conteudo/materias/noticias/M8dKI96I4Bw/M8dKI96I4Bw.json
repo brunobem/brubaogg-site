@@ -16,15 +16,42 @@
       "url": "https://flowgames.gg/gta-veja-todas-as-notas-da-franquia-no-metacritic/"
     },
     {
-      "nome": "Metacritic",
-      "url": "https://www.metacritic.com/game/grand-theft-auto-iv/"
+      "nome": "Flow Games",
+      "url": "https://flowgames.gg/gta-6-alcanca-ocarina-of-time-e-tira-nota-99-no-metacritic/"
+    },
+    {
+      "nome": "Dexerto",
+      "url": "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/"
     }
   ],
   "corpo": [
-    "Por 18 anos, o GTA mais bem avaliado pela crítica não foi o GTA 5 nem o San Andreas. Foi o GTA 4, aquele de que muito fã reclama até hoje. Lançado em 2008, ele tem 98 no Metacritic, tanto no PlayStation 3 quanto no Xbox 360, e só perdeu o topo agora, com a chegada do GTA 6.",
-    "Para ter uma ideia, o GTA 3 e o GTA 5 têm 97, e o Vice City e o San Andreas têm 95 no PlayStation 2. O GTA 2 ficou com 70 no PlayStation. Ou seja, na crítica especializada, o GTA 4 estava acima de todos os outros jogos principais da série. Eu lembrava do 5 e do 3 como os maiores, mas o 4 estava um ponto à frente dos dois.",
-    "Entre os jogadores, a história é outra. A primeira reclamação é o visual: a Liberty City de Niko Bellic é cinza e apagada, sem a cor viva do Vice City. Tem quem defenda que isso combina com a história pesada do Niko, mas para muita gente ficou triste demais. A segunda é a direção: os carros ficaram pesados, com física realista, bem longe do jeito arcade dos GTAs antigos.",
-    "A terceira é a sensação de que o jogo encolheu depois do San Andreas, com menos coisa maluca para fazer. E no PC foi pior: a versão para computador chegou tão problemática que tem 90 no Metacritic, oito pontos abaixo dos consoles.",
-    "O GTA 6 saiu em 19 de novembro de 2026 e, na conferência de 21 de novembro, tinha 99 no PlayStation 5, com mais de 150 críticas, e 99 também no Xbox Series X. Passou o GTA 4 por um ponto. Para mim, essa é a prova de que o GTA 4 foi um jogo à frente do seu tempo: a crítica entendeu a proposta mais séria dele lá em 2008, e foi preciso o jogo mais esperado da história para superar essa nota."
-  ]
+    "Se me pedissem para apostar qual GTA a crítica mais tinha amado, muita gente iria no 5 ou no San Andreas. Só que, por 18 anos, o topo foi do GTA 4, justamente aquele de que muito fã reclama até hoje. Lançado em 2008, ele marcou 98 no Metacritic e só perdeu o primeiro lugar da franquia agora, com a chegada do GTA 6.",
+    "A comparação com o resto da série impressiona. Na lista de notas do Metacritic reunida pelo Flow Games, o GTA 3 e o GTA 5 aparecem com 97, um ponto atrás. Vice City e San Andreas, dois xodós de quem cresceu no PlayStation 2, ficam com 95. Lá embaixo estão o GTA 2, com 70, e o GTA Advance, com 68.",
+    "Nem os outros filhos de Liberty City chegaram lá. As expansões do próprio GTA 4, The Lost and Damned e The Ballad of Gay Tony, ficaram com 90 e 89. Chinatown Wars marcou 93, Liberty City Stories, 88, e Vice City Stories, 86. Eu lembrava do 5 e do 3 como os maiores, mas o 4 estava à frente de todos.",
+    "Entre os jogadores, a história costuma ser outra. A primeira reclamação que vejo é o visual: a Liberty City do Niko Bellic é cinza e apagada, sem a cor viva de Vice City. Tem quem defenda que isso combina com a história pesada dele, mas para muita gente ficou triste demais.",
+    "A segunda é a direção. Os carros ficaram pesados, com uma física que puxa para o realismo, bem longe do jeito arcade dos GTAs anteriores. Quem vinha de fazer curva fechada sem pensar duas vezes precisou reaprender.",
+    "A terceira é a sensação de que o jogo encolheu depois do San Andreas, com menos coisa maluca para fazer. Na minha leitura, é aí que nasce a distância entre a nota e a lembrança: quem esperava um parquinho ainda maior recebeu um drama sobre um imigrante tentando recomeçar a vida.",
+    "O reinado acabou em novembro de 2026. Quando as análises do GTA 6 saíram, no dia 18, ele apareceu com média 99 no Metacritic, passando o GTA 4 e o GTA 5. A Dexerto contava 109 críticas naquele momento, o que deixava o jogo empatado com The Legend of Zelda: Ocarina of Time na maior nota da história do site.",
+    "Vale a ressalva de que média de estreia pode oscilar conforme novas análises entram. E os elogios ao GTA 6, como o mundo aberto imenso, a história de dezenas de horas e as centenas de atividades, mostram um jogo que tenta entregar ao mesmo tempo a seriedade e a diversão que parte do público sentiu falta no 4.",
+    "Para mim, essa trajetória é a prova de que o GTA 4 foi um jogo à frente do seu tempo. A crítica comprou a proposta mais séria dele lá em 2008, enquanto muita gente ainda queria o GTA colorido e exagerado. E foi preciso o jogo mais esperado dos últimos anos para superar aquela nota, por um ponto só. Não é pouca coisa para um título que até hoje precisa de alguém que o defenda na roda de conversa."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "As notas da série"
+    },
+    {
+      "antes": 4,
+      "texto": "Por que muito fã torce o nariz"
+    },
+    {
+      "antes": 7,
+      "texto": "A chegada do GTA 6"
+    },
+    {
+      "antes": 9,
+      "texto": "Um jogo à frente do tempo"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

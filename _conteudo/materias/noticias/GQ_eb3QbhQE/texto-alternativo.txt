@@ -5,3 +5,5 @@
 Card.png: Homem sorridente de gorro diante de notas de dólar, com a logo de Resident Evil. Texto na arte: "AGORA DIGITAL".
 Thumb.png: Homem sorridente de gorro diante de notas de dólar, com a logo de Resident Evil. Texto na arte: "AGORA DIGITAL".
 img-1_ovicio.com.br.webp: Homem de óculos e camisa azul à esquerda e personagens de Resident Evil armados à direita, em tom amarelado.
+img-2_sonypictures.co.uk.jpg: Cena do filme Resident Evil: o personagem de Austin Abrams corre por uma rua coberta de neve à noite, entre carros parados, carregando uma maleta.
+img-3_sonypictures.co.uk.jpg: Cena do filme Resident Evil: um homem armado salta por cima de um carro coberto de neve numa rua com destroços e restos ensanguentados.

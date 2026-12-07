@@ -4,7 +4,7 @@
   "publicado": "2026-11-02",
   "publicar_em": "2026-11-07T07:00:00-03:00",
   "titulo": "Valve admite problema de clones e IA na Steam",
-  "resumo": "Num evento na Coreia do Sul, a Valve admitiu o problema de clones e jogos feitos com IA, mas disse que não quer ser porteira. Concordo com a posição dela.",
+  "resumo": "A Valve admitiu o problema de clones e jogos de IA na Steam, mas não quer ser porteira das ferramentas. Concordo com a posição dela.",
   "tags": [
     "Steam"
   ],
@@ -17,18 +17,38 @@
     {
       "nome": "Inven Global",
       "url": "https://invenglobal.com/articles/27761/valve-responds-to-developers-fearing-ai-slop-and-clones"
-    },
-    {
-      "nome": "Esports.gg",
-      "url": "https://esports.gg/news/valve-indie-devs-ai-clones-updates/"
     }
   ],
   "assunto": "steam-clones-e-ia",
   "corpo": [
-    "A Valve admitiu que a Steam tem um problema de clones e de jogos de baixa qualidade feitos com IA, o chamado AI slop, mas disse que não quer limitar as ferramentas dos desenvolvedores. A fala é de Tom Giardino e Marc Wilkinson, no Steam Indie Connect, evento de desenvolvedores em Busan, na Coreia do Sul, no fim de outubro de 2026. Giardino disse que a empresa não quer ser porteira dizendo quais ferramentas os desenvolvedores devem ou não usar.",
-    "Segundo a Valve, clonar jogos já existia antes da IA, só que num ritmo mais lento. Em vez de limitar o acesso, a estratégia é deixar a Steam mais inteligente e dinâmica. O conselho de Giardino aos desenvolvedores é não depender de uma única mecânica que qualquer um copia e continuar crescendo o jogo e a comunidade, com atualizações. Wilkinson admitiu o custo: alguns jogos de baixa qualidade acabam ganhando exposição, e muita gente na empresa pensa em como resolver.",
-    "Do lado dos desenvolvedores, o medo é real. Um deles relatou uma ameaça de extorsão: pagar ou ter o jogo clonado com IA e lançado antes. O estúdio por trás de Moonlighter cancelou o playtest público do próximo jogo por medo de clonagem. Quase 23 mil jogos foram lançados na Steam em 2026 até o fim de outubro, segundo a SteamDB, e a Valve reconheceu que o Next Fest está saturado de demos fracas.",
-    "Concordo bastante com a Steam nesse caso. A cópia de jogos acontece há muito tempo, a IA só potencializou, e a Steam não precisa ser a guardiã disso. Essa é a postura de sempre dela, com clientes e com desenvolvedores: não ser invasiva.",
-    "Na minha leitura, a biblioteca está ali. Se a pessoa comprar um clone e gostar, ela comprou, e se a maioria não comprar, o jogo flopa e o mercado se regula sozinho. Essa ideia de mercado é opinião minha, não uma fala da Valve, mas acho a posição maravilhosa."
-  ]
+    "Quando uma loja admite que tem lixo na prateleira, a reação normal é esperar uma faxina. A Valve fez a primeira parte e recusou a segunda: reconheceu que a Steam sofre com clones e com o chamado AI slop, os jogos de baixa qualidade feitos com IA, e avisou que não pretende decidir quais ferramentas cada desenvolvedor pode usar. E, para mim, ela está certa.",
+    "A conversa aconteceu no Steam Indie Connect, evento para desenvolvedores em Busan, na Coreia do Sul, no fim de outubro de 2026. Quem respondeu foram Tom Giardino e Marc Wilkinson, da equipe de negócios da Steam. Giardino foi direto: a empresa não quer ser porteira, dizendo o que os estúdios devem ou não usar, e a decisão de usar IA é de quem faz o jogo.",
+    "Ele também lembrou que clonar jogo não é novidade. Já existia gente olhando uma ideia boa no Next Fest e correndo para fazer parecido, e a IA só acelerou o ritmo. A filosofia da Valve, segundo ele, é deixar a Steam mais inteligente e dinâmica em vez de limitar o acesso. Ele admitiu que há bastante espaço para melhorar.",
+    "O medo do outro lado é concreto. Um desenvolvedor contou no evento que estúdios independentes andam recebendo e-mails de extorsão: ou paga, ou o jogo é copiado com IA e lançado antes. Giardino disse que era a primeira vez que ouvia sobre isso, que parece mais um caso de polícia do que de plataforma, mas pediu que denunciem para a Valve tentar ajudar. Já a Digital Sun Games cancelou uma demo planejada de Moonlighter na Steam por receio de clonagem.",
+    "O volume ajuda a entender. Segundo a SteamDB, citada pela PC Gamer, quase 23 mil jogos foram lançados na Steam em 2026 antes mesmo de novembro começar. No Next Fest, festival de demos da loja, Giardino contou que três anos atrás a Valve precisava convencer estúdios a participar, com 50 ou 100 jogos, e hoje são milhares.",
+    "Wilkinson explicou que, nos dois primeiros dias do evento, os jogos aparecem para o público de forma praticamente aleatória, para todo mundo ter uma chance. Depois entram as recomendações personalizadas. O preço disso, ele reconheceu, é que jogo ruim acaba ganhando exposição, e disse que muita gente na empresa está pensando em como resolver.",
+    "O conselho para quem desenvolve é construir comunidade e continuar melhorando o jogo. Uma mecânica isolada qualquer um copia. Personalidade, novidades e a relação com os jogadores são bem mais difíceis de imitar. Giardino comparou com a forma como a Valve sempre lidou com a pirataria: em vez de apertar o cerco, fazer a versão original ser a melhor.",
+    "Isso não resolve tudo, porque comunidade leva tempo, e o próprio Giardino disse que só ela não basta. Um estúdio pequeno, com o primeiro jogo, é quem mais sofre se alguém copia a ideia antes do lançamento, e a Valve não apresentou uma solução fechada para isso.",
+    "Mesmo assim, eu concordo bastante com a Steam. A cópia de jogos acontece há muito tempo, a IA só potencializou, e a loja não precisa ser a guardiã disso. É a postura de sempre dela, com clientes e com desenvolvedores: não ser invasiva.",
+    "Na minha leitura, a biblioteca está ali. Se a pessoa comprar um clone e gostar, ela comprou. Se a maioria não comprar, o jogo flopa e o mercado se regula sozinho. Essa ideia de mercado é opinião minha, não uma fala da Valve, mas acho a posição dela maravilhosa. Só cobraria uma vitrine cada vez melhor, para jogo caprichado não sumir no monte."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a Valve disse em Busan"
+    },
+    {
+      "antes": 4,
+      "texto": "Clones, extorsão e o Next Fest lotado"
+    },
+    {
+      "antes": 7,
+      "texto": "O que fica para o desenvolvedor"
+    },
+    {
+      "antes": 9,
+      "texto": "Por que concordo com a Steam"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

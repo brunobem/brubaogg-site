@@ -4,16 +4,12 @@
   "publicado": "2026-11-02",
   "publicar_em": "2026-11-06T11:00:00-03:00",
   "titulo": "No Man's Sky ganha Forsaken, update gratuito de terror",
-  "resumo": "A atualização Forsaken, gratuita, traz terror ao No Man's Sky e chegou 49 dias depois da Cosmos. Para mim, a Hello Games segue investindo no jogo.",
+  "resumo": "Forsaken, update gratuito de terror, chegou ao No Man's Sky 49 dias depois da Cosmos. Para mim, é legal ver a Hello Games ainda investindo no jogo.",
   "tags": [
     "No Man's Sky"
   ],
   "spoiler": false,
   "fontes": [
-    {
-      "nome": "IGN Brasil",
-      "url": "https://br.ign.com/no-mans-sky/157132/no-mans-sky-recebe-a-nova-atualizacao-forsaken-com-tematica-de-terror-apenas-um-mes-apos-cosmos"
-    },
     {
       "nome": "Inven Global",
       "url": "https://www.invenglobal.com/articles/27836/no-mans-sky-forsaken-update-adds-spooky-traders-and-launches-the-game-on-ios"
@@ -21,13 +17,39 @@
     {
       "nome": "Shacknews",
       "url": "https://shacknews.com/article/151172/no-mans-sky-forsaken-update-710"
+    },
+    {
+      "nome": "Hello Games",
+      "url": "https://www.nomanssky.com/2026/09/no-mans-sky-cosmos/"
+    },
+    {
+      "nome": "PC Gamer",
+      "url": "https://pcgamer.com/games/survival-crafting/what-if-you-could-own-a-space-station-no-mans-skys-sean-murray-asks-as-he-lets-you-own-a-space-station"
     }
   ],
   "corpo": [
-    "O No Man's Sky recebeu em 28 de outubro de 2026 a atualização gratuita Forsaken, versão 7.10, com tema de terror para o Halloween, 49 dias depois da Cosmos. A principal novidade são os Forsaken Traders, comerciantes misteriosos em postos do espaço profundo que trocam lembranças biológicas estranhas por módulos de corveta. Essas lembranças são encontradas em cargueiros abandonados, postos infestados e escavações.",
-    "O update traz ainda novas cabines e módulos de corveta orgânicos, missões de entrega de carga entre planetas, warp direto para estrelas próximas sem abrir o mapa da galáxia e arenas Holo-Arena com criaturas companheiras. Quem fica tempo demais exposto na borda do espaço pode atrair criaturas hostis. Junto com ele, o jogo chegou em versão completa ao iOS.",
-    "O jogo saiu em agosto de 2016 com muita reclamação por faltar o que foi prometido e, desde então, recebeu dezenas de atualizações gratuitas. A Hello Games também trabalha no Light No Fire, anunciado no The Game Awards 2023, e o chefe do estúdio, Sean Murray, já disse que boa parte da tecnologia nova do No Man's Sky é compartilhada com o próximo jogo.",
-    "Para mim, é muito interessante ver a Hello Games continuar investindo. O No Man's Sky foi uma das maiores promessas da época, com planetas gerados proceduralmente, e o lançamento foi bem ruim. A empresa é bem menor que a CD Projekt Red e mesmo assim atualiza, adiciona coisas e faz o jogo crescer. Fico me perguntando se a galera já perdoou o jogo, como perdoou o Cyberpunk.",
-    "Pessoalmente, eu não curto tanto o tema espacial e espero o Light No Fire, porque fantasia medieval e RPG combinam mais comigo do que galáxia. Mesmo assim, é uma comunidade que a desenvolvedora abraçou, uma atualização em cima da outra. Não dá para defender toda empresa, porque todas têm interesses, mas isso eu acho legal."
-  ]
+    "Dez anos depois de um lançamento que virou exemplo de promessa exagerada, a Hello Games ainda está colocando coisa nova no No Man's Sky, e de graça. A atualização Forsaken, versão 7.10, saiu em 28 de outubro de 2026 com tema de Halloween, só 49 dias depois da Cosmos, que foi uma das maiores que o jogo já recebeu.",
+    "O centro da novidade são os Forsaken Traders, comerciantes misteriosos que podem ser chamados em postos do espaço profundo. Eles trocam lembranças biológicas bem esquisitas por módulos de corveta, incluindo cabines, habitações e peças de casco biomecânicas. Essas amostras são colhidas em carcaças no espaço, postos infestados, cargueiros abandonados e escavações em planetas.",
+    "E tem risco: quem fica exposto a elas por tempo demais atrai criaturas hostis. Quem insistir na coleta pode ganhar o capacete Larva Tank e o título Mind Harvester. Os comerciantes ainda vendem uma Multi-Tool viva, a Larva Cannon, em troca de larvas conservadas.",
+    "Nem tudo é susto. Agora dá para mirar uma estrela próxima no próprio espaço e dar o salto até ela sem abrir o mapa da galáxia. Chegaram também missões de entrega, batalhas de criaturas em Holo-Arenas, uma interface mais limpa, quatro tipos novos de cabine e a opção de enviar bases fora de planetas para o servidor, para outros jogadores visitarem. O jogo completo também chegou ao iOS, com controles pensados para a tela de toque.",
+    "A Cosmos, de 9 de setembro, comemorou os dez anos e mexeu no espaço, que a equipe disse nunca ter atualizado de verdade desde o lançamento. Ela trouxe o pedido mais antigo dos jogadores, ser dono de uma estação espacial, além de bases em órbita e alianças. Junto veio uma expedição que revisita as 40 grandes atualizações desde 2016.",
+    "A Hello Games também trabalha no Light No Fire, o próximo jogo do estúdio. Ao falar da Cosmos, o cofundador Sean Murray disse que essa tecnologia está sendo testada e refinada agora e que ele espera que os jogadores também a experimentem no Light No Fire.",
+    "Para mim, é muito interessante ver esse investimento continuar. O No Man's Sky foi uma das maiores promessas da época, com planetas gerados proceduralmente, e o lançamento foi bem ruim. A empresa é bem menor que a CD Projekt Red e mesmo assim atualiza, adiciona coisas e faz o jogo crescer. Fico me perguntando se a galera já perdoou o jogo, como perdoou o Cyberpunk.",
+    "Pessoalmente, eu não curto tanto o tema espacial e espero mais o Light No Fire, porque fantasia medieval e RPG combinam mais comigo do que galáxia. Mesmo assim, é uma comunidade que a desenvolvedora abraçou, uma atualização em cima da outra. Não dá para defender toda empresa, porque todas têm interesses, mas isso eu acho legal."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que chega com a Forsaken"
+    },
+    {
+      "antes": 5,
+      "texto": "Da Cosmos ao Light No Fire"
+    },
+    {
+      "antes": 7,
+      "texto": "Por que acho legal"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

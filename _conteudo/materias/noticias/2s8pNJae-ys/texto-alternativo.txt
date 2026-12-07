@@ -5,3 +5,5 @@
 Card.png: Homem careca de barba e marca vermelha no rosto (Kratos), de terno azul e gravata vermelha, apontando o dedo como num tribunal de jogo de advogados, com o logo do PS5. Texto na arte: "OVERDRIVE".
 Thumb.png: Homem careca de barba e marca vermelha no rosto (Kratos), de terno azul e gravata vermelha, apontando o dedo como num tribunal de jogo de advogados, com o logo do PS5. Texto na arte: "OVERDRIVE".
 img-1_adrenaline.com.webp: Tela da biblioteca da loja Overdrive, com capas de jogos como Black Myth: Wukong, Baldur's Gate 3, No Man's Sky, Battlefield 6, Ready or Not e Forza Horizon 5.
+img-2_playstation.com.webp: Console PlayStation 5 branco em pé ao lado do controle DualSense, sobre fundo cinza e azul escuro.
+img-3_playstation.com.webp: Controle DualSense dourado da edição 007 First Light, com o nome do jogo ao fundo. Texto na arte: "007 FIRST LIGHT".

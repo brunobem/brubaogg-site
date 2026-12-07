@@ -5,3 +5,5 @@
 Card.png: Personagem de Horizon, de capacete com luzes azuis, com o rosto apoiado nas mãos e expressão desanimada, diante de máquinas. Texto na arte: "IA = JOGOS?".
 Thumb.png: Personagem de Horizon, de capacete com luzes azuis, com o rosto apoiado nas mãos e expressão desanimada, diante de máquinas. Texto na arte: "IA = JOGOS?".
 img-1_olhardigital.com.jpg: Ilustração de um circuito azul brilhante com as letras "AI" no centro.
+img-2_xbox.com.jpg: Linha de consoles Xbox Series X e Series S lado a lado, com dois controles à frente e personagens de Gears of War ao fundo.
+img-3_xbox.com.jpg: Controle preto do Xbox diante de uma tela com o menu inicial do console e capas de jogos.

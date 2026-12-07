@@ -5,3 +5,5 @@
 Card.png: Logo do Xbox, grande e verde, ao lado do pinguim do Linux, sobre um fundo escuro com códigos, com os rótulos "XBOX" e "LINUX". Texto na arte: "XODUS NEXUS".
 Thumb.png: Logo do Xbox, grande e verde, ao lado do pinguim do Linux, sobre um fundo escuro com códigos, com os rótulos "XBOX" e "LINUX". Texto na arte: "XODUS NEXUS".
 img-1_culpadolag.com.br.webp: Pessoa jogando num Steam Deck, com um símbolo azul brilhante na tela, sobre uma mesa de madeira.
+img-2_steamdeck.com.jpg: Steam Deck OLED sobre fundo escuro, com a biblioteca de jogos aberta na tela.
+img-3_store.steampowered.com.jpg: Carros compactos coloridos disputando corrida numa estrada de vilarejo japonês, em Forza Horizon 6.

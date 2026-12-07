@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-26",
   "titulo": "Loja pirata do PS5 sai do ar, mas clones já voltaram",
-  "resumo": "Segundo relatos, a Sony derrubou a Overdrive, loja com 1.600 jogos piratas, mas cópias surgiram em horas. Para mim, a Sony luta contra uma maré.",
+  "resumo": "A Overdrive, loja pirata do PS5, caiu em dois dias, segundo relatos, e já surgiram cópias. Para mim, a Sony luta contra uma maré.",
   "tags": [
     "PlayStation"
   ],
@@ -14,20 +14,38 @@
       "url": "https://flowgames.gg/playstation-5-loja-de-jogos-piratas-sai-do-ar/"
     },
     {
-      "nome": "TechSpot",
-      "url": "https://www.techspot.com/news/114203-sony-shut-down-overdrive-fake-playstation-store-pirated.html"
-    },
-    {
       "nome": "Beebom",
       "url": "https://beebom.com/sony-takes-down-overdrive-ps5-jailbreak-store/"
+    },
+    {
+      "nome": "Olhar Digital",
+      "url": "https://olhardigital.com.br/2026/03/27/games-e-consoles/playstation-5-fica-mais-caro-no-brasil-a-partir-de-abril/"
     }
   ],
   "assunto": "jailbreak-de-consoles",
   "corpo": [
-    "A Overdrive, uma loja não oficial que oferecia mais de 1.600 jogos de PS4 e PS5 de graça para consoles desbloqueados, saiu do ar em meados de outubro de 2026. Segundo relatos, advogados da Sony mandaram uma notificação de cessar e desistir, e o projeto sumiu do GitHub. Nem a Sony nem o criador confirmaram, e as datas variam entre as fontes, entre 13 e 14 de outubro.",
-    "A loja rodava em consoles desbloqueados com o Relapse, jailbreak lançado em 29 de setembro que usa uma falha dos firmwares 7.00 a 13.60 do PS5 e do PS5 Pro. A Sony fechou essa brecha a partir do firmware 14.00, e a 14.10 passou a ser exigida para entrar na PSN. Há relato de que a loja foi feita com ajuda de IA, mas não há confirmação de que o jailbreak foi feito por IA.",
-    "Em poucas horas apareceram cópias do projeto, e uma delas chegou a mais de 1.800 títulos em um dia, segundo a cobertura do TechSpot. Ou seja, a Sony derruba uma e nascem outras.",
-    "Para mim, é muito difícil a Sony lutar contra uma maré de gente. Piratear sempre vai existir, mas a quantidade de gente que vai para esse lado cresce com a falta de recurso. O PS5 com leitor passou a custar R$ 5.099,90 no Brasil desde 2 de abril de 2026, e a PS Plus Essential foi para R$ 39,90 por mês em 20 de maio.",
-    "A grande massa prefere a comodidade de um serviço bem atendido e a preço justo. Sem isso, e com a Sony estática no serviço, parte da galera vai para o jailbreak. A ligação com o fim da mídia física é leitura minha: a notícia não faz essa conexão, e o jailbreak nasceu de uma falha técnica. Não ensino a desbloquear nem indico loja, e vale lembrar que a conta pode ser banida."
-  ]
+    "Derrubar uma loja pirata é a parte fácil. O difícil é impedir que a próxima apareça, e foi isso que o caso da Overdrive mostrou. Ela oferecia de graça, para PS5 desbloqueado, mais de 1.600 jogos de PS4 e PS5, saiu do ar em poucos dias e logo ganhou cópias. Para mim, a Sony está lutando contra uma maré de gente.",
+    "Segundo a Beebom, a loja foi lançada em 12 de outubro de 2026 e fechada no dia 14. Funcionava como uma versão ilegal da PS Store, com jogos e DLCs sem cobrar nada, incluindo títulos recentes como Resident Evil Requiem e 007 First Light. Quem tinha o console desbloqueado não precisava nem procurar arquivo em site de terceiro: estava tudo no mesmo lugar.",
+    "O motivo da queda ainda é relato. Um perfil no X afirmou que os advogados da Sony Interactive Entertainment mandaram uma notificação de cessar e desistir para os responsáveis. Até a publicação da Flow Games, no dia 16, a Sony não tinha confirmado o pedido e o desenvolvedor não tinha explicado a saída. O projeto sumiu do GitHub depois de viralizar, mas várias cópias e versões modificadas apareceram.",
+    "A porta de entrada foi o Relapse, jailbreak público lançado em 29 de setembro pelo desenvolvedor Nathan Fargo, que funciona nos firmwares do 7.00 ao 13.60. Segundo a Beebom, o 14.00, de 16 de setembro, já tinha corrigido a falha, e o 14.10, de 1º de outubro, apertou ainda mais o cerco. Quem está no 14.00 ou acima não consegue desbloquear.",
+    "E não é só pirataria de jogo de PlayStation. A Flow Games conta que o console desbloqueado também roda emuladores de concorrentes, como Xbox 360 e o primeiro Switch. No caso do Switch, o port ainda é experimental, com desempenho e estabilidade que variam muito de um jogo para outro.",
+    "Piratear sempre vai existir, mas acho que a quantidade de gente que vai para esse lado cresce quando falta dinheiro. Desde 2 de abril de 2026, o PS5 com leitor tem preço sugerido de R$ 5.099,90 no Brasil, contra R$ 4.499,90 antes. A versão digital foi para R$ 4.599,90 e o PS5 Pro, para R$ 7.499,90. Depois de pagar isso no aparelho, ainda tem o preço dos jogos.",
+    "A Beebom também liga a revolta ao anúncio de que os discos de PS5 deixam de ser feitos a partir de 2028. Eu vejo essa conexão, embora o jailbreak em si tenha nascido de uma falha técnica. A grande massa prefere a comodidade de um serviço bem atendido e a preço justo. Sem isso, e com a Sony parada no serviço, parte da galera vai procurar outro caminho.",
+    "Não ensino a desbloquear console nem indico loja. Quem entra nessa arrisca ser banido pela Sony e fica preso a um firmware antigo. A conta pode sair bem mais cara do que parece, principalmente para quem joga online e tem anos de biblioteca na PSN."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A loja que durou dois dias"
+    },
+    {
+      "antes": 4,
+      "texto": "Como o desbloqueio funciona"
+    },
+    {
+      "antes": 6,
+      "texto": "Por que acho que a pirataria cresce"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

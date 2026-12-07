@@ -20,19 +20,38 @@
       "url": "https://www.dexerto.com/gta/gta-6-is-the-joint-best-reviewed-game-of-the-all-time-3429300/"
     },
     {
-      "nome": "OpenCritic",
-      "url": "https://opencritic.com/game/15398/-/reviews"
-    },
-    {
       "nome": "Inven Global",
       "url": "https://www.invenglobal.com/articles/28731/gta-vi-007-first-light-and-ocarina-of-time-lead-the-game-awards-2026-game-of-the-year-nominees"
     }
   ],
   "corpo": [
-    "GTA 6 chegou ao Metacritic com média 99, a mesma nota de The Legend of Zelda: Ocarina of Time, o clássico de 1998 do Nintendo 64 que até então era o único jogo do site com esse número. As análises foram liberadas em 18 de novembro de 2026, um dia antes do lançamento no PS5 e no Xbox Series X|S, e mais de cem saíram de uma vez. No OpenCritic, o jogo também aparece com 99.",
-    "Com essa média, GTA 6 passou o GTA IV, que tinha 98, e virou o jogo mais bem avaliado da história da Rockstar. O elogio que mais se repete nas análises é a campanha: uma história que dura dezenas de horas, num mundo aberto imenso, com centenas de atividades. Muita crítica chamou o jogo de revolucionário para a franquia. As análises menos empolgadas apontam o ritmo como ponto fraco, porque o começo demora a engrenar.",
-    "A nota pesa ainda mais pelo histórico recente da série. Desde o GTA V, lançado em 2013, a campanha virou coadjuvante para muita gente: o GTA Online tomou conta, e teve muito jogador que nem chegou a zerar o modo história. Foram treze anos até um GTA novo, e a Rockstar voltou justamente com uma história que a crítica inteira está elogiando.",
-    "Eu estou jogando GTA 6, e para mim ficou muito evidente a necessidade da campanha. E de um jeito natural: não parece que a Rockstar me obriga a fazer missão para liberar as coisas. Eu caio no mundo, me envolvo com a história e quero continuar só para ver o que vem depois. Na minha opinião, é um dos jogos mais imersivos que eu já joguei, e o 99 faz sentido.",
-    "Com essa nota, eu acho que o jogo do ano já tem dono. GTA 6 está entre os seis indicados a jogo do ano do The Game Awards 2026, que acontece em 10 de dezembro, e, para mim, nenhum dos concorrentes chega perto do que ele entrega."
-  ]
+    "Faz tempo que falar de GTA é falar de GTA Online. Muita gente comprou o GTA 5, caiu direto nos golpes com os amigos e nunca terminou a história de Michael, Franklin e Trevor. Por isso, o que mais me chama atenção na estreia do GTA 6 não é só o número lá no topo: é que a conversa voltou a ser sobre campanha.",
+    "Desde 2013, a Rockstar alimentou o modo online por anos, e a história do GTA 5 foi virando coadjuvante para uma parte do público. Foram treze anos até o próximo jogo principal. Dava para temer que ele chegasse pensado como porta de entrada para outro mundo online.",
+    "O que chegou, pelo que a crítica descreve, é um jogo que se sustenta pela aventura de Jason e Lucia. As análises elogiam uma boa história, com dezenas de horas, dentro de um mundo aberto enorme, com centenas de atividades. Várias chamam o resultado de revolucionário para a franquia.",
+    "E a nota acompanhou. Com o fim do embargo, em 18 de novembro de 2026, o GTA 6 apareceu com média 99 no Metacritic. O Flow Games registrava 100 análises, e a Dexerto, 109. Até ali, só The Legend of Zelda: Ocarina of Time, o original do Nintendo 64, tinha alcançado essa média.",
+    "O número passa o GTA 4 e o GTA 5 e coloca o jogo no topo de 2026 no site. Vale lembrar que a média pode oscilar, já que mais análises ainda entram, e um jogo desse tamanho não se termina correndo: a Dexerto fala em algo perto de 80 horas.",
+    "Nem tudo é unanimidade. Segundo o levantamento do Flow Games, um grupo pequeno, de sete veículos, deu 90. Eles reconhecem que a franquia amadureceu, mas criticam um pouco o ritmo da aventura. Eu acho saudável ter essa ressalva registrada, porque 99 de média não quer dizer jogo sem defeito.",
+    "Eu estou jogando GTA 6, e para mim ficou muito evidente a necessidade da campanha. E de um jeito natural: não parece que a Rockstar me obriga a fazer missão para liberar as coisas. Eu caio no mundo, me envolvo com a história e quero continuar só para ver o que vem depois.",
+    "Na minha opinião, é um dos jogos mais imersivos que eu já joguei, e o 99 faz sentido. O mundo é grande, mas o que me puxa de volta são as pessoas e o que está acontecendo com elas. É a diferença entre ter muita coisa para fazer e ter um motivo para fazer.",
+    "Com essa recepção, eu acho que o jogo do ano já tem dono. O GTA 6 está entre os seis indicados do The Game Awards 2026, ao lado de 007 First Light, Control Resonant, Phantom Blade Zero, Resident Evil Requiem e Ocarina of Time, e também concorre em direção e em trilha sonora. A cerimônia é em 10 de dezembro, e o resultado sai da soma do júri de veículos com o voto do público. Para mim, nenhum dos concorrentes chega perto do que ele entrega."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A campanha voltou"
+    },
+    {
+      "antes": 4,
+      "texto": "O 99 e o que a crítica destacou"
+    },
+    {
+      "antes": 7,
+      "texto": "Jogando, o que eu sinto"
+    },
+    {
+      "antes": 9,
+      "texto": "Jogo do ano"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

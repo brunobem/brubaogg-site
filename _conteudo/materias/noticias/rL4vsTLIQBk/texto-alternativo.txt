@@ -4,3 +4,6 @@
 
 Card.png: Mulher de espada nas costas olhando um castelo ao longe numa floresta de cogumelos gigantes, em arte de Fable. Texto na arte: "SERA ACESSIVEL".
 thumb.png: Mulher de espada nas costas olhando um castelo ao longe numa floresta de cogumelos gigantes, em arte de Fable. Texto na arte: "SERA ACESSIVEL".
+img-1_store.steampowered.com.jpg: Herói de Fable de armadura lança magia de fogo com uma mão enquanto criaturas magras avançam na névoa.
+img-2_store.steampowered.com.jpg: Heroína de Fable, com arco nas costas, enfrenta uma criatura alada de penas vermelhas sobre as pedras de uma floresta.
+img-3_store.steampowered.com.jpg: Personagem de Fable segura um martelo de guerra diante de criaturas grandes numa clareira da floresta.

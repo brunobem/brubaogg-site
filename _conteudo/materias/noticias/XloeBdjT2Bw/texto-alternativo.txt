@@ -5,3 +5,5 @@
 Card.png: Placa de vídeo AMD escura sobre um fundo rosa e roxo, com a logo da AMD. Texto na arte: "FSR 4.1 em 2027" e "NOVO UPDATE".
 Thumb.png: Placa de vídeo AMD escura sobre um fundo rosa e roxo, com a logo da AMD. Texto na arte: "FSR 4.1 em 2027" e "NOVO UPDATE".
 img-1_en.shiftdelete.net.jpg: Arte promocional "AMD FSR 4.1: Upscaling Coming To More Devices", com uma placa de vídeo, um console portátil e um processador Ryzen.
+img-2_amd.com.jpg: Cena do jogo Crimson Desert, com casa de pedra e pinheiros, com o AMD FSR ligado e um marcador de quadros por segundo no canto.
+img-3_xbox.com.jpg: Consoles Xbox Series X e Series S em várias cores, lado a lado, com dois controles na frente.

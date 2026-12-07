@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-11-23",
   "titulo": "The Witcher 3: IA devolve a voz do Geralt polonês após AVC",
-  "resumo": "A CD Projekt Red usa IA para o dublador polonês do Geralt soar como antes do AVC na expansão Songs of the Past. Para mim, é a IA usada para o bem.",
+  "resumo": "A CD Projekt usa IA para a voz do Geralt polonês soar como antes do AVC em Songs of the Past. Para mim, é a IA sendo usada para o bem.",
   "tags": [
     "The Witcher 3"
   ],
@@ -23,9 +23,33 @@
     }
   ],
   "corpo": [
-    "A inteligência artificial ajudou o Geralt a ter a voz de volta, pelo menos o Geralt polonês. Jacek Rozenek dubla o bruxo na versão polonesa de todos os jogos da série The Witcher, mas em 2019 sofreu um AVC e passou um tempo sem conseguir falar. Ele se recuperou e voltou ao trabalho, só que a voz mudou bastante: em 2021, quando gravou falas para a atualização next-gen de The Witcher 3: Wild Hunt, saiu da sessão exausto.",
-    "A solução apareceu com Songs of the Past, a nova expansão de The Witcher 3, anunciada em 27 de maio de 2026 e prevista para 2027 no PS5, no Xbox Series e no PC, feita pela CD Projekt Red junto com a Fool's Theory. Para ela, o estúdio trabalhou com a Respeecher, empresa de voz por IA. O próprio Rozenek continua gravando as falas, e a ferramenta ajusta o timbre para soar como ele soava cerca de dez anos atrás. Foram dezenas de horas de trabalho, entre treino do modelo e revisão com a equipe.",
-    "Tudo foi feito com a autorização dele. Rozenek disse que quer a voz o mais perto possível da que tinha 12 anos atrás e que confia nos criadores do jogo. Mikołaj Szwed, produtor de localização da CD Projekt Red, chamou o caso de especial e admitiu que o uso de IA na dublagem é uma grande preocupação para quem trabalha com dubladores. O estúdio avisou que não vai fazer o mesmo com Doug Cockle, o Geralt em inglês: a mudança vale só para a versão polonesa.",
-    "Eu trago muita notícia sobre inteligência artificial nos games, e quase sempre vem com polêmica, principalmente na dublagem e no uso de propriedade intelectual. Para mim, esse caso mostra o outro lado: a IA sendo usada para o bem. Não tirou o trabalho de ninguém e não copiou ninguém. O ator continua no papel, gravando as próprias falas, e a ferramenta só devolveu a um artista algo que a doença tirou dele. Como a própria CD Projekt Red disse, é um caso especial, e não um sinal verde para trocar dublador por máquina."
-  ]
+    "Quase toda vez que inteligência artificial e dublagem aparecem na mesma frase, vem briga. Desta vez a história é outra: um ator que teve a voz mudada por uma doença vai poder soar de novo como o personagem que o público conhece. Estou falando de Jacek Rozenek, o Geralt da versão polonesa de The Witcher.",
+    "Rozenek dublou o bruxo em todos os jogos da série em polonês. Em maio de 2019, ele desmaiou no palco de um teatro e sofreu um AVC. Na época, as notícias falavam em estado grave, com o lado direito do corpo quase todo paralisado e perda da fala, e fonoaudiólogos tentando fazê-lo voltar a falar.",
+    "A recuperação veio aos poucos. Em 2021 ele já conseguia gravar algumas falas novas para a atualização de nova geração de The Witcher 3: Wild Hunt, mas saiu do processo exausto. Continuou treinando e voltou a trabalhar. Só que a voz não é mais a mesma: ficou mais grave e áspera, pelo efeito do AVC e também do tempo.",
+    "Isso virou um problema com Songs of the Past, a terceira expansão de The Witcher 3, anunciada em maio de 2026 e prevista para 2027 no PS5, no Xbox Series X|S e no PC, em parceria com o estúdio Fool's Theory. Como a história se passa no meio do jogo original, o Geralt precisa soar igual ao de antes. Uma voz bem diferente ali no meio chamaria atenção.",
+    "A solução foi chamar a Respeecher, empresa de voz por IA. Rozenek continua interpretando as falas, e a tecnologia ajusta o som para ficar como há cerca de dez anos. Dmytro Vasylets, que trabalhou no processo, contou que foram dezenas de horas treinando modelos e revisando detalhes com a CD Projekt, e que o mais difícil foi preservar os gritos, gemidos, risadas, o medo e a raiva do ator.",
+    "Tudo foi feito com a permissão dele. Rozenek disse que se sente muito bem em voltar ao papel, que quer a voz o mais próxima possível da que tinha 12 anos atrás e que confia nos criadores do jogo. Não é a primeira parceria com a Respeecher: o estúdio já havia recriado a voz de Miłogost Reczek, morto em 2021, que fez o Vesemir em polonês, com a bênção da família.",
+    "Mikołaj Szwed, produtor de localização da CD Projekt, admitiu que o uso de IA é uma grande preocupação para quem trabalha com dubladores e chamou este de um caso especial. Segundo ele, não há plano de fazer algo parecido com Doug Cockle, o Geralt em inglês. E em jogos futuros, situados mais para a frente na história, a voz de Rozenek não seria alterada, porque ali a mudança teria explicação.",
+    "Eu trago muita notícia sobre inteligência artificial nos games, e quase sempre vem com polêmica, principalmente na dublagem e no uso do trabalho dos outros. Para mim, este caso mostra a IA sendo usada para o bem. Não trocou ator por máquina e não copiou ninguém escondido. O dono da voz continua no papel, gravando, concordou com o processo e recebeu de volta algo que a doença tinha tirado dele.",
+    "O que eu gosto aqui é que os limites estão claros: uma situação específica, com autorização e com o artista no centro. É um bom exemplo para comparar quando aparecer o próximo caso bem menos cuidadoso."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O AVC e a volta ao trabalho"
+    },
+    {
+      "antes": 4,
+      "texto": "Como a IA entra na expansão"
+    },
+    {
+      "antes": 6,
+      "texto": "Autorização e limites"
+    },
+    {
+      "antes": 8,
+      "texto": "O outro lado da IA"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

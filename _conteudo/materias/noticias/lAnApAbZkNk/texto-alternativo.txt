@@ -6,3 +6,4 @@ Card.png: Astronauta de capacete dourado ao lado de pequenos robôs, com planeta
 Thumb.png: Astronauta de capacete dourado ao lado de pequenos robôs, com planeta vermelho, naves e um cristal ao fundo, e a logo de No Man's Sky. Texto na arte: "NO MAN'S SKY FORSAKEN".
 img-1_store.playstation.com.jpg: Nave dourada pousando perto de um lago, com um astronauta de roupa vermelha na grama e um planeta com anéis no céu.
 img-2_store.playstation.com.jpg: Dois astronautas numa encosta coberta de neve, com montanhas e neblina ao fundo.
+img-3_store.steampowered.com.jpg: Criatura parecida com um inseto gigante num planeta pantanoso, sob névoa esverdeada, com árvores secas e luzes ao fundo, em No Man's Sky.

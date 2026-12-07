@@ -12,17 +12,31 @@
     {
       "nome": "PC Gamer",
       "url": "https://www.pcgamer.com/software/ai/xbox-biz-guy-deletes-his-x-account-less-than-24-hours-after-saying-game-devs-who-dont-embrace-ai-should-not-be-in-the-business-of-being-a-business/"
-    },
-    {
-      "nome": "Notebookcheck",
-      "url": "https://notebookcheck.net/I-might-get-fired-Xbox-manager-opens-up-about-AI-use-then-his-X-account-disappears.1429064.0.html"
     }
   ],
   "corpo": [
-    "Um gerente sênior de estratégia de negócios do Xbox desativou a conta no X menos de 24 horas depois de uma thread sobre inteligência artificial, iniciada em 18 de outubro de 2026. Uma fonte do Xbox disse ao PC Gamer que a decisão veio do volume de respostas que ele recebia. Não houve comunicado do Xbox: eram falas numa conta pessoal, e não dá para tratá-las como posição da empresa.",
-    "Na thread, ele escreveu que o desenvolvedor de jogos que se recusa a acreditar que a IA tem lugar no seu futuro não deveria estar no negócio de ser um negócio. Disse que fez um jogo com IA, ruim mas melhorável, em dois dias, embora tenha trabalhado nele cerca de três horas, e que qualquer um pode fazer um jogo. Afirmou ainda que estúdios sem IA planejam um futuro falso e que o Xbox usa IA, como todas as empresas em 2026.",
-    "A discussão não é só dele. O Xbox lançou o Xbox Labs, que inclui pesquisa em IA, Tim Sweeney, da Epic, disse que está realocando desenvolvedores para maximizar a aceleração com IA, e a Epic Games Store admitiu ter feito o novo launcher com vibe coding, que é pedir a uma IA para escrever o código com pouco ou nenhum conhecimento de programação.",
-    "Eu uso IA no meu trabalho o tempo todo, como apoio em qualquer conteúdo que faço: para mim, é ferramenta, não muleta. O problema é quem, principalmente no lado de negócios, se perde no personagem e acha que estamos numa nova revolução industrial em que a IA faz tudo sozinha. As ferramentas ficaram mais potentes, sim, mas precisam de quem saiba usar, e ainda estamos numa transição.",
-    "Para mim, ele falou demais. Quem não consegue ler o movimento ao redor para se posicionar no momento certo não deveria estar decidindo os rumos do desenvolvimento de jogos nem das empresas. Entendo por que ele saiu de cena."
-  ]
+    "Eu uso inteligência artificial no meu trabalho o tempo todo e, mesmo assim, acho que Brandon Stirrup falou demais. Ele é gerente sênior de estratégia de negócios do Xbox, abriu uma sequência de posts no X em 18 de outubro de 2026 defendendo a IA na criação de jogos e, menos de 24 horas depois, a conta já não estava mais lá.",
+    "Uma fonte do Xbox disse ao PC Gamer que a decisão de desativar veio do volume de respostas que ele estava recebendo. Não saiu comunicado da empresa sobre o assunto. Eram falas numa conta pessoal, de alguém da área de negócios, e não dá para tratar cada frase como posição oficial do Xbox.",
+    "A sequência começou com ele contando que fez, só pedindo para a IA, um jogo ruim, mas que dava para melhorar. Levou dois dias, com cerca de três horas de trabalho de verdade. A conclusão dele foi que qualquer pessoa consegue criar um jogo, e que um pedido simples já basta para fazer algo sob medida, para o bem ou para o mal.",
+    "Depois o tom subiu. Stirrup escreveu que quem não coloca IA na estratégia está planejando um futuro falso e que desenvolvedores que não aceitam a tecnologia não deveriam estar no ramo. Disse ainda que o Xbox usa IA, como todas as empresas em 2026, e que aceitava levar a pancada para que centenas de colegas parassem de fingir que não usam. Chegou a dizer que, se fosse demitido, seria por contar a verdade.",
+    "A conversa não é só dele. Tim Sweeney, chefe da Epic, disse há pouco que está remanejando desenvolvedores para acelerar ao máximo com IA, e a Epic Games Store causou barulho ao contar que fez o novo launcher com vibe coding, que é descrever o que se quer e deixar a IA escrever o código. O próprio Xbox lançou o Xbox Labs, um programa de tecnologias novas que inclui IA.",
+    "Para mim, IA é ferramenta, não muleta. Ela me apoia em qualquer conteúdo que faço, mas quem decide o que presta sou eu. O problema é quando alguém, principalmente do lado de negócios, se perde no personagem e acha que estamos numa nova revolução industrial em que a máquina faz tudo sozinha. As ferramentas ficaram muito mais potentes, só que precisam de quem saiba usar, e ainda estamos numa transição.",
+    "Tem também a questão do momento. Fazer um joguinho em três horas é um experimento divertido, mas está muito longe de entregar um jogo que alguém pague e queira terminar. Dizer a quem passa anos fazendo isso que deveria sair do ramo soa como desprezo pelo ofício, e a reação era previsível.",
+    "Quem não consegue ler o movimento ao redor para se posicionar na hora certa não deveria estar decidindo os rumos do desenvolvimento de jogos nem das empresas. Discutir o uso de IA com transparência faz sentido, e eu prefiro que os estúdios assumam o que usam. Do jeito que foi, entendo por que ele saiu de cena."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que ele escreveu"
+    },
+    {
+      "antes": 5,
+      "texto": "A IA além do Xbox"
+    },
+    {
+      "antes": 6,
+      "texto": "Ferramenta, não muleta"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

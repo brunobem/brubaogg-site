@@ -6,3 +6,4 @@ Card.png: Faye, mulher ruiva de olhos azuis e sorriso discreto, ao centro; ao la
 Thumb.png: Close de Faye, mulher ruiva de olhos azuis e sorriso discreto, com o selo BGG no canto. Texto na arte: "ADIADO PARA MAIO DE 2027" e "BRUBAOGG".
 img-1_playstation.com.webp: Cena de God of War Laufey: uma mulher de costas, de cabelo ruivo, caminha por uma floresta rochosa. Texto no canto: "Captured on PS5 Pro".
 img-2_playstation.com.webp: Cena de God of War Laufey: uma figura pequena em frente a uma criatura gigante de chifres e pele rochosa. Texto no canto: "Captured on PS5 Pro".
+img-3_blog.playstation.com.jpg: Arte da Collector Box de God of War Laufey, com a caixa, a estátua luminosa da Faye, o baralho e o livro de arte. Texto na arte: "Collector Box" e "God of War Laufey game sold separately".

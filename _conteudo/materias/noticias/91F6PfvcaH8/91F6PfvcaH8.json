@@ -16,10 +16,6 @@
       "url": "https://flowgames.gg/gta-6-pode-ter-updates-de-dlcs-de-conteudo-no-futuro/"
     },
     {
-      "nome": "Kotaku",
-      "url": "https://kotaku.com/gta-6s-map-contains-areas-that-could-be-used-in-the-future-says-rockstar-2000756338"
-    },
-    {
       "nome": "Insider Gaming",
       "url": "https://insider-gaming.com/gta-6-casino/"
     }
@@ -35,15 +31,23 @@
     },
     {
       "antes": 6,
+      "texto": "O que o GTA 5 ensina"
+    },
+    {
+      "antes": 8,
       "texto": "Para mim, a escolha preservou a imersão"
     }
   ],
   "corpo": [
-    "Quem já está jogando GTA 6 percebeu: tem cassino no mapa, mas a porta não abre. São pelo menos dois cassinos grandes em Leonida, e o principal, o Merlin's Palace Casino, em Vice City, está inteirinho construído e fechado. Não tem roleta, não tem pôquer, não tem caça-níquel. E isso num jogo que saiu em 19 de novembro de 2026 e que todo mundo esperava cheio de coisa para fazer.",
-    "A explicação veio da própria Rockstar. Respondendo a uma pergunta do Kotaku, Stephen Donkin, vice-presidente de design do estúdio, deu dois motivos. O primeiro é a história: segundo ele, a trama de Jason e Lucia não pareceu o lugar certo para introduzir jogos de azar. O segundo é a economia, já que a Rockstar buscou um equilíbrio fino em tudo o que envolve dinheiro no jogo.",
-    "Faz sentido. Se desse para ficar rico numa mesa de blackjack em dez minutos, para que fazer missão? Cada grana conquistada ia perder o valor. E o cassino não é o único espaço grande sem uso na campanha: o zoológico, muito detalhado, e um cemitério enorme também ficam de lado, esses sem explicação oficial.",
-    "Donkin ainda deixou uma porta entreaberta. Ele disse que o mapa foi construído para o longo prazo e que algumas áreas dão opções para o futuro, caso surjam necessidades de gameplay ou de história. A Rockstar não disse quais são essas áreas e não anunciou DLC, expansão nem modo online: a ideia de conteúdo novo é leitura de quem cobre o jogo.",
-    "A série, pelo menos, tem precedente. No GTA 5, de 2013, o cassino de Los Santos ficou em obra no modo história e só abriu no GTA Online em 23 de julho de 2019, como The Diamond Casino & Resort, com roleta, blackjack, pôquer e caça-níquel. Isso não é promessa para o GTA 6, mas mostra que um prédio fechado hoje pode ganhar uso anos depois.",
-    "Eu concordo com a Rockstar. Estou jogando e faz muito sentido o jeito que eles construíram tudo. A Rockstar não usou essa palavra, então é leitura minha, mas colocar cassino só por colocar ia tirar a imersão e puxar a gente para fora da história. A campanha do GTA 6 ficou forte de verdade, coisa que em outros GTA às vezes ficava em segundo plano. E, se vier conteúdo novo nessas áreas, acho que pode abrir ainda mais o jogo."
-  ]
+    "Quem já está jogando GTA 6 percebeu: tem cassino no mapa, mas não dá para apostar. São dois em Leonida, o Merlin's Palace Casino, em Vice City, e o Vice City Casino, perto do campo de golfe Leaf Links. Os prédios estão lá, construídos, para você olhar. Só que os dois ficam fechados, e pelo que se viu até agora não existe momento da história em que você entre para jogar.",
+    "A explicação veio da própria Rockstar, em resposta ao Kotaku. Stephen Donkin, vice-presidente de design do estúdio, deu dois motivos. O primeiro é a história: segundo ele, a trama de Jason e Lucia não era o lugar certo para introduzir jogos de azar. O segundo é a economia, já que a Rockstar buscou um equilíbrio delicado em tudo o que envolve dinheiro no jogo.",
+    "Faz sentido. Numa história em que juntar grana pesa, imagina ficar rico numa mesa de cartas em dez minutos. Para que fazer missão depois disso? Cada dinheiro conquistado ia perder o valor. E o cassino não é o único lugar grande que a gente vê e não aproveita: o zoológico de Leonida e um cemitério também aparecem no mapa sem acesso.",
+    "Donkin ainda deixou uma porta entreaberta. Ele disse que o mapa foi construído pensando no longo prazo, considerando muitos fatores, e que algumas áreas dão opções para o futuro, caso apareça uma necessidade de gameplay ou de história. É uma frase cuidadosa, que permite novidade sem prometer nada.",
+    "A Rockstar não disse quais são essas áreas e não deu detalhe de DLC ou expansão. Então a ideia de que os cassinos vão abrir é, por enquanto, leitura de quem cobre o jogo. A Flow Games lembra que jogo para um jogador costuma mudar ao longo dos meses e dos anos, e a Insider Gaming desconfia que as roletas possam aparecer em um modo online.",
+    "A série, pelo menos, tem precedente. No GTA 5, o cassino ainda estava em construção no lançamento e só abriu seis anos depois, no GTA Online, como The Diamond Casino & Resort, com mesas, caça-níqueis, jogos de cartas e corrida de cavalos. No GTA 6, a diferença é que o Merlin's Palace já aparece pronto.",
+    "Isso não é promessa de que a história vai se repetir, e eu não colocaria data nisso. Mostra só que um prédio fechado hoje pode ganhar uso muito tempo depois, e que a Rockstar tem paciência para esperar a hora de usar um lugar que já está no mapa.",
+    "Eu concordo com a Rockstar. Estou jogando e faz muito sentido o jeito que eles construíram tudo. A Rockstar não usou essa palavra, então é leitura minha, mas colocar cassino só por colocar ia tirar a imersão e puxar a gente para fora da história.",
+    "A campanha do GTA 6 ficou forte de verdade, coisa que em outros GTA às vezes ficava em segundo plano. Prefiro um cassino fechado a um minigame que atrapalha o que Jason e Lucia estão vivendo. E, se um dia vier conteúdo novo nessas áreas, acho que pode abrir ainda mais o jogo."
+  ],
+  "atualizado": "2026-12-07"
 }

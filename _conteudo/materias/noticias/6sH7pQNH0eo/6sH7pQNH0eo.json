@@ -25,10 +25,31 @@
     }
   ],
   "corpo": [
-    "A Anitta virou médica no GTA 6. A cantora dá voz à Dra. Nita, apresentadora do Ask Dr. Nita, um programa sobre sexo, relacionamento e intimidade que passa na The Wipe, a rádio de conversa do jogo. A Dra. Nita não aparece no jogo, é só a voz, com aquele humor adulto e satírico que a série sempre teve. O papel foi confirmado em 18 de novembro de 2026, um dia antes do lançamento do GTA 6 no PS5 e no Xbox Series X|S.",
-    "A Anitta aparece duas vezes no programa. Além da voz, a música de abertura é dela: Touch and Go, a versão em inglês de Vai Dar Caô. Tem convidada também: Barbie Ferreira, de Euphoria, que tem cidadania brasileira, e no meio da conversa as duas falam algumas coisas em português. Na mesma rádio ainda aparece Janelle James, de Abbott Elementary.",
-    "Os podcasts dentro das rádios são uma novidade do GTA 6. Ivan Pavlovich, vice-presidente de música da Rockstar, disse em entrevista ao VOXEL que a equipe estava muito feliz em trazer esse formato para o jogo e que teve sorte de contar com a Anitta no papel. O Brasil também está na trilha, com Territory, do Sepultura, Águia Não Come Mosca, do Azymuth, e Moral Tem Hora, de Cristina Camargo, numa edição de Ray Mang.",
-    "Para mim, faz todo sentido. O GTA 6 volta para Vice City, inspirada em Miami, e a Anitta tem tudo a ver com essa vibe latina. E tem um detalhe que eu acho legal: ao longo da série, muito famoso entrou no GTA fazendo papel de si mesmo, como Iggy Pop apresentando uma rádio no GTA 4 e Dr. Dre no GTA Online. A Anitta faz o contrário: interpreta uma personagem, com um nome que lembra o dela, mas que não é ela.",
-    "Também fui atrás de brasileiros nos jogos anteriores da série. Achei música, como No Balanço da Canoa, do Maga Bo, produtor americano que mora no Rio, na versão de 2014 do GTA 5. Mas não achei nenhum caso de brasileiro dando voz a um personagem antes do GTA 6. É leitura minha: não achei confirmação oficial de que seja a primeira vez."
-  ]
+    "A Anitta virou médica no GTA 6. A cantora dá voz à Dra. Nita, apresentadora do Ask Dr. Nita, um programa sobre sexo, relacionamento e intimidade que passa na The Wipe, a rádio de conversa do jogo. Ela responde dúvidas e dá conselho com aquele humor adulto e satírico que a série sempre teve. É participação só de voz, sem avatar dela na tela. O papel foi confirmado em 18 de novembro de 2026, um dia antes do lançamento no PS5 e no Xbox Series X|S.",
+    "A Anitta aparece duas vezes no programa. Além da voz, a música de abertura é dela: Touch & Go, a versão em inglês de Vai Dar Caô. Tem convidada também: Barbie Ferreira, atriz de Euphoria, que tem cidadania brasileira. No meio da conversa, as duas trocam algumas palavras em português, um agrado para quem é daqui.",
+    "A The Wipe é uma estação dedicada a programas de fala, que dá para sintonizar no carro ou enquanto você explora o mapa de Leonida. Na mesma rádio ainda aparece Janelle James como a Ava, de Abbott Elementary. Quer dizer, a Anitta não ficou num cantinho escondido: ela está numa programação que muita gente vai ouvir entre uma missão e outra.",
+    "Os podcasts dentro das rádios são uma novidade do GTA 6. Ivan Pavlovich, vice-presidente de música da Rockstar, disse em entrevista ao VOXEL que a equipe estava muito feliz em trazer esse formato para o jogo, que teve sorte de contar com a Anitta no papel e que ainda usou uma música dela como tema. É um jeito de a série acompanhar o que a gente consome hoje, já que GTA sempre pegou a moda do momento e transformou em piada.",
+    "E o Brasil não para nela. A trilha tem Territory, do Sepultura, Águia Não Come Mosca, do Azymuth, e Moral Tem Hora, de Cristina Camargo, numa edição de Ray Mang. É metal, é groove e é pista, três coisas bem diferentes entre si, espalhadas pelas rádios do jogo. Segundo a Rolling Stone Brasil, a Anitta é a única brasileira que dá vida a um personagem.",
+    "Para mim, faz todo sentido. O GTA 6 volta para Vice City, inspirada em Miami, e a Anitta tem tudo a ver com essa vibe latina. E tem um detalhe que eu acho legal: ao longo da série, muito famoso entrou no GTA fazendo papel de si mesmo, como Iggy Pop apresentando uma rádio no GTA 4 e Dr. Dre no GTA Online. A Anitta faz o contrário: interpreta uma personagem, com um nome que lembra o dela, mas que não é ela. Isso dá mais liberdade para o texto ser absurdo.",
+    "Também fui atrás de brasileiros nos jogos anteriores da série. Achei música, como No Balanço da Canoa, do Maga Bo, produtor americano que mora no Rio, na versão de 2014 do GTA 5. Mas não achei nenhum caso de brasileiro dando voz a um personagem antes do GTA 6. É leitura minha, porque não achei confirmação oficial de que seja a primeira vez."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A música e os convidados"
+    },
+    {
+      "antes": 4,
+      "texto": "Podcast é novidade na série"
+    },
+    {
+      "antes": 5,
+      "texto": "O Brasil na trilha"
+    },
+    {
+      "antes": 6,
+      "texto": "Por que eu acho que combina"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

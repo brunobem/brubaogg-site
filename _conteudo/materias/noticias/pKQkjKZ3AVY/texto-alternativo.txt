@@ -5,3 +5,5 @@
 Card.png: Capas de vários jogos espalhadas na diagonal sobre um fundo cinza, com a logo do Xbox Game Pass. Texto na arte: "MUDANÇAS".
 Thumb.png: Capas de vários jogos espalhadas na diagonal sobre um fundo cinza, com a logo do Xbox Game Pass. Texto na arte: "MUDANÇAS".
 img-1_adrenaline.com.webp: Logo do Xbox Game Pass num círculo verde, entre uma personagem à esquerda e um personagem de cartoon à direita.
+img-2_xbox.com.jpg: Mãos segurando um celular encaixado num controle, rodando um jogo de corrida pela nuvem.
+img-3_xbox.com.jpg: Faixas verticais com artes de vários jogos do Xbox lado a lado, entre eles Minecraft, Halo e Gears of War.

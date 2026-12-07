@@ -6,3 +6,4 @@ Card.png: Picape off-road com faixas amarelas num caminho de lama entre árvores
 Thumb.png: Picape off-road com faixas amarelas num caminho de lama entre árvores, com a logo de GTA VI. Texto na arte: "SISTEMA DE KARMA?".
 img-1_redbull.com.jpg: Vista de cima de uma rua à noite em GTA 6, com multidão e carros com luzes neon verdes e roxas diante de um estabelecimento com palmeiras.
 img-2_caranddriver.com.jpg: Rua de Vice City com viadutos grafitados em roxo, motos e carros, entre eles um sedã azul-claro de costas.
+img-3_rockstargames.com.jpg: Jason ao volante de um carro com uma pistola na mão e Lucia, também armada, no banco ao lado, em GTA 6.

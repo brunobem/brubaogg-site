@@ -5,3 +5,5 @@
 Card.png: Lucia e Jason, de GTA 6, encostados num carro diante de palmeiras e prédios, com a logo do jogo. Texto na arte: "PLAYTEST".
 Thumb.png: Lucia e Jason, de GTA 6, encostados num carro diante de palmeiras e prédios, com a logo do jogo. Texto na arte: "PLAYTEST".
 img-1_playstation.com.jpg: Arte de GTA 6 em quadros, com personagens, um helicóptero, uma lancha, um carro amarelo, um jacaré, uma moto e a logo do jogo no centro.
+img-2_rockstargames.com.jpg: Praia de Vice City, no GTA 6, cheia de banhistas, com um posto de salva-vidas amarelo e um quadriciclo na areia.
+img-3_rockstargames.com.jpg: Jason, do GTA 6, atrás de uma grade à noite, com policiais armados e as luzes vermelhas e azuis ao fundo.

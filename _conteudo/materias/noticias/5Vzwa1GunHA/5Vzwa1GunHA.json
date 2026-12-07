@@ -4,7 +4,7 @@
   "publicado": "2026-11-02",
   "publicar_em": "2026-11-10T07:00:00-03:00",
   "titulo": "Anthropic faz o Claude Code evitar recriar jogos",
-  "resumo": "A Anthropic pôs no Claude Code uma regra contra recriar jogos, em meio à onda de clones na Steam. Fico do lado da Steam: o mercado se regula.",
+  "resumo": "A Anthropic pôs no Claude Code uma regra contra recriar jogos, em meio à onda de clones na Steam. Para mim, isso não freia o problema.",
   "tags": [
     "Steam"
   ],
@@ -21,10 +21,32 @@
   ],
   "assunto": "steam-clones-e-ia",
   "corpo": [
-    "A Anthropic adicionou duas frases às instruções do Claude Code no modelo Opus 5.5 para evitar que a ferramenta recrie jogos que já existem. A regra diz para não construir uma recriação de um jogo específico existente, mesmo que ele seja renomeado ou chamado de original. A mudança foi notada por um usuário no X e confirmada por Addy Osmani, da equipe técnica da Anthropic, segundo a PC Gamer em 31 de outubro de 2026.",
-    "A justificativa de Osmani é que usar o Claude para violar propriedade intelectual vai contra a política de uso da empresa. Ele disse também que jogos originais, jogos de gênero e jogos com design próprio continuam funcionando. A reportagem não diz se a regra vale para outros produtos, e Osmani afirmou que a empresa vai continuar ajustando.",
-    "O contexto é a enxurrada de jogos feitos às pressas com IA na Steam, muitos deles cópias. Na última Steam Next Fest, o número de demos dobrou, e a maior parte do aumento veio de jogos feitos com ajuda de IA. O estúdio por trás de Moonlighter cancelou o playtest público do próximo jogo e disse que, se não dá para mostrar o jogo sem medo de ser clonado, alguma coisa está quebrada.",
-    "Para mim, é mais uma barreira que a Anthropic coloca no que o Claude pode fazer. Não sei se gosto tanto da mudança: fico mais do lado da Steam, que acha que o mercado deve se autorregular, sem uma intervenção desse tipo. Acho que a Anthropic recuou diante da pressão de quem reclamou, provavelmente desenvolvedores que tiveram jogos copiados, mas isso é leitura minha: a empresa justifica a regra com a política de propriedade intelectual que já existia.",
-    "Meu ponto principal é que a mudança não freia o problema, só tira a responsabilidade da Anthropic. A galera ainda pode usar outras ferramentas ou rodar IA localmente. Se clonar jogo virou um produto que dá dinheiro, esse dinheiro pode financiar máquinas potentes para rodar IA local focada em engenharia reversa. No fim, é um posicionamento da Anthropic, e só isso."
-  ]
+    "Duas frases não vão acabar com clone de jogo, e esse é o meu ponto sobre a novidade da Anthropic. A empresa mudou as instruções do Claude Code, no modelo Opus 5.5, para a ferramenta evitar recriar jogos que já existem. Entendo a intenção, mas para mim o efeito mais certo é tirar a responsabilidade das costas dela.",
+    "A mudança foi notada por um usuário do X chamado Chasm, que diz que ela entrou por volta de 27 de outubro de 2026 e não pode ser desligada. A regra manda construir jogos originais, jogos de um gênero e jogos feitos com o design e os arquivos do próprio usuário, e não recriar um jogo específico existente, mesmo renomeado ou chamado de original.",
+    "Addy Osmani, da equipe técnica da Anthropic, confirmou. Ele explicou que usar o Claude para violar propriedade intelectual vai contra a política de uso da empresa, que os projetos próprios devem continuar funcionando e que o equilíbrio ainda vai ser ajustado. Também pediu que quem tiver o próprio jogo recusado avise.",
+    "O contexto é pesado. O Opus 5.5 se mostrou muito bom em engenharia reversa, e vários desenvolvedores relataram jogos e demos copiados com ajuda de IA. A Digital Sun, estúdio de Moonlighter, cancelou o playtest público de ReVamp com medo de a demo ser jogada numa IA e virar cópia antes do original.",
+    "Na Steam, a coisa transbordou. Na última Next Fest, o número de demos dobrou em relação à edição anterior, e a maior parte do aumento veio de jogos feitos com ajuda de IA, muitos deles imitações. Clone não é novidade na indústria, mas se inspirar numa ideia como a de Balatro ou Vampire Survivors é uma coisa, e levar o código inteiro é outra.",
+    "A Valve reconhece o problema, mas não quer proibir ferramenta. Tom Giardino, da empresa, disse que ela não quer ficar decidindo o que o desenvolvedor pode ou não usar, e sugeriu que os criadores sigam colocando no jogo recursos e personalidade difíceis de copiar. Uma solução específica, ele não apresentou.",
+    "Não sei se gosto tanto dessa barreira nova. Fico mais do lado da Steam, que acha que o mercado deve se autorregular, sem uma intervenção desse tipo. Acho que a Anthropic recuou diante da pressão de quem reclamou, provavelmente desenvolvedores copiados, mas isso é leitura minha: a justificativa oficial é a política de propriedade intelectual.",
+    "E o problema segue de pé. A Game Developer lembra que trava de IA costuma ser contornada na base da conversa, que não está claro como o programa saberia o que é seu e que existem modelos abertos sem essa restrição. Se clonar jogo virou um produto que dá dinheiro, esse dinheiro pode pagar máquina potente para rodar IA local focada em engenharia reversa. No fim, é um posicionamento da Anthropic, e só isso."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que diz a nova regra"
+    },
+    {
+      "antes": 4,
+      "texto": "A onda de clones"
+    },
+    {
+      "antes": 6,
+      "texto": "A posição da Valve"
+    },
+    {
+      "antes": 7,
+      "texto": "Por que não me convence"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

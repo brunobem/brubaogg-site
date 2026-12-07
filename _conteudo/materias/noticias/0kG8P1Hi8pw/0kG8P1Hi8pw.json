@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-11-12",
   "titulo": "Nexus Mods não proíbe IA, mas exige aviso nos mods",
-  "resumo": "O Nexus Mods passou a exigir aviso de uso de IA em todo mod, sem proibir. Para mim, é o caminho certo, mas IA não cria, copia.",
+  "resumo": "O Nexus Mods exige aviso de IA nos mods, sem proibir. Para mim é o caminho certo: o jogador decide, porque IA não cria, copia.",
   "tags": [
     "Nexus Mods",
     "IA"
@@ -15,19 +15,38 @@
       "url": "https://www.pcgamer.com/games/nexus-mods-takes-the-valve-approach-to-ai-generated-content-no-outright-bans-but-mandatory-disclosures/"
     },
     {
-      "nome": "Kotaku",
-      "url": "https://kotaku.com/nexus-mods-gen-ai-disclosure-rules-steam-itch-update-2000753301"
-    },
-    {
       "nome": "80 Level",
       "url": "https://80.lv/articles/nexus-mods-introduces-mandatory-ai-disclosure/"
     }
   ],
   "assunto": "steam-clones-e-ia",
   "corpo": [
-    "O Nexus Mods, maior site de mods do PC, decidiu não proibir conteúdo feito com IA, mas passou a exigir aviso. As regras valem desde 3 de novembro de 2026. Ao subir um mod, o criador marca se ele foi gerado por IA, se teve ajuda de IA, e aí precisa explicar onde e como usou, ou se não usou IA. O aviso vale também para o material de divulgação.",
-    "O dono do site, Victor Folmann, explicou que um banimento não tiraria a IA do processo de criação de mods, só faria as pessoas pararem de dizer que usam. Os usuários ganham filtros para esconder conteúdo feito com IA, e o Nexus promete nunca usar os mods para treinar IA nem vendê-los com esse fim. Os mods antigos têm 60 dias, até 2 de janeiro de 2027, para se adequar.",
-    "É o mesmo caminho da Valve na Steam, que também não proíbe IA, mas pede aviso, e disse que não quer ser guardiã das ferramentas que os desenvolvedores usam. O Folmann reconhece que nem todo mundo vai avisar por conta própria, por isso o site promete moderação com regras claras e consequências para quem descumprir.",
-    "Eu gosto muito dessa regra. Para mim, não é lutar contra a maré, é entender como ela funciona e deixar o próprio jogador decidir se faz sentido usar ou não. Mod é uma extensão do desenvolvimento do jogo, e há mods incríveis por aí. Mas quem usa IA tem que deixar claro, porque, na minha opinião, IA não cria, copia: ela se baseia no que já existe. Pode juntar coisas de um jeito novo, mas a base é sempre outra. Esse é um debate aberto, e essa é a minha leitura."
-  ]
+    "Para mim, a melhor parte da decisão do Nexus Mods é deixar a escolha na mão de quem joga. O maior site de mods do PC não vai proibir conteúdo feito com inteligência artificial, mas passou a exigir que o criador avise quando usar. Quem não se importa baixa normalmente. Quem não quer nada de IA no seu jogo agora tem como saber antes de instalar, e isso muda bastante coisa.",
+    "As regras começaram a valer em 3 de novembro de 2026. Ao subir um mod, o autor precisa escolher entre três situações. A primeira é gerado por IA, quando a maior parte foi produzida pela ferramenta. A segunda é assistido por IA, quando o trabalho é majoritariamente humano, com uma ajuda pontual. A terceira é sem IA nenhuma. A declaração vale também para o material de divulgação do mod.",
+    "Quem marcar que teve ajuda de IA não resolve só com um clique: precisa explicar publicamente onde e como usou. Os selos de IA vão aparecer com mais destaque nas páginas, logo depois dos avisos de conteúdo adulto, e o site vai ajustar os filtros de busca para cada um decidir se quer ver ou esconder esse tipo de material. É uma etiqueta no rótulo, não uma porta fechada.",
+    "Victor Folmann, dono do Nexus, explicou por que não baniu. Para ele, uma proibição não tiraria a IA da criação de mods, apenas faria as pessoas pararem de contar que usam. Ele também lembra que a IA já aparece em várias etapas, de completar um script a gerar texturas, vozes e peças inteiras, o que torna difícil traçar uma linha entre o aceitável e o inaceitável.",
+    "O site ainda promete não usar os mods para treinar IA nem vendê-los ou licenciá-los para quem faça isso. Estão a caminho novas permissões em que o autor diz se aceita que terceiros usem a criação dele para esse fim, com o padrão marcado como \"me pergunte\". Ou seja, a autorização precisa ser dada, ninguém pode presumir que ela existe.",
+    "A regra alcança tudo o que está no site, inclusive mods antigos. Eles têm 60 dias, até 2 de janeiro de 2027, para se adequar. O próprio Folmann admite que nem todo mundo vai declarar por conta própria e promete moderação com padrões claros e consequências para quem descumprir. A recepção não foi unânime: pelo relato do 80 Level, há quem ache que aceitar IA contradiz o discurso de valorizar a criação humana.",
+    "O caminho lembra o da Steam, que também pede aviso em vez de proibir. O itch.io segue linha parecida, com um filtro para tirar da busca os jogos que declaram IA generativa, depois de apagar o que chamou de terabytes de lixo feito por IA.",
+    "Eu gosto muito dessa regra. Não é lutar contra a maré, é entender como ela funciona e dar informação para o jogador. Mod é uma extensão do desenvolvimento do jogo, e há mods incríveis por aí. Mas quem usa IA tem que deixar claro, porque, na minha opinião, IA não cria, copia: ela se baseia no que já existe. Pode juntar coisas de um jeito novo, mas a base é sempre outra. Esse debate está aberto, e essa é a minha leitura."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que o autor precisa declarar"
+    },
+    {
+      "antes": 4,
+      "texto": "Por que não proibir"
+    },
+    {
+      "antes": 6,
+      "texto": "Prazo para os mods antigos"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu acho da regra"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

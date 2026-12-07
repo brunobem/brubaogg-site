@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-10-31",
   "titulo": "Trailer do Mass Effect cancelado vaza na internet",
-  "resumo": "Um vídeo de Mass Effect Universe vazou no Reddit um dia após o fechamento da BioWare. A autenticidade não foi confirmada oficialmente. Máximo respeito.",
+  "resumo": "Um vídeo de Mass Effect Universe vazou no Reddit um dia após o fechamento da BioWare. A EA não confirmou. Máximo respeito ao estúdio.",
   "tags": [
     "Mass Effect"
   ],
@@ -18,18 +18,23 @@
       "url": "https://www.altchar.com/game-news/ea-are-shutting-down-bioware-and-cancelling-the-next-mass-effect-aQBOH0L0hc18"
     },
     {
-      "nome": "Notebookcheck",
-      "url": "https://notebookcheck.net/Next-Mass-Effect-game-cancelled-as-EA-shuts-down-BioWare.1430480.0.html"
+      "nome": "Tech Edition",
+      "url": "https://www.techedt.com/mass-effect-universe-trailer-leaks-online-amid-uncertainty-over-the-series-future"
+    },
+    {
+      "nome": "Fextralife",
+      "url": "https://fextralife.com/new-mass-effect-trailer-leaks-after-games-cancellation/"
     }
   ],
   "assunto": "fechamento-da-bioware",
   "corpo": [
-    "Um trailer do cancelado Mass Effect Universe vazou em 22 de outubro de 2026, um dia depois do anúncio do fechamento da BioWare. O vídeo foi postado no Reddit, no r/masseffect, por uma conta descartável, possivelmente de um ex-desenvolvedor da BioWare não identificado, e se espalhou no X pelo perfil @WeAreMassEffect. A EA e a BioWare não comentaram.",
-    "Sobre a autenticidade, o Flow Games diz que ela segue não verificada oficialmente. Segundo relatos, jornalistas como Jason Schreier, da Bloomberg, e a IGN consideraram o vídeo real. Seria um vídeo no motor do jogo, de cerca de dois minutos, sem gameplay, com Coming soon no fim, feito com material de pré-produção por um time pequeno, para uso interno.",
-    "O que ele mostra: o título Mass Effect Universe e uma ambientação depois da guerra contra os Ceifadores, com as fontes divergindo entre centenas e milhares de anos depois da trilogia. O protagonista é um humano ex-militar no lugar do Shepard, em clima de thriller de espionagem. Aparecem uma briga de bar numa boate com ajuda da Liara, viagens pela galáxia, um turiano parecido com o Garrus e, no final, a Liara T'Soni mais velha.",
-    "O jogo estava em desenvolvimento inicial, longe de sair, então o vídeo representa a ideia do jogo, e não o jogo pronto.",
-    "A EA fechou a BioWare em 21 de outubro, dentro de um corte de cerca de 400 vagas, e o motivo oficial foi uma análise aprofundada do negócio. O Veilguard, que teve 1,5 milhão de jogadores no trimestre de lançamento, cerca de 50% abaixo da expectativa da EA, foi um dos fatores, mas várias coberturas apontam mais a dívida e a pressão financeira após a compra da EA por um consórcio liderado pelo fundo saudita PIF.",
-    "Mesmo assim, é um estúdio lendário, máximo respeito. Para mim, a queda da BioWare está atrelada ao fracasso do Dragon Age: The Veilguard, que teve toda uma polêmica, mas esse é só um dos fatores. Sobre o vazamento, muita coisa sugere vingança de ex-funcionário demitido, mas nenhuma fonte diz isso: é só teoria da comunidade. Se o trailer for verdadeiro, ele pareceu muito bem polido e muito legal."
+    "Ver um jogo pela primeira vez no dia seguinte ao cancelamento dele é uma sensação bem ruim, e foi o que aconteceu com quem gosta de Mass Effect. Em 22 de outubro de 2026, apareceu na internet um trailer do que seria o próximo jogo da série, com o nome Mass Effect Universe. Um dia antes, a EA tinha anunciado o fechamento da BioWare e o fim do projeto.",
+    "O vídeo foi postado no Reddit, no r/masseffect, por uma conta criada só para isso, cujo dono diz trabalhar na EA, algo que ninguém verificou. Dali ele se espalhou pelo X. A EA não confirmou oficialmente o material, mas o jornalista Jason Schreier, da Bloomberg, disse que o trailer é verdadeiro e é do jogo que a BioWare vinha desenvolvendo até fechar.",
+    "O trailer avisa logo no começo que usa material do jogo e recursos de pré-produção. Um homem de sobretudo com o símbolo N7 entra num bar. Ele não é o Shepard e não tem o nome revelado, mas parece ser o novo protagonista, um ex-soldado que passou para um trabalho mais discreto. Uma asari puxa conversa sobre o passado militar dele, vem uma montagem com soco, tiro e beijo, e a Liara T'Soni se revela antes de a briga estourar no bar.",
+    "O tom é de história de espionagem, menor que o das guerras pela galáxia: a ideia seria parar conflitos antes que eles virem uma ameaça para todo mundo. No final aparece o título. É bom lembrar que o jogo estava no começo do desenvolvimento, então o vídeo mostra a intenção, não o produto pronto, e nem dá para garantir que o nome seria esse.",
+    "Do lado do negócio, a EA decidiu não continuar o próximo Mass Effect e fechou a BioWare, estúdio fundado em Edmonton em 1995. Segundo Schreier, são cerca de 400 vagas cortadas na empresa, mais ou menos 50 delas na BioWare. A reorganização veio dois meses depois de a EA ser comprada, num negócio de 55 bilhões de dólares liderado pelo fundo de investimento da Arábia Saudita, e a ordem agora é apostar em menos jogos.",
+    "Os últimos anos do estúdio também pesaram. O Mass Effect: Andromeda decepcionou, o Anthem fracassou e o Dragon Age: The Veilguard, depois de um desenvolvimento complicado, vendeu cerca de 1,5 milhão de cópias, segundo o AltChar, bem abaixo do que a EA esperava. A BioWare já estava reduzida a menos de 100 pessoas.",
+    "Mesmo assim, é um estúdio lendário, máximo respeito. Para mim, a queda da BioWare está atrelada ao fracasso do Veilguard, que teve toda uma polêmica, mas esse é só um dos fatores. Sobre o vazamento, muita coisa sugere vingança de ex-funcionário demitido. O Flow Games também levanta essa hipótese, só que é palpite, sem confirmação. O que dá para dizer é que o trailer pareceu muito bem polido e muito legal, e por isso mesmo dói saber que esse jogo não vai sair."
   ],
   "embeds": [
     {
@@ -37,5 +42,24 @@
       "depois": 3,
       "legenda": "O trailer vazado do Mass Effect Universe, no post original no X."
     }
-  ]
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "De onde veio o vídeo"
+    },
+    {
+      "antes": 3,
+      "texto": "O que aparece no trailer"
+    },
+    {
+      "antes": 5,
+      "texto": "Por que a BioWare fechou"
+    },
+    {
+      "antes": 7,
+      "texto": "O que eu penso"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

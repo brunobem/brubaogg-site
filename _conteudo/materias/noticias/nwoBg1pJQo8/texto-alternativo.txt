@@ -6,3 +6,4 @@ Card.png: Mãos segurando um portátil preto de duas telas, no estilo do 3DS, ab
 Thumb.png: Versão vertical da mesma arte: o portátil preto de duas telas aberto. Texto na arte: "IA NO PORTATIL" e "BRUBAOGG".
 img-1_culpadolag.com.br.webp: Ilustração de um portátil cinza com controles dos dois lados, apoiado numa mesa de madeira, com uma interface azul e um grande "A" no centro da tela.
 img-2_culpadolag.com.br.webp: Ilustração de dois portáteis de duas telas lado a lado, com capas de jogos coloridos nas telas e mais telas desfocadas ao fundo.
+img-3_youtube.com.jpg: Três unidades do Anbernic RG DDS abertas lado a lado, em azul, branco e preto, sob o logo "ANBERNIC RG DDS Dream Dual-Screen".

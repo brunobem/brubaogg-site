@@ -11,14 +11,6 @@
   "spoiler": false,
   "fontes": [
     {
-      "nome": "IGN Brasil",
-      "url": "https://br.ign.com/world-of-warcraft-forever/158100/esposa-pede-a-cabeca-do-marido-em-world-of-warcraft-porque-ele-estava-ficando-acordado-ate-tarde"
-    },
-    {
-      "nome": "Kotaku",
-      "url": "https://kotaku.com/wife-begs-world-of-warcraft-players-to-kill-her-husband-so-hell-go-to-bed-2001001980"
-    },
-    {
       "nome": "Dexerto",
       "url": "https://www.dexerto.com/gaming/wife-gets-world-of-warcraft-players-to-repeatedly-kill-her-husband-so-hell-stop-gaming-3431939/"
     },
@@ -32,10 +24,36 @@
     }
   ],
   "corpo": [
-    "Em novembro de 2026, uma esposa da província de Guangdong, na China, achou um jeito diferente de tirar o marido do computador: usar o próprio jogo. Ele, identificado só pelo sobrenome Li, ficou acordado até as 3 ou 4 da manhã por três noites seguidas jogando World of Warcraft: Forever, sempre dizendo que estava no último chefe. A esposa, de sobrenome Chen, resolveu pedir ajuda à comunidade do jogo.",
-    "Em 14 de novembro, ela postou um vídeo no Douyin, o TikTok chinês, mostrando o personagem dele, um xamã orc, o nome que ele usava no jogo, tiantiankaixin (algo como \"feliz todo dia\"), e o lugar onde ele costumava jogar, as Stonetalon Mountains. O pedido era simples: matem ele por volta de uma da manhã. Ele tinha dito que seria impossível acharem ele. O caso saiu na imprensa chinesa em 18 de novembro e depois rodou o mundo.",
-    "A comunidade topou. Teve gente que pôs despertador para entrar à uma da manhã e gente que chegou horas antes para ficar de tocaia. Ele morria, corria de volta até o corpo e morria de novo, numa sequência de umas três horas. Sobrou até para quem não devia: jogadores com nome parecido apanharam por engano, e alguns perguntavam antes de atacar se tinha sido a esposa que mandou a pessoa dormir.",
-    "E funcionou. Em poucos dias, ele já desligava o jogo por volta das 11 da noite. A conta oficial do World of Warcraft na China também entrou na brincadeira, com um vídeo sobre a cabeça do marido posta a prêmio pela esposa. O World of Warcraft: Forever é o servidor permanente que a Blizzard lançou em 4 de novembro de 2026, com a Azeroth original e nível máximo 60, incluído na assinatura do jogo.",
-    "Achei essa jogada muito engraçada. Todo mundo que joga já ouviu a pergunta de quantas horas passa na frente do computador, e quando o jogo te pega, quatro ou cinco horas passam fácil, ainda mais em semana de lançamento. Eu já virei noites jogando, então entendo o Li. Mas a forma que a esposa achou de tirar ele da frente do jogo, usando o próprio jogo, foi genial. E mostra como a comunidade topa ajudar até quem menos precisa."
-  ]
+    "Tirar alguém do computador de madrugada é uma batalha antiga, e uma esposa na China venceu a dela usando as armas do próprio jogo. Em vez de desligar a internet ou esconder o mouse, ela colocou a cabeça do marido a prêmio dentro do World of Warcraft: Forever. A moradora de Guangdong, de sobrenome Chen, contou que o marido, o senhor Li, tinha ficado acordado até as 3 ou 4 da manhã por três noites seguidas, sempre dizendo que faltava só um último chefe.",
+    "Em 14 de novembro de 2026, ela postou um vídeo no Douyin, o TikTok chinês, pedindo que os jogadores matassem o personagem dele por volta de uma da manhã, para ele ir para a cama. O vídeo entregava o serviço completo: o nome dele no jogo, tiantiankaixin (algo como \"feliz todo dia\"), o personagem, um xamã orc, e o lugar onde ele costumava ficar, as Stonetalon Mountains.",
+    "Aí o Li cometeu o erro clássico e disse que era impossível alguém encontrar ele. Para quem joga MMO, isso é praticamente um convite. Teve jogador respondendo que nem pretendia ajudar a esposa, mas que o marido tinha acabado de dar um ótimo motivo.",
+    "A comunidade levou a sério. Segundo a imprensa chinesa, teve gente que pôs despertador para entrar à uma da manhã e gente que chegou horas antes para ficar de tocaia. Em um trecho de umas três horas, o Li foi morto várias vezes, e os caçadores ainda montaram guias e ferramentas de busca para achar o homem onde quer que ele fosse.",
+    "Sobrou até para quem não tinha nada a ver com a história. Jogadores com nome parecido apanharam por engano, e um deles brincou que o apelido tinha virado algo como \"coração partido todo dia\". Alguns passaram a perguntar antes de atacar se a esposa tinha mandado a pessoa dormir, e pediam desculpa quando era o alvo errado.",
+    "E funcionou. Segundo a Chen, já na segunda noite o marido foi deitar antes da meia-noite, o mais cedo do ano. Dias depois, ele estava desligando o jogo por volta das 11 da noite. A conta oficial do World of Warcraft na China entrou na brincadeira com um vídeo sobre a recompensa que a esposa pôs pelo marido.",
+    "O palco disso tudo é um lançamento fresco. O World of Warcraft: Forever chegou em 4 de novembro como um servidor permanente, que convive com o WoW atual e o Classic. Ele traz de volta os continentes originais de Azeroth, vai até o nível 60 e está incluído na assinatura ou no tempo de jogo.",
+    "Achei essa jogada muito engraçada. Todo mundo que joga já ouviu a pergunta de quantas horas passa na frente do computador, e quando o jogo te pega, quatro ou cinco horas passam fácil, ainda mais em semana de lançamento. Eu já virei noites jogando, então entendo o Li. Mas a forma que a esposa achou de tirar ele da frente da tela, usando o próprio jogo, foi genial. E mostra como a comunidade topa ajudar quando a missão é boa."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O pedido no Douyin"
+    },
+    {
+      "antes": 4,
+      "texto": "A caçada"
+    },
+    {
+      "antes": 6,
+      "texto": "Funcionou"
+    },
+    {
+      "antes": 7,
+      "texto": "Que jogo é esse"
+    },
+    {
+      "antes": 8,
+      "texto": "Eu entendo o Li"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

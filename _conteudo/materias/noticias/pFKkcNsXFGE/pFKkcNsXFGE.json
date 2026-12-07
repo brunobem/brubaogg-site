@@ -29,10 +29,33 @@
     }
   ],
   "corpo": [
-    "O recorde do GTA 6 na Twitch não me pegou de surpresa. No dia 18 de novembro de 2026, um dia antes do lançamento global, a categoria do jogo passou de 3,3 milhões de pessoas assistindo ao mesmo tempo, segundo a própria Twitch e o Twitch Tracker. É o maior pico que um jogo já teve na plataforma. Só tem um detalhe que muita manchete deixou de lado: é recorde de jogo, não da Twitch inteira, porque a categoria de eventos especiais já chegou perto de 3,9 milhões.",
-    "O recorde anterior de um jogo era do League of Legends, com cerca de 3,1 milhões, em 6 de novembro de 2022, na final do Mundial. Logo atrás vinha o Fortnite, com 2,7 milhões, em dezembro de 2023. E a Twitch é só uma parte da conta: somando Twitch, YouTube e Kick, os números preliminares da Streams Charts passam de 6 milhões de espectadores simultâneos, com bastante variação entre as coberturas.",
-    "Os sinais vinham de longe. No fim de agosto, quando a Rockstar mostrou o gameplay, as lives de reação à apresentação juntaram quase 4 milhões de pessoas ao mesmo tempo, em mais de 9 mil canais e em várias plataformas, também segundo a Streams Charts. A pré-venda foi no mesmo caminho: a Sensor Tower estima mais de 17 milhões de cópias vendidas antes do lançamento, um número que é estimativa, e não dado oficial da Rockstar.",
-    "O Brasil teve um papel grande nessa audiência. Dois brasileiros, o Alanzoka e o Davy Jones, ficaram entre as três maiores lives de GTA 6 do mundo, atrás só do russo HoneyMad, que passou de 500 mil espectadores. Os dois tiveram picos na casa dos 240 mil. E começaram a jogar antes do horário daqui, com contas de outros países, porque o lançamento abriu primeiro no Japão e na Nova Zelândia.",
-    "Para mim, tem um motivo maior por trás disso. Não são só os mesmos streamers de sempre: muita gente está tentando a vida de influencer e de streamer. Já vi várias pesquisas perguntando aos mais novos que profissão querem ter, e se antes a resposta era jogador de futebol, hoje muitos falam em ser youtuber. Some a isso um país que vive na internet e nas redes sociais e o lançamento mais esperado da década. O resultado é esse: todo mundo jogando ou assistindo alguém jogar."
-  ]
+    "O recorde do GTA 6 na Twitch não me pegou de surpresa. O que me chama atenção é o dia em que ele aconteceu: 18 de novembro de 2026, antes mesmo do lançamento oficial, marcado para o dia 19. A categoria do jogo chegou a 3,3 milhões de pessoas assistindo ao mesmo tempo. Teve muita gente parada vendo outra pessoa jogar um game que, para boa parte do mundo, ainda nem tinha liberado.",
+    "Segundo os dados do Twitch Tracker, é o maior pico que um jogo já teve na plataforma. O dono da marca era o League of Legends, com cerca de 3,1 milhões em 6 de novembro de 2022. Depois vinha o Fortnite, com 2,7 milhões, em dezembro de 2023, e mais atrás Minecraft e Counter-Strike, os dois na casa de 1,9 milhão. Passar essa turma, que vive de campeonato e de evento, com um jogo de história, é muita coisa.",
+    "Só tem um detalhe que vale separar: é recorde de jogo, não da Twitch inteira. O ranking também tem categorias que não são games, e a de eventos especiais aparece no topo, com pico de 3,9 milhões. O horário ajuda a explicar a corrida. A liberação seguiu o fuso de cada país, começando pela Nova Zelândia, e muitos criadores trocaram a região do console para jogar antes.",
+    "Quem acompanhou os meses anteriores já tinha como imaginar. Quando a Rockstar mostrou 27 minutos de gameplay, com estreia na Netflix, as lives de reação juntaram mais de 3,9 milhões de espectadores simultâneos, de acordo com a Streams Charts. Foram mais de 9 mil canais, somando várias plataformas. A Twitch ficou com 44% das horas assistidas, o YouTube com quase 35% e a Kick com cerca de 20%.",
+    "A pré-venda foi pelo mesmo caminho. O acompanhamento da Sensor Tower apontava mais de 17 milhões de unidades reservadas antes de o jogo sair, e as análises falam em algo perto de 1,4 bilhão de dólares. São estimativas de uma empresa de mercado, não números oficiais da Rockstar, mas dão uma ideia do tamanho da fila que estava esperando por Jason e Lucia.",
+    "O Brasil teve um papel grande nessa audiência. O Omelete destacou que duas das três maiores lives de GTA 6 do mundo eram brasileiras. O Alanzoka chegou a 293 mil espectadores na Twitch, e o Davy Jones, do canal GameplayRJ, bateu 240 mil nas primeiras horas. Na frente dos dois, só o russo HoneyMad, que passou de 500 mil.",
+    "E os dois brasileiros nem esperaram o horário daqui. Com contas criadas com endereço de outros países, começaram a jogar quando o relógio virou em lugares como Japão e Nova Zelândia, horas antes do lançamento no Brasil.",
+    "Para mim, tem um motivo maior por trás disso. Não são só os mesmos streamers de sempre: muita gente está tentando a vida de influencer e de streamer. Já vi várias pesquisas perguntando aos mais novos que profissão querem ter, e se antes a resposta era jogador de futebol, hoje muitos falam em ser youtuber.",
+    "Some a isso um país que vive na internet e nas redes sociais e o lançamento mais esperado da década. O resultado é esse: todo mundo jogando ou assistindo alguém jogar. Por isso eu não esperava menos que um recorde."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O tamanho do número"
+    },
+    {
+      "antes": 4,
+      "texto": "Os sinais antes do lançamento"
+    },
+    {
+      "antes": 6,
+      "texto": "O peso do Brasil"
+    },
+    {
+      "antes": 8,
+      "texto": "Por que eu não esperava menos"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

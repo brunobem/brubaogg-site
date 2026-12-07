@@ -4,7 +4,7 @@
   "publicado": "2026-11-02",
   "publicar_em": "2026-11-06T07:00:00-03:00",
   "titulo": "Discord vai mostrar mensagens de canais públicos no Google",
-  "resumo": "A partir de meados de dezembro, mensagens de servidores públicos do Discord com mais de mil membros poderão aparecer no Google. Acho a mudança meio perigosa.",
+  "resumo": "Mensagens de servidores públicos do Discord com mil membros ou mais vão aparecer no Google a partir de meados de dezembro. Acho a mudança meio perigosa.",
   "tags": [
     "Discord"
   ],
@@ -24,9 +24,28 @@
     }
   ],
   "corpo": [
-    "O Discord vai permitir que mensagens de canais públicos apareçam em buscadores como o Google, a partir de meados de dezembro de 2026. Vale só para os Discoverable Servers, servidores públicos com pelo menos 1.000 membros, que qualquer pessoa pode entrar sem convite. O Discord diz que são mais de 63 mil. A partir de 16 de novembro, cada servidor elegível ganha uma página pública, que pode ter resumos automáticos das conversas.",
-    "Nada privado entra: servidores privados ou só com convite, canais restritos, mensagens diretas e grupos ficam de fora. Nome de usuário e avatar não aparecem junto das mensagens, e mensagens enviadas antes da mudança não entram. O motivo dado pelo Discord é que muitos fóruns e wikis migraram para o app, e muita informação útil ficou presa nas conversas, inacessível para o resto da internet.",
-    "Os controles ficam com os administradores, nas configurações do servidor, e com cada usuário, em Configurações de usuário, Dados e privacidade. No Brasil, a opção vem desligada por padrão, assim como na União Europeia, no Reino Unido, no Canadá, na Austrália e na Coreia do Sul, e menores de idade ficam de fora. Na maior parte do mundo ela vem ligada, e desligar depois não remove as mensagens que já ficaram elegíveis: elas precisam ser apagadas uma a uma, e o buscador ainda pode guardar uma cópia.",
-    "Para mim, a novidade é meio perigosa, porque o risco é as pessoas esquecerem essa função habilitada. O nome já diz: canal público. Quem escreve ali já sabe que outras pessoas podem ler, e não só quem está no servidor. Mesmo assim, ter qualquer mensagem indexada no Google é outro nível. Reconheço que nada privado aparece, mas o ser humano é meio difícil, e as pessoas escrevem sem pensar."
-  ]
+    "Sabe aquela mensagem que você manda no impulso, num servidor enorme, achando que ela vai sumir no meio de outras mil? Pois ela vai poder aparecer numa busca no Google. É essa a mudança que o Discord anunciou no fim de outubro de 2026, e é nela que mora o meu incômodo: muita gente não vai lembrar que a conversa deixou de ficar só ali dentro.",
+    "A regra vale apenas para os chamados Discoverable Servers, as comunidades listadas publicamente, em que qualquer pessoa entra sem convite. Elas precisam ter pelo menos 1.000 membros, no mínimo oito semanas de existência e cumprir as exigências de atividade e segurança da plataforma. Segundo o Discord, são cerca de 63 mil servidores nessa situação.",
+    "A mudança vem em duas etapas. A partir de 16 de novembro, cada um desses servidores ganha uma página pública na web, que pode mostrar resumos automáticos das conversas. Se o administrador não criar a página, o Discord publica uma padrão. Em meados de dezembro, começa a segunda fase: mensagens dos canais públicos podem aparecer nessas páginas e nos buscadores.",
+    "A empresa testou o formato antes com as comunidades de NBA 2K, Rust e Dead by Daylight, e no teste só saíram publicações de administradores e moderadores. A justificativa é recuperar o que os fóruns ofereciam: respostas que qualquer pessoa consegue achar, em vez de informação útil enterrada num chat. Isso eu entendo, porque quem já procurou a solução de um bug de jogo sabe como ajuda cair direto na resposta.",
+    "Existem limites. Servidores privados, mensagens diretas e grupos ficam de fora. Nome de usuário e avatar não aparecem ao lado das mensagens, e o que foi enviado antes de meados de dezembro não entra. Contas de menores de idade também são excluídas. E no Brasil a opção vem desligada: quem quiser aparecer precisa ativar, assim como na União Europeia, no Reino Unido, no Canadá, na Austrália e na Coreia do Sul.",
+    "Na maioria dos outros países, ela vem ligada para os adultos. O usuário controla isso em Configurações de usuário, Dados e privacidade, e os administradores escolhem quais canais participam nas configurações do servidor. Só que desligar depois não resolve o passado: o que foi enviado com a opção ativa continua público, a não ser que a própria pessoa apague. Os resumos das conversas, por sua vez, só o administrador desativa.",
+    "Para mim, a novidade é meio perigosa, justamente porque o risco é as pessoas esquecerem essa função habilitada. Dá para argumentar que o nome já diz: canal público. Quem escreve ali sabe que desconhecidos podem ler. Mas ser lido por quem entrou no servidor é uma coisa, e ficar a uma busca de distância de qualquer pessoa na internet é outro nível.",
+    "Não fui o único a torcer o nariz: houve usuários reclamando que postar num servidor público não significa querer ser encontrado na web inteira, e gente perguntando se empresas de inteligência artificial poderiam treinar com essas mensagens. Reconheço que nada privado aparece e que a opção desligada por padrão protege o brasileiro. Mesmo assim, o ser humano é meio difícil, e muita gente escreve sem pensar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Quais servidores entram"
+    },
+    {
+      "antes": 5,
+      "texto": "O que fica de fora"
+    },
+    {
+      "antes": 7,
+      "texto": "Por que me preocupa"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -16,14 +16,41 @@
     {
       "nome": "GBAtemp",
       "url": "https://gbatemp.net/news/switch-2-jailbreak-ns2jb-demonstrated-software-only-exploit-tethered.685698"
+    },
+    {
+      "nome": "VideoCardz",
+      "url": "https://videocardz.com/newz/nintendo-reportedly-blocks-access-to-switch-2-exploit-software-first-homebrew-tests-demonstrated"
     }
   ],
   "assunto": "jailbreak-de-consoles",
   "corpo": [
-    "Em 22 de outubro de 2026, o desenvolvedor Sammy Hajhamid, conhecido como pepsipu, estudante do Caltech, anunciou o primeiro jailbreak do Nintendo Switch 2, o ns2jb, com a frase i jailbroke the nintendo switch 2. É um desbloqueio só por software, que funciona até o firmware 23.0.1, cerca de 16 meses após o lançamento do console.",
-    "Ele permite rodar homebrew, que são programas caseiros, fazer engenharia reversa, modificar partes de jogos, fazer backup de saves e acessar a maioria dos periféricos. Na demonstração, ele colocou Hatsune Miku e Cinnamoroll no Mario Kart World, uma modificação que levou cerca de um dia. A porta de entrada foi um jogo de Switch 1, o SmileBASIC 4, que roda no Switch 2 pela retrocompatibilidade.",
-    "É bem limitado. Ele não permite fazer nem rodar cópias de jogos, não acessa o kernel e não instala firmware customizado. É tethered: ao desligar ou reiniciar, perde-se tudo e é preciso refazer o processo. Exige o SmileBASIC 4 pago, uma versão específica do sistema e um processo técnico, que não é para usuário comum. A Nintendo removeu o SmileBASIC 4 da eShop, mas não comentou o jailbreak publicamente.",
-    "Sobre o uso de IA: o desenvolvedor usou agentes de IA, como o Codex, que é um agente da OpenAI para engenharia de software e não uma linguagem de programação, para procurar e explorar a falha. A montagem de teste, com aparelhos JetKVM repassando o HDMI e mandando comandos por USB, serviu para a IA controlar e ver o console, e não é um recurso do jailbreak. A comunidade ficou dividida, com críticas ao uso de IA e medo de pirataria e de banimento online.",
-    "Para mim, depois do jailbreak do PS5, a galera não quer deixar passar uma, e agora sobrou para a Nintendo. Acho bem interessante ver isso acontecer tão cedo na vida do console. Pirataria entra aqui só como preocupação da comunidade e risco futuro, não como fato, e não ensino nem incentivo nada disso."
-  ]
+    "Teve muita gente apostando, desde antes do lançamento, que o Switch 2 não seria desbloqueado. Durou uns 16 meses. No fim de outubro de 2026, um desenvolvedor que assina como pepsipu publicou os detalhes do ns2jb, o primeiro jailbreak do console. Antes que alguém se empolgue ou se assuste, vale entender que ele faz bem menos do que o nome sugere.",
+    "O ns2jb é um desbloqueio só por software, sem abrir o aparelho, e funciona até o firmware 23.0.1. Com ele dá para rodar homebrew, que são programas caseiros, fazer engenharia reversa, copiar saves, acessar boa parte do hardware e mexer em partes de jogos. Na demonstração, o Mario Kart World apareceu com personagens que não são dele, como Hatsune Miku e Cinnamoroll.",
+    "A porta de entrada é curiosa: um programa do primeiro Switch, o SmileBASIC 4, que roda no Switch 2 pela retrocompatibilidade. É uma falha no interpretador dele que abre o caminho. Ou seja, um recurso que a gente comemora, rodar os jogos antigos, acabou virando também um ponto de ataque.",
+    "Agora os limites. É um jailbreak tethered: desligou ou reiniciou o console, acabou, e precisa refazer tudo. Ele não chega ao kernel, não instala firmware personalizado e, na versão apresentada, não faz nem roda cópias de jogos.",
+    "Também não é coisa de apertar um botão. A demonstração exige a versão 4.4.9 do SmileBASIC e um computador na mesma rede, com programa instalado. O GBAtemp ainda registrou relatos de gente que teria inutilizado o próprio aparelho, sem conseguir confirmar. Está tudo bem no começo.",
+    "A parte que mais me chamou atenção foi o método. Pepsipu montou uma bancada em que agentes de IA, como o Codex, procuravam e exploravam falhas no console de verdade. Aparelhos chamados JetKVM mandavam a imagem pelo HDMI e os comandos por USB, e um pequeno robô apertava o botão de energia quando o videogame travava.",
+    "Isso é a estrutura usada na pesquisa, não um recurso do desbloqueio. Mas mostra como esse tipo de busca por falhas pode ficar mais rápida quando a máquina testa, erra e tenta de novo sozinha.",
+    "A Nintendo, pelo que se reportou, começou a tirar o SmileBASIC 4 da eShop, na América do Norte, na Europa e depois também no Japão. Quem já tinha o programa instalado não perde a cópia por causa disso. Até o dia 23 de outubro, a empresa não tinha confirmado o motivo nem anunciado correção. Enquanto isso, já circulavam os primeiros testes de homebrew.",
+    "Para mim, depois do jailbreak do PS5, a galera não quer deixar passar uma, e agora sobrou para a Nintendo. Acho bem interessante ver isso acontecer tão cedo na vida do console. A preocupação com pirataria e com banimento é compreensível, mas hoje é um risco para o futuro, não algo que essa ferramenta entregue. E não é um convite: eu não ensino nem incentivo mexer no aparelho, ainda mais com risco de ficar sem o videogame."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que o ns2jb faz"
+    },
+    {
+      "antes": 4,
+      "texto": "Os limites"
+    },
+    {
+      "antes": 6,
+      "texto": "O papel da inteligência artificial"
+    },
+    {
+      "antes": 8,
+      "texto": "A reação e o que penso"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

@@ -4,7 +4,7 @@
   "publicado": "2026-11-23",
   "publicar_em": "2026-11-24T17:00:00-03:00",
   "titulo": "GTA 6 não tem replay de missão: a única saída é o save",
-  "resumo": "GTA 6 não deixa repetir missão da história: só carregando um save manual. Para mim, isso faz falta quando eu erro uma missão ou uma escolha.",
+  "resumo": "GTA 6 não tem replay de missão: só voltando a um save manual. Para mim, faz falta quando eu erro uma missão ou me arrependo de uma escolha.",
   "tags": [
     "GTA 6"
   ],
@@ -21,17 +21,36 @@
     {
       "nome": "Engadget",
       "url": "https://www.engadget.com/2321965/you-wont-find-this-fan-favorite-feature-in-gta-6/"
-    },
-    {
-      "nome": "Dexerto",
-      "url": "https://www.dexerto.com/wikis/gta-6/how-to-replay-missions/"
     }
   ],
   "corpo": [
-    "GTA 6 não tem opção para repetir uma missão de história já concluída. Não há menu de replay nem lista de missões terminadas: a única forma de voltar a uma missão é carregar um save manual feito antes dela. É uma mudança em relação ao GTA V, que deixava refazer as missões pelo menu e dava medalhas de bronze, prata e ouro. O recurso tinha estreado em The Ballad of Gay Tony, expansão do GTA IV lançada em 2009.",
-    "O jogo tem 15 espaços de save manual e um autosave separado, que se sobrescreve o tempo todo. Quem não salvou na mão antes da missão perde a chance de voltar. E o save manual só funciona fora de missão, no mundo aberto. Como a campanha tem mais de 90 missões principais, 15 espaços não cobrem tudo, e é preciso escolher quais momentos guardar. Dentro da missão ainda dá para reiniciar ou voltar ao último checkpoint, mas depois que ela termina não tem volta.",
-    "O motivo apontado numa reportagem da IGN é que as escolhas do jogador mudam missões seguintes, às vezes sem que ele perceba, e repetir uma missão isolada ignoraria isso. Rob Nelson, codiretor da Rockstar North, disse à IGN que houve um esforço consciente para abrir as missões onde fosse possível, e algumas sugerem um caminho ideal que dá para ignorar. Nem tudo some: corridas, minigames como a sinuca e os roubos a lojas podem ser repetidos.",
-    "Isso me pegou, porque às vezes eu fico extremamente frustrado com uma missão, com uma decisão que eu tomei ou com o jeito que eu fiz. A vontade é voltar e fazer de novo, melhor, e no GTA 6 essa porta está fechada para quem não se planejou. Outra coisa que me incomoda são os eventos que surgem no mundo aberto e que eu deixo passar sem querer. Até agora ninguém confirmou se eles voltam a aparecer, e os eventos do mundo também são influenciados pelas escolhas anteriores.",
-    "Para mim, a dica é uma só: salvar antes de toda missão importante e ir alternando os espaços de save."
-  ]
+    "Errou uma missão no GTA 6, ou tomou uma decisão e se arrependeu? Não existe um menu para voltar nela. O jogo não tem opção de repetir missão de história concluída, e o único caminho é carregar um save manual feito antes dela. Se você não salvou na hora certa, aquela versão da missão fica para trás, a não ser que comece a campanha toda de novo.",
+    "No GTA V era bem diferente. Dava para refazer uma missão terminada pelo menu de pausa, quase sempre para tentar os desafios de habilidade e melhorar a medalha, que podia ser de bronze, prata ou ouro. A ideia tinha estreado em 2009, em The Ballad of Gay Tony, a segunda expansão do GTA IV, que já dava nota para coisas como tempo, dano sofrido e tiros na cabeça. O Red Dead Redemption 2 seguiu a linha, com um troféu que pedia 70 medalhas de ouro entre 104 possíveis.",
+    "No GTA 6, as medalhas por missão sumiram junto com o replay. O que existe é uma seção de desafios no menu de progresso, com objetivos mais amplos, que não são presos a uma missão e que, na maioria, liberam trapaças depois do fim da história. Josh West, editor-chefe do GamesRadar, passou mais de 100 horas no jogo para a análise e disse que não achou nenhuma opção de repetir.",
+    "São 15 espaços de save manual, além do autosave, que se sobrescreve o tempo todo. Parece bastante, até lembrar que a campanha tem mais de 90 missões principais. Pela conta citada pelo Engadget, quem quiser ter um caminho de volta para tudo precisaria fazer um save novo mais ou menos a cada 6,6% do jogo.",
+    "E o save não escolhe a missão para você. Ele devolve o jogo inteiro àquele ponto, então, se o arquivo mais próximo ficou algumas missões antes, é preciso jogar tudo de novo até chegar onde você queria. Nem zerar a campanha libera uma lista para selecionar fases.",
+    "A explicação passa pela forma como a história foi montada. Segundo uma reportagem da IGN, as escolhas do jogador mudam o que acontece depois, às vezes sem que ele perceba que estava escolhendo. Um assalto pode sair redondo ou virar uma bagunça por causa de algo feito horas antes, e os eventos aleatórios do mundo aberto também reagem a isso. Repetir uma missão solta ignoraria tudo o que a preparou.",
+    "Rob Nelson, codiretor da Rockstar North, disse à IGN que houve um esforço consciente para abrir as missões onde desse. Algumas sugerem um caminho ideal que dá para ignorar, e o trabalho vira perseguição policial em vez de acabar em tela de falha. E nem tudo se perde: corridas, acrobacias, sinuca e outros minigames podem ser repetidos, assim como os assaltos a lojas e os trabalhos em bancos que a história libera.",
+    "Mesmo entendendo o motivo, isso me pegou, porque às vezes eu fico extremamente frustrado com uma missão, com uma decisão que tomei ou com o jeito que fiz. A vontade é voltar e fazer melhor. O próprio Nelson disse que a partida dele levou 80 horas, e recomeçar tudo para mudar um momento é pedir muito. Outra coisa que me incomoda são os eventos do mundo aberto que eu deixo passar sem querer, porque não vi confirmação de que eles voltem a aparecer.",
+    "Para mim, a dica é uma só: salvar na mão antes de toda missão que pareça importante e ir alternando os espaços, sem gravar sempre por cima do mesmo arquivo."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que mudou em relação ao GTA V"
+    },
+    {
+      "antes": 4,
+      "texto": "Quinze saves para uma campanha enorme"
+    },
+    {
+      "antes": 6,
+      "texto": "Por que não dá para repetir"
+    },
+    {
+      "antes": 8,
+      "texto": "Onde isso me pega"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }

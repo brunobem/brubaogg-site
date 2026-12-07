@@ -5,3 +5,5 @@
 Card.png: Personagens de jogos da Capcom em estilo de desenho, entre eles um leão, com a logo da Capcom. Texto na arte: "VAZOU DADOS".
 Thumb.png: Personagens de jogos da Capcom em estilo de desenho, entre eles um leão, com a logo da Capcom. Texto na arte: "VAZOU DADOS".
 img-1_meups.com.br.jpg: Três quadros lado a lado: uma paisagem com uma criatura alada, uma mulher de cabelo loiro e uma menina de cabelos loiros e olhos claros, com a logo da Capcom.
+img-2_store.steampowered.com.jpg: Grace, de Resident Evil Requiem, de cabelo loiro curto, segurando uma arma num ambiente escuro.
+img-3_store.steampowered.com.jpg: Cena de Pragmata: o astronauta Hugh, com a menina Diana nas costas, enfrenta um inimigo robótico numa base lunar.

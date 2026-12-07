@@ -3,7 +3,7 @@
   "categoria": "noticias",
   "publicado": "2026-11-20",
   "titulo": "Gamer leva o radiador do PC para fora de casa no frio",
-  "resumo": "Cansado do quarto quente, um usuário do Reddit furou a parede e deixou o radiador do water cooler do lado de fora, a -4 graus.",
+  "resumo": "Um usuário do Reddit furou a parede e pôs um radiador do PC do lado de fora, a -4 graus. Para mim, loucura que dá para admirar.",
   "tags": [
     "Water cooler"
   ],
@@ -12,12 +12,39 @@
     {
       "nome": "PC Gamer",
       "url": "https://www.pcgamer.com/hardware/cooling/redditor-runs-pc-cooling-loop-outside-of-their-house-to-keep-it-cool-in-one-of-the-bravest-yet-unnecessary-mods-ive-ever-seen/"
+    },
+    {
+      "nome": "Tom's Hardware",
+      "url": "https://tomshardware.com/pc-components/liquid-cooling/enterprising-pc-modder-makes-a-split-cooling-system-to-keep-it-from-overheating-his-room-winter-cold-keeps-cpu-and-gpu-temperatures-below-50-c-under-load"
+    },
+    {
+      "nome": "Adrenaline",
+      "url": "https://www.adrenaline.com.br/hardware/modder-water-cooler-split-radiador-externo-inverno-arduino-ponto-de-orvalho-core-ultra-7-270k-plus-rtx-4070-ti-super/"
     }
   ],
   "corpo": [
-    "Esse é o jeito mais extremo que eu já vi alguém usar para jogar no PC. Um usuário do r/pcmasterrace, no Reddit, se cansou do quarto esquentando sempre que jogava. Como lá fora fazia 4 graus negativos, ele furou a parede, passou os tubos do water cooler por ali e deixou o radiador do lado de fora da casa. A ideia, nas palavras dele, era ter resfriamento de graça.",
-    "A placa de vídeo e o processador não saíram de casa. Eles continuam dentro do gabinete, com water blocks: uma RTX 4070 Ti e um Intel Core Ultra 7 270K Plus com delid. A água sai do PC quente, esfria no radiador lá fora e volta. Uma segunda bomba manda a água para fora quando precisa, e um Arduino com um script em Python controla tudo.",
-    "O cuidado maior é com a condensação. Se a água que entra no PC ficar fria demais, aparecem gotas nas peças. Por isso o Arduino usa o ponto de orvalho como referência, para deixar a água fria, mas não gelada. Segundo o PC Gamer, sob carga a placa ficou perto de 48 graus e o processador, de 52. O próprio autor chama o projeto de prova de conceito.",
-    "A galera sempre dá um jeitinho: ventilador apontado para o gabinete, gabinete aberto, PC do lado da janela. Mas esse cara foi longe, e o contexto dele é bem diferente do nosso, num país onde faz muito frio. Agora imagina o radiador do lado de fora pegando poeira, folha, chuva e inseto. Para mim, é loucura, e furar a parede deu um trabalho enorme para algo desnecessário. Mas é aquela loucura que eu admiro pela coragem, porque mostra até onde um gamer vai para continuar jogando."
-  ]
+    "Esse é o jeito mais extremo que eu já vi alguém arrumar para jogar sem passar calor. Um usuário do Reddit, o Motor_Attention1865, cansou do quarto esquentando toda vez que ligava o PC. Como lá fora fazia 4 graus negativos, ele fez o óbvio na cabeça dele: furou a parede, passou os tubos do water cooler e deixou um radiador do lado de fora da casa.",
+    "Segundo o Tom's Hardware, o quarto tem piso aquecido, e o computador jogava calor demais embaixo da mesa mesmo com aquele frio na rua. A saída era abrir a janela na mão para regular a temperatura. Em vez de continuar nesse abre e fecha, ele montou um sistema que lembra um ar-condicionado split, publicado na comunidade PC Master Race como uma prova de conceito.",
+    "O computador continua inteiro dentro de casa. O processador é um Intel Core Ultra 7 270K Plus sem a tampa metálica, e a placa de vídeo é uma RTX 4070 Ti Super, os dois com bloco de água, assim como a memória. Lá dentro já existem dois radiadores. O de fora, de 240 mm e com duas ventoinhas, é um reforço que só entra quando o PC precisa.",
+    "O que mais me chamou atenção é o controle. Um script em Python abre junto com o computador e conversa com um Arduino, que lê sensores de temperatura do líquido, do gabinete e do ambiente, além da umidade. Conforme as leituras, uma válvula motorizada decide se a água faz o passeio pela rua ou se fica só no circuito interno.",
+    "O perigo é a condensação. Se o líquido ficar frio demais, abaixo do chamado ponto de orvalho, aparecem gotas em cima das peças, e água em placa de vídeo é o pior cenário. Por isso o radiador externo é fechado antes de chegar perto desse limite. Ele ainda misturou etilenoglicol no fluido para o circuito aguentar temperaturas bem negativas sem congelar.",
+    "O resultado, nos números do próprio autor: jogando, a placa de vídeo fica na casa dos 30 e poucos graus, e o processador entre 45 e 50. Nos testes pesados, chegaram a 48 e 52 graus. Ele já avisou que quer brigar pelo segundo lugar entre as 4070 Ti Super num benchmark do 3DMark, então não é só conforto, tem uma vontade de recorde aí.",
+    "Aqui no Brasil a galera também dá o seu jeitinho: ventilador apontado para o gabinete, tampa lateral aberta, PC do lado da janela. Só que o contexto dele é outro, num lugar de frio de verdade. Como aponta o Adrenaline, por aqui a ideia só renderia algo parecido em poucas cidades do Sul e por poucas semanas. Quando esquenta, o radiador de fora perde a função.",
+    "E eu fico imaginando essa peça lá fora pegando poeira, folha, chuva e inseto. Para mim, é loucura, e furar a parede deu um trabalho enorme para algo desnecessário. Mas é o tipo de loucura que eu admiro pela coragem e pelo capricho, porque mostra até onde um gamer vai para continuar jogando do jeito que quer."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "Como o sistema foi montado"
+    },
+    {
+      "antes": 5,
+      "texto": "O risco da condensação"
+    },
+    {
+      "antes": 7,
+      "texto": "E no Brasil?"
+    }
+  ],
+  "atualizado": "2026-12-07"
 }
