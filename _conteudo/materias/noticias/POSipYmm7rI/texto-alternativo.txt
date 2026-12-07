@@ -4,3 +4,6 @@
 
 Card.png: Estátua facetada e dourada, com os braços abertos, contra o céu azul, com a logo de GTA 6. Texto na arte: "GOTY???".
 Thumb.png: Estátua facetada e dourada, com os braços abertos, contra o céu azul, com a logo de GTA 6. Texto na arte: "GOTY???".
+img-1_rockstargames.com.jpg: Lucia e Jason lado a lado em GTA 6, ela com a mão no peito dele, com barcos, prédios e um helicóptero ao fundo.
+img-2_rockstargames.com.jpg: Vista noturna de Vice City, com os prédios iluminados, canais e céu roxo.
+img-3_rockstargames.com.jpg: Jason pilota uma moto com Lucia na garupa apontando uma pistola, enquanto uma viatura e um helicóptero perseguem os dois.

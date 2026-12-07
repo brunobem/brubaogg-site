@@ -6,3 +6,4 @@ Card.png: Silhueta escura de uma pessoa atrás do logo do GTA VI, sobre fundo ro
 Thumb.png: Silhueta escura de uma pessoa atrás do logo do GTA VI, sobre fundo rosa. Texto na arte: "CAMISAS DO MIAMI HEAT" e "BRUBAOGG".
 img-1_pichauarena.com.br.webp: Vista aérea, à noite, da arena do Miami Heat com o letreiro rosa "Welcome to Vice City" no teto.
 img-2_viciados.net.webp: Vista aérea, de dia, da arena do Miami Heat à beira da água, com o letreiro de neon "Vice City" no teto.
+img-3_miamiheatstore.com.jpg: Frente e costas da camisa preta com detalhes rosa do Miami Heat, número 6, com "Vice City" escrito, sobre fundo roxo escuro.

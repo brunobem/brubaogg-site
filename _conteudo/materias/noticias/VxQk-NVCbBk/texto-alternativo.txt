@@ -4,3 +4,6 @@
 
 Card.png: Mergulhadores num recife de corais com uma tartaruga e peixes, com a logo de GTA 6.
 Thumb.png: Mergulhador num recife de corais com a logo de GTA 6. Texto na arte: "MAR GTA6".
+img-1_rockstargames.com.jpg: Mergulhadores nadam entre corais e peixes nas Leonida Keys de GTA 6, com uma tartaruga marinha em primeiro plano.
+img-2_rockstargames.com.jpg: Silhueta de um mergulhador com cilindro na saída de uma gruta submarina, com um peixe-leão em primeiro plano, em GTA 6.
+img-3_rockstargames.com.jpg: Casal na popa de um barco com equipamento de mergulho, em mar azul, com golfinhos nadando ao lado, em GTA 6.

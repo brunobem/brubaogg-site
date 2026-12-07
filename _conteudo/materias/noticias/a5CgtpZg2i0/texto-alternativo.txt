@@ -4,3 +4,6 @@
 
 Card.png: Mulher loira de biquíni branco, de olhos fechados e com um braço atrás da cabeça, diante do mar, com a logo de GTA 6. Texto na arte: "VAZOU DNV".
 Thumb.png: Mulher loira de biquíni branco, de olhos fechados e com um braço atrás da cabeça, diante do mar, com a logo de GTA 6. Texto na arte: "VAZOU DNV".
+img-1_rockstargames.com.jpg: Jason pilota uma moto com Lucia armada na garupa, perseguidos por um carro de polícia e um helicóptero, em GTA 6.
+img-2_rockstargames.com.jpg: Pilotos de motos de trilha correm na lama diante de silos industriais, em GTA 6.
+img-3_rockstargames.com.jpg: Oficina de customização com um carro amarelo, um mecânico deitado sob ele e outro de pé ao lado, em GTA 6.

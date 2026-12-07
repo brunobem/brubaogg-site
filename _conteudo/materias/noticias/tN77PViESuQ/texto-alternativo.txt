@@ -6,3 +6,4 @@ Card.png: Arte de Helldivers 2: quatro soldados de armadura e capa, com armas pe
 Thumb.png: Arte de Helldivers 2: quatro soldados de armadura e capa, com armas pesadas, num campo de batalha com uma nave ao fundo, e o logo do jogo. Texto na arte: "MODS COSMETICOS" e "BRUBAOGG".
 img-1_svestate.com.br.webp: Arte de Helldivers 2: quatro soldados de armadura e capa, com fuzis e um lança-foguetes, num deserto com uma nave e um planeta ao fundo.
 img-2_blog.br.playstation.com.webp: Arte de Helldivers 2: soldados numa trincheira de lama, um oficial de quepe erguendo a pistola e outro atirando, com um robô de combate ao fundo.
+img-3_store.steampowered.com.jpg: Soldado de Helldivers 2 de armadura e capacete atirando em primeiro plano, com o esquadrão avançando num planeta de névoa roxa.

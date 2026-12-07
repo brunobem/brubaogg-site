@@ -4,3 +4,6 @@
 
 Card.png: Celular rosa mostrando o aplicativo iFruit com a lista de atividades, como corrida de rua e assalto à joalheria, com a logo de GTA 6. Texto na arte: "APLICATIVO".
 Thumb.png: Celular rosa mostrando o aplicativo iFruit com a lista de atividades, como corrida de rua e assalto à joalheria, com a logo de GTA 6. Texto na arte: "APLICATIVO".
+img-1_rockstargames.com.jpg: Jason, de camisa estampada, encostado numa árvore com o celular na mão, numa rua de Vice City iluminada à noite.
+img-2_rockstargames.com.jpg: Jason, de arma na mão, e Lucia, de óculos escuros, vistos de dentro de um carro enquanto se aproximam da porta.
+img-3_rockstargames.com.jpg: A dupla de rap Real Dimez gravando no estúdio, diante dos microfones, sob luz rosa e roxa.

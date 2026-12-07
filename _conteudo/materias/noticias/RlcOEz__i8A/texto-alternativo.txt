@@ -4,3 +4,6 @@
 
 Card.png: Boia de flamingo rosa sobre um fundo rosa, com a logo de GTA 6. Texto na arte: "BIXARADA SOLTA".
 Thumb.png: Boia de flamingo rosa sobre um fundo rosa, com a logo de GTA 6. Texto na arte: "BIXARADA SOLTA".
+img-1_rockstargames.com.jpg: Jacaré à espreita na água escura do pântano, à noite, perto de um barco com pessoas armadas.
+img-2_rockstargames.com.jpg: Fundo do mar em GTA 6, com tartaruga marinha, peixes, corais e mergulhadores.
+img-3_rockstargames.com.jpg: Um felino grande e vários cervos bebem água num riacho no meio da mata.

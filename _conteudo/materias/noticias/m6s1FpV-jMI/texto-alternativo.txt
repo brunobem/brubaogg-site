@@ -6,3 +6,4 @@ Card.png: Logo da Ubisoft sobre um céu de nuvens escuras, com navios ao fundo. 
 Thumb.png: Logo da Ubisoft sobre um céu de nuvens escuras, com navios ao fundo. Texto na arte: "UBISOFT QUER COMPRAR A ARKANE".
 img-1_newsletter.jornaldosjogos.com.br.jpg: Logo da Ubisoft sobre um céu azul e roxo de nuvens, com um farol ao fundo.
 img-2_newsletter.jornaldosjogos.com.br.jpg: Grade com capas de jogos da Ubisoft, como Prince of Persia, Monopoly, Star Wars Outlaws, Avatar: Frontiers of Pandora, Assassin's Creed Mirage e Far Cry 6.
+img-3_store.steampowered.com.jpg: Mulher de perfil, com cabelo raspado na lateral e brinco escuro, ao lado de um oficial de capacete branco num salão decorado de Dishonored 2.

@@ -4,3 +4,6 @@
 
 Card.png: Ilustração de duas mulheres de casaco de pele e roupas coloridas, uma de cabelo cacheado mostrando a língua e outra de tranças fazendo sinais com os dedos, com a logo de GTA 6.
 thumb.png: Ilustração de duas mulheres de casaco de pele e roupas coloridas, uma de cabelo cacheado e outra de tranças fazendo sinais com os dedos, com a logo de GTA 6. Texto na arte: "GANGSTER".
+img-1_rockstargames.com.jpg: Praia de Vice City cheia de pedestres andando e tomando sol, com um posto de salva-vidas amarelo.
+img-2_rockstargames.com.jpg: Rua movimentada em Leonida Keys, com uma pessoa numa scooter elétrica, ciclista, pedestres, um ônibus e uma iguana no asfalto.
+img-3_rockstargames.com.jpg: Frente do bar The Rusty Anchor com várias pessoas conversando na varanda e um homem debruçado numa mesa.

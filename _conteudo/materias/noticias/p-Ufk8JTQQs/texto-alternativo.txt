@@ -4,3 +4,6 @@
 
 Card.png: Homem de boné e regata suja de graxa, com a mão na aba do boné, numa oficina com carros clássicos ao fundo, em cena de GTA 6, com a logo do jogo. Texto na arte: "MUITO NPC".
 Thumb.png: Homem de boné e regata suja de graxa, com a mão na aba do boné, numa oficina com carros clássicos ao fundo, em cena de GTA 6, com a logo do jogo. Texto na arte: "MUITO NPC".
+img-1_rockstargames.com.jpg: Praia de Vice City cheia de banhistas caminhando e tomando sol, com um posto salva-vidas amarelo ao fundo.
+img-2_rockstargames.com.jpg: Rua das Leonida Keys movimentada, com pedestres, um ciclista, uma pessoa numa scooter elétrica e uma iguana no asfalto.
+img-3_rockstargames.com.jpg: Multidão dançando numa casa noturna iluminada em verde e azul, com um DJ no palco.

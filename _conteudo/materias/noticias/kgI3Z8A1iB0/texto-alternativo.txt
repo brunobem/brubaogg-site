@@ -4,3 +4,6 @@
 
 Card.png: Guerreiro de chapéu de palha, de costas, com a espada no ombro, numa paisagem enevoada com templos, e a logo de Phantom Blade Zero. Texto na arte: "SEM MIDIAS".
 thumb.png: Guerreiro de chapéu de palha, de costas, com a espada no ombro, numa paisagem enevoada com templos, e a logo de Phantom Blade Zero. Texto na arte: "SEM MIDIAS".
+img-1_store.steampowered.com.jpg: Guerreiro de chapéu de palha com uma arma nas costas encara um adversário numa ponte de madeira enevoada, em Phantom Blade Zero.
+img-2_store.steampowered.com.jpg: Protagonista de Phantom Blade Zero enfrenta um chefe que lança uma coluna de fogo num campo de batalha.
+img-3_store.steampowered.com.jpg: Combate sob chuva sobre um piso de tábuas, com rastros de golpes de espada ao redor do guerreiro, em Phantom Blade Zero.

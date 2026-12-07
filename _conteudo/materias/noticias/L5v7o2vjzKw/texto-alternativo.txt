@@ -4,3 +4,6 @@
 
 Card.png: Logos do Instagram e da Uber sobrepostas, com a logo de GTA 6 embaixo. Sem outro texto na arte.
 Thumb.png: Logos do Instagram e da Uber sobrepostas, com a logo de GTA 6 embaixo. Sem outro texto na arte.
+img-1_rockstargames.com.jpg: Festa de rua à noite em GTA 6, com pessoas dançando sobre um carro enquanto outras filmam com o celular.
+img-2_rockstargames.com.jpg: Rua movimentada de Vice City em GTA 6, com carros e motos entre pilares cobertos de murais.
+img-3_rockstargames.com.jpg: Homem tatuado de GTA 6 segura um celular em uma mão e uma arma na outra.

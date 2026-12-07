@@ -4,3 +4,6 @@
 
 Card.png: Mulher de óculos escuros e top preto de couro, com as mãos apoiadas num balcão de madeira de uma loja de grafites coloridos, com a logo de GTA 6. Texto na arte: "TEC?".
 Thumb.png: Mulher de óculos escuros e top preto de couro, com as mãos apoiadas num balcão de madeira de uma loja de grafites coloridos, com a logo de GTA 6. Texto na arte: "TEC?".
+img-1_rockstargames.com.jpg: Jason, armado, se debruça na janela de um carro, com Lucia ao fundo, em GTA 6.
+img-2_rockstargames.com.jpg: Carro esportivo branco com faixas vermelhas, o Grotti Cheetah, estacionado diante de um prédio ao entardecer, em GTA 6.
+img-3_rockstargames.com.jpg: Homem de viseira segura uma chave num pátio com carros antigos e de corrida, em GTA 6.

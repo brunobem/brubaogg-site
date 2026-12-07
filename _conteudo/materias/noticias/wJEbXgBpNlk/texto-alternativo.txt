@@ -4,3 +4,6 @@
 
 Card.png: Homem de boné, óculos azuis e camisa havaiana, cercado de animais: um jacaré, um flamingo, uma iguana no ombro, uma raposa e uma pantera preta, com a logo de GTA 6. Texto na arte: "BIXO SOLTO?".
 Thumb.png: Homem de boné, óculos azuis e camisa havaiana, cercado de animais: um jacaré, um flamingo, uma iguana no ombro, uma raposa e uma pantera preta, com a logo de GTA 6. Texto na arte: "BIXO SOLTO?".
+img-1_rockstargames.com.jpg: Iguana verde em primeiro plano sobre um tronco, com o mar e uma pequena ilha ao fundo.
+img-2_rockstargames.com.jpg: Animais selvagens bebendo água num riacho de mata: um felino em primeiro plano e cervos ao fundo.
+img-3_rockstargames.com.jpg: Tartaruga marinha nadando sobre um recife de coral, com mergulhadores ao fundo.

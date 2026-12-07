@@ -4,3 +4,6 @@
 
 Card.png: Logo neon rosa do Miami Heat sobre um céu rosado com palmeiras e gaivotas, com a logo de GTA 6. Texto na arte: "MIAMI HEAT".
 Thumb.png: Logo neon rosa do Miami Heat sobre um céu rosado com palmeiras e gaivotas, com a logo de GTA 6. Texto na arte: "MIAMI HEAT".
+img-1_miamiheatstore.com.jpg: Vista de Miami no fim de tarde, com a ponte e os prédios à beira da água, e o letreiro "Welcome to Vice City".
+img-2_miamiheatstore.com.jpg: Homem segura uma bola preta e veste camiseta branca da coleção, com "Vice City", óculos espelhados e uma boca estampados, sobre fundo rosa.
+img-3_miamiheatstore.com.jpg: Homem de costas com a camiseta branca "Vice City Pool Service", segurando uma bola preta, sobre fundo rosa.

@@ -4,3 +4,6 @@
 
 Card.png: Flamingo de óculos escuros e corrente dourada dirigindo um conversível rosa numa cidade neon ao pôr do sol, com a logo de GTA 6. Texto na arte: "MAIS QUE RD2".
 Thumb.png: Flamingo de óculos escuros e corrente dourada dirigindo um conversível rosa numa cidade neon ao pôr do sol, com a logo de GTA 6. Texto na arte: "MAIS QUE RD2".
+img-1_rockstargames.com.jpg: Uma pantera e outros animais bebem água na beira de um riacho numa mata de GTA 6.
+img-2_rockstargames.com.jpg: Iguana verde em destaque sobre um tronco, com o mar e uma pequena ilha ao fundo, em GTA 6.
+img-3_rockstargames.com.jpg: Tartaruga marinha e peixes num recife, com mergulhadores ao fundo, em GTA 6.

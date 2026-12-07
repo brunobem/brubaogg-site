@@ -5,3 +5,5 @@
 Card.png: Guerreiro de cabelo grisalho e chapéu largo, com a logo de Phantom Blade. Texto na arte: "VEM COM CD".
 Thumb.png: Guerreiro de cabelo grisalho e chapéu largo, com a logo de Phantom Blade. Texto na arte: "VEM COM CD".
 img-1_flowgames.gg.jpg: Guerreiro de chapéu de palha erguendo uma espada, com o título "Phantom Blade Zero".
+img-2_store.steampowered.com.jpg: Guerreiro de chapéu largo e arma longa enfrentando um chefe que cospe fogo em Phantom Blade Zero.
+img-3_store.steampowered.com.jpg: Personagem de Phantom Blade Zero empunhando uma enorme maça redonda diante de inimigos num salão de madeira.

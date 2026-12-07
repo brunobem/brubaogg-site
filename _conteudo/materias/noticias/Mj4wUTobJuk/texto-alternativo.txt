@@ -5,3 +5,4 @@
 Thumb.png: Chip de computador sobre uma placa de circuitos azul-escura, com a palavra "firmware" escrita no chip. Texto na arte: "ATUALIZOU DNV".
 img-1_avg.com.webp: Ilustração sobre atualizações de segurança, com um computador, um celular, um escudo, um inseto e uma lixeira com vassoura.
 img-2_avg.com.jpg: Chip de computador sobre uma placa de circuitos azul.
+img-3_playstation.com.jpg: Console PlayStation 5 branco em pé ao lado do controle DualSense, sobre fundo roxo escuro.

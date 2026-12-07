@@ -4,3 +4,6 @@
 
 Card.png: Vitrola da Sony sobre um fundo azul-escuro, com um disco marcado por um grande X vermelho. Texto na arte: "NO CD".
 Thumb.png: Vitrola da Sony sobre um fundo azul-escuro, com um disco marcado por um grande X vermelho. Texto na arte: "NO CD".
+img-1_playstation.com.jpg: Leitor de disco avulso do PS5, branco, com a fenda para o disco, sobre fundo branco.
+img-2_playstation.com.jpg: Console PS5 com leitor de disco em pé ao lado de um controle DualSense, sobre fundo cinza que escurece à direita.
+img-3_playstation.com.jpg: Capa oficial de Grand Theft Auto VI, com o título no centro cercado por quadros de personagens e veículos.
