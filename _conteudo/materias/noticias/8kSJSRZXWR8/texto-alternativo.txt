@@ -1,0 +1,5 @@
+Card.png: PlayStation Portal branco apoiado na mesa diante da caixa, com a tela inicial do PS5 e Marvel's Spider-Man 2 em destaque; logo do PlayStation, selo BGG e os textos "SÓ NO JAPÃO" e "BRUBAOGG"
+Thumb.png: Versão vertical: o PlayStation Portal com a tela do PS5, o logo do PlayStation grande e os textos "SÓ NO JAPÃO" e "BRUBAOGG"
+img-1_playstation.com.jpg: [descrever ao olhar a imagem que entrar] foto oficial do PlayStation Portal Player preto (post do PlayStation Blog Japão de 09/11/2026)
+img-2_playstation.com.jpg: [descrever ao olhar a imagem que entrar] foto oficial do PlayStation Portal original, de 2023, em uso com o PS5
+img-3_playstation.com.jpg: [descrever ao olhar a imagem que entrar] tela do streaming em nuvem no Portal (post do PlayStation Blog de 05/11/2025)

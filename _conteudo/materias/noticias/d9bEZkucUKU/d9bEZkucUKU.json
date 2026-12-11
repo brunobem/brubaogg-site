@@ -1,0 +1,73 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-11",
+  "titulo": "Resident Evil: fã faz o filme novo virar jogo de PS1",
+  "resumo": "Julian Zamora recria o filme de Zach Cregger com câmera fixa e cara de PS1, e outro fã já tem demo. Para mim, vale jogar logo, antes que a Capcom derrube.",
+  "tags": [
+    "Resident Evil"
+  ],
+  "spoiler": false,
+  "assunto": "resident-evil-filme",
+  "corpo": [
+    "O filme novo de Resident Evil, dirigido por Zach Cregger, mal saiu das telas e já está voltando para o lugar de onde veio: o videogame. Um fã chamado Julian Zamora, o @chicanogoth no Instagram, está transformando o filme num jogo com cara de PlayStation 1. O projeto se chama Resident Evil: The Movie The Game, e o primeiro vídeo, publicado em 17 de outubro de 2026, rodou o mundo e foi parar em portais de vários países.",
+    "O trecho mostra a cena do celeiro na neve, em que Bryan, o entregador vivido por Austin Abrams, foge de um cachorro infectado. Quem jogou os primeiros Resident Evil reconhece tudo na hora: câmera fixa em cada ângulo, gráfico de quinta geração e um jeito de andar que parece o controle tanque, aquele em que você gira o personagem antes de sair do lugar. Pela forma como ele se move, eu aposto que é isso, mas o desenvolvedor não falou do controle.",
+    "A diferença está por baixo. Zamora usa a Godot, uma engine atual, gratuita e de código aberto, e faz tudo em 3D em tempo real. Os Resident Evil de PS1 usavam fundos pré-renderizados, desenhados antes e colocados atrás dos personagens. Ele mesmo disse que não sabe fazer esse tipo de cenário, e por isso o resultado lembra mais o Code Veronica, que já era todo em 3D. Depois do primeiro vídeo, ele mostrou animações de morte e de dano e um teaser da cinemática de abertura.",
+    "O jogo de Zamora ainda não tem download nem data de lançamento. Na legenda do vídeo, ele disse que o projeto já avançou bastante desde a gravação e que quer mostrar mais em breve. Quem quiser jogar alguma coisa agora tem outra saída: um segundo fã, Stefano Cagnani, fez um jogo parecido baseado no mesmo filme e já soltou no itch.io uma demo que se termina em uns 10 minutos. São dois projetos diferentes, de pessoas diferentes, com a mesma ideia.",
+    "O filme ajuda a explicar a empolgação. Resident Evil, da Sony, estreou no Brasil em 17 de setembro de 2026, tem 96% de aprovação da crítica no Rotten Tomatoes e passou de 420 milhões de dólares de bilheteria no mundo, com orçamento de 75 milhões. É o filme de maior bilheteria da franquia. Chegou à compra e ao aluguel digital em 3 de novembro, e as versões em 4K, Blu-ray e DVD saem em 29 de dezembro.",
+    "Agora, o risco. A Capcom não falou nada sobre esses projetos até agora, mas tem histórico. Em 2015, ela ligou para a equipe do Resident Evil 2 Reborn, um remake feito por fãs, e pediu que parassem; pouco depois veio o remake oficial. Em dezembro de 2022, mandou notificações de direitos autorais para dois remakes de fã, um do Resident Evil 1 e outro do Code Veronica, e os dois foram cancelados. Aqueles eram remakes de jogos da própria Capcom, e aqui a base é um filme, mas a marca é a mesma.",
+    "Para mim, dá para ver que o Zamora é fã da série de verdade, porque ele trouxe os elementos clássicos que fizeram o Resident Evil virar o que é. E acho uma loucura essa volta: um jogo virou filme, e o filme virou jogo de novo. Acho esses projetos muito legais, mas não duvido que a Capcom derrube algum deles. Por isso, se a ideia te interessou, eu baixaria a demo do itch.io logo, enquanto ela está lá."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A cena do celeiro"
+    },
+    {
+      "antes": 4,
+      "texto": "Sem data, mas com demo de outro fã"
+    },
+    {
+      "antes": 6,
+      "texto": "O histórico da Capcom"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Flow Games",
+      "url": "https://flowgames.gg/fa-tenta-recriar-filme-resident-evil-como-jogo-de-ps1/"
+    },
+    {
+      "nome": "Dexerto",
+      "url": "https://www.dexerto.com/resident-evil/resident-evil-fan-is-turning-zach-creggers-movie-into-a-ps1-style-game-3419832/"
+    },
+    {
+      "nome": "Retrogems",
+      "url": "https://retrogems.fr/en/resident-evil-the-movie-the-game-ps1-style/"
+    },
+    {
+      "nome": "tbreak",
+      "url": "https://tbreak.com/resident-evil-fan-game-cregger-film-ps1/"
+    },
+    {
+      "nome": "Creepy Catalog",
+      "url": "https://creepycatalog.com/a-fan-turned-zach-creggers-resident-evil-into-a-ps1-style-video-game-you-can-finish-in-ten-minutes/"
+    },
+    {
+      "nome": "Game Developer",
+      "url": "https://gamedeveloper.com/business/capcom-shuts-down-fan-remakes-of-resident-evil-games"
+    },
+    {
+      "nome": "MCV",
+      "url": "https://mcvuk.com/business-news/publishing/fan-developed-resident-evil-2-remake-shut-down-by-capcom/"
+    },
+    {
+      "nome": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Resident_Evil_(2026_film)"
+    },
+    {
+      "nome": "Instagram",
+      "url": "https://www.instagram.com/reel/DenBAxxyM3Q/"
+    }
+  ]
+}

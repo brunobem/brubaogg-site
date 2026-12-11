@@ -1,0 +1,6 @@
+Card.png: Lucia, de GTA 6, sentada num estúdio de música com fone na mão, jaqueta bordada e colar dourado, entre caixas de som e mesa de som; logo de GTA VI, selo BGG e os textos "MINHA APOSTA!" e "BRUBAOGG"
+Thumb.png: Versão vertical: Lucia, de GTA 6, no estúdio de música, com o logo de GTA VI e os textos "MINHA APOSTA!" e "BRUBAOGG"
+img-1_playstation.com.jpg: [descrever ao olhar a imagem que entrar] arte oficial do Jogo do Ano do PS Blog 2026 (post de 01/12/2026)
+img-2_brubaogg.com.br.png: [descrever ao olhar a imagem que entrar] imagem da nossa gameplay de GTA 6 com a Lucia ou o Jason, escolhida pela Edição de gameplay a pedido da gerente; se não houver, arte oficial da Rockstar (img-2_rockstargames.com.jpg)
+img-3_playstation.com.jpg: [descrever ao olhar a imagem que entrar] imagem oficial de Marvel's Wolverine (PlayStation)
+img-2_rockstargames.com.jpg: Lucia e Jason, de GTA 6, num carro conversível com a cidade de Leonida ao fundo (reserva, se não houver gameplay nossa).

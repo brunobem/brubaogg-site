@@ -1,0 +1,80 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-11",
+  "titulo": "PlayStation Portal Player: novo Portal sai só no Japão",
+  "resumo": "A Sony lança no Japão o Portal Player, com armazenamento interno e sistema só em japonês. Para mim, o input lag do Portal incomoda mais que FPS baixo.",
+  "tags": [
+    "PlayStation"
+  ],
+  "spoiler": false,
+  "corpo": [
+    "A Sony lançou um PlayStation Portal novo, mas só para o Japão. O aparelho se chama PlayStation Portal Player e chegou às lojas japonesas em 10 de dezembro de 2026, por 39.980 ienes com imposto, algo perto de 250 dólares. Ele foi anunciado um mês antes, em 9 de novembro, no PlayStation Blog do Japão, com pré-venda aberta desde 13 de novembro e um mês de PS Plus Premium de brinde.",
+    "A trava é de verdade: a própria Sony diz que é um modelo para uso só no Japão. O sistema vem apenas em japonês e só aceita conta PlayStation com país ou região Japão. A empresa não explicou por que só lá, e não há anúncio de lançamento em outro país.",
+    "Por fora e na tela, quase nada muda. É a mesma tela LCD de 8 polegadas, em 1080p a 60 quadros por segundo, com áudio 3D, vibração e os gatilhos do DualSense. Ele faz as duas coisas que o Portal atual já faz: jogar pelo Wi-Fi o que está instalado no PlayStation 5 de casa, o Remote Play, e jogar pela nuvem, sem ter um PS5, para quem assina o PS Plus Premium. A Sony pede internet de pelo menos 5 Mbps e recomenda 15.",
+    "As novidades são duas. Uma é o armazenamento interno, que o modelo antigo não tinha. A Sony não disse o tamanho nem para que ele serve: fala só em funções futuras, com detalhes quando estiverem definidos. A outra é o nome. O Portal de 2023 se chamava PlayStation Portal remote player, o reprodutor remoto, e o novo perdeu o remoto.",
+    "Vale lembrar o caminho até aqui. Quando foi anunciado, em agosto de 2023, o Portal só jogava o que estivesse no PS5, e a Sony dizia com todas as letras que o streaming em nuvem não era suportado. Em novembro de 2024, a nuvem entrou em teste para assinantes do PS Plus Premium, e em novembro de 2025 virou recurso oficial. Ou seja, lá fora o Portal já joga sem PS5 há um tempo. No Brasil, não: o PS Plus Premium não existe aqui, e a assinatura brasileira tem só os planos Essencial, Extra e Deluxe.",
+    "Eu já joguei no Portal e, sendo sincero, o input lag me incomodou bastante. É aquele atraso entre apertar o botão e ver a ação na tela. Para mim, é pior que FPS baixo: com 30 ou 60 quadros por segundo, eu estranho no começo e depois me acostumo. O atraso, não. Imagina apertar para desviar e o personagem demorar para obedecer, e você morrer por isso. Como não sou jogador casual e jogo por horas seguidas, esse atraso me acompanha o tempo todo.",
+    "Mesmo assim, a ideia do streaming me interessa. Ela lembra o Xbox Cloud Gaming, que também deixa jogar sem console com uma assinatura, só que em vários aparelhos em vez de um portátil próprio. Meu palpite é que a Sony segurou o modelo novo no Japão por alguma questão da própria nuvem, mas é leitura minha: a empresa não explicou. Por enquanto, o brasileiro fica sem o Portal novo e sem a nuvem do antigo."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "O que fica igual e o que muda"
+    },
+    {
+      "antes": 5,
+      "texto": "E no Brasil?"
+    },
+    {
+      "antes": 6,
+      "texto": "O meu problema com o Portal"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Flow Games",
+      "url": "https://flowgames.gg/novo-playstation-portal-sera-lancado-apenas-no-japao/"
+    },
+    {
+      "nome": "PlayStation Blog Japão",
+      "url": "https://blog.ja.playstation.com/2026/11/09/20261109-playstation-portal-announcement-o/"
+    },
+    {
+      "nome": "Game Watch",
+      "url": "https://game.watch.impress.co.jp/docs/news/2156172.html"
+    },
+    {
+      "nome": "KeenGamer",
+      "url": "https://www.keengamer.com/articles/news/sony-launches-a-japan-only-playstation-portal-player-with-added-storage-on-december-10/"
+    },
+    {
+      "nome": "Pocket Tactics",
+      "url": "https://www.pockettactics.com/playstation-portal-player-launch"
+    },
+    {
+      "nome": "PlayStation Blog (2023)",
+      "url": "https://blog.playstation.com/?p=383588"
+    },
+    {
+      "nome": "PlayStation Blog (2024)",
+      "url": "https://blog.playstation.com/2024/11/19/the-playstation-portal-remote-player-experience-to-evolve-with-new-system-update/"
+    },
+    {
+      "nome": "PlayStation Blog (2025)",
+      "url": "https://blog.playstation.com/?p=411518"
+    },
+    {
+      "nome": "Canaltech",
+      "url": "https://canaltech.com.br/games/ps-portal-vira-console-de-nuvem-mas-brasil-fica-de-fora-da-festa-por-que/"
+    },
+    {
+      "nome": "PlayStation Brasil",
+      "url": "https://www.playstation.com/pt-br/ps-plus/"
+    },
+    {
+      "nome": "Xbox",
+      "url": "https://www.xbox.com/en-US/cloud-gaming"
+    }
+  ]
+}

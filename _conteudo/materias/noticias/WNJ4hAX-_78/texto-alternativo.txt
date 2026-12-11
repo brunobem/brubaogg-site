@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Arte oficial do League of Legends com vários campeões avançando juntos, entre eles uma raposa de cabelo preto com uma esfera azul, um homem de barba com capa vermelha e uma escopeta e um robô de metal com punho gigante, diante de um castelo azul. Logo do League of Legends e o selo BGG no alto. Texto na arte: "TIME COM VOZ" e "BRUBAOGG".
+Thumb.png: Versão vertical da mesma arte do League of Legends, com a raposa de cabelo preto, o homem de capa vermelha e o robô de metal, o logo do League of Legends no meio e o selo BGG. Texto na arte: "TIME COM VOZ" e "BRUBAOGG".
+img-1_leagueoflegends.com.jpg: arte oficial de League of Legends com magos invocadores encapuzados reunidos num círculo, com esferas de energia azul nas mãos.
+img-2_leagueoflegends.com.png: tela das notas da atualização 26.24 de League of Legends, com as listas de nerfs, buffs e novidades.
+img-3_leagueoflegends.com.jpg: arte oficial de poros com fones de ouvido e microfone, jogando juntos, ligada ao chat de voz do LoL.

@@ -1,0 +1,59 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-11",
+  "titulo": "League of Legends libera chat de voz com o time no Brasil",
+  "resumo": "O chat de voz com o time todo chegou ao Brasil no LoL, com travas de Honra e áudio gravado. Para mim, a toxicidade sempre explicou a demora.",
+  "tags": [
+    "League of Legends"
+  ],
+  "assunto": "league-of-legends-chat-de-voz",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Flow Games",
+      "url": "https://flowgames.gg/league-of-legends-chat-de-voz-em-equipe-chega-hoje/"
+    },
+    {
+      "nome": "Notas da Atualização 26.24 (Riot Games)",
+      "url": "https://www.leagueoflegends.com/pt-br/news/game-updates/league-of-legends-patch-26-24-notes/"
+    },
+    {
+      "nome": "Notas da Atualização 26.23 (Riot Games)",
+      "url": "https://www.leagueoflegends.com/pt-br/news/game-updates/league-of-legends-patch-26-23-notes/"
+    },
+    {
+      "nome": "Riot Games: chat de voz em equipe no LoL",
+      "url": "https://www.leagueoflegends.com/pt-br/news/dev/dev-team-voice-in-league/"
+    },
+    {
+      "nome": "Suporte da Riot: voz de equipe",
+      "url": "https://support.riotgames.com/pt-br/league-of-legends/gameplay/league-voice"
+    }
+  ],
+  "corpo": [
+    "O League of Legends finalmente deixa o time todo conversar por voz no Brasil. O chat de voz em equipe chegou com a atualização 26.24, cujas notas a Riot publicou em 8 de dezembro de 2026, e começou a ser liberado para os jogadores brasileiros no dia seguinte. A mesma atualização leva o recurso para a Coreia e para os servidores da América Latina. Joguei muito LoL, e confesso que essa notícia me pegou desprevenido.",
+    "Até aqui, a voz no LoL existia só entre os amigos que entravam juntos na fila. Com o resto do time, a conversa era por texto e por sinalizações no mapa, e quem queria falar de verdade abria o Discord. Agora dá para falar com os cinco, já a partir da seleção de campeões. O chat vale em todas as filas, menos no modo Classic.",
+    "A Riot anunciou o recurso em 13 de março de 2026 e explicou a demora: segundo a empresa, o chat de voz em equipe não atendia aos critérios de segurança e confiabilidade dela, e isso só mudou depois de avanços na tecnologia que identifica jogadores problemáticos. A estreia foi na América do Norte e na Oceania, com a atualização 26.23, em novembro, e só agora o recurso chegou por aqui.",
+    "Eu sempre achei que o motivo de verdade era a toxicidade da comunidade, que é bem grande. É leitura minha, mas a explicação oficial vai no mesmo caminho: quando a empresa diz que algo não era seguro, está falando de gente sendo maltratada dentro da partida. E é uma causa real. Quem jogou muito LoL sabe como uma partida azeda rápido por causa de um erro bobo.",
+    "Para segurar a galera, a Riot amarrou a fala à Honra. Quem está abaixo do nível 3 de Honra, ou tem uma restrição de voz por punição, entra no canal só para ouvir. O áudio é gravado e usado para moderação quando há uma transgressão, e os menus de denúncia ganharam uma opção para abuso no chat de voz. A Riot não fala em idade: quem fica calado é quem tem Honra baixa ou foi punido.",
+    "O recurso também é opcional. Quem recusa o contrato de comunicação fica com o chat desligado e pode ligar depois. E ele só funciona apertando uma tecla para falar, o C, então ninguém fica com o microfone aberto sem querer. A supressão de ruído já vem ligada.",
+    "Junto vieram cinco skins de voz, feitas com a tecnologia da Voicemod: Markus, Bexter, Tarys, Raghul e Jayra. Elas vêm desligadas, e dá para usar a voz alterada só com o time ou também com o grupo de amigos, que pode continuar ouvindo a sua voz de verdade. Achei uma ferramentinha legal para brincar com o time e aliviar o clima.",
+    "Mesmo com as travas, eu já imagino alguém gritando no seu ouvido por causa de um gank mal feito. A Honra e a gravação ajudam, mas agem depois que o estrago já aconteceu. Para mim, o que mais pesa é justamente poder deixar tudo desligado: quem só quer jogar em paz continua com o texto e as sinalizações, como sempre foi.",
+    "A própria Riot diz que muita gente sempre falou que o chat de voz fazia falta, e para quem joga sem um grupo fixo, combinar a jogada por voz com o time pode mudar bastante coisa. Se as travas vão segurar a toxicidade, só os próximos meses vão dizer."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "Por que demorou tanto"
+    },
+    {
+      "antes": 5,
+      "texto": "As travas da Riot"
+    },
+    {
+      "antes": 8,
+      "texto": "Vai segurar a toxicidade?"
+    }
+  ]
+}

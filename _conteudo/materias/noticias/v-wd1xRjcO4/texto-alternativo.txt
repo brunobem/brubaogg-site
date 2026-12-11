@@ -1,0 +1,5 @@
+Card.png: Arte de GTA 6 com duas dançarinas sobre o capô de um carro numa festa de rua à noite, cercadas de gente filmando com o celular; logo de GTA VI, selo BGG e os textos "7 MILHÕES VIRARAM 1" e "BRUBAOGG"
+Thumb.png: Versão vertical: as duas dançarinas da arte de GTA 6 sobre o carro, o logo de GTA VI e os textos "7 MILHÕES VIRARAM 1" e "BRUBAOGG"
+img-1_rockstargames.com.jpg: [descrever ao olhar a imagem que entrar] arte ou captura oficial de GTA 6 (Rockstar), sem nenhuma cena adulta
+img-2_brubaogg.com.br.png: [descrever ao olhar a imagem que entrar] imagem da nossa gameplay de GTA 6, escolhida pela Edição de gameplay a pedido da gerente; sem nudez nem cena adulta, nem borrada (regra de monetização da pasta)
+img-3_rockstargames.com.jpg: [descrever ao olhar a imagem que entrar] outra captura oficial de GTA 6, de preferência cidade ou ação, sem cena adulta

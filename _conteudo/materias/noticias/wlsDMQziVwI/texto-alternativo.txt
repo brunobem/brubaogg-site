@@ -1,0 +1,8 @@
+Card.png: Arte de Ananta com um rapaz de cabelo escuro, gravata e jaqueta branca no ombro num deque à beira d'água, cercado de outros personagens de anime, com a cidade de prédios altos ao fundo; logo ANANTA, selo BGG e os textos "FAZ DE TUDO?" e "BRUBAOGG"
+Thumb.png: Versão vertical: o rapaz da arte de Ananta com a cidade ao fundo, o logo ANANTA e os textos "FAZ DE TUDO?" e "BRUBAOGG"
+img-1_playstation.com.jpg: [descrever ao olhar a imagem que entrar] arte oficial de Ananta (PlayStation Blog ou PS Store)
+img-2_playstation.com.jpg: [descrever ao olhar a imagem que entrar] captura oficial do trailer: balanço entre os prédios ou corrida na cidade
+img-3_playstation.com.jpg: [descrever ao olhar a imagem que entrar] captura oficial de uma atividade da cidade (clube de luta, boliche ou café de gatos)
+img-1_steampowered.com.jpg: Vista da cidade de Ananta ao pôr do sol, com arranha-céus e o sol entre as nuvens
+img-2_steampowered.com.jpg: Captura de Ananta: personagem balançando com um cabo entre prédios altos da cidade
+img-3_steampowered.com.jpg: Captura de Ananta: dois personagens em luta corpo a corpo num parque com árvores de folhas vermelhas

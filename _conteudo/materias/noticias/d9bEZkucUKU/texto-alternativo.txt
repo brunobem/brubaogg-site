@@ -1,0 +1,5 @@
+Card.png: Bryan, o entregador do filme Resident Evil, corre assustado por uma rua com neve à noite carregando uma caixa, com carros cobertos de neve e um prédio em chamas atrás; textos "RESIDENT EVIL", "DEMO JOGÁVEL" e "BRUBAOGG" e o selo BGG
+Thumb.png: Versão vertical: Bryan corre pela rua com neve carregando uma caixa, com os textos "RESIDENT EVIL", "DEMO JOGÁVEL" e "BRUBAOGG" e o selo BGG
+img-1_instagram.com.jpg: [descrever ao olhar a imagem que entrar] quadro do vídeo do fan game de Julian Zamora (reel do @chicanogoth): câmera fixa no celeiro com neve. Imagem de terceiro: só com o crédito ao autor, a gerente decide
+img-2_sonypictures.com.jpg: [descrever ao olhar a imagem que entrar] imagem oficial do filme Resident Evil (2026), de preferência a cena do celeiro
+img-3_steampowered.com.jpg: [descrever ao olhar a imagem que entrar] Resident Evil clássico ou Code Veronica, para mostrar a câmera fixa de onde vem a ideia
