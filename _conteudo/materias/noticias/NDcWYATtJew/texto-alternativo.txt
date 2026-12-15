@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Big Daddy, o mergulhador de armadura com uma broca no braço, num corredor submarino de BioShock, ao lado do logo "BIOSHOCK MEMENTO MORI". Selo BGG no alto. Texto na arte: "O NOME É UM AVISO" e "BRUBAOGG".
+Thumb.png: Versão vertical: o Big Daddy, com capacete de mergulho e broca no braço, acima do logo "BIOSHOCK MEMENTO MORI", e o selo BGG. Texto na arte: "O NOME É UM AVISO" e "BRUBAOGG".
+img-1_newsroom.2k.com.png: Logo oficial de BioShock Memento Mori (letras metálicas coloridas, 'MEMENTO MORI' embaixo) sobre fundo escuro. Texto na arte: "BIOSHOCK MEMENTO MORI".
+img-2_newsroom.2k.com.jpg: Cena do teaser de Memento Mori: um farol numa ilha coberta de neve, com o feixe de luz varrendo a nevasca e uma figura pequena em primeiro plano. Sem texto na arte.
+img-3_steampowered.com.jpg: Captura oficial do remake de BioShock: um Big Daddy de armadura com luzes vermelhas no capacete, num corredor de Rapture com piso de pedra alaranjado e vegetação verde. Sem texto na arte.

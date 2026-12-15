@@ -1,0 +1,82 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-14",
+  "publicar_em": "2026-12-17T15:00:00-03:00",
+  "titulo": "O Senhor dos Anéis: jogo do Legolas me deixa preocupado",
+  "resumo": "The Lord of the Rings: Legolas promete ação acrobática, ainda sem data. Eu queria um mundo grande, à altura da obra de Tolkien.",
+  "tags": [
+    "O Senhor dos Anéis"
+  ],
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Nerdist",
+      "url": "https://nerdist.com/article/new-the-lord-of-the-rings-legolas-video-game-first-trailer-game-awards/"
+    },
+    {
+      "nome": "SavePoint",
+      "url": "https://savepointmag.com/2026/12/11/the-lord-of-the-rings-legolas-revealed-the-game-awards-crystal-dynamics/"
+    },
+    {
+      "nome": "Screen Rant",
+      "url": "https://screenrant.com/lord-of-the-rings-legolas-announced/"
+    },
+    {
+      "nome": "Screen Rant: livro e filme",
+      "url": "https://screenrant.com/lord-of-the-rings-legolas-book-movie-differences/"
+    },
+    {
+      "nome": "Wikipédia: Shadow of Mordor",
+      "url": "https://en.wikipedia.org/wiki/Middle-earth:_Shadow_of_Mordor"
+    },
+    {
+      "nome": "Wikipédia: Shadow of War",
+      "url": "https://en.wikipedia.org/wiki/Middle-earth:_Shadow_of_War"
+    },
+    {
+      "nome": "Wikipédia: Gollum",
+      "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_Gollum"
+    },
+    {
+      "nome": "TechRadar",
+      "url": "https://www.techradar.com/gaming/its-official-warhorse-studios-is-officially-working-on-a-new-open-world-lord-of-the-rings-rpg-alongside-a-new-kingdom-come-adventure"
+    },
+    {
+      "nome": "The Lord of the Rings (site oficial)",
+      "url": "https://lotr.com/shows/legolasthegame"
+    },
+    {
+      "nome": "Steam",
+      "url": "https://store.steampowered.com/app/241930/"
+    }
+  ],
+  "corpo": [
+    "Vem aí um jogo novo de O Senhor dos Anéis, com o Legolas no papel principal, e eu estou um pouco preocupado, para ser sincero. The Lord of the Rings: Legolas foi revelado em 10 de dezembro de 2026, no The Game Awards, com um teaser curto, então ainda tem pouca coisa para comentar. Quem faz é a Crystal Dynamics, de Tomb Raider, junto com a Middle-earth Enterprises, dona dos direitos da obra para jogos.",
+    "O que está confirmado: é um jogo de ação e aventura em terceira pessoa, feito na Unreal Engine, com uma história original sobre as provações que formaram o elfo antes de ele entrar na Sociedade do Anel. A sinopse promete ação acrobática e uma Terra-média rica em detalhes. Data, preço, plataformas e o nome de quem vai publicar não foram anunciados.",
+    "O teaser é quase todo cinematográfico. Aparecem uma cidade élfica em chamas, o arqueiro diante de uma criatura alada, Sauron e a aranha gigante Laracna, com um relance de gameplay no fim. O rosto do Legolas não é mostrado. Segundo a cobertura do anúncio, Scot Amos, chefe da Crystal Dynamics, disse que o estúdio quer se manter fiel ao que Tolkien escreveu.",
+    "Eu sei que o Legolas não é tão presente assim nos livros, mas ele não foi criado para o cinema. Está em A Sociedade do Anel, de 1954, como um dos nove escolhidos para a jornada. O que os filmes do Peter Jackson fizeram foi dar mais destaque a ele e colocar as acrobacias, como a cena em que sobe no olifante no meio da batalha. A ação acrobática que o jogo promete lembra bem mais esse Legolas das telas.",
+    "Já saiu jogo de O Senhor dos Anéis de tudo quanto é jeito, e eu sempre tenho a sensação de que nenhum respeitou a grandeza da obra. Não estou falando só de nota. Shadow of Mordor, de 2014, passou dos 80 no Metacritic e levou prêmio de jogo do ano. Já a continuação, Shadow of War, foi criticada pelas liberdades que tomou com a história, e Gollum, de 2023, ficou com a pior nota do ano no Metacritic, na versão de PS5.",
+    "Se o do Legolas vier parecido com Black Myth: Wukong ou Phantom Blade Zero, da hora. Mas o que eu esperava mesmo é um universo grande e glamouroso como o de Elden Ring, um mundo para respeitar o tamanho do que Tolkien criou. Essas comparações são minhas: o estúdio não citou nenhum desses jogos.",
+    "Quem quer mundo aberto tem outro projeto para acompanhar. Em 20 de maio de 2026, a Warhorse, de Kingdom Come: Deliverance 2, confirmou que faz um RPG de mundo aberto na Terra-média, também sem nome nem data. As duas equipes são do mesmo grupo, a Embracer, que comprou a Middle-earth Enterprises em 2022.",
+    "Sobre o do Legolas, ainda não disseram se vai ser linear ou aberto. Um jogo de ação linear? Por favor, simplesmente não. Para mim, respeitar a obra de Tolkien passa por um mundo grande, e é isso que eu espero ver quando mostrarem o jogo de verdade."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que já foi confirmado"
+    },
+    {
+      "antes": 4,
+      "texto": "Do livro para o cinema"
+    },
+    {
+      "antes": 5,
+      "texto": "O que eu espero de um jogo de Tolkien"
+    },
+    {
+      "antes": 7,
+      "texto": "Mundo aberto ou linear?"
+    }
+  ]
+}

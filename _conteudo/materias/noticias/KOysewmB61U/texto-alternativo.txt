@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando as imagens forem gravadas (o nome exato do arquivo).
+
+Card.png: Super Choque em desenho animado, de dreads, óculos amarelos e casaco azul e amarelo, com cara de bravo, diante de um céu azul. Logo de Injustice 3 e o selo BGG no alto. Texto na arte: "MUDOU O VISUAL?" e "BRUBAOGG".
+Thumb.png: Close vertical do Super Choque em desenho animado, de óculos amarelos e casaco azul e amarelo, com o logo de Injustice 3 e o selo BGG. Texto na arte: "MUDOU O VISUAL?" e "BRUBAOGG".
+img-1_injustice.com.webp: Arte oficial de Injustice 3: Superman de olhos vermelhos e capa vermelha aberta, com o Batman agachado abaixo, sobre fundo vermelho. Texto na arte: "INJUSTICE 3".
+img-2_steampowered.com.jpg: O Batman de punhos erguidos, em pose de luta, diante de faixas douradas e brancas, em captura oficial de Injustice 3. Sem texto na arte.
+img-3_steampowered.com.jpg: Batwoman de costas, de capa, diante de um dinossauro de bocarra aberta (Mutano), em um beco escuro iluminado de vermelho, em captura oficial de Injustice 3. Sem texto na arte.

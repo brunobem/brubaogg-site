@@ -1,4 +1,5 @@
-// Cria o arquivo modelo de uma materia: _conteudo/materias/<tipo>/<ID>/<ID>.json (tipo: noticias, reviews ou lancamentos; GTA 6 e noticia)
+// Cria o arquivo modelo de uma materia: _conteudo/materias/<tipo>/<ID>/<ID>.json (tipo: noticias, reviews, lancamentos ou opiniao; GTA 6 e noticia)
+// Opiniao: npm run nova -- <ID> --categoria opiniao  (vale mesmo que o video esteja numa playlist de outra categoria)
 // Uso: npm run nova -- <ID ou link do video>      (os IDs saem de: npm run pendentes)
 // Ja grava o "formato" (short ou horizontal), consultando o YouTube na hora; sem resposta clara, nao cria o arquivo.
 import fs from 'node:fs';
@@ -26,6 +27,8 @@ if (!video) {
   }
   video = { id, title: titulo };
   extra = { categoria, publicado };
+} else if (categorias.some((c) => c.peloArquivo && c.pasta === arg('categoria'))) {
+  extra = { categoria: arg('categoria') }; // video no feed de outra categoria: a opiniao e decidida pelo JSON
 }
 
 // a pasta de tipo vem da categoria: a do feed (playlist em que o video esta) ou a que foi informada em --categoria

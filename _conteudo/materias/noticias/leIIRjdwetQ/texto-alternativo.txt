@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Personagem do GTA 6 de óculos escuros, cavanhaque e jaqueta de couro, com a boca aberta de espanto, sentado dentro de um carro. Logo de Grand Theft Auto VI e o selo BGG à esquerda. Texto na arte: "DÊ TEMPO AO JOGO" e "BRUBAOGG".
+Thumb.png: Versão vertical com o mesmo personagem do GTA 6, de óculos e jaqueta de couro, espantado dentro do carro, com o logo de Grand Theft Auto VI e o selo BGG. Texto na arte: "DÊ TEMPO AO JOGO" e "BRUBAOGG".
+img-1_rockstargames.com.jpg: Arte oficial do Jason e da Lucia de GTA 6 lado a lado, de dia, com a orla de Vice City ao fundo. Sem texto na arte.
+img-2_rockstargames.com.jpg: Captura oficial de GTA 6: Jason e Lucia numa moto fugindo de uma viatura da polícia, com helicóptero e palmeiras ao fundo. Sem texto na arte.
+img-3_rockstargames.com.jpg: Captura oficial de GTA 6: Jason sentado numa moto esportiva verde, de regata, sob palmeiras e céu azul. Sem texto na arte.

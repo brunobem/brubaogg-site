@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: PS5 branco em pé com leitor de disco sobre fundo azul, com um disco quebrado em pedaços no chão ao lado. Logo da Sony e o selo BGG no alto. Texto na arte: "DATA MARCADA" e "BRUBAOGG".
+Thumb.png: Versão vertical com a lateral do PS5 branco à esquerda, fundo azul e um disco quebrado no chão, com o logo da Sony e o selo BGG. Texto na arte: "DATA MARCADA" e "BRUBAOGG".
+img-1_blog.playstation.com.png: Dois consoles PS5 em pé, lado a lado, cada um com um controle DualSense: à esquerda o modelo com leitor de disco e à direita o Digital Edition, sem leitor. Texto na arte: "PS5", "PlayStation 5" e "PlayStation 5 Digital Edition".
+img-2_blog.playstation.com.jpg: PS5 Pro branco em pé, com as três faixas pretas na lateral, e um controle DualSense ao lado, sobre fundo azul com raios de luz coloridos. Texto na arte: "PS5 Pro" e "Witness Play Unleashed".
+img-3_blog.playstation.com.jpg: Cinco consoles PS5 com tampas coloridas (vermelha, azul, roxa, rosa e preta), cada um com um controle da mesma cor, sobre um fundo de galáxia roxa e azul.

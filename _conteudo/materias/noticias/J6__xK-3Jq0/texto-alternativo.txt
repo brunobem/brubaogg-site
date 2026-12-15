@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Homem idoso de cabelo grisalho ralo, sério, sentado numa poltrona de couro num quarto de hospital, com soro ao lado. Selo BGG no alto. Texto na arte: "RESIDENT EVIL", "MORTO MESMO?" e "BRUBAOGG".
+Thumb.png: Versão vertical: o homem idoso de cabelo grisalho na poltrona de couro, com o tubo do soro ao lado, e o selo BGG. Texto na arte: "RESIDENT EVIL", "MORTO MESMO?" e "BRUBAOGG".
+img-1_steampowered.com.jpg: Arte oficial da Resident Evil Requiem Anniversary Edition no post da Capcom: jogo base, Anniversary Kit com a história adicional Echoes of Spencer e o Deluxe Kit. Texto na arte: "RESIDENT EVIL requiem", "Anniversary Edition", "Main Game", "Anniversary Kit", "Deluxe Kit".
+img-2_steampowered.com.jpg: Captura oficial de Resident Evil Requiem: um carro vermelho numa estrada de floresta nublada, passando por uma placa de boas-vindas a Raccoon City com o símbolo da Umbrella. Texto na arte: "COME TO ... CITY".
+img-3_steampowered.com.jpg: Captura oficial de Resident Evil Village: o Chris Redfield, de casaco longo escuro, em pé numa sala com luz azulada. Sem texto na arte.

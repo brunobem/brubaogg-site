@@ -1,0 +1,76 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-14",
+  "publicar_em": "2026-12-16T07:00:00-03:00",
+  "titulo": "Judas: o SOUL do The Game Awards era marketing do jogo",
+  "resumo": "A tecnologia que ia mudar o seu futuro era um comercial de Judas, do diretor de BioShock. O visual me deixou confuso e preciso ver a gameplay.",
+  "tags": [
+    "Judas",
+    "The Game Awards"
+  ],
+  "assunto": "the-game-awards-2026",
+  "spoiler": false,
+  "corpo": [
+    "O mistério do SOUL acabou, e a resposta é um videogame. A tecnologia que o Geoff Keighley prometeu para o The Game Awards 2026 era uma campanha de marketing de Judas, o novo jogo do Ken Levine, diretor do primeiro BioShock. No mesmo palco, em 10 de dezembro, vieram o trailer novo e a janela de lançamento: 2027.",
+    "Antes do evento, em 4 de dezembro, o Keighley postou que ia estrear ao vivo uma tecnologia que ia literalmente mudar o seu futuro. A imagem só trazia a palavra SOUL. As teorias foram de inteligência artificial a criptomoeda, e Judas já estava entre os palpites dos fãs. Na época, escrevi que ainda era cedo para julgar, porque ninguém sabia o que era.",
+    "Na hora, no meio do evento, apareceu uma moça falando de saúde e de um implante, com uma apresentação corporativa atrás. O implante abre um buraco na sua mão e passa a medir o seu corpo, com a promessa de prever cada batimento do coração e cada respiração. Ela representava a Cassandra Corp, uma empresa que só existe no jogo. Era um comercial de dentro do universo de Judas, encenado como se fosse um produto real.",
+    "Eu achei muito bom. O Keighley sempre traz um World Premiere, o melhor hype que dá para fazer, e esse entrou no meio do evento como se fosse anúncio de empresa de verdade. Teve quem torcesse o nariz: o site PlayFront chamou a tecnologia de puro truque de marketing e disse que as promessas dele precisam ser relativizadas.",
+    "Dentro do jogo, o SOUL tem função. É o implante que brilha na mão da protagonista, a Judas, guarda os dados do corpo dela e a traz de volta depois da morte. Ela está na Mayflower, uma nave do tamanho de uma cidade que leva o que restou da humanidade para Proxima Centauri. Três líderes disputam o rumo da nave, Tom, Nefertiti e Hope, e cada escolha muda quem confia na Judas e quem a quer morta.",
+    "A mecânica parece um BioShock da vida. É um jogo de tiro em primeira pessoa, com arma numa mão e poder na outra, e a estrutura é bem parecida. Não é por acaso: o Levine criou a série e também dirigiu o BioShock Infinite. Na mesma noite, aliás, a 2K anunciou o BioShock Memento Mori, que não tem participação anunciada dele.",
+    "Judas apareceu pela primeira vez no The Game Awards de 2022 e ganhou outro trailer em janeiro de 2024. A Take-Two, dona do estúdio Ghost Story Games, chegou a prever o lançamento até março de 2025, e a data passou. Agora o site oficial confirma 2027 para PS5, Xbox Series X|S e PC, sem mês, preço ou pré-venda. Será um jogo só para um jogador, sem modo online.",
+    "Para ser sincero, eu não consigo ter uma opinião 100%. O visual é bem diferente do de BioShock e me deixou meio confuso. Para mim, ele mistura um pouco de pixels com realismo e uma maluquice meio Alice no País das Maravilhas. Ainda não sei se gosto ou não. Preciso ver a gameplay para ter uma opinião."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "O comercial do implante"
+    },
+    {
+      "antes": 5,
+      "texto": "O que é Judas"
+    },
+    {
+      "antes": 7,
+      "texto": "Lançamento em 2027"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Flow Games",
+      "url": "https://flowgames.gg/judas-ganha-novo-trailer-e-janela-de-lancamento/"
+    },
+    {
+      "nome": "Judas (site oficial)",
+      "url": "https://judasthegame.com"
+    },
+    {
+      "nome": "Ghost Story Games no X",
+      "url": "https://x.com/GhostStoryGames/status/2131229263248478217"
+    },
+    {
+      "nome": "Output Lag",
+      "url": "https://outputlag.com/news/judas-is-coming-in-2027-on-ps5-xbox-and-pc-ken-levines-shooter-dated-at-the-game-awards-2026/"
+    },
+    {
+      "nome": "myVGBC",
+      "url": "https://myvgbc.com/2026/12/11/the-game-awards-2026-top-five/"
+    },
+    {
+      "nome": "PlayFront",
+      "url": "https://playfront.de/en/the-game-awards-2026-viel-nostalgie-fuer-2028-doch-keighleys-technik-hype-blieb-reine-show/"
+    },
+    {
+      "nome": "KeenGamer",
+      "url": "https://www.keengamer.com/articles/news/ken-levines-judas-returns-with-new-gameplay-trailer-launching-in-2027/"
+    },
+    {
+      "nome": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Judas_(video_game)"
+    },
+    {
+      "nome": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/14/judas-fresh-look-ken-levine-next-game/"
+    }
+  ]
+}

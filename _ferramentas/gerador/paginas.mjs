@@ -24,7 +24,7 @@ function colecao(ctx, id, lista, { gravar = true } = {}) {
 function modeloDeIcones(ctx, rotulos = null, id = 'busca-icones') {
   // os tipos de conteudo da Wiki ("Historia", "Personagem"...) usam o icone do livro
   const tipos = Object.values(WIKI.tipos).filter((n) => !rotulos || rotulos.includes(n)).map((n) => `<span data-cat="${esc(n)}">${ctx.icone('book-open')}</span>`);
-  return `<template id="${id}">${[...categorias.filter((c) => !rotulos || rotulos.includes(c.rotulo)).map((c) => `<span data-cat="${esc(c.rotulo)}">${ctx.icone(c.icone)}</span>`), ...tipos].join('')}</template>`;
+  return `<template id="${id}">${[...categorias.filter((c) => (rotulos ? rotulos.includes(c.rotulo) : !c.soComMateria || ctx.visiveis.has(c.pasta))).map((c) => `<span data-cat="${esc(c.rotulo)}">${ctx.icone(c.icone)}</span>`), ...tipos].join('')}</template>`;
 }
 
 // ---- Mini-busca de cada secao (Noticias, Reviews, Lancamentos e Wiki): campo de busca e, em Reviews e na Wiki, um menu lateral ----
@@ -140,6 +140,8 @@ ${estatico}
 }
 
 // as novidades do hub do GTA 6: a categoria gta6-novidades + materias de outras categorias com a tag "GTA 6", do mais novo para o mais velho
+// as da cobertura no topo da home: materia de opiniao com a tag GTA 6 fica so no bloco Opiniao (senao ele some da home, que nao repete materia)
+const coberturaDaHome = (ctx) => listaDoHub(ctx).filter(({ cat }) => cat?.pasta !== 'opiniao').slice(0, COBERTURA.qtd);
 function listaDoHub(ctx) {
   const dados = ctx.itensPorCategoria['gta6-novidades'];
   if (!dados) return [];
@@ -360,7 +362,7 @@ ${outras.map((o) => cartao(o, catDe.get(o), '../')).join('\n')}
       <p class="art-meta"><span class="tag"${ign}>${icone(cat.icone)} ${esc(m.rotulo ?? cat.rotulo)}</span>${leituraHtml(ctx, contarPalavras(m.resumo, m.corpo), ign)}</p>
       <h1 class="art-title">${esc(m.titulo)}</h1>
       ${tagsMostradas.length ? `<ul class="tag-list"${ign} aria-label="Tags">${linkDaWiki}${tagsMostradas.map((x) => temPaginaTag(x.slug) ? `<li><a${indexavel ? ` data-pagefind-filter="tag:${esc(x.nome)}"` : ''} href="../${tagPage(x.slug)}">${icone('tag')} ${esc(x.nome)}</a></li>` : `<li><span${indexavel ? ` data-pagefind-filter="tag:${esc(x.nome)}"` : ''}>${icone('tag')} ${esc(x.nome)}</span></li>`).join('')}</ul>` : ''}
-      ${m.spoiler ? `<p class="aviso-spoiler"${ign} role="note">${icone('triangle-alert')} <span><b>Contém spoilers.</b> Esta matéria revela partes da história.</span></p>` : ''}
+      ${cat.pasta === 'opiniao' ? `<p class="aviso-opiniao"${ign} role="note">${icone('quote')} <span><b>Opinião.</b> Este texto é a minha opinião sobre o assunto, não é uma notícia.</span></p>\n      ` : ''}${m.spoiler ? `<p class="aviso-spoiler"${ign} role="note">${icone('triangle-alert')} <span><b>Contém spoilers.</b> Esta matéria revela partes da história.</span></p>` : ''}
       ${dividido ? `<a class="ir-video"${ign} href="#video">&darr; Ir para o vídeo</a>` : ''}
       ${miolo}${blocoFecho ? `\n      ${blocoFecho}` : ''}
       ${autoriaHtml({ publicado: m.publicado, atualizado: m.atualizado, indexavel, ign })}
@@ -379,7 +381,7 @@ ${relacionadasHtml}
       const estruturados = indexavel ? [{
         '@context': 'https://schema.org',
         '@graph': [
-          { '@type': 'Article', '@id': `${url}#artigo`, headline: cortar(m.titulo, 110), description: m.resumo, image: [absoluta(miniaturaGrande(m.id))], datePublished: m.publicado, dateModified: m.publicado, inLanguage: 'pt-BR', mainEntityOfPage: url, articleSection: cat.rotulo, ...(m.tags.length ? { keywords: m.tags.map((x) => x.nome).join(', ') } : {}), isAccessibleForFree: true, author: AUTORA, publisher: EDITORA, ...(m.video ? { video: { '@id': `${url}#video` } } : {}), ...(m.fontes?.length ? { citation: m.fontes.map((f) => ({ '@type': 'CreativeWork', name: f.nome, url: f.url })) } : {}) },
+          { '@type': cat.tipoLd ?? 'Article', '@id': `${url}#artigo`, headline: cortar(m.titulo, 110), description: m.resumo, image: [absoluta(miniaturaGrande(m.id))], datePublished: m.publicado, dateModified: m.publicado, inLanguage: 'pt-BR', mainEntityOfPage: url, articleSection: cat.rotulo, ...(m.tags.length ? { keywords: m.tags.map((x) => x.nome).join(', ') } : {}), isAccessibleForFree: true, author: AUTORA, publisher: EDITORA, ...(m.video ? { video: { '@id': `${url}#video` } } : {}), ...(m.fontes?.length ? { citation: m.fontes.map((f) => ({ '@type': 'CreativeWork', name: f.nome, url: f.url })) } : {}) },
           ...(m.video ? [{ '@type': 'VideoObject', '@id': `${url}#video`, name: m.titulo, description: m.resumo || m.titulo, thumbnailUrl: [miniatura(m.id)], uploadDate: m.publicado, ...(duracaoIso(m.video) ? { duration: duracaoIso(m.video) } : {}), embedUrl: `https://www.youtube-nocookie.com/embed/${m.video}`, inLanguage: 'pt-BR', publisher: EDITORA }] : []),
           // review com nota: o Google pode mostrar as estrelas. O jogo avaliado e a primeira tag da materia (convencao: a tag do jogo vem primeiro)
           ...(typeof m.veredito?.nota === 'number' && m.tags[0] ? [{ '@type': 'Review', '@id': `${url}#review`, name: m.titulo, datePublished: m.publicado, inLanguage: 'pt-BR', author: AUTORA, publisher: EDITORA, reviewRating: { '@type': 'Rating', ratingValue: m.veredito.nota, bestRating: 10, worstRating: 0 }, itemReviewed: { '@type': 'VideoGame', name: m.tags[0].nome }, mainEntityOfPage: url }] : []),
@@ -844,7 +846,7 @@ export function coberturaHtml(ctx) {
   const { icone, cartao, modelo } = ctx;
   if (!COBERTURA.ativa) return '';
   const dados = ctx.itensPorCategoria[COBERTURA.categoria];
-  const novidades = dados ? listaDoHub(ctx).slice(0, COBERTURA.qtd) : [];
+  const novidades = dados ? coberturaDaHome(ctx) : [];
   const cards = novidades.map(({ m, cat }, i) => cartao(m, cat, '', i === 0 ? 'grande' : 'pequeno'));
   return `      <section class="cobertura" aria-labelledby="cobertura-titulo">
         <div class="feed-head">
@@ -1007,11 +1009,13 @@ export function feedHtml(ctx) {
     { cat: categorias[1], titulo: 'Últimos reviews', lado: 'esquerda', ads: 'apos-reviews' },
     { cat: categorias[2], titulo: 'Lançamentos', lado: 'direita', ads: 'apos-lancamentos' },
   ];
-  const wiki = wikiBlocoHtml(ctx, 'esquerda'); // a Wiki fecha o feed, depois dos lancamentos
+  const temOpiniao = ctx.visiveis.has('opiniao'); // o bloco (e o espaco de ADS dele) so existe com materia de opiniao
+  if (temOpiniao) secoes.push({ cat: categorias.find((c) => c.pasta === 'opiniao'), titulo: 'Opinião', lado: 'esquerda', ads: 'apos-opiniao' });
+  const wiki = wikiBlocoHtml(ctx, temOpiniao ? 'direita' : 'esquerda'); // a Wiki fecha o feed, depois dos lancamentos (e da opiniao)
   // categorias que dizem `tambemEm` (config.mjs: tudo de GTA 6 tambem e noticia) entram no bloco da categoria de destino, com o rotulo da origem; o que a cobertura do topo da home
   // ja mostra nao se repete aqui (cada materia aparece uma vez so na home, no bloco em que o leitor a encontra primeiro)
   const catDoItem = new Map(Object.values(ctx.itensPorCategoria).flatMap(({ cat, itens }) => itens.map((m) => [m.id, cat])));
-  const naCobertura = new Set(COBERTURA.ativa && ctx.itensPorCategoria[COBERTURA.categoria] ? listaDoHub(ctx).slice(0, COBERTURA.qtd).map(({ m }) => ctx.publicadas.get(m.id) ?? m) : []); // itens (nao ids): uma pagina de assunto cobre varios videos
+  const naCobertura = new Set(COBERTURA.ativa && ctx.itensPorCategoria[COBERTURA.categoria] ? coberturaDaHome(ctx).map(({ m }) => ctx.publicadas.get(m.id) ?? m) : []); // itens (nao ids): uma pagina de assunto cobre varios videos
   return secoes.map(({ cat, titulo, lado, ads }) => {
     // vale para as da propria categoria tambem: a cobertura pega noticia de outra pasta que tem a tag GTA 6
     const candidatas = [...videosDe(cat), ...categorias.filter((c) => c.tambemEm === cat.pasta).flatMap((c) => videosDe(c))].filter((v) => !naCobertura.has(ctx.publicadas.get(v.id)));
@@ -1112,7 +1116,7 @@ export function dadosDeColecao(ctx, { caminho, nome, descricao, migalhas, sobre 
 // ---- paginas da Wiki: wiki/<jogo>.html, uma por jogo de WIKI.jogos (o GTA 6 tem a propria, gta6.html) ----
 // E a pagina que responde a "wiki <jogo>" no Google: o nome do jogo e a palavra wiki no titulo, texto proprio, o indice jogo a jogo da serie (historia, review e
 // noticias de cada um) e, separados, as historias, os reviews e as noticias da franquia inteira. Ligada a partir de wiki.html, da pagina da tag e de cada materia do jogo.
-const ROTULO_NA_WIKI = { series: 'História', reviews: 'Review', noticias: 'Notícia', lancamentos: 'Lançamento', 'gta6-novidades': 'Notícia' };
+const ROTULO_NA_WIKI = { series: 'História', reviews: 'Review', noticias: 'Notícia', lancamentos: 'Lançamento', opiniao: 'Opinião', 'gta6-novidades': 'Notícia' };
 const QTD_BLOCO_DA_WIKI = 5; // cartoes por bloco: 1 grande + 4 pequenos, como na home
 export function construirWiki(ctx) {
   const { icone, cartao, pagina, escrever, temPaginaTag, tagPage, indice } = ctx;
@@ -1150,8 +1154,9 @@ export function construirWiki(ctx) {
     const semNome = (t, nome) => { const r = t.replace(new RegExp(`^${nome.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*[:\\-–—]\\s*`, 'i'), ''); return r === t ? t : r.charAt(0).toUpperCase() + r.slice(1); };
     const linhas = jogosDaSerieDoJogo.filter((g) => g.itens.length).map((g) => {
       const item = ({ m, cat }, rotulo = ROTULO_NA_WIKI[cat.pasta] ?? cat.rotulo) => `            <li><span class="wiki-rot">${rotulo}</span> <a href="../${urlDe(`${cat.pasta}/${m.slug}.html`)}">${esc(semNome(m.titulo, g.nome))}</a></li>`;
-      const proprios = g.itens.filter((x) => x.cat.pasta === 'series' || x.cat.pasta === 'reviews');
-      const outros = g.itens.filter((x) => x.cat.pasta !== 'series' && x.cat.pasta !== 'reviews');
+      const temProprio = (x) => x.cat.pasta === 'series' || x.cat.pasta === 'reviews' || x.cat.pasta === 'opiniao';
+      const proprios = g.itens.filter(temProprio);
+      const outros = g.itens.filter((x) => !temProprio(x));
       const itens = [...proprios.map((x) => item(x)), ...(outros.length === 1 ? [item(outros[0])] : outros.length > 1 ? [`            <li><span class="wiki-rot">Notícias</span> <a href="../${tagPage(g.slug)}">${outros.length} matérias</a></li>`] : [])];
       return `        <li class="wiki-jogo">
           <h3 class="wiki-jogo-nome">${temPaginaTag(g.slug) ? `<a href="../${tagPage(g.slug)}">${esc(g.nome)}</a>` : esc(g.nome)}</h3>
@@ -1177,6 +1182,7 @@ ${linhas.join('\n')}
       { pasta: 'reviews', titulo: `Reviews de ${j.nome}`, id: 'reviews', lado: 'direita' },
       { pasta: 'noticias', titulo: `Notícias de ${j.nome}`, id: 'noticias', lado: 'esquerda' },
       { pasta: 'lancamentos', titulo: `Lançamentos de ${j.nome}`, id: 'lancamentos', lado: 'direita' },
+      { pasta: 'opiniao', titulo: `Opinião sobre ${j.nome}`, id: 'opiniao', lado: 'esquerda' },
     ];
     const secoes = BLOCOS.map((b) => {
       const itens = da(b.pasta).slice(0, QTD_BLOCO_DA_WIKI);
@@ -1198,7 +1204,7 @@ ${blocoHtml(cards, b.lado)}
         <a class="back" href="../wiki.html">&larr; Wiki</a>
         <h1>${icone('book-open')} ${esc(j.nome)}</h1>
         <p class="lead">${esc(desc)}</p>
-        <p class="tag-count">${todos.length} ${todos.length === 1 ? 'conteúdo' : 'conteúdos'}${nTipo('series', 'história', 'histórias')}${nTipo('reviews', 'review', 'reviews')}${nTipo('noticias', 'notícia', 'notícias')}${temPaginaTag(j.tag) ? ` &middot; <a href="../${tagPage(j.tag)}">todas as matérias de ${esc(j.nome)}</a>` : ''}</p>
+        <p class="tag-count">${todos.length} ${todos.length === 1 ? 'conteúdo' : 'conteúdos'}${nTipo('series', 'história', 'histórias')}${nTipo('reviews', 'review', 'reviews')}${nTipo('noticias', 'notícia', 'notícias')}${nTipo('opiniao', 'artigo de opinião', 'artigos de opinião')}${temPaginaTag(j.tag) ? ` &middot; <a href="../${tagPage(j.tag)}">todas as matérias de ${esc(j.nome)}</a>` : ''}</p>
       </section>
 ${secaoJogos}${secoes}
     </main>`;
@@ -1233,7 +1239,7 @@ export function construirArquivo(ctx) {
   // pagina com todos os meses, agrupados por ano
   const anos = [...new Set(meses.map((k) => k.slice(0, 4)))];
   escrever('arquivo.html', pagina({
-    base: '', titulo: 'Arquivo de matérias | BRUBAOGG', descricao: `Todas as ${todas.length} matérias do BRUBAOGG, mês a mês: notícias, reviews e lançamentos de games.`, og: null, caminho: 'arquivo.html', noindex: 'follow',
+    base: '', titulo: 'Arquivo de matérias | BRUBAOGG', descricao: `Todas as ${todas.length} matérias do BRUBAOGG, mês a mês: notícias, reviews${todas.some((x) => x.cat.pasta === 'opiniao') ? ', opinião' : ''} e lançamentos de games.`, og: null, caminho: 'arquivo.html', noindex: 'follow',
     estruturados: [{ '@context': 'https://schema.org', '@graph': [ctx.trilha([inicio, { nome: 'Arquivo' }])] }],
     corpo: `    <main>
       <section class="cat-hero">
@@ -1253,7 +1259,7 @@ ${meses.filter((k) => k.startsWith(ano)).map((k) => `        <li><a href="${urlD
     const grupos = categorias.map((cat) => ({ cat, itens: doMes.filter((x) => x.cat === cat) })).filter((g) => g.itens.length);
     const mais_velho = meses[i + 1], mais_novo = meses[i - 1];
     escrever(`arquivo/${k}.html`, pagina({
-      base: '../', titulo: `Matérias de ${nome} | BRUBAOGG`, descricao: `${doMes.length} ${doMes.length === 1 ? 'matéria publicada' : 'matérias publicadas'} em ${nome}: notícias, reviews e lançamentos de games no BRUBAOGG.`, og: null, caminho: `arquivo/${k}.html`, noindex: 'follow',
+      base: '../', titulo: `Matérias de ${nome} | BRUBAOGG`, descricao: `${doMes.length} ${doMes.length === 1 ? 'matéria publicada' : 'matérias publicadas'} em ${nome}: notícias, reviews${doMes.some((x) => x.cat.pasta === 'opiniao') ? ', opinião' : ''} e lançamentos de games no BRUBAOGG.`, og: null, caminho: `arquivo/${k}.html`, noindex: 'follow',
       estruturados: [{ '@context': 'https://schema.org', '@graph': [ctx.trilha([inicio, { nome: 'Arquivo', url: `${DOMINIO}/arquivo.html` }, { nome }])] }],
       corpo: `    <main>
       <a class="back" href="../arquivo.html">&larr; Arquivo</a>
@@ -1315,8 +1321,8 @@ export function construirFixas(ctx) {
   colecao(ctx, 'hub-gta6', listaDoHub(ctx).slice(1));
 
   // pagina de resultados da busca
-  const abas = ['noticias', 'reviews', 'lancamentos'].filter((a) => ctx.visiveis.has(a));
-  const nomeAba = { noticias: 'Notícias', reviews: 'Reviews', lancamentos: 'Lançamentos' };
+  const abas = ['noticias', 'reviews', 'lancamentos', 'opiniao'].filter((a) => ctx.visiveis.has(a));
+  const nomeAba = { noticias: 'Notícias', reviews: 'Reviews', lancamentos: 'Lançamentos', opiniao: 'Opinião' };
   const semJs = `${abas.map((a) => `<a href="${a}.html">${nomeAba[a]}</a>`).join(', ')}${ctx.temTags ? `${abas.length ? ' ou ' : ''}<a href="tags.html">as tags</a>` : ''}`;
   escrever('busca.html', pagina({
     base: '', titulo: 'Busca | BRUBAOGG', descricao: 'Busque no site do BRUBAOGG por jogo, notícia, review ou lançamento.', og: null, noindex: true,

@@ -1,0 +1,68 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-14",
+  "publicar_em": "2026-12-15T07:00:00-03:00",
+  "titulo": "Deadlock: evento de Natal dá carvão a quem foi malcriado",
+  "resumo": "No Natal de Deadlock, o presente é só para quem se comportou. Para mim, é um jeito divertido de punir quem vive xingando nas partidas.",
+  "tags": [
+    "Deadlock"
+  ],
+  "assunto": "deadlock-natal-2026",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Steam (post da Valve)",
+      "url": "https://store.steampowered.com/news/app/1422450/view/708916870625886389"
+    },
+    {
+      "nome": "Steam (página do jogo)",
+      "url": "https://store.steampowered.com/app/1422450/"
+    },
+    {
+      "nome": "Steam Dashboard",
+      "url": "https://steamdb.com/en/deadlock/winter-event-2026"
+    },
+    {
+      "nome": "Power Up Gaming",
+      "url": "https://powerupgaming.co.uk/2026/12/10/deadlocks-winter-2026-update-is-here/"
+    },
+    {
+      "nome": "Happy Gamer",
+      "url": "https://happygamer.com/deadlock-winter-event-santa-trinkets-december-25-195291/"
+    },
+    {
+      "nome": "Gamizm",
+      "url": "https://gamizm.com/en/deadlocks-holiday-twist-coal-instead-of-gifts-for-bad-behavior"
+    },
+    {
+      "nome": "GamingOnLinux",
+      "url": "https://gamingonlinux.com/2023/12/valve-hands-out-lumps-of-coal-to-naughty-dota-2-players"
+    }
+  ],
+  "corpo": [
+    "Quem foi malcriado em Deadlock vai ganhar carvão no Natal. O jogo de tiro em equipe da Valve, que nem foi lançado ainda, começou o evento de fim de ano em 10 de dezembro de 2026, e ele vai até 12 de janeiro de 2027. A Valve avisou que os presentes do Papai Noel só vão para quem está na lista dos bonzinhos. Se você vive xingando, cuidado com o que o bom velhinho vai trazer.",
+    "Funciona assim: vencer partidas durante o evento dá progresso para até três enfeites, que ficam no Hideout, o esconderijo do jogador. Eles servem para decorar o lugar depois que o evento acabar. No anúncio, a Valve não descreve como é cada um.",
+    "Também não diz quantas vitórias são necessárias. Os números vêm dos arquivos do jogo, lidos pelo Steam Dashboard, um site independente: 5 vitórias para o presente pequeno, 15 para o médio e 35 para o grande. No modo Street Brawl, cada vitória vale metade, então a conta dobra. Vale vencer com qualquer herói, o que facilita em relação ao evento de 2025, que pedia vitória com cada um.",
+    "Os presentes só abrem em 25 de dezembro, e a Valve brinca que não vale espiar antes. Pelos mesmos arquivos, a abertura é às 11h no horário de Brasília. Quem teve mau comportamento fica só com o carvão. Imagina ganhar todas as partidas e receber essa surpresa do velhinho.",
+    "A Valve não explicou como decide quem é malcriado. Nos arquivos, o jogo conta os casos de mau comportamento da conta e confere esse número a cada vitória e de novo antes de abrir os presentes, mas não define o que entra na conta. Já a Power Up Gaming relata que jogadores com várias advertências na conta neste ano não conseguiram liberar o evento.",
+    "O carvão, pelo que se sabe, é simbólico. É uma tela com a imagem dele e o aviso de que a conta não pode ganhar presentes de fim de ano por mau comportamento. A mesma tela, ainda segundo os arquivos, diz que mais de 99,5% das contas estão na lista dos bonzinhos. Ou seja, o carvão é para menos de 1 em cada 200.",
+    "A Valve já tinha usado essa piada, e com mais peso. Em dezembro de 2023, o carvão do Dota 2 veio junto com o banimento de dezenas de milhares de contas, por toxicidade e por smurf, que é usar conta secundária para enfrentar gente mais fraca. Dessa vez, não encontrei nenhuma menção a ban: quem está na lista ruim só perde o presente.",
+    "O evento também mudou o mapa. Manhattan ganhou neve e enfeites, com uma árvore no Financial District e uma pista de patinação, e o esconderijo tem lareira. Para jogar, ainda é preciso convite: Deadlock segue em desenvolvimento inicial, sem data de lançamento, e o acesso vem de amigos que já participam do teste.",
+    "Para mim, é um jeito interessante e divertido de punir quem fica xingando os amiguinhos. Só que, até agora, a Valve não contou o que leva alguém para a lista ruim."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Como ganhar os presentes"
+    },
+    {
+      "antes": 5,
+      "texto": "Quem fica com o carvão"
+    },
+    {
+      "antes": 7,
+      "texto": "A diferença para o Dota 2"
+    }
+  ]
+}

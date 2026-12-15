@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Rose e Cody como bonecos, de mãos dadas com um elefante de pelúcia de coroa dourada, correndo assustados por uma sala escura, com uma peteca no chão. Logo de It Takes Another Two e o selo BGG à esquerda. Texto na arte: "VEM AÍ SEQUÊNCIA" e "BRUBAOGG".
+Thumb.png: Versão vertical com o elefante de pelúcia de coroa dourada ao lado do Cody, em forma de boneco, e o logo de It Takes Another Two e o selo BGG no alto. Texto na arte: "VEM AÍ SEQUÊNCIA" e "BRUBAOGG".
+img-1_steampowered.com.jpg: Cody e Rose, bonecos de It Takes Another Two, lado a lado e olhando para cima, numa cena escura. Sem texto na arte.
+img-2_steampowered.com.jpg: Cody e May correndo juntos por um cenário de galhos e tijolos coloridos em It Takes Two. Sem texto na arte.
+img-3_steampowered.com.jpg: O elefante de pelúcia de coroa dourada parado numa porta iluminada, em It Takes Another Two. Sem texto na arte.

@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando as imagens forem gravadas (o nome exato do arquivo).
+
+Card.png: Praça de Nova York à noite em Deadlock, com uma grande árvore de Natal iluminada e uma estátua sentada usando gorro de Papai Noel. Logo de Deadlock e o selo BGG no alto. Texto na arte: "SÓ PARA BONZINHOS" e "BRUBAOGG".
+Thumb.png: Versão vertical da árvore de Natal iluminada ao lado da estátua com gorro de Papai Noel, com o logo de Deadlock e o selo BGG. Texto na arte: "SÓ PARA BONZINHOS" e "BRUBAOGG".
+img-1_steampowered.com.png: Praça de Nova York coberta de neve em Deadlock, com uma grande árvore de Natal iluminada e uma estátua sentada. Imagem do post oficial do evento de Natal. Sem texto na arte.
+img-2_steampowered.com.png: Presentes embaixo da árvore de Natal em Deadlock, com uma bota suja ao lado. Textos na arte: "NICE" (verde) e "NAUGHTY!" (vermelho), imagem do post oficial.
+img-3_steampowered.com.png: Barraca de madeira decorada para o Natal sob um arco de tijolos, com neve no chão, em Deadlock. Imagem do post oficial. Sem texto na arte.

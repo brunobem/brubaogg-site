@@ -8,7 +8,7 @@ import { achado, aprovada, materias, raiz } from './lib.mjs';
 import { arquivoDaMateria } from '../../gerador/pastas.mjs';
 
 const T = 'fluxo';
-const CATS = ['noticias', 'reviews', 'lancamentos', 'gta6-novidades'];
+const CATS = ['noticias', 'reviews', 'lancamentos', 'opiniao', 'gta6-novidades'];
 
 const copiar = () => {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'brubaogg-fluxo-'));

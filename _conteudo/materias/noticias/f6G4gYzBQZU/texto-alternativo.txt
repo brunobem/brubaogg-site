@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando as imagens forem gravadas (o nome exato do arquivo).
+
+Card.png: Dois sobreviventes em cima de um carro enfrentam zumbis com armas brancas, em uma Seul destruída sob céu laranja. Logo de Nakwon: Last Paradise e o selo BGG no alto. Texto na arte: "NOITE EM SEUL" e "BRUBAOGG".
+Thumb.png: Versão vertical dos dois sobreviventes em cima de um carro, um deles com machado e escudo, sob céu laranja, com o logo de Nakwon: Last Paradise e o selo BGG. Texto na arte: "NOITE EM SEUL" e "BRUBAOGG".
+img-1_steampowered.com.jpg: Uma rua destruída de Seul à noite, com carros abandonados e zumbis vindo na direção do sobrevivente, em captura oficial de Nakwon: Last Paradise. Sem texto na arte.
+img-2_steampowered.com.jpg: Sobrevivente com escudo e arma branca em combate corpo a corpo em uma rua de Seul, em captura oficial de Nakwon: Last Paradise. Sem texto na arte.
+img-3_steampowered.com.jpg: Interior de um abrigo mobiliado com poltrona, estante e violão, e uma sobrevivente de mochila, em captura oficial de Nakwon: Last Paradise. Texto na arte: itens do HUD do jogo (hora 18:00, atividades da tarde e menus).

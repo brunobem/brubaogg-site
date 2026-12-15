@@ -7,7 +7,7 @@ import { spawnSync } from 'node:child_process';
 import { achado, aprovada, materias, raiz } from './lib.mjs';
 
 const T = 'fuzz';
-const CATS = ['noticias', 'reviews', 'lancamentos', 'gta6-novidades'];
+const CATS = ['noticias', 'reviews', 'lancamentos', 'opiniao', 'gta6-novidades'];
 
 function copiar() {
   const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'brubaogg-fuzz-'));

@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Travis Fimmel como Ragnar, na série Vikings, com a cabeça raspada dos lados, barba e olhos azuis, apoiado em um tronco de madeira. Logo do The Witcher IV e o selo BGG no alto. Texto na arte: "DE VIKING A BRUXO" e "BRUBAOGG".
+Thumb.png: Versão vertical com o rosto de Travis Fimmel como Ragnar em close, com o logo do The Witcher IV e o selo BGG por cima. Texto na arte: "DE VIKING A BRUXO" e "BRUBAOGG".
+img-1_thewitcher.com.png: Zayin (Travis Fimmel), bruxo do Grifo, em close, com barba, cicatriz no rosto e armadura pesada com espinhos. Texto na arte: logo The Witcher IV no canto inferior esquerdo.
+img-2_thewitcher.com.png: O rei Tankred Thyssen de Kovir (Matthew Lewis), de coroa e casaco vermelho e dourado, em um salão iluminado por velas. Texto na arte: logo The Witcher IV.
+img-3_thewitcher.com.png: Ciri em combate contra uma criatura alada (mantícora) sobre rochas, sob um céu roxo. Texto na arte: logo The Witcher IV no canto inferior esquerdo.

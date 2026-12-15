@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Mãos segurando um controle DualShock 4 branco do PlayStation, com a luz azul acesa, sobre um fundo azul com quadradinhos em grade. Logo da Sony e o selo BGG no alto. Texto na arte: "SEU ANO EM 2026" e "BRUBAOGG".
+Thumb.png: Close vertical de uma mão no controle DualShock 4 branco, com os botões triângulo, círculo, quadrado e X à mostra, o logo da Sony e o selo BGG. Texto na arte: "SEU ANO EM 2026" e "BRUBAOGG".
+img-1_blog.playstation.com.jpg: Arte oficial da Retrospectiva PlayStation 2026: triângulo com um gato branco, círculo com um controle DualSense, X com uma moeda e quadrado com um peixe dourado, em fundo preto com faixas coloridas. Texto na arte: "2026 Wrap-Up".
+img-2_blog.playstation.com.jpg: Três controles DualSense, um azul, um rosa e um roxo, sobre um fundo de galáxia roxa.
+img-3_blog.playstation.com.jpg: Controle DualSense, headset Pulse 3D e console PS5 com estampa camuflada cinza, sobre fundo escuro com o mesmo desenho.

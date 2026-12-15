@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Nove tiras verticais lado a lado, uma para cada episódio de Resident Evil Fragments, cada uma num estilo de animação: homem de óculos, anime, boneco de rosto enrugado, máscara vermelha, menina com urso de pelúcia e uma mulher de chapéu e batom vermelho. No alto, o selo BGG. Texto na arte: "RESIDENT EVIL fragments", "CADA UMA UM TRAÇO" e "BRUBAOGG".
+Thumb.png: Versão vertical com três tiras de Resident Evil Fragments: um personagem de máscara vermelha, uma menina de cabelo verde com urso de pelúcia e uma mulher de chapéu e batom vermelho. Selo BGG no alto. Texto na arte: "RESIDENT EVIL fragments", "CADA UMA UM TRAÇO" e "BRUBAOGG".
+img-1_steampowered.com.jpg: Arte oficial de divulgação da série: tiras verticais com os personagens dos nove episódios, cada uma num estilo de animação, e o logo no centro. Texto na arte: "RESIDENT EVIL fragments".
+img-2_steampowered.com.jpg: Captura oficial de Resident Evil Village: a Lady Dimitrescu, mulher alta de vestido claro e chapéu largo, de pé num salão dourado, cercada por três figuras de preto. Sem texto na arte.
+img-3_steampowered.com.jpg: Captura oficial de Resident Evil 5: a Sheva Alomar, de colete e cabelo preso, segurando um rifle num cenário africano de telhados de chapa. Sem texto na arte.

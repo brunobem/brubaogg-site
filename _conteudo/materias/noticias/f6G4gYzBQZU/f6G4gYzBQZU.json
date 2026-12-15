@@ -1,0 +1,70 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-14",
+  "publicar_em": "2026-12-16T15:00:00-03:00",
+  "titulo": "Nakwon: Last Paradise terá beta na Steam em março de 2027",
+  "resumo": "Nakwon leva o extraction para uma Seul cheia de zumbis e quase sem arma de fogo. Foi o que mais me chamou a atenção no The Game Awards.",
+  "tags": [
+    "Nakwon: Last Paradise",
+    "ARC Raiders",
+    "The Game Awards"
+  ],
+  "assunto": "nakwon-last-paradise",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Steam (página do jogo)",
+      "url": "https://store.steampowered.com/app/2582960/"
+    },
+    {
+      "nome": "Steam (post do beta)",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137117270"
+    },
+    {
+      "nome": "Steam (perguntas de novembro)",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1850460852997727"
+    },
+    {
+      "nome": "Playday",
+      "url": "https://playday.one/2026/12/04/nakwon-last-paradise-gets-tga-teaser-embark-studios-co-developing/"
+    },
+    {
+      "nome": "Inven Global",
+      "url": "https://www.invenglobal.com/articles/29454/orders-obedience-order-nakwon-test-schedule-to-be-revealed-at-tga-2026"
+    },
+    {
+      "nome": "Insider Gaming",
+      "url": "https://insider-gaming.com/nakwon-last-paradise-planned-for-2027-release-window/"
+    },
+    {
+      "nome": "Wccftech",
+      "url": "https://wccftech.com/nakwon-last-paradise-is-a-zombie-stealth-extraction-game-from-dave-the-divers-devs-playtest-due-next-week/"
+    }
+  ],
+  "corpo": [
+    "O que mais me chamou a atenção no The Game Awards 2026 foi Nakwon: Last Paradise. Teve muito trailer hypado na noite de 10 de dezembro, mas eu gostei muito do que vi ali, talvez pelo estilo: você está dentro de Seul, no meio dos zumbis. O jogo, da Nexon, terá um beta na Steam de 10 a 14 de março de 2027, e eu já me inscrevi.",
+    "Para participar, é só pedir acesso na página do jogo na Steam. Quem se inscreve ganha cinco itens dentro do jogo, e quem jogou os testes anteriores entra sem se inscrever de novo. A Nexon não chama o beta de aberto, e não está claro se todo inscrito entra. As datas seguem o horário do Pacífico, e a hora de cada dia ainda será anunciada.",
+    "A história se passa depois de um surto de zumbis. O último lugar habitável de Seul é a ilha de Yeouido, no rio Han, onde fica o seu abrigo. De dia, você cuida dele. À noite, sai pela cidade infectada, pega as coisas de que precisa e tenta voltar vivo com elas. É a base de um extraction.",
+    "A diferença está no combate, porque quase não tem arma de fogo. Se você disparar, o barulho atrai as hordas, e por isso o forte é arma branca e furtividade, com objetos do dia a dia virando arma. Em novembro, o estúdio explicou que as armas de fogo vão ser raras e confiscadas no fim de cada expedição. Nas partidas com outros jogadores, só aparecem as improvisadas.",
+    "E o perigo não é só zumbi. Nakwon é PvPvE: você enfrenta os infectados e os outros jogadores na mesma partida. Para quem prefere jogar sem essa pressão, a Nexon também promete um modo PvE separado, pensado como uma experiência própria, e não só como tutorial.",
+    "O último jogo que fez muito sucesso mais ou menos nesse estilo foi ARC Raiders, e a ligação vai além da comparação. A Embark Studios, criadora dele, também é da Nexon e está ajudando no desenvolvimento de Nakwon. Segundo a empresa, as equipes trocam experiência em design e engenharia. A semelhança está no formato de entrar, pegar os itens e sair vivo, já que ARC Raiders é um jogo de tiro.",
+    "O trailer do The Game Awards é novo, mas o jogo não é estreante. Nakwon apareceu em novembro de 2023, com um primeiro teste na Steam, e teve um alpha fechado em março de 2026, que passou de 37 mil jogadores ao mesmo tempo, segundo a Insider Gaming.",
+    "O lançamento está previsto para 2027, sem dia e sem preço, e por enquanto só para PC. A Steam pede no mínimo uma RTX 3060 ou RX 6600 e 16 GB de memória. O jogo terá textos em português do Brasil, com vozes só em coreano.",
+    "Eu gostei muito da ideia de um extraction em Seul, com zumbi e muito mais arma branca do que tiro. Dependendo do que fizerem com ela, eu estou preparado para jogar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "Como é a noite em Seul"
+    },
+    {
+      "antes": 6,
+      "texto": "A ajuda do estúdio de ARC Raiders"
+    },
+    {
+      "antes": 8,
+      "texto": "Lançamento, PC e idioma"
+    }
+  ]
+}

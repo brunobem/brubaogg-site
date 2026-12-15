@@ -125,7 +125,7 @@ export default async function () {
   const indexaveis = paginas.filter(({ bruto }) => !/<meta[^>]+name=["']robots["'][^>]+noindex/i.test(limparHtml(bruto)));
   // paginas que o Google SEGUE (indexaveis + "noindex, follow", como tags curtas e /arquivo): entram na conta de caminho de links, mesmo fora do sitemap
   const navegaveis = paginas.filter(({ bruto }) => !/<meta[^>]+name=["']robots["'][^>]+noindex(?!,\s*follow)/i.test(limparHtml(bruto)));
-  const ehMateria = (rel) => /^(noticias|reviews|lancamentos|gta6-novidades|series)\//.test(rel);
+  const ehMateria = (rel) => /^(noticias|reviews|lancamentos|opiniao|gta6-novidades|series)\//.test(rel);
   const registro = existe('_conteudo/enderecos.json') ? JSON.parse(ler('_conteudo/enderecos.json')) : {};
   const datasDoSitemap = existe('_conteudo/lastmod.json') ? JSON.parse(ler('_conteudo/lastmod.json')) : null;
   const soTexto = new Set(conteudosDaWiki().filter((w) => w.dados && w.dados.video == null && registro[w.id]).map((w) => `${registro[w.id].categoria}/${registro[w.id].slug}.html`)); // paginas da Wiki que nao tem video
@@ -139,7 +139,7 @@ export default async function () {
     let grafo = [];
     try { grafo = blocos.flatMap((b) => JSON.parse(b[1])['@graph'] ?? []); } catch (e) { a.push(achado('alto', T, `JSON-LD invalido: ${e.message}`, rel)); continue; }
     const tipo = (t) => grafo.find((x) => x['@type'] === t);
-    const art = tipo('Article'), vid = tipo('VideoObject'), trilha = tipo('BreadcrumbList');
+    const art = tipo(rel.startsWith('opiniao/') ? 'OpinionNewsArticle' : 'Article'), vid = tipo('VideoObject'), trilha = tipo('BreadcrumbList');
     const falta = (obj, campos, nome) => { for (const c of campos) if (obj[c] == null || obj[c] === '') a.push(achado('alto', T, `${nome} sem "${c}"`, rel)); };
     if (!art) a.push(achado('alto', T, 'sem Article nos dados estruturados', rel)); else {
       falta(art, ['headline', 'description', 'image', 'datePublished', 'author', 'publisher', 'mainEntityOfPage'], 'Article');

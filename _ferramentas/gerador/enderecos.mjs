@@ -75,7 +75,12 @@ export function novoEndereco({ id, m, rel, registro, feed, doDisco = null }) {
   let categoria = noFeed ? categorias.find((c) => c.playlist === noFeed.playlist)?.pasta : undefined;
   let publicado = noFeed?.published;
   const avisos = [];
-  if (categoria) { // video no feed: categoria e data vem do YouTube
+  const doArquivo = categorias.find((c) => c.peloArquivo && c.pasta === m.categoria); // ex.: opiniao, mesmo com o video numa playlist de outra categoria
+  if (doArquivo) {
+    categoria = doArquivo.pasta;
+    publicado ??= (m.publicar_em != null ? instanteDePublicacao(m) : dataDePublicacao(m.publicado))?.toISOString().replace('.000Z', 'Z');
+    if (!publicado) throw new ErroDeDados(`${rel}: esse video nao esta entre os 15 mais recentes de nenhuma playlist, entao o arquivo precisa de "publicado" (AAAA-MM-DD).`);
+  } else if (categoria) { // video no feed: categoria e data vem do YouTube
     if (m.categoria != null && m.categoria !== categoria) avisos.push(`${rel}: "categoria" (${m.categoria}) discorda da playlist do YouTube (${categoria}); vale a da playlist`);
   } else { // video antigo (fora dos 15 mais recentes): o arquivo informa
     const cat = categorias.find((c) => c.pasta === m.categoria);

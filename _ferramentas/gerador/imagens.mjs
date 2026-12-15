@@ -32,11 +32,11 @@ export const registroPeloGit = () => process.env.IMAGENS_DO_REGISTRO === '1' || 
 /** as imagens que ja estao no R2 (lista de chaves "m/<id>/<nome>-<largura>.webp", gravada pelo enviar-imagens.mjs) */
 export function lerEnviadas(site) { try { return new Set(JSON.parse(fs.readFileSync(path.join(site, ARQUIVO_DE_ENVIADAS), 'utf8'))); } catch { return new Set(); } }
 // Em geral a imagem de numero N aparece depois do paragrafo N (noticia curta, lancamento e wiki; no lancamento cada paragrafo e um jogo).
-// REVIEW (sempre) e NOTICIA LONGA, com 450 palavras ou mais no "corpo" (07/12/2026), nao usam o numero: a 1a imagem fica depois do paragrafo 1 e as outras se espalham em
+// REVIEW e OPINIAO (sempre) e NOTICIA LONGA, com 450 palavras ou mais no "corpo" (07/12/2026), nao usam o numero: a 1a imagem fica depois do paragrafo 1 e as outras se espalham em
 // partes iguais pelo resto do texto (a k-esima de K, contando de 0, depois do paragrafo 1 + arredondado(k x (P-1) / K), com P paragrafos). Assim nenhuma cai depois do
 // ultimo nem duas ficam seguidas, a nao ser que haja tantas imagens quanto paragrafos.
 export const PALAVRAS_DA_NOTICIA_LONGA = 450;
-const espalha = (tipo, corpo) => tipo === 'reviews' || (tipo === 'noticias' && corpo.join(' ').split(/\s+/).filter(Boolean).length >= PALAVRAS_DA_NOTICIA_LONGA);
+const espalha = (tipo, corpo) => tipo === 'reviews' || tipo === 'opiniao' || (tipo === 'noticias' && corpo.join(' ').split(/\s+/).filter(Boolean).length >= PALAVRAS_DA_NOTICIA_LONGA);
 /** Depois de qual paragrafo (1 a P) entra cada imagem. `numeros` = os N dos arquivos img-N, em ordem; devolve uma lista do mesmo tamanho. */
 export function posicoesDasImagens(tipo, corpo, numeros) {
   const P = corpo.length, K = numeros.length;

@@ -1,0 +1,80 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-14",
+  "titulo": "Atomic Heart: The CUBE, o MMO que gira como cubo mágico",
+  "resumo": "O mundo de Atomic Heart: The CUBE gira com você dentro. Fui atrás de como isso funciona online e, para mim, ficou mais ou menos claro.",
+  "tags": [
+    "Atomic Heart: The CUBE",
+    "The Game Awards"
+  ],
+  "assunto": "atomic-heart-the-cube",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Mundfish (comunicado)",
+      "url": "https://www.gamespress.com/en-US/Mundfish-Reveals-First-Gameplay-of-Atomic-Heart-The-CUBE-and-Its-Rotat"
+    },
+    {
+      "nome": "Mundfish",
+      "url": "https://mundfish.com/en/projects/the-cube"
+    },
+    {
+      "nome": "Steam",
+      "url": "https://store.steampowered.com/app/3230430/Atomic_Heart_The_CUBE/"
+    },
+    {
+      "nome": "PlayStation Store",
+      "url": "https://store.playstation.com/en-us/concept/10021393/"
+    },
+    {
+      "nome": "NVIDIA",
+      "url": "https://www.nvidia.com/en-us/geforce/news/atomic-heart-the-cube-exodus-demo-geforce-rtx-geforce-now-rtx-spark-dlss/"
+    },
+    {
+      "nome": "Wccftech",
+      "url": "https://wccftech.com/the-cube-qa-mundfish-confirms-dungeon-like-zones-dynamic-events-and-regular-post-launch-support/"
+    },
+    {
+      "nome": "TheXboxHub",
+      "url": "https://www.thexboxhub.com/the-cube-a-genre-defying-mmo-shooter-set-in-the-atomic-heart-universe/"
+    },
+    {
+      "nome": "TechTimes",
+      "url": "https://www.techtimes.com/articles/331492/20261125/atomic-heart-studio-renames-mmo-shooter-atomic-heart-cube-no-release-date-server-specs.htm"
+    },
+    {
+      "nome": "Gabriel Gambetta",
+      "url": "https://www.gabrielgambetta.com/client-server-game-architecture.html"
+    },
+    {
+      "nome": "Gaffer On Games",
+      "url": "https://gafferongames.com/post/state_synchronization/"
+    }
+  ],
+  "corpo": [
+    "O novo jogo do universo de Atomic Heart é um MMO que faz o mundo girar. Atomic Heart: The CUBE mostrou o primeiro trailer de gameplay no The Game Awards 2026, em 10 de dezembro, e a Mundfish, que faz o jogo, fala em um sistema novo para mover e girar milhares de objetos ao mesmo tempo, para todo mundo. Quando li isso, não entendi o que significava. Então fui atrás.",
+    "O mundo é um cubo gigante que flutua no céu. As fileiras e as bordas dele giram, como em um cubo mágico, e cada giro muda o terreno, os inimigos e as condições da área. Imagina você no meio de uma fase, no meio de uma treta, e tudo muda.",
+    "Em um jogo online normal, o servidor guarda o estado da partida e avisa a cada jogador onde está tudo o que se mexe. Cada objeto em movimento gasta um pouco da conexão. Se o servidor tivesse que mandar a posição de cada pedra e de cada árvore de uma fileira inteira girando, para cada jogador, a internet não aguentaria.",
+    "Em 2025, a Mundfish chamava a solução de split rendering. Robert Bagratuni, fundador e CEO do estúdio, explicou à Wccftech que o cuidado com movimento, imagem e sincronização é dividido entre o servidor e o aparelho de quem joga. No comunicado do The Game Awards, a tecnologia aparece com outro nome: GPU-Driven World Transformation Technology, algo como transformação do mundo feita pela placa de vídeo.",
+    "Pelo que eu entendi, parece que os movimentos já são meio que scriptados: o servidor só avisa qual parte girou, e a placa de vídeo do seu PC ou videogame faz a conta pesada. Assim não pesa na internet, e todo mundo vê a mesma coisa. Isso é leitura minha. O estúdio ainda não detalhou o que roda em cada lado, nem quantos jogadores cabem em um servidor.",
+    "Na Steam, o jogo é descrito como um RPG de tiro em mundo compartilhado, e Bagratuni já disse que ele fica mais perto dos MMORPGs clássicos do que de um battle royale. Dá para explorar o cubo sozinho ou em grupo, com chefes que pedem um time, e o progresso fica mesmo quando você morre. Entre as expedições, a base é a The Vine, uma estação espacial com quarto próprio, criação de equipamento e pets que produzem recursos.",
+    "O jogo está previsto para PC e consoles. O site da Mundfish mostra PS5, PS4, Xbox Series X|S, Xbox One e Steam, e a página da Steam lista dublagem completa em português do Brasil. A inscrição para o teste está aberta em thecube.game, mas o estúdio não disse quando ele começa.",
+    "O lançamento também segue sem data oficial: Steam, PlayStation Store e NVIDIA tratam como a anunciar. A loja da PlayStation avisa que a internet é obrigatória e que há compras opcionais dentro do jogo. Como o jogo vai ser vendido, se pago ou gratuito, a Mundfish ainda não anunciou.",
+    "Bagratuni diz que a Mundfish é a primeira da indústria a fazer isso com milhares de objetos, e essa é uma afirmação do próprio estúdio, sem confirmação de fora. Para mim, depois de pesquisar, o mundo girando ficou mais fácil de entender, mas só mais ou menos ainda."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "Por que é difícil girar um mundo online"
+    },
+    {
+      "antes": 6,
+      "texto": "O que dá para fazer no cubo"
+    },
+    {
+      "antes": 7,
+      "texto": "Plataformas, dublagem e data"
+    }
+  ]
+}

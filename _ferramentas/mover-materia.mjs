@@ -43,7 +43,9 @@ for (const m of mudancas) {
   const c = listarConteudos(site).itens.find((x) => x.id === m.id); // _conteudo/materias/<tipo>/<ID>/<ID>.json
   if (!c) continue;
   const t = fs.readFileSync(c.arquivo, 'utf8');
-  const novo = t.replace(/("categoria"\s*:\s*)"[^"]*"/, `$1"${destino}"`);
+  let novo = t.replace(/("categoria"\s*:\s*)"[^"]*"/, `$1"${destino}"`);
+  // opiniao exige o campo "categoria" no JSON (contrato.mjs): materia sem ele ganha a linha
+  if (categorias.some((x) => x.peloArquivo && x.pasta === destino) && !/"categoria"\s*:/.test(novo)) novo = novo.replace('{', `{\n  "categoria": "${destino}",`);
   if (novo !== t) { fs.writeFileSync(c.arquivo, novo); json++; }
   // a pasta de tipo acompanha a categoria (de noticias para reviews, por exemplo); GTA 6 e noticia, entao gta6-novidades <-> noticias nao muda de pasta. As imagens da materia vao junto.
   const tipoNovo = tipoDaCategoria(destino);

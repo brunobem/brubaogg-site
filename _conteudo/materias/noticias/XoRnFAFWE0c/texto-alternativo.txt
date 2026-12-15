@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Lady Gaga falando ao microfone, com o cabelo loiro trançado e roupa preta de gola bordada, sobre fundo azul escuro. Logo do The Witcher IV e o selo BGG à esquerda. Texto na arte: "TIRANA DE CINTRA" e "BRUBAOGG".
+Thumb.png: Versão vertical com o rosto da Lady Gaga em close, ao microfone, com o logo do The Witcher IV e o selo BGG por cima. Texto na arte: "TIRANA DE CINTRA" e "BRUBAOGG".
+img-1_thewitcher.com.png: Aurelia Vanderhoff (Lady Gaga) de perfil, cabelo branco trançado e gola de renda, sem sangue; arte oficial do trailer World on the Brink. Texto na arte: logo The Witcher IV no canto inferior esquerdo.
+img-2_thewitcher.com.png: Navios com velas navegando ao pôr do sol rumo ao castelo e à cidade de Cintra. Texto na arte: logo The Witcher IV no canto inferior esquerdo.
+img-3_steampowered.com.jpg: Johnny Silverhand (Keanu Reeves), de óculos escuros, ao lado de V dentro de um carro em Night City, em Cyberpunk 2077. Sem texto na arte.

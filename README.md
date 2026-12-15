@@ -114,7 +114,9 @@ Para ver as páginas só com o player: `node _ferramentas/gerar-site.mjs --com-v
 O conteúdo da Wiki (história, personagem, guia, curiosidade de um jogo) mora em **`_conteudo/materias/wiki/<nome>/<nome>.json`**, separado das matérias: **pode ser só texto, sem vídeo**, o nome do arquivo é livre (não é o ID do vídeo) e a data (`publicado`) é a que você informa. Passo a passo: `npm run wiki -- <nome> --jogo <slug do jogo>` (nasce como rascunho) → preencher `titulo`, `resumo` e `corpo` → apagar a linha `"status"` (a Wiki não usa `npm run aprovar`) → `npm run gerar` e `npm run testar`. Guia completo, com todos os campos e exemplos: [`_conteudo/materias/wiki/LEIA-ME.md`](_conteudo/materias/wiki/LEIA-ME.md). **Review não é Wiki**: continua em `_conteudo/materias` (categoria Reviews).
 
 **Vídeos antigos** (fora dos 15 mais recentes da playlist): o arquivo precisa de `categoria` e `publicado` (data real); veja o guia editorial. Fluxo em lote: `npm run pendentes -- --rascunhos` (lista com tamanho e pendências) → revisar → `npm run aprovar -- --todos` (só mostra o que seria aprovado) → `npm run aprovar -- --todos --confirmar`.
-Uma aba (Notícias, Reviews, Lançamentos) só aparece no menu depois da primeira matéria dela.
+Uma aba (Notícias, Reviews, Lançamentos, Opinião) só aparece no menu depois da primeira matéria dela.
+
+**Opinião** (seção criada em 14/12/2026): matérias em `_conteudo/materias/opiniao/<ID>/<ID>.json`, endereços `opiniao` e `opiniao/<slug>`. O JSON **precisa** de `"categoria": "opiniao"` (vale mesmo que o vídeo esteja numa playlist de outra categoria) e **não leva** `veredito`; os outros campos são os da review. Sem matéria aprovada, nada da seção aparece (página, menu, rodapé, bloco da home, sitemap). Criar o arquivo: `npm run nova -- ID --categoria opiniao`. A página diz no alto que é opinião e usa `OpinionNewsArticle` nos dados estruturados. Não há playlist própria no YouTube; se um dia houver, o ID dela entra na categoria `opiniao` em `gerador/config.mjs`.
 
 `npm run rascunho` gera tudo com texto fictício (lorem ipsum) só para visualizar o layout. **Nunca publique esse modo**;
 rode `npm run gerar` de novo antes do commit.

@@ -7,8 +7,9 @@ import { AUTOR, AUTOR_FOTO, PALAVRAS_POR_MINUTO, RECOMENDACOES, categorias } fro
 import { esperar, montarPagina, rodarScript } from './dom-falso.mjs';
 
 const T = 'materia';
-const PASTAS = ['noticias', 'reviews', 'lancamentos', 'gta6-novidades', 'series'];
+const PASTAS = ['noticias', 'reviews', 'lancamentos', 'opiniao', 'gta6-novidades', 'series'];
 const CANAL = 'https://youtube.com/@brubaogg?sub_confirmation=1';
+const ARTIGO = ['Article', 'OpinionNewsArticle']; // a materia de opiniao usa o tipo proprio do schema.org
 // os enderecos de todos os blocos de uma lista (assets/data/colecao/<id>/1.json, 2.json...)
 const paginasEmBlocos = (dir) => fs.readdirSync(path.join(raiz, dir)).filter((f) => f.endsWith('.json')).flatMap((f) => JSON.parse(ler(`${dir}/${f}`)).map((i) => i.u));
 const nomesDasTags = (h) => [...((h.match(/<ul class="tag-list"[\s\S]*?<\/ul>/) ?? [''])[0]).matchAll(/<\/svg> ([^<]+)<\/(?:a|span)>/g)].map((m) => decodificar(m[1]).trim()).filter((t) => !/^Wiki /.test(t));
@@ -23,6 +24,18 @@ export default async function () {
   const jsons = new Map([...materias(), ...conteudosDaWiki()].filter((x) => x.dados).map((x) => [x.id, x.dados]));
   const jsonDaPagina = new Map(), idDaPagina = new Map();
   for (const [id, e] of Object.entries(registro)) if (!e.retirada) { const rel = `${e.categoria}/${e.slug}.html`; idDaPagina.set(rel, id); if (jsons.has(id)) jsonDaPagina.set(rel, jsons.get(id)); }
+
+  // ---------- 0) Opiniao: a pagina diz que e opiniao, sem nota; e sem materia de opiniao NADA da secao aparece no site ----------
+  const opinioes = paginas.filter((p) => p.rel.startsWith('opiniao/'));
+  for (const { rel, bruto } of opinioes) {
+    if (!/<p class="aviso-opiniao"/.test(bruto)) a.push(achado('alto', T, 'materia de opiniao sem o aviso de que e opiniao', rel));
+    if (/class="veredito"|"@type":"Review"/.test(bruto)) a.push(achado('alto', T, 'materia de opiniao nao leva nota nem veredito', rel));
+    if (!bruto.includes('"@type":"OpinionNewsArticle"')) a.push(achado('alto', T, 'materia de opiniao sem OpinionNewsArticle nos dados estruturados', rel));
+  }
+  if (!opinioes.length) {
+    if (existe('opiniao.html')) a.push(achado('alto', T, 'opiniao.html existe sem nenhuma materia de opiniao', 'opiniao.html'));
+    for (const rel of paginasHtml()) if (/href="(?:\.\.\/|\/)?opiniao(?:\.html)?["/#]|<span data-cat="Opinião">/.test(ler(rel))) a.push(achado('alto', T, 'sem materia de opiniao, nada da secao pode aparecer (menu, rodape, bloco, icone)', rel));
+  }
 
   // ---------- 1) o que cada pagina tem no fim ----------
   const dados = new Map();
@@ -108,7 +121,7 @@ export default async function () {
         if (!/data-pagefind-ignore/.test(blocoFontes[0].split('>')[0])) a.push(achado('medio', T, 'as fontes entram no indice da busca (falta data-pagefind-ignore)', rel));
         if (!(h.indexOf('class="art-body"') < h.indexOf('class="fontes"') && h.indexOf('class="fontes"') < h.indexOf('<p class="autoria"') && h.indexOf('<p class="autoria"') < h.indexOf('<div class="links"'))) a.push(achado('medio', T, 'as fontes devem vir depois do texto, antes da assinatura e dos botoes', rel));
       }
-      const citacao = (ld.find((x) => x['@type'] === 'Article') ?? {}).citation ?? [];
+      const citacao = (ld.find((x) => ARTIGO.includes(x['@type'])) ?? {}).citation ?? [];
       if (JSON.stringify(citacao.map((c) => [c.url, c.name])) !== JSON.stringify(fontes.map((f) => [f.url, f.nome]))) a.push(achado('medio', T, 'o "citation" dos dados estruturados nao bate com as fontes', rel));
     }
     // veredito
@@ -254,7 +267,7 @@ export default async function () {
     const iA = h.indexOf('<p class="autoria"');
     const depois = u ? h.lastIndexOf('<section class="bloco"') : Math.max(h.indexOf('class="art-body"'), h.indexOf('class="fontes"')), antes = u ? h.indexOf('<section class="compartilhar"') : h.indexOf('<div class="links"');
     if (!(iA > depois && iA < antes)) a.push(achado('medio', T, u ? 'a assinatura deve vir depois dos blocos e antes do compartilhar' : 'a assinatura deve vir depois do texto e das fontes e antes dos botoes', rel));
-    const autores = ldDe(ler(rel)).filter((x) => x['@type'] === 'Article' || x['@type'] === 'Review').map((x) => x.author);
+    const autores = ldDe(ler(rel)).filter((x) => ARTIGO.includes(x['@type']) || x['@type'] === 'Review').map((x) => x.author);
     if (!autores.length || autores.some((x) => !x || x['@type'] !== 'Person' || x.name !== AUTOR)) a.push(achado('alto', T, `o autor nos dados estruturados devia ser a pessoa ${AUTOR} (Person)`, rel));
   }
 

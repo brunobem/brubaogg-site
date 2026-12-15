@@ -32,6 +32,11 @@ export function validarMateria(m, { id, rel, situacao, publicado }) {
   const P = (msg) => problemas.push(`${rel}: ${msg}`), A = (msg) => avisos.push(`${rel}: ${msg}`);
   const aprovada = situacao === 'publicada';
 
+  // OPINIAO: a categoria vem do JSON (a playlist do video nao manda) e o texto nao leva nota nem veredito
+  const naPastaDeOpiniao = /(^|[\\/])materias[\\/]opiniao[\\/]/.test(rel ?? '');
+  if (naPastaDeOpiniao && m.categoria !== 'opiniao') P('materia de opiniao precisa de "categoria": "opiniao" (sem isso a playlist do video decide onde ela entra).');
+  if ((naPastaDeOpiniao || m.categoria === 'opiniao') && m.veredito != null) P('materia de opiniao nao leva "veredito" (nota e recomendacao sao da review): apague o campo.');
+
   if (!texto(m.resumo)) P('falta "resumo" (1 ou 2 frases, texto nao vazio).');
   if (!Array.isArray(m.corpo) || !m.corpo.length) P('"corpo" deve ser uma lista com ao menos 1 paragrafo.');
   else {

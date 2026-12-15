@@ -1,0 +1,11 @@
+# img-1 a img-8: acrescentar uma linha por imagem, com o nome exato do arquivo, quando elas chegarem.
+Thumb.png: À esquerda, o rosto de Ciri com o logo The Witcher IV; no centro, Bruno Bem de camiseta preta com cara de surpresa; à direita, o logo grande de Grand Theft Auto VI, sobre uma cidade ao anoitecer. Texto na arte: "OUTRO TAMANHO".
+Card.png: Arte vertical com o rosto de Ciri e o logo The Witcher IV no alto, o logo de Grand Theft Auto VI no meio e Bruno Bem com cara de surpresa embaixo, sobre uma cidade ao anoitecer. Texto na arte: "OUTRO TAMANHO".
+img-1_thewitcher.com.png: Ciri em close, cabelo branco trançado, olhando para a lâmina da espada. Texto na arte: logo The Witcher IV.
+img-2_rockstargames.com.jpg: Vista aérea de Vice City com torres curvas à beira da baía, prédios ao fundo e barcos na água, em GTA VI. Sem texto na arte.
+img-3_steampowered.com.jpg: Dois cavaleiros a cavalo por uma estrada de campo ao pôr do sol, em Red Dead Redemption 2. Sem texto na arte.
+img-4_rockstargames.com.jpg: Rua de Vice City com carro azul antigo, pessoas, motos e murais coloridos sob um viaduto, em GTA VI. Sem texto na arte.
+img-5_steampowered.com.jpg: Perseguição em Night City: carro amarelo derrapando e policiais atrás de uma viatura da NCPD, em Cyberpunk 2077. Texto na arte: POLICE na viatura.
+img-6_rockstargames.com.jpg: Personagem sentado sobre um carro de luxo rosa personalizado, com outros carros e palmeiras ao fundo, em Vice City, em GTA VI. Sem texto na arte.
+img-7_steampowered.com.jpg: Geralt de costas, de espada na mão, em combate contra uma criatura da floresta com faíscas vermelhas, em The Witcher 3. Sem texto na arte.
+img-8_steampowered.com.jpg: Geralt, de rosto sério, segurando uma caveira diante de um homem de capuz amarelo, numa cena de conversa em The Witcher 3. Sem texto na arte.

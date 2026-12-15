@@ -8,7 +8,7 @@ import { fileURLToPath } from 'node:url';
 import { listarConteudos } from '../../gerador/pastas.mjs';
 export const raiz = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..', '..', '..');
 export const DOMINIO = 'https://brubaogg.com.br';
-export const CATEGORIAS = ['noticias', 'reviews', 'lancamentos', 'gta6-novidades', 'series'];
+export const CATEGORIAS = ['noticias', 'reviews', 'lancamentos', 'opiniao', 'gta6-novidades', 'series'];
 
 export const achado = (sev, teste, msg, onde = '') => ({ sev, teste, msg, onde });
 export const ler = (rel) => fs.readFileSync(path.join(raiz, rel), 'utf8');

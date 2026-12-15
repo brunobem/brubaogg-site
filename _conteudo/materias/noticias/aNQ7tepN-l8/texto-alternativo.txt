@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Canino, jovem de cabelo castanho e barba rala, em close à esquerda e de corpo inteiro à direita, com jaqueta preta de gola de pelo, colete tático e arma na mão, sobre fundo marrom. Selo BGG no alto. Texto na arte: "RESIDENT EVIL", "QUEM É O NOVATO?" e "BRUBAOGG".
+Thumb.png: Versão vertical com o rosto do Canino em close, cabelo castanho e barba rala, sobre fundo marrom, e o selo BGG. Texto na arte: "RESIDENT EVIL", "QUEM É O NOVATO?" e "BRUBAOGG".
+img-1_steampowered.com.jpg: Captura oficial de Resident Evil Requiem: as ruínas de Raccoon City sob céu nublado, com prédios destruídos e carros capotados. Sem texto na arte.
+img-2_steampowered.com.jpg: Captura oficial de Resident Evil Requiem: o Leon S. Kennedy ao volante de um carro, em close, de rosto sério e luz fraca. Sem texto na arte.
+img-3_steampowered.com.jpg: Captura oficial de Resident Evil Requiem: uma pessoa de costas diante de um monitor que mostra imagens de duas mãos machucadas e uma janela de código. Sem texto na arte.

@@ -4,8 +4,8 @@
   "d": "2026-10-24"
  },
  "arquivo.html": {
-  "m": "587f65abb524",
-  "d": "2026-12-11"
+  "m": "5acfad239381",
+  "d": "2026-12-14"
  },
  "arquivo/2024-12.html": {
   "m": "e466686a9d72",
@@ -80,12 +80,12 @@
   "d": "2026-12-03"
  },
  "arquivo/2026-12.html": {
-  "m": "516a64f6b802",
-  "d": "2026-12-11"
+  "m": "1c69e0b885e4",
+  "d": "2026-12-14"
  },
  "busca.html": {
-  "m": "c4cc442f339e",
-  "d": "2026-12-11"
+  "m": "d0ab590a9818",
+  "d": "2026-12-14"
  },
  "cortes.html": {
   "m": "2dee98c5f749",
@@ -476,12 +476,12 @@
   "d": "2026-12-07"
  },
  "gta6.html": {
-  "m": "d8c5ba27c6db",
-  "d": "2026-12-11"
+  "m": "e393dec0d755",
+  "d": "2026-12-14"
  },
  "index.html": {
-  "m": "f877c5606949",
-  "d": "2026-12-11"
+  "m": "0b4a86e33838",
+  "d": "2026-12-14"
  },
  "lancamentos.html": {
   "m": "020d840e5803",
@@ -564,8 +564,8 @@
   "d": "2026-10-24"
  },
  "noticias.html": {
-  "m": "0998f59316a0",
-  "d": "2026-12-11"
+  "m": "f1bc520d0457",
+  "d": "2026-12-14"
  },
  "noticias/1666-amsterdam-chegou-ao-acesso-antecipado-em-25-de-agosto.html": {
   "m": "dc0c50b5afb3",
@@ -663,6 +663,14 @@
   "m": "df1c0cc49651",
   "d": "2026-12-07"
  },
+ "noticias/atomic-heart-the-cube-o-mmo-que-gira-como-cubo-magico.html": {
+  "m": "fb8e08f13d43",
+  "d": "2026-12-14"
+ },
+ "noticias/bioshock-memento-mori-o-que-o-nome-em-latim-quer-dizer.html": {
+  "m": "2318f23db400",
+  "d": "2026-12-14"
+ },
  "noticias/black-extraction-raiders-chega-ao-android-no-brasil.html": {
   "m": "8f3ec4741fce",
   "d": "2026-12-07"
@@ -746,6 +754,10 @@
  "noticias/crimson-desert-chegou-em-19-de-marco-e-vendeu-6-milhoes.html": {
   "m": "19d58d55ee9b",
   "d": "2026-12-07"
+ },
+ "noticias/crossfire-volta-em-2027-so-com-campanha-e-em-3-pessoa.html": {
+  "m": "da91d134d546",
+  "d": "2026-12-14"
  },
  "noticias/cs2-como-conseguir-a-galinha-de-estimacao-de-graca.html": {
   "m": "956260d2bb0f",
@@ -908,8 +920,8 @@
   "d": "2026-12-07"
  },
  "noticias/fim-da-midia-fisica.html": {
-  "m": "d621f33a911b",
-  "d": "2026-11-18"
+  "m": "7d1be11c282d",
+  "d": "2026-12-14"
  },
  "noticias/fim-do-disco-o-que-muda-no-preco-e-no-ps6-para-mim.html": {
   "m": "1b7e39752a71",
@@ -1263,6 +1275,10 @@
   "m": "21997d927576",
   "d": "2026-12-07"
  },
+ "noticias/playstation-documento-marca-prazo-final-para-jogos-em-disco.html": {
+  "m": "8c21a4dce1ba",
+  "d": "2026-12-14"
+ },
  "noticias/playstation-plus-sony-desliga-o-app-do-pc-em-dezembro.html": {
   "m": "0a7289cfca2a",
   "d": "2026-12-07"
@@ -1398,6 +1414,10 @@
  "noticias/resident-evil-veronica-sera-em-terceira-pessoa.html": {
   "m": "a4db63ae5da9",
   "d": "2026-12-07"
+ },
+ "noticias/retrospectiva-playstation-2026-como-ver-e-quem-pode.html": {
+  "m": "c2cea37f242c",
+  "d": "2026-12-14"
  },
  "noticias/riot-passa-a-exigir-verificacao-de-idade-no-brasil.html": {
   "m": "5a04392d3dcf",
@@ -1588,7 +1608,7 @@
   "d": "2026-12-07"
  },
  "noticias/the-witcher-4-promete-salto-como-o-do-gta-6.html": {
-  "m": "70cb3369ae65",
+  "m": "48c7292d3ca2",
   "d": "2026-12-07"
  },
  "noticias/the-wolf-among-us-2-e-para-2027-com-remaster-em-outubro.html": {
@@ -1675,6 +1695,14 @@
   "m": "3a5b7e0ca61f",
   "d": "2026-10-24"
  },
+ "opiniao.html": {
+  "m": "da9a7843efad",
+  "d": "2026-12-14"
+ },
+ "opiniao/the-witcher-4-nao-e-gta-6-e-isso-nao-o-torna-ruim.html": {
+  "m": "2f327aa8003d",
+  "d": "2026-12-14"
+ },
  "privacidade-tiktok.html": {
   "m": "d164b803a3d1",
   "d": "2026-10-24"
@@ -1688,8 +1716,8 @@
   "d": "2026-11-18"
  },
  "reviews.html": {
-  "m": "9ead9b2790f0",
-  "d": "2026-12-07"
+  "m": "2b4e00bc15b4",
+  "d": "2026-12-14"
  },
  "reviews/a-i-l-a-vale-a-pena-o-terror-brasileiro-com-ia.html": {
   "m": "4b5286aa1123",
@@ -1798,6 +1826,10 @@
  "reviews/helldivers-2-vale-a-pena-jogar-mesmo-sem-campanha.html": {
   "m": "22ce9915cbdd",
   "d": "2026-12-07"
+ },
+ "reviews/humanitz-vale-a-pena-joguei-40-horas-no-modo-errado.html": {
+  "m": "f23679b00c59",
+  "d": "2026-12-14"
  },
  "reviews/hytale-o-rival-de-minecraft-chegou-ou-foi-so-hype.html": {
   "m": "f8d2357a881f",
@@ -2196,8 +2228,8 @@
   "d": "2026-12-07"
  },
  "tag/playstation.html": {
-  "m": "6460dcfaba20",
-  "d": "2026-12-11"
+  "m": "1afe3c4fa91a",
+  "d": "2026-12-14"
  },
  "tag/pragmata.html": {
   "m": "869b493b7038",
@@ -2280,12 +2312,16 @@
   "d": "2026-10-24"
  },
  "tag/the-game-awards.html": {
-  "m": "93a2c4512072",
-  "d": "2026-12-11"
+  "m": "0c9ef9ce0387",
+  "d": "2026-12-14"
  },
  "tag/the-witcher-3.html": {
-  "m": "4b0a70f6ee9b",
-  "d": "2026-12-07"
+  "m": "e62b970533a3",
+  "d": "2026-12-14"
+ },
+ "tag/the-witcher-4.html": {
+  "m": "61f2989a8b69",
+  "d": "2026-12-14"
  },
  "tag/world-of-warcraft.html": {
   "m": "97176238b8b2",
@@ -2300,8 +2336,8 @@
   "d": "2026-12-07"
  },
  "tags.html": {
-  "m": "2f6a94a84395",
-  "d": "2026-12-11"
+  "m": "890bfa96b111",
+  "d": "2026-12-14"
  },
  "termos-tiktok.html": {
   "m": "c1a0d43dd9c1",
@@ -2316,12 +2352,12 @@
   "d": "2026-10-24"
  },
  "wiki.html": {
-  "m": "9812608988a6",
-  "d": "2026-12-11"
+  "m": "169d09622929",
+  "d": "2026-12-14"
  },
  "wiki/gta.html": {
-  "m": "aeeda8b9186a",
-  "d": "2026-12-11"
+  "m": "0af27f865d21",
+  "d": "2026-12-14"
  },
  "wiki/resident-evil.html": {
   "m": "b5619a8e6c9a",

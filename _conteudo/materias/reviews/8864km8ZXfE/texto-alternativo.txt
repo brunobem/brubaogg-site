@@ -1,0 +1,5 @@
+Card.png: Montagem vertical da review de HumanitZ: Bruno de camiseta preta olhando de lado, desconfiado, entre um sobrevivente de gorro com o rosto ferido e uma zumbi de olhos brancos, com um lago e uma torre de energia ao fundo; textos "HUMANITZ" e "BGG"
+Thumb.png: Montagem horizontal da review de HumanitZ: Bruno de camiseta preta à direita, olhando de lado, desconfiado; à esquerda, uma zumbi de olhos brancos e um sobrevivente de gorro com o rosto ferido, com um acampamento e um lago ao fundo; textos "HUMANITZ" e "BGG"
+img-1_brubaogg.com.br.png: Nossa base em HumanitZ vista de cima, coberta de neve: uma casa comprida, uma barraca vermelha, um contêiner azul, bancadas de madeira e três sobreviventes no pátio cercado; nomes de jogadores em verde
+img-2_steampowered.com.jpg: Posto de gasolina em HumanitZ visto de cima, com uma horda de zumbis espalhada pelo pátio entre carros abandonados
+img-3_brubaogg.com.br.png: Nossa base em HumanitZ vista de cima, sem neve: três sobreviventes ao lado de toras de madeira e coletores de água de lona, com um contêiner azul, bancada e muro de madeira ao redor; nomes de jogadores em verde

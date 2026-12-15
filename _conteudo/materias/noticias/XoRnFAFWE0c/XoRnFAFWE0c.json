@@ -1,0 +1,75 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-14",
+  "publicar_em": "2026-12-17T21:00:00-03:00",
+  "titulo": "The Witcher 4: quem é Aurelia, a personagem de Lady Gaga",
+  "resumo": "Lady Gaga é a governadora da terra natal da Ciri. Para mim, a CD Projekt repete a aposta que fez com Keanu Reeves no Cyberpunk 2077.",
+  "tags": [
+    "The Witcher 4"
+  ],
+  "spoiler": false,
+  "assunto": "the-witcher-4-elenco",
+  "fontes": [
+    {
+      "nome": "CD Projekt Red",
+      "url": "https://www.cdprojekt.com/en/media/news/lady-gaga-matthew-lewis-and-travis-fimmel-join-the-witcher-4-cinematic-trailer-revealed-at-the-game-awards/"
+    },
+    {
+      "nome": "The Witcher 4 (site oficial)",
+      "url": "https://www.thewitcher.com/en/witcher4"
+    },
+    {
+      "nome": "Digital Trends",
+      "url": "https://www.digitaltrends.com/movies/the-witcher-4-lady-gaga/"
+    },
+    {
+      "nome": "KeenGamer",
+      "url": "https://www.keengamer.com/articles/news/the-witcher-4-director-reveals-new-details-about-lady-gagas-villain/"
+    },
+    {
+      "nome": "HollywoodLife",
+      "url": "https://hollywoodlife.com/feature/lady-gaga-the-witcher-4-character-aurelia-vanderhoff-5590046/"
+    },
+    {
+      "nome": "The Star (Bloomberg)",
+      "url": "https://www.thestar.com.my/tech/tech-news/2019/06/12/e3-2019-keanus-star-turn-helps-drive-up-shares-of-polish-videogame-maker"
+    },
+    {
+      "nome": "PCGamesInsider",
+      "url": "https://pcgamesinsider.biz/news/69161/e3-2019-cyberpunk-2077-pre-orders-way-higher-than-the-witcher-3s-cd-projekt-says/"
+    },
+    {
+      "nome": "Complex",
+      "url": "https://www.complex.com/pop-culture/2019/06/keanu-reeves-cyberpunk-2077-e3-2019"
+    },
+    {
+      "nome": "Steam",
+      "url": "https://store.steampowered.com/app/1091500/"
+    }
+  ],
+  "corpo": [
+    "A Lady Gaga está no The Witcher 4, e não é para cantar. Ela interpreta Aurelia Vanderhoff, a governadora de Cintra, e é dela a cena que fecha o trailer World on the Brink, mostrado no The Game Awards em 10 de dezembro de 2026: a personagem, com sangue no rosto, se alimentando de um corpo humano.",
+    "A CD Projekt Red deu os detalhes no dia seguinte. O modelo da Aurelia foi criado a partir da aparência da cantora, e o estúdio promete mostrar esse processo no blog do jogo. A voz e a captura de movimento também são dela, segundo a Digital Trends; o texto oficial só fala da aparência. Em 11 de dezembro, a Gaga entrou na personagem e postou no Instagram um vídeo assinado como Aurelia, dizendo que é preciso mudar o mundo antes que os horrores devorem todos.",
+    "O cargo dela pesa na história. Cintra é a terra natal da Ciri, a protagonista, e está ocupada pelo império de Nilfgaard, que colocou a Aurelia no governo. O reino vive dividido entre nobres fiéis aos invasores e patriotas que querem a independência, e vai poder ser explorado pela primeira vez em um jogo da série. No meio desse conflito está também Iorveth, o comandante elfo que apareceu no The Witcher 2.",
+    "Na descrição oficial, a Aurelia foi temida por muito tempo como uma tirana sem piedade e hoje parece serena, perspicaz e até bondosa. Os inimigos dizem que, por trás dessa fachada, ainda existe um monstro. Depois do fim do trailer, faz sentido desconfiar.",
+    "Ela tem toda a cara de vampira, mas a CD Projekt não usa essa palavra. De acordo com a KeenGamer, o diretor do jogo, Sebastian Kalemba, descreve a personagem como muito inteligente e calculista e diz que ela pertence a um tipo novo de criatura, que nem os jogadores nem os leitores dos livros conhecem. A Aurelia também não vem da obra de Andrzej Sapkowski: foi criada para este jogo.",
+    "O currículo combina com o papel. A Gaga ganhou o Globo de Ouro como a Condessa, uma personagem vampírica, em American Horror Story: Hotel, e para mim talvez tenha uma ligação aí. Só que, segundo o diretor de narrativa, Philipp Weber, a Aurelia já existia antes da escolha da atriz. A equipe é que achou que a presença dela combinava com a personagem.",
+    "A CD Projekt já fez essa jogada antes. Em junho de 2019, o trailer do Cyberpunk 2077 na conferência do Xbox na E3 terminou com Keanu Reeves no papel de Johnny Silverhand, e o ator subiu ao palco para anunciar a data do jogo. Dias depois, a ação da empresa bateu recorde em Varsóvia, e o presidente, Marcin Iwiński, disse que a pré-venda estava muito acima da do The Witcher 3. Não dá para creditar tudo ao Keanu, porque a mesma apresentação trouxe trailer e data.",
+    "Na minha opinião, a empresa está de novo apostando em alguém famoso para impulsionar um pouco mais o jogo. Com o Keanu, a história virou meme pra caramba, a começar pelo grito de \"You're breathtaking!\" que veio da plateia. Com a Gaga pode ser diferente ou pode seguir o mesmo caminho, e ainda é cedo para cravar. O The Witcher 4 está previsto para 2028, sem dia marcado, para PS5, Xbox Series X|S e PC."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "Uma governadora posta pelo império"
+    },
+    {
+      "antes": 5,
+      "texto": "Vampira ou criatura nova?"
+    },
+    {
+      "antes": 7,
+      "texto": "A jogada que já teve Keanu Reeves"
+    }
+  ]
+}

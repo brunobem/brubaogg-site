@@ -2,11 +2,12 @@
 // O inventario FIXOS e a lista COMPLETA dos marcadores escritos no HTML: pagina fora dele nao pode ter marcador, e marcador que sobra ou falta e achado.
 // Dentro das listas (Noticias, Reviews, Lancamentos) quem coloca os marcadores e o ads.js, medindo as linhas na tela: aqui a conta e testada com uma lista de mentira; a tela de verdade
 // e conferida pelos varredores de navegador (ads-aparelhos.js).
-import { achado, existe, ler, paginasHtml } from './lib.mjs';
+import { achado, assuntosDoSite, existe, ler, paginasHtml } from './lib.mjs';
 import { rodarScript } from './dom-falso.mjs';
 import { ADS_ATIVOS, ADS_NAS_LISTAS } from '../../gerador/config.mjs';
 
 const T = 'ads';
+const OPINIOES = assuntosDoSite().esperadosPorCategoria.opiniao ?? 0; // materias de opiniao no ar (a secao so existe com elas)
 // ADS_ATIVOS = false (config.mjs): o marcador existe em todo lugar de sempre, mas sai com o atributo hidden (escondido, o codigo fica); as listas nao levam data-ads-* nem o ads.js
 const OCULTO = ADS_ATIVOS ? '' : ' hidden';
 const marcador = (id) => `<div class="ads" data-ads="${id}" aria-hidden="true"${OCULTO}>ADS</div>`;
@@ -25,6 +26,7 @@ export const FIXOS = {
   'noticias.html': [['noticias-apos-filtro', ...FILTRO]],
   'reviews.html': [['reviews-apos-filtro', ...FILTRO]],
   'lancamentos.html': [['lancamentos-apos-filtro', ...FILTRO]],
+  ...(OPINIOES >= 2 ? { 'opiniao.html': [['opiniao-apos-filtro', ...FILTRO]] } : {}),
   'wiki.html': [
     ['wiki-apos-filtro', ...FILTRO],
     ['wiki-antes-das-series', /<\/div>$/, /^<section class="feed-sec">/],
@@ -41,7 +43,7 @@ export const FIXOS = {
     ['lives-fim', BOTOES, /^<\/main>/],
   ],
   // a home ja tinha os dela (nao faz parte desta lista de pedidos): so confere que continuam os mesmos
-  'index.html': ['apos-carrossel', 'apos-contagem', 'apos-noticias', 'apos-reviews', 'apos-lancamentos', 'apos-wiki'].map((id) => [id, null, null]),
+  'index.html': ['apos-carrossel', 'apos-contagem', 'apos-noticias', 'apos-reviews', 'apos-lancamentos', ...(OPINIOES ? ['apos-opiniao'] : []), 'apos-wiki'].map((id) => [id, null, null]),
 };
 const compactar = (h) => h.replace(/<!--[\s\S]*?-->/g, '').replace(/>\s+</g, '><');
 
@@ -155,7 +157,7 @@ export default async function () {
   for (const p of Object.keys(FIXOS)) if (!paginas.includes(p)) ach('alto', `pagina do inventario FIXOS nao existe: ${p}`);
   for (const [secao, c] of Object.entries(ADS_NAS_LISTAS)) {
     if (!Number.isInteger(c.primeiro) || !Number.isInteger(c.cada) || c.primeiro < 1 || c.cada < 1) ach('alto', `ADS_NAS_LISTAS.${secao} precisa de inteiros 1 ou mais (primeiro e cada): ${JSON.stringify(c)}`, 'config.mjs');
-    if (!paginas.includes(`${secao}.html`)) ach('alto', `ADS_NAS_LISTAS.${secao} nao tem pagina`, 'config.mjs');
+    if (!paginas.includes(`${secao}.html`) && !(secao === 'opiniao' && !OPINIOES)) ach('alto', `ADS_NAS_LISTAS.${secao} nao tem pagina`, 'config.mjs');
   }
   // o "Em construcao" da Wiki e um componente (icone + titulo + texto), nao um paragrafo solto
   if (existe('wiki.html')) {

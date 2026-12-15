@@ -27,7 +27,7 @@ export const ADS_BLOCO = '';
 // cartoes cabem por linha (muda com a largura da tela) e coloca o primeiro depois de "primeiro" linhas e os seguintes a cada "cada" linhas. O cartao destaque (o primeiro, de
 // largura toda) conta como uma linha. Vale para a lista de sempre e para o resultado da busca/filtro da secao. Fora das listas (depois do filtro, da contagem do GTA 6,
 // entre playlists...) os marcadores ficam fixos no HTML (adsHtml, em paginas.mjs).
-export const ADS_NAS_LISTAS = { noticias: { primeiro: 3, cada: 2 }, reviews: { primeiro: 4, cada: 4 }, lancamentos: { primeiro: 2, cada: 2 } };
+export const ADS_NAS_LISTAS = { noticias: { primeiro: 3, cada: 2 }, reviews: { primeiro: 4, cada: 4 }, lancamentos: { primeiro: 2, cada: 2 }, opiniao: { primeiro: 4, cada: 4 } };
 
 // ---- Ficha de veredito das reviews (campo "veredito" do JSON da materia; aparece no fecho da pagina, ao lado das fontes) ----
 // nota: 0 a 10, em passos de 0,5 (obrigatoria). recomendacao: uma das chaves abaixo. preco, horas, plataforma e paraQuem: texto livre e opcionais (so aparece o que estiver preenchido).
@@ -44,6 +44,10 @@ export const categorias = [
   { pasta: 'noticias',    nome: 'Notícias',    rotulo: 'Notícia',    icone: 'newspaper', playlist: 'PL44WUlM7naLV5Ypnm6UslXWoD5JvUWWgb', desc: 'As notícias mais quentes do mundo dos games.', meta: 'As notícias mais quentes do mundo dos games, com vídeo e resumo em texto, direto do canal BRUBAOGG.' },
   { pasta: 'reviews',     nome: 'Reviews',     rotulo: 'Review',     icone: 'star', playlist: 'PL44WUlM7naLUWOwjOwJco-tovC9JrjYbp', desc: 'O Brubão joga e dá o veredito: vale a pena ou não?', meta: 'Reviews do Brubão: ele joga, conta o que achou e dá o veredito se o jogo vale a pena ou não.' },
   { pasta: 'lancamentos', nome: 'Lançamentos', rotulo: 'Lançamento', icone: 'rocket', playlist: 'PLLjQdJWDu4qk', desc: 'Os lançamentos de jogos que estão chegando.', meta: 'Os principais lançamentos de jogos de cada mês, em lista, direto do canal BRUBAOGG.' },
+  // OPINIAO: os videos longos em que o Brubao defende uma ideia. Nao tem playlist propria: a categoria vem do JSON da materia.
+  // peloArquivo: o "categoria": "opiniao" do JSON vale mesmo que o video esteja numa playlist de outra categoria.
+  // soComMateria: sem materia aprovada NADA da secao aparece (nem menu, bloco, pagina ou icone). tipoLd: o tipo do schema.org da pagina.
+  { pasta: 'opiniao',     nome: 'Opinião',     rotulo: 'Opinião',    icone: 'quote', peloArquivo: true, soComMateria: true, tipoLd: 'OpinionNewsArticle', desc: 'O que o Brubão pensa sobre o que acontece nos games.', meta: 'Artigos de opinião do Brubão sobre jogos e a indústria de games, com o vídeo do canal BRUBAOGG.' },
   // playlist "GTA 6 NOVIDADES": as matérias moram em /gta6-novidades/ e a lista e a pagina fixa gta6.html (nao e gerada, nao pode mudar de endereco).
   // tambemEm: toda materia desta categoria TAMBEM e uma noticia, entao aparece (com o rotulo "GTA 6") na lista e na mini-busca de Noticias e no bloco "Ultimas noticias" da home;
   // o endereco continua em /gta6-novidades/. A lista de destino so existe se a categoria de destino tem materia propria.
@@ -60,6 +64,7 @@ export const abas = [
   { href: 'noticias.html', nome: 'Notícias', icone: 'newspaper', pasta: 'noticias' },
   { href: 'reviews.html', nome: 'Reviews', icone: 'star', pasta: 'reviews' },
   { href: 'lancamentos.html', nome: 'Lançamentos', icone: 'rocket', pasta: 'lancamentos' },
+  { href: 'opiniao.html', nome: 'Opinião', icone: 'quote', pasta: 'opiniao' },
   { href: 'wiki.html', nome: 'Wiki', icone: 'book-open', pasta: null, dentro: 'wiki' }, // `dentro` = pasta de paginas que tambem marcam esta aba (wiki/<jogo>.html)
   { href: 'cortes.html', nome: 'Cortes', icone: 'scissors', pasta: null },
   { href: 'lives.html', nome: 'Lives', icone: 'radio', pasta: null },
@@ -143,6 +148,7 @@ export const BUSCA_DA_SECAO = {
   noticias: { um: 'notícia', varios: 'notícias', campo: 'Buscar nas notícias…' },
   reviews: { um: 'review', varios: 'reviews', campo: 'Buscar pelo nome do jogo…', menu: { filtro: 'pl', titulo: 'Plataforma', todos: 'Todas' }, ordem: true },
   lancamentos: { um: 'lançamento', varios: 'lançamentos', campo: 'Buscar jogo ou lista de lançamentos…' },
+  opiniao: { um: 'artigo de opinião', varios: 'artigos de opinião', campo: 'Buscar nas opiniões…' },
   wiki: { um: 'conteúdo', varios: 'conteúdos', campo: 'Buscar na Wiki: jogo, personagem, história…', menu: { filtro: 'jogo', titulo: 'Jogos', todos: 'Todos' } },
 };
 
@@ -155,6 +161,7 @@ export const CARROSSEL = {
     { nome: 'noticias', categorias: ['gta6-novidades', 'noticias'], qtd: 2 },
     { nome: 'reviews', categorias: ['reviews'], qtd: 2 },
     { nome: 'lancamentos', categorias: ['lancamentos'], qtd: 2 },
+    { nome: 'opiniao', categorias: ['opiniao'], qtd: 2 },
   ],
   segundos: 8,                        // troca sozinho a cada tantos segundos (0 = so troca na mao; quem pede menos movimento no aparelho tambem nao ve a troca)
 };
@@ -180,6 +187,7 @@ export const paginasFixasNaBusca = [
   ['gta6.html', 'GTA 6', 'Tudo sobre o GTA VI no canal e a contagem para o lançamento.'],
   ['lancamentos.html', 'Lançamentos', 'Os lançamentos de jogos que estão chegando.'],
   ['reviews.html', 'Reviews', 'O veredito do Brubão: vale a pena ou não?'],
+  ['opiniao.html', 'Opinião', 'O que o Brubão pensa sobre o que acontece nos games.'],
   ['cortes.html', 'Cortes', 'Os melhores momentos das gameplays e das lives.'],
   ['noticias.html', 'Notícias', 'As notícias mais quentes do mundo dos games.'],
   ['lives.html', 'Lives', 'Todas as lives do Brubão.'],

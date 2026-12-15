@@ -30,7 +30,7 @@ const estado = (a) => (a.erro ? 'json invalido' : a.m.status == null ? 'publicad
 // ---- 1) rascunhos (inclui os de videos antigos, que nao aparecem em nenhuma playlist do feed) ----
 const rascunhos = arquivos.filter((a) => !a.wiki && estado(a) === 'rascunho').map((a) => {
   const feed = noFeed.get(a.id);
-  const cat = feed?.cat ?? a.m.categoria ?? '?';
+  const cat = (categorias.find((c) => c.peloArquivo && c.pasta === a.m.categoria) ? a.m.categoria : feed?.cat ?? a.m.categoria) ?? '?';
   const data = feed?.data ?? dataDePublicacao(a.m.publicado)?.toISOString() ?? '';
   const { problemas, avisos } = validarMateria({ ...a.m, formato: ['short', 'horizontal'].includes(a.m.formato) ? a.m.formato : 'horizontal' }, { id: a.id, rel: a.rel, situacao: 'publicada' });
   const palavras = (Array.isArray(a.m.corpo) ? a.m.corpo.join(' ') : '').split(/\s+/).filter(Boolean).length;

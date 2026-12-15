@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando as imagens forem gravadas (o nome exato do arquivo).
+
+Card.png: A mercenária Layla Qassem em destaque, com Delroy Cross e outros soldados armados atrás, em tons de laranja e vermelho. Logo de Crossfire e o selo BGG no alto. Texto na arte: "ACHEI QUE ERA COD" e "BRUBAOGG".
+Thumb.png: Versão vertical com a mercenária Layla Qassem em destaque e soldados ao redor, em tons de laranja, com o logo de Crossfire e o selo BGG. Texto na arte: "ACHEI QUE ERA COD" e "BRUBAOGG".
+img-1_steampowered.com.jpg: A mercenária Layla Qassem em primeiro plano, de capacete e rifle na mão, com um soldado atrás, em uma mata escura, em captura oficial de Crossfire. Sem texto na arte.
+img-2_news.xbox.com.jpg: Layla e Cross lado a lado, de capacete, colete e rifle, entre palmeiras e vegetação, em imagem oficial de Crossfire no Xbox Wire. Sem texto na arte.
+img-3_steampowered.com.jpg: Um Xeno, soldado de rosto dourado e retorcido, avança de rifle em punho em uma posição de sacos de areia nas montanhas, em captura oficial de Crossfire. Sem texto na arte.

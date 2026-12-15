@@ -1,5 +1,5 @@
 // Onde mora o arquivo de cada materia, em UM so lugar.
-//   _conteudo/materias/<tipo>/<ID>/<ID>.json     <tipo> = noticias | reviews | lancamentos | wiki
+//   _conteudo/materias/<tipo>/<ID>/<ID>.json     <tipo> = noticias | reviews | lancamentos | opiniao | wiki
 // Cada materia tem a PROPRIA pasta (o nome e o ID do video, ou o nome do arquivo da Wiki); o JSON tem o mesmo nome da pasta, e as imagens dela (miniatura, fotos do texto) ficam ao lado.
 // O tipo e a pasta de "o que e": GTA 6 (categoria gta6-novidades) e noticia, entao mora em noticias; a Wiki (categoria series) mora em wiki. Uma categoria nova que nao esteja
 // em PASTA_DO_TIPO usa o proprio nome como pasta de tipo (o gerador le qualquer subpasta de _conteudo/materias).

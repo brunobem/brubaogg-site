@@ -59,7 +59,7 @@ export function carregarDados(ctx) {
   // 1) le todos os arquivos de materia (_conteudo/materias/<tipo>/<ID>/<ID>.json, pastas.mjs); status so pode faltar (aprovada) ou ser "rascunho"
   const materias = new Map(); // id do video -> { dados, situacao: 'publicada'|'rascunho', rel }
   const { itens: conteudos, foraDoLugar } = listarConteudos(site);
-  for (const rel of foraDoLugar) ctx.problemas.push(`${rel}: arquivo fora do lugar. O certo e _conteudo/materias/<tipo>/<ID>/<ID>.json (tipo: noticias, reviews, lancamentos ou wiki; a pasta e o JSON tem o mesmo nome).`);
+  for (const rel of foraDoLugar) ctx.problemas.push(`${rel}: arquivo fora do lugar. O certo e _conteudo/materias/<tipo>/<ID>/<ID>.json (tipo: noticias, reviews, lancamentos, opiniao ou wiki; a pasta e o JSON tem o mesmo nome).`);
   const idsVistos = new Map();
   for (const c of conteudos) { if (idsVistos.has(c.id)) ctx.problemas.push(`${c.rel}: o nome "${c.id}" tambem existe em ${idsVistos.get(c.id)}. Cada materia tem uma pasta so; apague uma das duas.`); idsVistos.set(c.id, c.rel); }
   // imagens da pasta de cada materia (thumb.jpg e img-1_<site da fonte>.jpg...): redimensiona o que mudou e guarda em ctx.imagens (imagens.mjs)

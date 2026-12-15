@@ -1,0 +1,71 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-14",
+  "titulo": "PlayStation: documento marca prazo final para jogos em disco",
+  "resumo": "Um documento da Sony põe 1º de dezembro de 2027 como último dia para mandar jogo em disco. Para mim, a data firme tende a aumentar a pirataria.",
+  "tags": [
+    "PlayStation"
+  ],
+  "assunto": "fim-da-midia-fisica",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Flow Games",
+      "url": "https://flowgames.gg/playstation-coloca-data-limite-fabricar-jogos-disco/"
+    },
+    {
+      "nome": "Does It Play no X",
+      "url": "https://x.com/DoesItPlay1/status/2130287528162861411"
+    },
+    {
+      "nome": "PlayStation Universe",
+      "url": "https://www.psu.com/news/sony-reportedly-sets-dec-1-2027-cutoff-date-for-devs-to-submit-games-for-physical-disc-production/"
+    },
+    {
+      "nome": "Shacknews",
+      "url": "https://shacknews.com/article/151574/playstation-disc-order-deadline-december-1-2027"
+    },
+    {
+      "nome": "PlayStation Blog",
+      "url": "https://blog.playstation.com/2026/07/01/physical-disc-production-ending-in-january-2028-for-new-games-releasing-on-playstation-consoles/"
+    },
+    {
+      "nome": "Engadget",
+      "url": "https://engadget.com/2208083/sony-will-make-physical-discs-after-2028-if-game-came-out-before-then"
+    },
+    {
+      "nome": "iXBT Games",
+      "url": "https://ixbt.games/en/news/2026/07/04/420529-posle-reseniia-sony-igroki-massovo-zainteresovalis-vzlomom-ps5.html"
+    },
+    {
+      "nome": "Tech4Gamers",
+      "url": "https://tech4gamers.com/interest-in-ps5-jailbreak-rises/"
+    }
+  ],
+  "corpo": [
+    "O fim do disco no PlayStation, que já era conhecido, agora tem um dia marcado. Segundo um documento da Sony enviado aos desenvolvedores, o último dia para um estúdio mandar um jogo para ser fabricado em disco é 1º de dezembro de 2027. A data foi divulgada em 8 de dezembro de 2026 pelo Does It Play, um perfil no X que acompanha a preservação da mídia física, e logo se espalhou pelos portais.",
+    "Vale o cuidado: a Sony ainda não confirmou essa data em público. O Does It Play não mostrou o documento, mas a Game File também publicou o prazo e, segundo a Shacknews, diz ter visto o comunicado enviado às empresas. Mesmo assim, trato a data como o que ela é até aqui: a informação de um memorando, e não um anúncio oficial.",
+    "O anúncio oficial é de 1º de julho de 2026. No PlayStation Blog, Sid Shuman, diretor de comunicação de conteúdo da Sony Interactive Entertainment, escreveu que a fabricação de disco para todos os jogos novos lançados em consoles PlayStation acaba a partir de janeiro de 2028. O post não separa PS5 de PS4, nem jogo da própria Sony de jogo de outras empresas.",
+    "O mesmo post garante que nada muda para os jogos que já saíram, ou que saírem em disco antes de janeiro de 2028. E, numa mensagem privada às empresas, segundo a Engadget com base numa reportagem da Game File, a Sony disse que os jogos que já existem em disco podem ganhar novas tiragens depois disso. Na época, ficou faltando o prazo final para os pedidos de fabricação.",
+    "É esse prazo que apareceu agora, e ele é de envio, não de lançamento. Pelo que explica o Flow Games, 1º de dezembro de 2027 é o último dia para o estúdio enviar o jogo e conseguir a aprovação da Sony para o disco. Um jogo que sai em janeiro ou fevereiro de 2028 ainda pode chegar em disco, desde que tenha sido enviado a tempo.",
+    "A gente já sabia que ia acabar, só faltava marcar o dia. Muita gente só vai sentir quando procurar um lançamento em disco na loja e não achar. O varejo ainda vai vender disco por um bom tempo, com o estoque e as novas tiragens dos jogos antigos, mas o jogo novo que perder esse prazo vai sair só no digital.",
+    "Para mim, o fim do disco ajudou a empurrar muita gente para o desbloqueio do console. E não é só impressão: depois do anúncio de julho, as buscas no Google por jailbreak do PS5 subiram cerca de 20% em 24 horas, segundo a Polygon, citada pelo iXBT Games. A Tech4Gamers, olhando o Google Trends, falou em alta de 30% em relação à semana anterior.",
+    "O assunto já vinha de antes, é verdade. A comunidade de jailbreak do PS5 no Reddit crescia desde o fim de maio, e o desbloqueio que apareceu em setembro veio de uma falha técnica do sistema, que a Sony fechou depois com uma atualização. Os números também são de busca, não de pirataria de fato. Mesmo assim, com uma data firme, eu acho que a pirataria tende a aumentar.",
+    "Eu entendo a revolta de quem sente que está perdendo a posse do que compra. Mas desbloquear o console tem risco real: a conta pode ser banida, e a Sony está de olho. Antes de confiar em qualquer pessoa para fazer isso, vale pensar bem no que está em jogo."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "O que a Sony já tinha dito"
+    },
+    {
+      "antes": 5,
+      "texto": "Prazo de envio, não de lançamento"
+    },
+    {
+      "antes": 7,
+      "texto": "O fim do disco e o desbloqueio"
+    }
+  ]
+}

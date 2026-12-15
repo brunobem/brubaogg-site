@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Personagem robótica de Judas, de cabelo rosa e jaqueta amarela, com o rosto quebrado mostrando fios azuis, e um casal de bonecos brilhantes de rosto colado ao fundo. Selo BGG no alto. Texto na arte: "JUDAS", "IMPLANTE NA MÃO?" e "BRUBAOGG".
+Thumb.png: Versão vertical: a personagem robótica de cabelo rosa e jaqueta amarela, com o rosto quebrado e fios à mostra, e o selo BGG. Texto na arte: "JUDAS", "IMPLANTE NA MÃO?" e "BRUBAOGG".
+img-1_news.xbox.com.jpg: Arte oficial de Judas: o elenco em tons de roxo e rosa, com a protagonista loira ao centro, um xerife de chapéu, robôs e outros personagens, e o logo verde néon no alto. Texto na arte: "JUDAS".
+img-2_judasthegame.com.png: Captura oficial em primeira pessoa: a mão do jogador estendida, com uma luz verde na palma (o implante), lançando um poder que faz uma carroça mecânica explodir diante de um teatro. Sem texto relevante na arte.
+img-3_judasthegame.com.jpg: Captura oficial de combate: o jogador atira numa sala de teatro industrial enquanto Tom, de chapéu, e outros personagens enfrentam robôs e inimigos coloridos. Sem texto na arte.

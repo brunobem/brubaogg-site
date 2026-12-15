@@ -150,6 +150,17 @@ export default async function () {
   }
   a.push(achado('info', T, `${regras.length} regras de veredito, fontes, shorts e assunto conferidas sobre materias sinteticas`));
 
+  // Opiniao: a categoria vem do JSON e nao ha veredito
+  const relOpiniao = '_conteudo/materias/opiniao/AAAAAAAAAAA/AAAAAAAAAAA.json';
+  for (const [nome, extra, trecho] of [
+    ['opiniao completa', { categoria: 'opiniao' }, ''],
+    ['opiniao sem categoria', {}, 'precisa de "categoria"'],
+    ['opiniao com veredito', { categoria: 'opiniao', veredito: { nota: 8 } }, 'nao leva "veredito"'],
+  ]) {
+    const r = validarMateria({ ...base, categoria: undefined, ...extra }, { id: 'AAAAAAAAAAA', rel: relOpiniao, situacao: 'publicada' });
+    if (trecho ? !r.problemas.some((t) => t.includes(trecho)) : r.problemas.length) a.push(achado('alto', T, `regra da opiniao: "${nome}" deu ${JSON.stringify(r.problemas)}`, 'contrato.mjs'));
+  }
+
   // _conteudo/assuntos.json (titulo e resumo da pagina de cada assunto) sobre dados sinteticos: o que o contrato aceita, recusa (problema) ou so avisa
   const membro = (id, extra = {}, categoria = 'noticias', publicado = '2026-06-01T12:00:00Z') => ({ id, rel: `_conteudo/materias/${id}.json`, dados: { titulo: 'T', ...extra }, categoria, publicado });
   const dupla = () => new Map([['assunto-x', [membro('AAAAAAAAAAA'), membro('BBBBBBBBBBB', {}, 'noticias', '2026-06-02T12:00:00Z')]]]);
@@ -259,6 +270,7 @@ export default async function () {
     ['noticia longa com uma imagem so', 'noticias', 7, 500, [1], [1]],
     ['noticia longa com uma imagem a menos que paragrafos', 'noticias', 4, 500, [1, 2, 3], [1, 2, 3]],
     ['review espalha as imagens', 'reviews', 10, 900, [1, 2, 3], [1, 4, 7]],
+    ['opiniao espalha como a review', 'opiniao', 10, 900, [1, 2, 3], [1, 4, 7]],
     ['review de 17 paragrafos chega na 2a metade', 'reviews', 17, 1500, [1, 2, 3], [1, 6, 12]],
     ['review curta tambem espalha', 'reviews', 6, 300, [1, 2, 3], [1, 3, 4]],
     ['review com numeros salteados conta pela ordem', 'reviews', 12, 900, [2, 9], [1, 7]],

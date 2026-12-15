@@ -1,0 +1,70 @@
+{
+  "formato": "horizontal",
+  "categoria": "reviews",
+  "publicado": "2026-12-14",
+  "titulo": "HumanitZ vale a pena? Joguei 40 horas no modo errado",
+  "resumo": "Dou 6 de 10: o loot e a evolução são bem feitos, mas a câmera de cima, os errinhos no combate e a falta de novidade pesam. Com amigos, diverte bem mais.",
+  "tags": [
+    "HumanitZ"
+  ],
+  "veredito": {
+    "nota": 6,
+    "recomendacao": "espere-promocao",
+    "plataforma": "PC (Steam)",
+    "horas": "cerca de 40 horas",
+    "preco": "R$ 57,99 na Steam, sem promoção; ganhei o jogo de um inscrito",
+    "paraQuem": "Quem gosta de sobrevivência com zumbi, já tem costume com câmera de cima e vai jogar com amigos. Não é para quem quer uma campanha com história."
+  },
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Steam",
+      "url": "https://store.steampowered.com/app/1766060/HumanitZ/"
+    }
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "A câmera de cima e o visual"
+    },
+    {
+      "antes": 6,
+      "texto": "História e missões"
+    },
+    {
+      "antes": 8,
+      "texto": "Infecção, níveis e a nossa base"
+    },
+    {
+      "antes": 11,
+      "texto": "Combate e o sniper da estrada"
+    },
+    {
+      "antes": 13,
+      "texto": "40 horas no modo hardcore"
+    },
+    {
+      "antes": 15,
+      "texto": "Project Zomboid, DayZ e para quem vale"
+    }
+  ],
+  "corpo": [
+    "Joguei HumanitZ por umas 40 horas com três amigos e dou nota 6 de 10. Cheguei a pensar em 9, mas percebi que muito do que eu curti vinha da galera que estava comigo, e não do jogo. Para mim, é um survival de zumbi bem feitinho, divertido em grupo, que não inova em nada. E teve um erro meu no meio do caminho: a gente jogou no modo hardcore sem saber. Quem me deu o jogo foi um inscrito, que também fez a indicação.",
+    "HumanitZ é um jogo de sobrevivência em mundo aberto com zumbis, que aqui se chamam zeeks. Quem faz é a Yodubzz Studios, um estúdio minúsculo do País de Gales. Ficou em acesso antecipado desde 2023, chegou à versão 1.0 em fevereiro de 2026 e só existe no PC. Dá para jogar sozinho ou em até quatro pessoas, e nós fomos em quatro: eu, o Klein, a Tuane, que eu chamo de Tutu, e o Castor. Paramos antes do update 1.1, de outubro, então não falo dele aqui.",
+    "A primeira coisa que você sente quando cai no mapa é que não está atrás do personagem, está em cima dele. A câmera é isométrica, só que o mundo é todo em 3D, feito em Unreal Engine, com cara realista. Não é pixel art nem desenho. Eu prefiro jogo com a câmera atrás do personagem, então demorei um pouco para me acostumar com essa visão, e isso pesou na nota.",
+    "Agora, bonito ele é. Exploramos uma escola e um hospital cheios de detalhes, com aquele clima de lugar abandonado. O mapa é uma região americana inventada, refeita do zero na versão 1.0: a cidade principal se chama Huddson, e em volta há cidadezinhas, fazendas, florestas, penitenciária e aeroporto. Pegamos muita nevasca, que não é só enfeite, porque atrapalha a visão e a audição dos zeeks. No inverno, os lagos congelam e dá para andar por cima.",
+    "O momento que mais me marcou foi a caçada. Existe um binóculo que deixa você enxergar bem mais longe, para achar onde está o cervo, e nessa hora a tela parece uma pintura. Achei muito legal. Nem tudo é bonito, porém: eu cortava uma árvore, passava ali depois e ela continuava parada no ar, a uns cinco metros de altura, sem cair. São bugs visuais pequenos, mas aparecem.",
+    "Com um mapa desse tamanho, dá vontade de saber o que aconteceu ali, só que o jogo quase não conta. Parece que vai ter uma campanha quando você fala com o primeiro NPC. Aí você vai atrás do segundo e já se frustra um pouco, porque recebe aquela famosa missão de coleta. Para mim, funciona mais como um sandbox em que a história é a que você cria com os amigos.",
+    "História existe, espalhada em conversas com NPCs, pedaços de lore pelo mapa e uma cadeia de missões. Ela leva a uma ilha no norte, com zona tóxica e um laboratório farmacêutico, onde o jogo promete mostrar a verdade por trás do surto. Vou ser sincero: só descobri que essa ilha existia depois de parar de jogar. A gente nem saiu do nosso território, porque entendeu rápido que a graça era cair no mundo, sobreviver e construir.",
+    "O ciclo é simples de explicar. Você vai para a cidade, que tem mais loot e mais perigo, ou fica no campo caçando, pescando e plantando, sempre cuidando de fome, sede, temperatura e infecção. A infecção é um medidor de 0 a 100: cada golpe de zeek soma um pouco, uma mordida soma 50 e, no 100, você morre. Morrer custa caro, porque você perde o XP que juntou e os itens que carregava.",
+    "O jeito de subir de nível foi uma das coisas de que eu mais gostei. Você escolhe uma profissão, com uma habilidade passiva e uma arma inicial, e as árvores de habilidade só abrem quando você cumpre tarefas, como matar zeeks com armas leves, médias ou pesadas. No nível 30 vem uma segunda classe e, no 60, uma terceira. Você sente que está evoluindo pelo que fez, não só pelo tempo jogado. Lootear também é muito bom: abrir armário, gaveta e carro e ir montando o equipamento e a base.",
+    "Pesquisamos o melhor lugar para a base e escolhemos perto da cidade maior. Cada um teve a sua função: o Castor cortava árvore, a Tutu construía e o Klein inventou de fazer jardinagem sozinho, e a horta dele ficou horrível. Eu ajudava em tudo e às vezes saía para caçar. O jogo dá bastante coisa para montar, como bancada, gerador, cerca elétrica e muro de concreto. Só não largue a base sem uma bandeira: os bandidos tomam tudo, e é um inferno.",
+    "O combate tem uns errinhos que me incomodaram. Com a câmera de cima, demorei a pegar a distância certa até o zumbi e a hora de puxar a arma ou dar a facada e sair andando de costas. Na caça, enfrentamos um cervo e um urso que parecia meio zumbificado. Já a luta contra humanos é bem difícil, porque parece que eles enxergam você de muito mais longe do que você enxerga eles.",
+    "Teve um dia em que isso virou pesadelo. A gente ia fazer uma missão, o mapa obrigava a dar a volta por tudo e, no meio da estrada, havia uma base humana com um sniper lá em cima, atirando o tempo todo. A gente morria, perdia as coisas, nascia de novo lá no começo e tinha que voltar para buscar tudo e encarar o sniper outra vez. Só saímos desse ciclo fazendo meio que um escudo humano para chegar até ele.",
+    "Depois de umas 40 horas, o pessoal pediu para aumentar o loot e explorar mais rápido. Perguntei se todo mundo tinha certeza, fui mexer nas configurações do servidor e avisei: rapaziada, vocês não estão ligados. Eu tinha criado o servidor no modo hardcore. Não foi na maldade, eu não sabia. Por isso a gente abria tudo e nunca achava nada, congelava mais rápido e a fome subia correndo. No Discord, todo mundo me xingou. Meu conselho é olhar essa configuração antes de começar.",
+    "O lado bom é que a gente gostou do jogo mesmo assim. Só que eu não sei se voltaria por ele ou pela galera, e foi essa dúvida que definiu a minha nota. Construir, montar base e sobreviver a zumbi são ideias já muito batidas no gênero. O que HumanitZ faz é juntar tudo num visual realista bem legalzinho. Ele funciona, mas não traz nada novo.",
+    "A comparação mais óbvia é com Project Zomboid, que eu nunca joguei, mas já vi muita gente jogando. A ideia de construir e sobreviver é bem parecida, só que o Zomboid é mais complexo na hora de combinar e organizar itens, e HumanitZ é mais direto. Se você não liga para gráficos, acho que o Zomboid acaba oferecendo mais. DayZ, que eu já joguei, é da mesma família, mas lá você joga em primeira ou terceira pessoa, e aqui vê tudo de cima.",
+    "Então, vale a pena? Se você já tem costume com jogo visto de cima, gosta de zumbi e pegar uma promoção, vale super a pena, de preferência com amigos. Sozinho, joguei só os primeiros 30 minutos e acho que cansaria rápido. Para quem não curte isometria, ele pode parecer estranho, como passar a vida jogando GTA e ir para a primeira pessoa de Cyberpunk: há uma barreirinha para quebrar. Se for o seu primeiro survival de zumbi em mundo aberto, talvez seja melhor começar por um DayZ.",
+    "O público brasileiro gosta mais dele do que eu: no fim de outubro de 2026, as análises em português na Steam eram 87% positivas, em mais de 1.400 avaliações. O preço cheio é R$ 57,99, e há uma demo gratuita para testar antes. O jogo tem interface e legendas em português, com áudio em inglês, e pede no mínimo uma GTX 1060 e 16 GB de RAM. Fico no 6: é bem legal, faz sentido e me divertiu, até no hardcore, mas muito disso foi mérito dos meus amigos."
+  ]
+}

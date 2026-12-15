@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Legolas, vivido por Orlando Bloom nos filmes, de cabelo loiro comprido e olhos arregalados, em um campo de batalha. Logo de The Lord of the Rings: Legolas e o selo BGG no alto. Texto na arte: "CADÊ O RESPEITO?" e "BRUBAOGG".
+Thumb.png: Versão vertical com o rosto do Legolas dos filmes em close, de olhos arregalados, com o logo de The Lord of the Rings: Legolas e o selo BGG. Texto na arte: "CADÊ O RESPEITO?" e "BRUBAOGG".
+img-1_lotr.com.jpg: Arte oficial de The Lord of the Rings: Legolas: o elfo Legolas saltando de espada contra uma criatura alada, com o logo do jogo no canto inferior esquerdo. Texto na arte: "The Lord of the Rings: Legolas".
+img-2_steampowered.com.jpg: Captura oficial de Middle-earth: Shadow of Mordor: Talion de costas olhando um acampamento orc com uma explosão ao longe. Sem texto na arte.
+img-3_steampowered.com.jpg: Captura oficial de Middle-earth: Shadow of War: Talion de costas, de arco nas costas, diante de montanhas nevadas com um dragão voando ao longe; HUD do jogo visível.

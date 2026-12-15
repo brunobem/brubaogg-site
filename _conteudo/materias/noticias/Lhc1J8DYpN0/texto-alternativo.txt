@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando as imagens forem gravadas (o nome exato do arquivo).
+
+Card.png: Um cubo gigante e escuro, coberto de construções, flutua entre nuvens cinzentas. Logo de Atomic Heart: The CUBE e o selo BGG no alto. Texto na arte: "CUBO MÁGICO?" e "BRUBAOGG".
+Thumb.png: Versão vertical do cubo gigante flutuando entre nuvens cinzentas, com o logo de Atomic Heart: The CUBE e o selo BGG. Texto na arte: "CUBO MÁGICO?" e "BRUBAOGG".
+img-1_mundfish.com.jpg: O cubo gigante flutuando no céu entre nuvens e picos, com duas personagens de pé em uma encosta em primeiro plano, em arte oficial de Atomic Heart: The CUBE. Sem texto na arte.
+img-2_steampowered.com.jpg: Terreno e construções partidos e inclinados no ar, com um jogador de arma na mão e um soldado de branco em primeira pessoa, em captura oficial de Atomic Heart: The CUBE. Sem texto na arte.
+img-3_mundfish.com.jpg: Combate em grupo contra um monstro grande diante de um prédio com a palavra "СОКОЛ" na fachada, em arte oficial de Atomic Heart: The CUBE em primeira pessoa. Texto na arte: "СОКОЛ" (nome do prédio).

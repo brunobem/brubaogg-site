@@ -29,7 +29,7 @@ const paragrafo = (palavrasPorParagrafo, i) => `${frase(palavrasPorParagrafo, i)
 
 if (escala) {
   const reais = listarConteudos(destino).itens.filter((c) => c.tipo !== 'wiki').map((c) => JSON.parse(fs.readFileSync(c.arquivo, 'utf8'))).filter((m) => Array.isArray(m.corpo) && m.corpo.length);
-  const cats = ['noticias', 'noticias', 'noticias', 'noticias', 'noticias', 'noticias', 'reviews', 'reviews', 'lancamentos', 'gta6-novidades', 'gta6-novidades'];
+  const cats = ['noticias', 'noticias', 'noticias', 'noticias', 'noticias', 'noticias', 'reviews', 'reviews', 'lancamentos', 'opiniao', 'gta6-novidades', 'gta6-novidades'];
   const pool = ['GTA 6', 'God of War', 'Resident Evil', 'Silent Hill', 'The Witcher 3', 'Final Fantasy', 'Call of Duty', 'Elden Ring', 'Zelda', 'Pokemon', 'Hollow Knight', 'Cyberpunk 2077', 'Baldurs Gate 3', 'Starfield', 'Fallout'];
   const adj = 'Sombra Ferro Neon Carmesim Eterno Perdido Silencioso Selvagem Gelado Ultimo Quebrado Oculto Dourado Rising Fallen Burning'.split(' '), sub = 'Reino Fronteira Legado Protocolo Odisseia Cacadores Cronicas Ecos Fenda Cidadela Vanguarda Mares Pacto Dominio Ermo Espiral'.split(' ');
   let s = 7; const rnd = (n) => { s = (s * 1103515245 + 12345) & 0x7fffffff; return s % n; };

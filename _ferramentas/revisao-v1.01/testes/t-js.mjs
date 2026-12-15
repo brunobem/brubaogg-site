@@ -79,7 +79,7 @@ export default async function () {
   const enderecos = new Set(todas.map((e) => arquivoDe(e.u)));
   if (enderecos.size !== todas.length) a.push(achado('alto', T, `${todas.length - enderecos.size} materia(s) repetida(s) nas listas por mes`));
   if (!todas.every((e, i) => i === 0 || todas[i - 1].dt >= e.dt)) a.push(achado('alto', T, 'as listas por mes nao estao do mais novo para o mais velho (o "Ver mais" mostraria fora de ordem)'));
-  const noSite = publicados.filter((r) => /^(noticias|reviews|lancamentos|gta6-novidades|series)\//.test(r) && r.endsWith('.html') && !redirecionamento(html.get(r)) && !/content="noindex"/.test(html.get(r)));
+  const noSite = publicados.filter((r) => /^(noticias|reviews|lancamentos|opiniao|gta6-novidades|series)\//.test(r) && r.endsWith('.html') && !redirecionamento(html.get(r)) && !/content="noindex"/.test(html.get(r)));
   const faltam = noSite.filter((r) => !enderecos.has(r));
   if (faltam.length) a.push(achado('alto', T, `${faltam.length} materia(s) publicada(s) fora das listas por mes (nunca apareceriam em "mais recentes"): ${faltam.slice(0, 2).join(', ')}`));
 
@@ -189,13 +189,14 @@ export default async function () {
   // ---------- 5b) mini-busca da secao (secao.js): paginas, dados e funcoes puras ----------
   // So Noticias, Reviews, Lancamentos e Wiki tem (decisao do dono); GTA 6, Cortes, Lives, a home e as Series nao. Noticias e Lancamentos so com o campo de busca; Reviews tem
   // um menu lateral de plataformas e a Wiki um de jogos (com os cartoes ao lado). A lista de sempre fica DENTRO da busca, visivel e sem JavaScript.
-  const COM_MINIBUSCA = ['noticias.html', 'reviews.html', 'lancamentos.html', 'wiki.html'];
   const SEM_MINIBUSCA = ['index.html', 'gta6.html', 'cortes.html', 'lives.html', 'series.html', 'sobre.html', 'tags.html', 'arquivo.html'];
   const MENU_DA_PAGINA = { 'reviews.html': 'pl', 'wiki.html': 'jogo' };
   // itens por secao = materias no ar, com as de um mesmo "assunto" (2 ou mais) contadas UMA vez (a pagina do assunto); inclui as categorias que dizem tambemEm dela (tudo de GTA 6 tambem e noticia)
   const { esperadosPorCategoria } = assuntosDoSite();
   const doRegSecao = (cat) => Object.entries(esperadosPorCategoria).filter(([pasta]) => pasta === cat || categorias.some((c) => c.pasta === pasta && c.tambemEm === cat)).reduce((s, [, n]) => s + n, 0);
-  const esperadosSecao = { 'noticias.html': doRegSecao('noticias'), 'reviews.html': doRegSecao('reviews'), 'lancamentos.html': doRegSecao('lancamentos') };
+  const esperadosSecao = { 'noticias.html': doRegSecao('noticias'), 'reviews.html': doRegSecao('reviews'), 'lancamentos.html': doRegSecao('lancamentos'), 'opiniao.html': doRegSecao('opiniao') };
+  // Opiniao: a lista so ganha a mini-busca com 2 materias ou mais (e a pagina nem existe sem materia)
+  const COM_MINIBUSCA = ['noticias.html', 'reviews.html', 'lancamentos.html', ...(doRegSecao('opiniao') >= 2 ? ['opiniao.html'] : []), 'wiki.html'];
   // le o menu lateral de uma pagina: { g, topo: [{ v, href, n, expande, pressionado }], paineis: [{ pai, subs: [{ v, n, vazio, href, pressionado }] }] } ou null
   const lerMenu = (h) => {
     const m = h.match(/<div class="secao-menu"[^>]*data-grupo="(\w+)"[^>]*>([\s\S]*?)<\/div>\s*<div class="secao-conteudo">/);
