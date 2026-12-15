@@ -19,7 +19,7 @@ const PLAYLIST = /<article class="pl">(?:(?!<article)[\s\S])*<\/article>$/;
 const BOTOES = /<div class="links">(?:(?!<\/div>)[\s\S])*<\/div>$/;
 export const FIXOS = {
   'gta6.html': [
-    ['gta6-apos-contagem', /<section class="gta(?: gta-lancado)?"[^>]*>(?:(?!<section)[\s\S])*<\/section>$/, /^<section class="gta-news"/],
+    ['gta6-apos-contagem', /<section class="(?:gta(?: gta-lancado)?|cat-hero)"[^>]*>(?:(?!<section)[\s\S])*<\/section>$/, /^<section class="gta-news"/],
     ['gta6-apos-destaque', /<article class="gta-destaque[^"]*"(?:(?!<article)[\s\S])*<\/article>$/, /^<h3 class="gd-mais">/],
     ['gta6-apos-playlist', /<p class="gd-todas">(?:(?!<\/p>)[\s\S])*Ver a playlist completa no YouTube<\/a><\/p>$/, /^<\/section>/],
   ],
@@ -43,7 +43,7 @@ export const FIXOS = {
     ['lives-fim', BOTOES, /^<\/main>/],
   ],
   // a home ja tinha os dela (nao faz parte desta lista de pedidos): so confere que continuam os mesmos
-  'index.html': ['apos-carrossel', 'apos-contagem', 'apos-noticias', 'apos-reviews', 'apos-lancamentos', ...(OPINIOES ? ['apos-opiniao'] : []), 'apos-wiki'].map((id) => [id, null, null]),
+  'index.html': ['apos-carrossel', 'apos-noticias', 'apos-reviews', 'apos-lancamentos', ...(OPINIOES ? ['apos-opiniao'] : []), 'apos-wiki'].map((id) => [id, null, null]),
 };
 const compactar = (h) => h.replace(/<!--[\s\S]*?-->/g, '').replace(/>\s+</g, '><');
 

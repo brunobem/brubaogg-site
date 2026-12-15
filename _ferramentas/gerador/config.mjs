@@ -89,6 +89,8 @@ export const GTA6 = {
   // Estado "LANCADO": a partir de `alvo` a contagem (home e gta6.html) da lugar a isto. ANTES da data nao aparece nada: o texto fica so em atributos data-lancado-* (o Google
   // nao le) e o assets/js/contador.js o monta na hora H, depois de conferir a hora do servidor. Se o site for gerado (npm run gerar) depois da data, o HTML ja sai assim.
   // O titulo vira "GTA VI <titulo>". {nome} = dados do GTA 6 (ex.: {gta6-data}, {gta6-plataformas-curto}). `botao` so aparece na home e leva para gta6.html.
+  // `cardLancado: false` (o Bruno, 14/12/2026): depois da data o card nao aparece em pagina nenhuma; `true` traz de volta.
+  cardLancado: false,
   lancado: { kicker: 'Já disponível', titulo: 'já saiu!', texto: 'Lançado em {gta6-data} · {gta6-plataformas-curto}', botao: 'Ver as novidades' },
 };
 
@@ -96,7 +98,7 @@ export const GTA6 = {
 // Quando o jogo sai, troque `ativa` para false (ou o jogo): a home deixa de abrir com ele e a pagina dele passa a ser parte do acervo.
 // `texto` aceita os dados de GTA6 acima: {gta6-data}, {gta6-dia-mes}.
 export const COBERTURA = {
-  ativa: true,
+  ativa: false,                       // desligada pelo Bruno em 14/12/2026 (o GTA 6 ja saiu)
   jogo: 'GTA 6',
   pagina: 'gta6.html',                // pagina do jogo (endereco protegido)
   categoria: 'gta6-novidades',        // de onde vem as novidades (mais as materias com a tag do jogo, como no hub)
@@ -184,7 +186,7 @@ export const VIDEOS_POR_PLAYER = 6; // quantos videos aparecem na lista de cada 
 // paginas fixas que tambem aparecem na busca. As paginas do MCP TikTok e do MCP YouTube (mcp-*, termos-*, privacidade-*) ficam de FORA de proposito: continuam no
 // ar, no mesmo endereco, mas o site nao as mostra (nem no rodape nem na busca).
 export const paginasFixasNaBusca = [
-  ['gta6.html', 'GTA 6', 'Tudo sobre o GTA VI no canal e a contagem para o lançamento.'],
+  ['gta6.html', 'GTA 6', 'Tudo sobre o GTA VI no canal: novidades, mapa, dicas e curiosidades.'],
   ['lancamentos.html', 'Lançamentos', 'Os lançamentos de jogos que estão chegando.'],
   ['reviews.html', 'Reviews', 'O veredito do Brubão: vale a pena ou não?'],
   ['opiniao.html', 'Opinião', 'O que o Brubão pensa sobre o que acontece nos games.'],

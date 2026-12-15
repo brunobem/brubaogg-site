@@ -21,6 +21,11 @@ export default async function () {
     const [ini, fim] = [bruto.indexOf('<!--contagem:inicio-->'), bruto.indexOf('<!--contagem:fim-->')];
     if (ini < 0 || fim < ini || bruto.indexOf('<!--contagem:inicio-->', ini + 1) >= 0) { a.push(achado('alto', T, 'faltam, estao fora de ordem ou repetidos os marcadores <!--contagem:inicio--> e <!--contagem:fim-->', rel)); continue; }
     const regiao = bruto.slice(ini, fim), secoes = regiao.match(/<section [^>]*>[\s\S]*?<\/section>/g) ?? [];
+    if (agora >= alvo && !GTA6.cardLancado) { // card desligado em config.mjs: nada entre os marcadores
+      conferidas++;
+      if (secoes.length) a.push(achado('alto', T, 'GTA6.cardLancado e false e o card do lancamento ainda aparece', rel));
+      continue;
+    }
     if (secoes.length !== 1) { a.push(achado('alto', T, `${secoes.length} secao(oes) entre os marcadores da contagem (deve ter 1)`, rel)); continue; }
     const secao = secoes[0], abre = secao.match(/^<section ([^>]*)>/)[1];
     const classe = (abre.match(/class="([^"]*)"/) ?? [])[1] ?? '';

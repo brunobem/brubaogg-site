@@ -580,6 +580,7 @@ export function contagemHtml(ctx, { faixa = false } = {}) {
   const textoLancado = ctx.modelo(L.texto), tituloLancado = `GTA <span>VI</span> ${esc(L.titulo)}`;
   const botao = faixa ? `\n        <a class="btn primary gta-botao" href="gta6.html">${esc(L.botao)}</a>` : '';
   if (ctx.agora >= new Date(GTA6.alvo)) {
+    if (!GTA6.cardLancado) return ''; // card desligado em config.mjs
     return `      <section class="${classe} gta-lancado" aria-labelledby="gta-title" data-estado="lancado">
         <p class="gta-kicker">${esc(L.kicker)}</p>
         <h2 id="gta-title" class="gta-title">${tituloLancado}</h2>
@@ -844,7 +845,7 @@ function conviteHtml({ icone }, atributos = '') {
 // no formato dos blocos da home (1 grande + pequenos). Quando a cobertura acaba (ativa: false) este bloco some e a home abre direto no feed.
 export function coberturaHtml(ctx) {
   const { icone, cartao, modelo } = ctx;
-  if (!COBERTURA.ativa) return '';
+  if (!COBERTURA.ativa) return '      <h1 class="sr-only">BRUBAOGG: notícias, reviews, lançamentos e opinião sobre games</h1>'; // o h1 da home era o titulo da cobertura
   const dados = ctx.itensPorCategoria[COBERTURA.categoria];
   const novidades = dados ? coberturaDaHome(ctx) : [];
   const cards = novidades.map(({ m, cat }, i) => cartao(m, cat, '', i === 0 ? 'grande' : 'pequeno'));
