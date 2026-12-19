@@ -14093,6 +14093,110 @@
    "fonte": "rockstargames.com"
   }
  },
+ "bSMrdk26lB4": {
+  "thumb": {
+   "h": "47f4c844",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    960,
+    1280
+   ],
+   "nome": "thumb.png"
+  },
+  "card": {
+   "h": "a1ebe9b4",
+   "w": 1280,
+   "a": 720,
+   "ls": [
+    480,
+    640,
+    800,
+    1200
+   ],
+   "nome": "card.png"
+  },
+  "img-1": {
+   "h": "4c21a569",
+   "w": 2560,
+   "a": 1440,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-1_brubaogg.com.br.png",
+   "fonte": "brubaogg.com.br"
+  },
+  "img-2": {
+   "h": "02147914",
+   "w": 3840,
+   "a": 2160,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-2_playstation.com.jpg",
+   "fonte": "playstation.com"
+  },
+  "img-3": {
+   "h": "2313bad8",
+   "w": 2560,
+   "a": 1440,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_brubaogg.com.br.png",
+   "fonte": "brubaogg.com.br"
+  },
+  "img-4": {
+   "h": "b97675b0",
+   "w": 1920,
+   "a": 1080,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-4_steampowered.com.jpg",
+   "fonte": "steampowered.com"
+  },
+  "img-5": {
+   "h": "35eacb9a",
+   "w": 2560,
+   "a": 1440,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-5_brubaogg.com.br.png",
+   "fonte": "brubaogg.com.br"
+  },
+  "img-6": {
+   "h": "459ed930",
+   "w": 3840,
+   "a": 2160,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-6_playstation.com.jpg",
+   "fonte": "playstation.com"
+  }
+ },
  "bb5RUBDQWH0": {
   "img-1": {
    "h": "29353c1d",

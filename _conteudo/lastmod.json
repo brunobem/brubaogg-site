@@ -4,8 +4,8 @@
   "d": "2026-10-24"
  },
  "arquivo.html": {
-  "m": "5acfad239381",
-  "d": "2026-12-14"
+  "m": "d674103332cd",
+  "d": "2026-12-19"
  },
  "arquivo/2024-12.html": {
   "m": "e466686a9d72",
@@ -80,12 +80,12 @@
   "d": "2026-12-03"
  },
  "arquivo/2026-12.html": {
-  "m": "1c69e0b885e4",
-  "d": "2026-12-14"
+  "m": "ae4a93863ade",
+  "d": "2026-12-19"
  },
  "busca.html": {
-  "m": "d0ab590a9818",
-  "d": "2026-12-14"
+  "m": "8cba670921ac",
+  "d": "2026-12-19"
  },
  "cortes.html": {
   "m": "2dee98c5f749",
@@ -186,6 +186,10 @@
  "gta6-novidades/gta-6-do-celular-de-gta-5-aos-apps-waink-e-rydeme.html": {
   "m": "76641538b455",
   "d": "2026-12-07"
+ },
+ "gta6-novidades/gta-6-e-jogo-do-ano-e-a-rockstar-defende-o-single-player.html": {
+  "m": "56d335b737a8",
+  "d": "2026-12-18"
  },
  "gta6-novidades/gta-6-e-oficial-nao-da-para-trair-a-lucia.html": {
   "m": "43d9ee8a48c9",
@@ -376,8 +380,8 @@
   "d": "2026-12-07"
  },
  "gta6-novidades/gta-6-warren-spector-quer-que-seja-o-ultimo-do-tipo.html": {
-  "m": "224426ba7392",
-  "d": "2026-12-07"
+  "m": "46a71938bcde",
+  "d": "2026-12-19"
  },
  "gta6-novidades/gta-6-x-wolverine-8-duelos-no-jogo-do-ano-do-ps-blog.html": {
   "m": "c272de522ffc",
@@ -398,6 +402,10 @@
  "gta6-novidades/gta6-celular.html": {
   "m": "517da75cee4d",
   "d": "2026-11-27"
+ },
+ "gta6-novidades/gta6-custo-e-vendas.html": {
+  "m": "d14a3049d240",
+  "d": "2026-12-19"
  },
  "gta6-novidades/gta6-mandy.html": {
   "m": "fe10edeea239",
@@ -476,12 +484,12 @@
   "d": "2026-12-07"
  },
  "gta6.html": {
-  "m": "e393dec0d755",
-  "d": "2026-12-14"
+  "m": "293e5c1eabaf",
+  "d": "2026-12-19"
  },
  "index.html": {
-  "m": "4ec98c5d4ad9",
-  "d": "2026-12-15"
+  "m": "a4dec5d10fd7",
+  "d": "2026-12-19"
  },
  "lancamentos.html": {
   "m": "020d840e5803",
@@ -564,8 +572,8 @@
   "d": "2026-10-24"
  },
  "noticias.html": {
-  "m": "f1bc520d0457",
-  "d": "2026-12-14"
+  "m": "a58e1a670660",
+  "d": "2026-12-19"
  },
  "noticias/1666-amsterdam-chegou-ao-acesso-antecipado-em-25-de-agosto.html": {
   "m": "dc0c50b5afb3",
@@ -596,7 +604,7 @@
   "d": "2026-12-07"
  },
  "noticias/amazon-cancela-o-mmorpg-de-o-senhor-dos-aneis.html": {
-  "m": "c5df1a6e68e8",
+  "m": "854f27dc4f20",
   "d": "2026-12-07"
  },
  "noticias/amd-fsr-4-1-vai-chegar-ao-xbox-series-x-e-s.html": {
@@ -795,6 +803,10 @@
   "m": "71a54bc88f01",
   "d": "2026-12-07"
  },
+ "noticias/deadlock-evento-de-natal-da-carvao-a-quem-foi-malcriado.html": {
+  "m": "214b28b14ab3",
+  "d": "2026-12-15"
+ },
  "noticias/death-stranding-isolations-anime-ganha-primeiro-teaser.html": {
   "m": "11ef130af872",
   "d": "2026-12-07"
@@ -840,7 +852,7 @@
   "d": "2026-10-24"
  },
  "noticias/dying-light-the-beast-nao-tera-mais-conteudo-novo.html": {
-  "m": "51eaa80142f6",
+  "m": "9f5abe6f2fac",
   "d": "2026-12-07"
  },
  "noticias/echoes-of-aincrad-o-trailer-que-parecia-um-anime-novo.html": {
@@ -1075,6 +1087,10 @@
   "m": "b924dd5a18f7",
   "d": "2026-12-07"
  },
+ "noticias/injustice-3-sai-em-abril-de-2027-com-super-choque-no-elenco.html": {
+  "m": "db12b3e4d65c",
+  "d": "2026-12-15"
+ },
  "noticias/inside-jogo-curtinho-com-o-final-mais-bizarro-que-ja-vi.html": {
   "m": "56e29579472f",
   "d": "2026-10-24"
@@ -1087,6 +1103,10 @@
   "m": "de86b46caa3c",
   "d": "2026-12-07"
  },
+ "noticias/it-takes-another-two-troca-a-dupla-cody-joga-com-a-filha.html": {
+  "m": "28f33cec9c4c",
+  "d": "2026-12-16"
+ },
  "noticias/jailbreak-de-consoles.html": {
   "m": "5a74741e1e44",
   "d": "2026-12-04"
@@ -1094,6 +1114,10 @@
  "noticias/jensen-huang-defende-o-dlss-5-nao-e-um-filtro.html": {
   "m": "6a02af95a92a",
   "d": "2026-12-07"
+ },
+ "noticias/judas-o-soul-do-the-game-awards-era-marketing-do-jogo.html": {
+  "m": "1629db9414af",
+  "d": "2026-12-16"
  },
  "noticias/kingdom-hearts-4-ganha-trailer-e-mira-o-fim-de-2027.html": {
   "m": "3ba42134a14e",
@@ -1155,6 +1179,10 @@
   "m": "e077c1e63ebe",
   "d": "2026-12-07"
  },
+ "noticias/nakwon-last-paradise-tera-beta-na-steam-em-marco-de-2027.html": {
+  "m": "839a1f6d5ef5",
+  "d": "2026-12-16"
+ },
  "noticias/nexus-mods-nao-proibe-ia-mas-exige-aviso-nos-mods.html": {
   "m": "11ea67150075",
   "d": "2026-12-07"
@@ -1186,6 +1214,10 @@
  "noticias/o-que-vai-ter-debaixo-do-mar-em-gta-6.html": {
   "m": "03a92e309424",
   "d": "2026-12-07"
+ },
+ "noticias/o-senhor-dos-aneis-jogo-do-legolas-me-deixa-preocupado.html": {
+  "m": "d48787bff247",
+  "d": "2026-12-17"
  },
  "noticias/o-switch-2-ganha-seu-primeiro-jailbreak.html": {
   "m": "b4af21b3ee9c",
@@ -1355,6 +1387,10 @@
   "m": "1bef83ac2068",
   "d": "2026-12-07"
  },
+ "noticias/re-requiem-ecos-de-spencer.html": {
+  "m": "8a0395f65840",
+  "d": "2026-12-19"
+ },
  "noticias/red-dead-redemption-2-bate-recorde-de-jogadores-na-steam.html": {
   "m": "c7fdc32e62bb",
   "d": "2026-12-07"
@@ -1391,9 +1427,17 @@
   "m": "d7224a9f10aa",
   "d": "2026-12-11"
  },
+ "noticias/resident-evil-fragments-9-episodios-e-9-estudios-em-2027.html": {
+  "m": "0dec68b1abe2",
+  "d": "2026-12-17"
+ },
  "noticias/resident-evil-requiem-aguenta-o-gta-6-no-the-game-awards.html": {
   "m": "45e1fc665082",
   "d": "2026-12-07"
+ },
+ "noticias/resident-evil-requiem-dlc-ecos-de-spencer-sai-em-marco.html": {
+  "m": "3068c07b27ea",
+  "d": "2026-12-17"
  },
  "noticias/resident-evil-requiem-e-o-jogo-do-ano-no-golden-joystick.html": {
   "m": "41a827e8e28d",
@@ -1406,6 +1450,10 @@
  "noticias/resident-evil-requiem-quase-foi-um-jogo-online.html": {
   "m": "e21acbb6629e",
   "d": "2026-12-07"
+ },
+ "noticias/resident-evil-requiem-quem-e-canino-o-sosia-do-leon.html": {
+  "m": "b737238abbcf",
+  "d": "2026-12-19"
  },
  "noticias/resident-evil-veronica-o-remake-e-a-ligacao-com-requiem.html": {
   "m": "01da87011c3e",
@@ -1580,8 +1628,8 @@
   "d": "2026-12-07"
  },
  "noticias/the-game-awards-2026.html": {
-  "m": "ab3a138e458a",
-  "d": "2026-12-11"
+  "m": "fac25a3755ba",
+  "d": "2026-12-19"
  },
  "noticias/the-game-awards-o-que-e-o-soul-que-vai-mudar-seu-futuro.html": {
   "m": "97871586ab62",
@@ -1607,9 +1655,21 @@
   "m": "8ca12049ed7b",
   "d": "2026-12-07"
  },
+ "noticias/the-witcher-4-elenco.html": {
+  "m": "8a3278272f5a",
+  "d": "2026-12-19"
+ },
  "noticias/the-witcher-4-promete-salto-como-o-do-gta-6.html": {
   "m": "48c7292d3ca2",
   "d": "2026-12-07"
+ },
+ "noticias/the-witcher-4-quem-e-aurelia-a-personagem-de-lady-gaga.html": {
+  "m": "d1e83d5f7a88",
+  "d": "2026-12-18"
+ },
+ "noticias/the-witcher-4-ragnar-de-vikings-sera-um-bruxo-do-grifo.html": {
+  "m": "2a8b04b5ca0b",
+  "d": "2026-12-18"
  },
  "noticias/the-wolf-among-us-2-e-para-2027-com-remaster-em-outubro.html": {
   "m": "a59f9608bba8",
@@ -1716,8 +1776,8 @@
   "d": "2026-11-18"
  },
  "reviews.html": {
-  "m": "2b4e00bc15b4",
-  "d": "2026-12-14"
+  "m": "a2f930d5e08a",
+  "d": "2026-12-19"
  },
  "reviews/a-i-l-a-vale-a-pena-o-terror-brasileiro-com-ia.html": {
   "m": "4b5286aa1123",
@@ -1802,6 +1862,10 @@
  "reviews/dying-light-nota-7-e-ainda-vale-pelo-parkour.html": {
   "m": "1e1df8f21421",
   "d": "2026-12-07"
+ },
+ "reviews/dying-light-the-beast-vale-a-pena-so-o-carro-nao-basta.html": {
+  "m": "ade852a91a2e",
+  "d": "2026-12-19"
  },
  "reviews/garten-of-banban-o-pior-jogo-que-ja-joguei.html": {
   "m": "89408be60d28",
@@ -2092,8 +2156,8 @@
   "d": "2026-10-24"
  },
  "tag/arc-raiders.html": {
-  "m": "7e9dda91611e",
-  "d": "2026-12-07"
+  "m": "6c0bc19f6f6d",
+  "d": "2026-12-19"
  },
  "tag/arkane.html": {
   "m": "787baffee0fd",
@@ -2146,6 +2210,10 @@
  "tag/dlss-5.html": {
   "m": "ecf0040c5424",
   "d": "2026-12-07"
+ },
+ "tag/dying-light-the-beast.html": {
+  "m": "408a2610a007",
+  "d": "2026-12-19"
  },
  "tag/elden-ring.html": {
   "m": "e370825ec5f4",
@@ -2211,6 +2279,10 @@
   "m": "9ae21cf673fd",
   "d": "2026-12-07"
  },
+ "tag/o-senhor-dos-aneis.html": {
+  "m": "4abf2a3a9471",
+  "d": "2026-12-19"
+ },
  "tag/od.html": {
   "m": "6ccc24f3d21e",
   "d": "2026-12-07"
@@ -2252,16 +2324,16 @@
   "d": "2026-11-18"
  },
  "tag/resident-evil-requiem.html": {
-  "m": "a0092de5b8cb",
-  "d": "2026-12-07"
+  "m": "f4adaff67a5a",
+  "d": "2026-12-19"
  },
  "tag/resident-evil-veronica.html": {
   "m": "14413fdc08cd",
   "d": "2026-12-07"
  },
  "tag/resident-evil.html": {
-  "m": "3ccbd33c457d",
-  "d": "2026-12-11"
+  "m": "b4da59dfef95",
+  "d": "2026-12-19"
  },
  "tag/samson.html": {
   "m": "cc620ce4e6ea",
@@ -2312,16 +2384,16 @@
   "d": "2026-10-24"
  },
  "tag/the-game-awards.html": {
-  "m": "0c9ef9ce0387",
-  "d": "2026-12-14"
+  "m": "f97c25cd5003",
+  "d": "2026-12-19"
  },
  "tag/the-witcher-3.html": {
   "m": "e62b970533a3",
   "d": "2026-12-14"
  },
  "tag/the-witcher-4.html": {
-  "m": "61f2989a8b69",
-  "d": "2026-12-14"
+  "m": "a081f1008101",
+  "d": "2026-12-19"
  },
  "tag/world-of-warcraft.html": {
   "m": "97176238b8b2",
@@ -2336,8 +2408,8 @@
   "d": "2026-12-07"
  },
  "tags.html": {
-  "m": "890bfa96b111",
-  "d": "2026-12-14"
+  "m": "609b45d5a5dc",
+  "d": "2026-12-19"
  },
  "termos-tiktok.html": {
   "m": "c1a0d43dd9c1",
@@ -2352,15 +2424,15 @@
   "d": "2026-10-24"
  },
  "wiki.html": {
-  "m": "169d09622929",
-  "d": "2026-12-14"
+  "m": "6d0dfff95537",
+  "d": "2026-12-19"
  },
  "wiki/gta.html": {
-  "m": "0af27f865d21",
-  "d": "2026-12-14"
+  "m": "cf1311f35415",
+  "d": "2026-12-19"
  },
  "wiki/resident-evil.html": {
-  "m": "b5619a8e6c9a",
-  "d": "2026-12-11"
+  "m": "276075d895c7",
+  "d": "2026-12-19"
  }
 }

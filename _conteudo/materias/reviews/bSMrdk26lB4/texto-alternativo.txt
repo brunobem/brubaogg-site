@@ -1,0 +1,8 @@
+Card.png: Bruno de camiseta preta, olhando de lado, desconfiado; à esquerda, Kyle Crane com um facão e, atrás, uma picape verde num campo de capim alto; logo "Dying Light The Beast" e o selo BGG
+Thumb.png: Bruno de camiseta preta, olhando de lado, desconfiado; à esquerda, Kyle Crane com um facão e, atrás, uma picape verde num campo de capim alto; logo "Dying Light The Beast" e o selo BGG
+img-1_brubaogg.com.br.png: Vista do alto de uma torre de tijolos em Castor Woods, de dia: floresta com cores de outono e montanhas com neve ao fundo, com a interface do jogo na tela
+img-2_playstation.com.jpg: À noite, numa floresta escura, a lanterna ilumina um zumbi de jaqueta clara junto a uma árvore, com outros vultos em volta e um facão na mão do jogador
+img-3_brubaogg.com.br.png: Picape verde vista de trás, a 44 km/h numa estrada com guard-rail, com um zumbi parado do lado direito; o marcador mostra o combustível quase no fim
+img-4_steampowered.com.jpg: Criatura enorme, de pele avermelhada e bolhas esverdeadas nos ombros, debruçada sobre uma pedra, com pinheiros ao fundo
+img-5_brubaogg.com.br.png: Visão em primeira pessoa de um zumbi enorme e deformado numa rua de paralelepípedos, com um facão serrilhado na mão do jogador e o aviso de que a arma está quase quebrando
+img-6_playstation.com.jpg: Kyle Crane de costas, de jaqueta verde com capuz, olha para baixo diante de Castor Woods ao pôr do sol
