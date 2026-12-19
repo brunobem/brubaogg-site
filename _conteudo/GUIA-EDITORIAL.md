@@ -3,13 +3,13 @@
 Para quem escreve as matérias do site a partir dos vídeos do canal (sessão do Claude com o MCP do YouTube).
 Este guia é a "ponte" entre a sessão que cuida do **site** (visual e código) e a que cuida do **conteúdo**.
 
-## Como escrever: use o skill `materia-brubaogg`
-O método editorial completo (fluxo de pesquisa, regras de fonte, tamanhos por tipo, estilo, checklist e relatório) fica no skill interno **`materia-brubaogg`**, mantido fora deste repositório. Na sessão de conteúdo, invoque-o antes de escrever qualquer matéria.
+## Como escrever
+O método editorial completo (regras de fonte, tamanhos por tipo, estilo e checklist) fica nos documentos internos da sessão de Matéria, mantidos fora deste repositório.
 
 Este arquivo guarda só o que o site e as ferramentas precisam, e que pode ser público.
 
 ## Escopo (o que pode e o que não pode)
-- **Pode:** criar e editar arquivos em `_conteudo/materias/<tipo>/<ID_DO_VIDEO>/<ID_DO_VIDEO>.json`. Cada matéria tem a **própria pasta** (com o nome do ID) dentro da pasta do **tipo**: `noticias` (inclui as de GTA 6), `reviews`, `lancamentos` ou `wiki`. O `npm run nova` já cria no lugar certo e o `gerar` avisa se um arquivo estiver fora do lugar ou numa pasta de tipo que não combina com a categoria. As imagens da matéria (miniatura, fotos do texto) vão na mesma pasta, ao lado do JSON.
+- **Pode:** criar e editar arquivos em `_conteudo/materias/<tipo>/<ID_DO_VIDEO>/<ID_DO_VIDEO>.json`. Cada matéria tem a **própria pasta** (com o nome do ID) dentro da pasta do **tipo**: `noticias` (inclui as de GTA 6), `reviews`, `lancamentos`, `opiniao` ou `wiki`. O `npm run nova` já cria no lugar certo e o `gerar` avisa se um arquivo estiver fora do lugar ou numa pasta de tipo que não combina com a categoria. As imagens da matéria (miniatura, fotos do texto) vão na mesma pasta, ao lado do JSON.
 - **Não pode:** mexer em código, HTML, CSS, `assets/` ou `_ferramentas/`; rodar `npm run gerar`; fazer commit ou push.
 - **Sempre** `"status": "rascunho"`. Quem revisa e aprova é o Bruno (`npm run aprovar -- ID`). Rascunho nunca vai ao ar.
 - Os endereços `index.html` e `gta6.html` são protegidos (ver README).
@@ -48,7 +48,7 @@ Para a matéria **ficar guardada e só aparecer no site num dia e hora combinado
 - Formato: **dia, hora e fuso** (`-03:00` = Brasília). Sem o fuso, ou só com o dia, o gerador recusa. Mais de 4 meses à frente também (provável erro de ano).
 - **O que muda:** a data `publicar_em` **é a data de publicação** da matéria (a que aparece na página, nas listas, no arquivo, na busca e no Google). O campo `publicado` é ignorado quando `publicar_em` existe. As matérias do mesmo dia ficam na ordem da hora (7h, 11h, 15h).
 - **Antes da hora** a matéria está AGENDADA: o gerador valida o arquivo (um erro aparece na hora de gerar, não às 7h), mas ela **não existe para o site**: sem página, sem lista, sem busca, sem tag, sem assunto, sem sitemap. O endereço pode ser registrado antes (o `npm run aprovar` faz isso), mas a página só sai quando a data do `publicar_em` chega.
-- **Quem faz a matéria entrar:** o GitHub Actions (`.github/workflows/publicar.yml`) refaz o site todo dia às **7h, 11h e 15h de Brasília** (pode atrasar de alguns minutos a algumas horas). Quem já passou da hora entra sozinho. O Bruno só precisa ter dado o push com o JSON e as imagens da matéria.
+- **Quem faz a matéria entrar:** o GitHub Actions (`.github/workflows/publicar.yml`) refaz o site todo dia às **7h, 15h e 21h de Brasília** (pode atrasar de alguns minutos a algumas horas). Quem já passou da hora entra sozinho. O Bruno só precisa ter dado o push com o JSON e as imagens da matéria.
 - **Depois de entrar** a matéria nunca volta a ser agendada (vale o registro de endereços cuja data de publicação já passou). Para mudar o horário de uma agendada, edite o `publicar_em` e dê push; uma que já entrou no ar não muda de data.
 - **Ver tudo no localhost:** `npm run gerar` mostra só o que já está no ar. `npm run previa` inclui as agendadas (e os rascunhos) como se já tivessem entrado, em modo de teste: **não publique**; rode `npm run gerar` antes de copiar para o repositório. Para simular uma data: `BRUBAO_AGORA=2026-11-05T12:00:00-03:00 node _ferramentas/gerar-site.mjs` (também não grava nada no registro).
 - Sem `publicar_em`, a matéria aprovada entra no ar assim que o gerador roda, como sempre.
@@ -187,9 +187,10 @@ O feed do YouTube só traz os **15 vídeos mais recentes** de cada playlist. Par
   "corpo": ["..."]
 }
 ```
-- `categoria`: `noticias`, `reviews`, `lancamentos` ou `gta6-novidades`.
+- `categoria`: `noticias`, `reviews`, `lancamentos`, `gta6-novidades` ou `opiniao` (opinião não aceita `veredito`; o `categoria` do JSON vale mesmo sem playlist).
 - `publicado`: data de publicação do vídeo, `AAAA-MM-DD` (o MCP `youtube_list_videos` traz a data e o ID).
 - Atalho: `npm run nova -- ID --categoria noticias --publicado 2026-09-30 --titulo "Título do vídeo"` cria o modelo já com esses campos.
+- `atualizado` (opcional, `AAAA-MM-DD`): quando o texto de uma matéria já publicada é melhorado; a página mostra "Publicado em" e "Atualizado em". Não mexa em `publicado`.
 - `publicado` precisa ser uma data real: entre 2005 e hoje (data no futuro ou no passado remoto é recusada).
 - Sem esses dois campos, a aprovação e o `npm run gerar` param com um erro que diz o que falta (nunca ignoram em silêncio).
 

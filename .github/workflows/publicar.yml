@@ -8,9 +8,9 @@ on:
     branches: [main]
   workflow_dispatch:
   # Materias agendadas ("publicar_em" no JSON): o gerador so inclui a materia cuja hora ja chegou, entao basta refazer o site nos horarios combinados.
-  # O cron do GitHub usa UTC (Brasilia = UTC-3): 10:00, 14:00 e 18:00 UTC = 07:00, 11:00 e 15:00 em Brasilia. Pode atrasar de alguns minutos a algumas horas, sem problema.
+  # O cron do GitHub usa UTC (Brasilia = UTC-3): 10:00, 18:00 e 00:00 UTC = 07:00, 15:00 e 21:00 em Brasilia. Pode atrasar de alguns minutos a algumas horas, sem problema.
   schedule:
-    - cron: "0 10,14,18 * * *"
+    - cron: "0 0,10,18 * * *"
 
 permissions:
   contents: read
