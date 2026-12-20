@@ -38,7 +38,9 @@
   },
   "resident-evil-1-remake": {
     "nome": "Resident Evil 1 Remake",
-    "alias": ["Resident Evil Remake"],
+    "alias": [
+      "Resident Evil Remake"
+    ],
     "pai": "resident-evil"
   },
   "resident-evil-2": {
@@ -121,5 +123,19 @@
   "assassin-s-creed-black-flag-resynced": {
     "nome": "Assassin's Creed Black Flag Resynced",
     "pai": "assassin-s-creed-black-flag"
+  },
+  "bioshock": {
+    "nome": "BioShock"
+  },
+  "bioshock-memento-mori": {
+    "nome": "BioShock Memento Mori",
+    "pai": "bioshock"
+  },
+  "it-takes-two": {
+    "nome": "It Takes Two"
+  },
+  "it-takes-another-two": {
+    "nome": "It Takes Another Two",
+    "pai": "it-takes-two"
   }
 }
