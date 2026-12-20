@@ -3096,6 +3096,19 @@
    ],
    "nome": "img-2_rockstargames.com.jpg",
    "fonte": "rockstargames.com"
+  },
+  "img-3": {
+   "h": "e877c270",
+   "w": 3840,
+   "a": 2160,
+   "ls": [
+    480,
+    800,
+    1000,
+    1200
+   ],
+   "nome": "img-3_rockstargames.com.jpg",
+   "fonte": "rockstargames.com"
   }
  },
  "5UjTWcZYyo4": {
