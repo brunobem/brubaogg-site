@@ -1,0 +1,84 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-20",
+  "titulo": "CS2: IA Syte-80M vence bots Elite e preocupa",
+  "resumo": "Uma IA chamada Syte-80M ganha dos bots Elite do CS2. Para mim o susto faz sentido, mas não achei nenhum caso de uso em partida de verdade.",
+  "tags": [
+    "Counter-Strike 2"
+  ],
+  "fontes": [
+    {
+      "nome": "Frisson Labs",
+      "url": "https://www.frisson-labs.com/syte"
+    },
+    {
+      "nome": "Ficha do modelo (Hugging Face)",
+      "url": "https://huggingface.co/frisson-labs/Syte-80M"
+    },
+    {
+      "nome": "Ali Janati no X",
+      "url": "https://x.com/gradientszn/status/2129633966676435241"
+    },
+    {
+      "nome": "Hardware.com.br",
+      "url": "https://www.hardware.com.br/games/ia-aprende-a-jogar-counter-strike-2/"
+    },
+    {
+      "nome": "Clubic",
+      "url": "https://www.clubic.com/actualite-643561-counter-strike-2-une-ia-entrainee-sur-2-000-matchs-pros-ecrase-les-bots-elite-sans-tricher.html"
+    },
+    {
+      "nome": "Gadget Review",
+      "url": "https://www.gadgetreview.com/ai-defeats-elite-counter-strike-2-bots-without-superhuman-reaction-times-or-hidden-information"
+    },
+    {
+      "nome": "Metaratings",
+      "url": "https://cybersport.metaratings.ru/news/faceit-zabanila-bolee-74-tysiach-igrokov-v-7-m-sezone-glavnaia-problema-smurfy-1777405052-610611/"
+    },
+    {
+      "nome": "TechRound",
+      "url": "https://techround.co.uk/other/counter-strikes-anti-cheat-tech-now-judges-how-play/"
+    },
+    {
+      "nome": "Critical Hits",
+      "url": "https://criticalhits.com.br/games/valve-bane-quase-1-milhao-de-contas-de-counter-strike-2-em-apenas-um-dia/"
+    },
+    {
+      "nome": "Valve (nota de 29/07/2026)",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1839676055881227"
+    },
+    {
+      "nome": "Steam",
+      "url": "https://store.steampowered.com/app/730/"
+    }
+  ],
+  "corpo": [
+    "Uma inteligência artificial chamada Syte-80M joga Counter-Strike 2 e ganhou dos bots mais fortes que o próprio jogo traz. Quando vi a notícia, só pensei: pelo amor de Deus, que isso não chegue na mão de nenhum cheater. Eu acho a tecnologia impressionante, mas me deixa com um pé atrás.",
+    "A Syte-80M é da Frisson Labs, um laboratório que quer criar companheiros de IA para jogar ao lado das pessoas, e foi divulgada pelo autor, Ali Janati, no X, em 6 de dezembro de 2026. O \"80M\" são 80 milhões de parâmetros, os números internos que a IA ajusta ao aprender, e não 80 milhões de partidas.",
+    "Ela aprendeu em duas fases. Primeiro imitou profissionais, com 2.430 gravações de partidas em 10 mapas, e só com isso perdeu as 39 partidas de teste. Depois jogou contra os bots e ganhou recompensa pelo que dava certo, em 10.565 partidas somadas. Ela não olha a tela: recebe dados do jogo em números, e os autores dizem que escondem dela o que um humano não saberia, como um inimigo atrás da parede. É relato dos autores; não achei verificação de fora.",
+    "No teste final, cinco cópias da IA enfrentaram cinco bots Elite, o nível mais forte que vem no CS2, e ganharam 218 de 288 rodadas, 75,7%, ou três de cada quatro. Ela ficou boa de mira e ruim de estratégia: as eliminações por rodada subiram de 0,31 para 1,19, e o uso de granadas caiu de 1,76 para 0,14. Contra um time de cinco humanos, na Dust2, os humanos ganharam por 9 a 3. Ela vence bot, não um time de gente.",
+    "A IA e o código estão públicos, com licença MIT, mas incompletos: faltam as peças que ligam a IA ao jogo, os dados e o programa de treino, então não dá para baixar e entrar numa partida. A ficha do modelo pede para não usar no matchmaking da Valve, na FACEIT nem em servidor competitivo sem autorização de todos. Até 15 de dezembro de 2026, não achei nenhum caso dela em partida real, nem alguém punido. Isso não prova que não exista.",
+    "Trapaça com IA no CS2, porém, já existe e já dá banimento. Segundo a FACEIT, a 7ª temporada teve 372 banimentos por trapaça com IA, no balanço de 28 de abril de 2026. Não sei o que a FACEIT chama de IA, e não digo que sejam IAs como a Syte. Também não misturo com bot comum: em março de 2026 a Valve baniu cerca de 960 mil contas num dia, mas eram contas automáticas que juntavam caixas para lucrar.",
+    "A Valve pode banir no meio da partida desde 6 de junho de 2023, com o VAC Live, e tem a VACnet, uma IA que analisa o comportamento do jogador em volta de cada tiro. A FACEIT lançou em 5 de agosto de 2026 um sistema que analisa se mouse e teclado parecem humanos, e o alerta sozinho não bane. Nenhuma fonte testou se eles pegariam a Syte-80M, e não achei a Valve falando dela.",
+    "Na minha opinião, o susto faz sentido. Trapaça já é um problema enorme no CS2, e esta IA foi feita para jogar com limites parecidos com os de um humano, o que é mais difícil de desconfiar. É leitura minha: imagino cair com alguém que não responde ao chat e atira demais, como um donk. Por outro lado, ela perdeu para cinco humanos e não veio completa. E é palpite meu que os cheaters já sabem dela, porque o post passou de 900 mil visualizações."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Quem fez e como ela aprendeu"
+    },
+    {
+      "antes": 4,
+      "texto": "Resultado e uso em partida"
+    },
+    {
+      "antes": 6,
+      "texto": "Trapaça com IA e o que a Valve faz"
+    },
+    {
+      "antes": 8,
+      "texto": "Minha opinião"
+    }
+  ]
+}

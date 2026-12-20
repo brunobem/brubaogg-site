@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Dois robôs gigantes de combate cinzentos de costas, em primeiro plano, diante de uma enorme construção industrial na neblina. Selo BGG no canto superior esquerdo e logo Armored Core Prisoner's Vigil. Texto na arte: "JOGAR SOZINHO?" e "BRUBAOGG".
+Thumb.png: Versão vertical da mesma cena: um robô escuro em primeiro plano à direita e a estrutura industrial enevoada ao fundo. Selo BGG, logo Armored Core Prisoner's Vigil e o texto "JOGAR SOZINHO?" e "BRUBAOGG".
+img-3_nintendo.com.jpg: Hidetaka Miyazaki, de camisa preta e óculos, sentado a uma mesa escura e falando com as mãos, diante de uma parede cinza. Foto da entrevista "Creator's Voice" da Nintendo sobre The Duskbloods. Sem texto na arte.
+img-1_steampowered.com.jpg: Um mecha azul e prateado avança em alta velocidade numa área industrial à noite, deixando rastros de luz azul. Sem texto na arte.
+img-2_steampowered.com.jpg: Dois mechas trocam tiros dentro de um túnel, entre rajadas de luz laranja e azul. Sem texto na arte.

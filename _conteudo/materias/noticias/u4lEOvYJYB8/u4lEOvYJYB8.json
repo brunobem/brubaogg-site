@@ -1,0 +1,83 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-20",
+  "publicar_em": "2026-12-24T07:00:00-03:00",
+  "titulo": "Divinity: gameplay na PAX East e a esquete da Larian",
+  "resumo": "A Larian vai mostrar o primeiro gameplay de Divinity em 22 de abril de 2027, depois de uma esquete de comédia. Para mim, o estúdio se diverte e isso aparece.",
+  "tags": [
+    "Divinity"
+  ],
+  "assunto": "divinity",
+  "spoiler": false,
+  "corpo": [
+    "O chefe da Larian aparece cheirando um pote de lagarto num vídeo, e foi nele que o estúdio de Baldur's Gate 3 deu a data do primeiro gameplay de Divinity: 22 de abril de 2027, na PAX East, em Boston. Parece loucura, mas é uma esquete de comédia, com roteiro, atriz convidada e fantasia. O pote é objeto de cena. Pelo que vi, é um pote de sêmen de lagarto, e a piada só funciona porque a Larian parece curtir mesmo o que faz.",
+    "A Larian publicou o vídeo em 14 de dezembro de 2026, às 11h17 de Brasília, com o nome Divinity - Community Update #1. É o primeiro de uma série sobre o jogo e, em vez de uma atualização comum, é uma esquete de uns 18 minutos. Os anúncios só começam aos 17 minutos e 9 segundos.",
+    "Na história, o Swen Vincke, fundador da Larian e diretor do Divinity, aparece de armadura, e o Adam Smith, diretor de escrita, foge com ele de Baldursgata e sai juntando a equipe de novo. No caminho tem barco furado, desenvolvedor que muda de forma e potes de lagarto. A atriz Natasia Demetriou, de What We Do in the Shadows, faz uma participação, e há desenvolvedores de todos os estúdios da Larian no elenco.",
+    "O primeiro gameplay será mostrado na quinta-feira, 22 de abril de 2027, no primeiro dia da PAX East, que vai de 22 a 25 de abril. Será uma apresentação ao vivo no palco, de 90 minutos, com mais de uma hora de jogo, conduzida pelo Swen Vincke. A plateia ajuda a escolher o que ele e o Adam Smith dizem e fazem no jogo. Quem for à feira verá, a portas fechadas, outras versões do que foi jogado, com escolhas diferentes.",
+    "Quem não for a Boston vai poder assistir, porque o perfil oficial do Divinity confirmou uma transmissão ao vivo, e o Geoff Keighley disse que ela também passa nos canais do The Game Awards. Hora e canais ainda não foram divulgados. A frase do Vincke foi: sem trailers, sem truques, só gameplay ao vivo e sem edição, em que nada vai dar errado, provavelmente. Ele também disse que o jogo vai deixar o Baldur's Gate 3 pequeno. É promessa dele.",
+    "O Divinity foi anunciado no The Game Awards de dezembro de 2025, com um trailer em CGI, sem gameplay. É um RPG por turnos, com cooperativo, ambientado em Rivellon, e não é o Original Sin 3. Continua sem data ou ano de lançamento, e a ideia da Larian é sair em acesso antecipado, como nos jogos anteriores. Plataformas não foram anunciadas de forma ampla, e as matérias que li listam só o PC.",
+    "Acho bacana e da hora. A galera da Larian parece se divertir bastante fazendo o que faz, e isso passa para o público, principalmente o de RPG, que gosta desse tipo de vídeo. Eles podiam fazer um anúncio corporativo, mas é sobre desenvolvimento de jogo, e quem está na parte executiva da empresa entra na brincadeira. Então tinha que ser desse jeito.",
+    "E não é novidade. O Vincke recebeu o prêmio de Jogo do Ano do Baldur's Gate 3, no The Game Awards de 2023, de armadura, depois de avisar na internet que só iria assim se o Adam Smith fosse vestido de urso. O Adam foi, com um macacão de urso por baixo do blazer."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "A esquete"
+    },
+    {
+      "antes": 4,
+      "texto": "O que foi anunciado"
+    },
+    {
+      "antes": 6,
+      "texto": "O que se sabe do jogo"
+    },
+    {
+      "antes": 7,
+      "texto": "Minha opinião"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Larian Studios",
+      "url": "https://larian.com/news/divinity-community-update-1_153"
+    },
+    {
+      "nome": "Games Press (comunicado da Larian)",
+      "url": "https://www.gamespress.com/LARIAN-STUDIOS-ANNOUNCES-DIVINITY-GAMEPLAY-REVEAL-FOR-PAX-EAST-2027"
+    },
+    {
+      "nome": "Game Informer",
+      "url": "https://gameinformer.com/2026/12/14/larian-will-reveal-more-than-an-hour-of-divinity-gameplay-at-pax-east-2027"
+    },
+    {
+      "nome": "Vice",
+      "url": "https://www.vice.com/en/article/larian-provides-exciting-development-update-on-divinity-and-gameplay-reveal-date/"
+    },
+    {
+      "nome": "Beebom",
+      "url": "https://beebom.com/divinity-gameplay-reveal-date-announced-by-larian-studios/"
+    },
+    {
+      "nome": "PAX East",
+      "url": "https://east.paxsite.com/"
+    },
+    {
+      "nome": "Divinity (site oficial)",
+      "url": "https://divinity.com"
+    },
+    {
+      "nome": "Yahoo (The Game Awards de 2023)",
+      "url": "https://www.yahoo.com/entertainment/swen-vincke-accepts-game-awards-044753375.html"
+    },
+    {
+      "nome": "Steam",
+      "url": "https://store.steampowered.com/app/1086940/"
+    },
+    {
+      "nome": "80.lv",
+      "url": "https://80.lv/articles/divinity-s-first-live-gameplay-reveal-will-let-audience-make-big-decisions"
+    }
+  ]
+}

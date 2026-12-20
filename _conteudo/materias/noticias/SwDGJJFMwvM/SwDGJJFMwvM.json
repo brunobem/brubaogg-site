@@ -1,0 +1,75 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-20",
+  "publicar_em": "2026-12-23T21:00:00-03:00",
+  "titulo": "The Witcher 4 passa de 1 milhão de wishlists em um dia",
+  "resumo": "O The Witcher 4 juntou 1 milhão de wishlists em menos de 24 horas. Para mim, a base do Witcher no RPG é forte demais para ser só fã do 3.",
+  "tags": [
+    "The Witcher 4"
+  ],
+  "assunto": "the-witcher-4-tga-2026",
+  "spoiler": false,
+  "corpo": [
+    "O The Witcher 4 juntou 1 milhão de wishlists, a lista de desejos das lojas, em menos de 24 horas. O número saiu no perfil oficial de The Witcher no X em 11 de dezembro de 2026, às 20h18 de Brasília, com um agradecimento do estúdio ao carinho recebido. A pergunta é se esse barulho todo vem só de quem terminou o The Witcher 3.",
+    "O jogo foi revelado no The Game Awards de 2024, e a nova onda veio depois do trailer World on the Brink, mostrado no The Game Awards de 2026, com Ciri, Geralt, Lady Gaga, Travis Fimmel e Matthew Lewis. O lançamento é em 2028, sem dia nem mês. As wishlists valem para Steam, Epic e GOG no PC, PS5 e Xbox Series, e o estúdio não separou o número por loja. O trailer é cinematográfico, não é gameplay.",
+    "O post não diz de onde as 24 horas começam a contar. Algumas matérias contam do trailer, outras da abertura das páginas das lojas, e a da Microsoft já aceitava wishlist em 9 de dezembro. Por isso, repito o que o estúdio escreveu: menos de 24 horas. Não achei outro jogo que tenha anunciado 1 milhão em um dia, mas nenhuma fonte diz que é recorde, então não digo isso.",
+    "O Resident Evil Veronica levou menos de sete dias desde a revelação, segundo a Capcom, e o Assassin's Creed Black Flag Resynced levou sete, segundo a Ubisoft. A comparação mais justa é o Phantom Blade Zero, que também abriu a wishlist num The Game Awards, o de 2025, e levou 15 dias. As lojas variam de jogo para jogo, mas a diferença de prazo é grande.",
+    "Dentro de casa, a expansão Songs of the Past, do The Witcher 3, chegou a 900 mil em cerca de uma semana, segundo post oficial de 2 de setembro de 2026. O The Witcher 4 passou disso em um dia. Para ter noção de escala, o The Blood of Dawnwalker tinha 2 milhões de wishlists menos de dois meses antes do lançamento, e o The Witcher 4 fez metade disso em um dia.",
+    "O The Witcher 3 passou de 65 milhões de cópias, e a série, de 90 milhões, segundo o balanço da CD Projekt Red de 2 de setembro de 2026. Aos 11 anos, ele bateu o recorde histórico dele na Steam, com 138 mil jogadores ao mesmo tempo, segundo o balanço de 24 de novembro. O The Witcher 4 também levou o Most Wanted Game no Golden Joystick Awards e, em 15 de dezembro de 2026, aparecia em 13º na lista de mais desejados da Steam.",
+    "Para mim, a base do The Witcher dentro do RPG é muito forte, e nadar contra essa galera é muito difícil. Quem terminou o The Witcher 3 está ansioso, claro, mas o barulho foi grande demais para ter atendido só esse público, ainda mais com a Ciri e o Geralt de volta no trailer. Meu palpite é que, quando mostrarem uma gameplay estendida, o número de wishlists tende a subir muito.",
+    "Vale lembrar o que a wishlist é: de graça, só mostra interesse em comprar e ajuda o estúdio. A própria Valve diz que não há fórmula para prever venda a partir dela, e a soma das lojas pode repetir quem marcou em mais de uma. Ainda assim, o interesse está lá em cima, e a página da Steam já lista dublagem, interface e legendas em português do Brasil."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "A conta das 24 horas"
+    },
+    {
+      "antes": 4,
+      "texto": "Quem chegou a 1 milhão e em quanto tempo"
+    },
+    {
+      "antes": 6,
+      "texto": "O tamanho da base"
+    },
+    {
+      "antes": 7,
+      "texto": "Minha opinião"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "The Witcher no X (post oficial)",
+      "url": "https://x.com/thewitcher/status/2131529138536366537"
+    },
+    {
+      "nome": "Insider Gaming",
+      "url": "https://insider-gaming.com/witcher-4-million-wishlists-lady-gaga-reveal/"
+    },
+    {
+      "nome": "Critical Hits",
+      "url": "https://criticalhits.com.br/games/the-witcher-4-supera-1-milhao-de-listas-de-desejos-em-menos-de-24-horas/"
+    },
+    {
+      "nome": "GamingBolt",
+      "url": "https://gamingbolt.com/the-witcher-4-reaches-1-million-wishlists-in-less-than-24-hours"
+    },
+    {
+      "nome": "Steam (The Witcher 4)",
+      "url": "https://store.steampowered.com/app/5660540/The_Witcher_4/"
+    },
+    {
+      "nome": "CD Projekt Red (1º semestre de 2026)",
+      "url": "https://cdprojekt.com/en/media/news/cd-projekt-red-wraps-up-the-first-half-of-2026"
+    },
+    {
+      "nome": "CD Projekt Red (3º trimestre de 2026)",
+      "url": "https://www.cdprojekt.com/en/wp-content/uploads-en/2026/11/press-release-q3-2026-earnings.pdf"
+    },
+    {
+      "nome": "Valve (wishlists)",
+      "url": "https://partner.steamgames.com/doc/marketing/wishlist"
+    }
+  ]
+}

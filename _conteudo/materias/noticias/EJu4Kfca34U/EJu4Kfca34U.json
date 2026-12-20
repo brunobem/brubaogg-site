@@ -1,0 +1,82 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-20",
+  "publicar_em": "2026-12-22T21:00:00-03:00",
+  "titulo": "Valorant: curta Operation Nightfall tem a Fade",
+  "resumo": "O curta de 24 minutos do estúdio de Arcane sai de graça no YouTube em 24 de janeiro de 2027. Para mim, a escolha da Fade faz sentido.",
+  "tags": [
+    "Valorant",
+    "Operation Nightfall"
+  ],
+  "assunto": "valorant-operation-nightfall",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Valorant, site do curta",
+      "url": "https://playvalorant.com/pt-br/nightfall/"
+    },
+    {
+      "nome": "Valorant, notícia do card",
+      "url": "https://playvalorant.com/pt-br/news/game-updates/watch-the-operation-nightfall-trailer-and-claim-a-new-player-card/"
+    },
+    {
+      "nome": "Strafe",
+      "url": "https://www.strafe.com/news/read/riot-games-unveils-valorant-short-film-operation-nightfall/"
+    },
+    {
+      "nome": "TheSpike",
+      "url": "https://www.thespike.gg/valorant/news/riot-games-reveals-new-valorant-animated-short-film-operation-nightfall/9404"
+    },
+    {
+      "nome": "JWave",
+      "url": "https://www.jwave.com.br/2026/12/valorant-arcane-operation-nightfall-fade/"
+    },
+    {
+      "nome": "Wiki do Valorant",
+      "url": "https://wiki.playvalorant.com/en-us/Fade"
+    },
+    {
+      "nome": "Anime Corner",
+      "url": "https://animecorner.me/valorant-gets-animated-short-film-operation-nightfall-by-arcane-studio-fortiche-reveals-trailer/"
+    },
+    {
+      "nome": "Riot Games",
+      "url": "https://www.riotgames.com/en/news/riot-games-announces-new-equity-investment-in-arcane-animation-studio-fortiche-production"
+    }
+  ],
+  "corpo": [
+    "Valorant ganhou o trailer de Operation Nightfall, um curta-metragem de animação de 24 minutos da Riot com a Fortiche, o estúdio francês que animou Arcane. O trailer saiu durante o The Game Awards, em 10 de dezembro de 2026. A estreia é em janeiro de 2027: no dia 22, em sessões presenciais em cidades selecionadas; no dia 23, em watch parties e co-streams; e no dia 24, completo e de graça no YouTube.",
+    "Eu tinha entendido que era uma série, mas é um curta, sem episódios. E não é a primeira animação do jogo: há cinemáticas desde 2020, como a DUELISTS. O inédito é o tamanho, porque é o primeiro projeto longo da Riot com a Fortiche para o Valorant.",
+    "O desenho parecido com o de Arcane tem motivo: é o mesmo estúdio, e a Riot, dona das duas marcas, tem desde 2022 uma fatia grande, mas não controladora, da Fortiche. Mesmas pessoas, não está confirmado: o roteirista principal e produtor é Tim Lembke, diretor criativo do Valorant, e o diretor do curta não foi divulgado. A música do trailer é \"Only Us\", de Boys Noize, UZI e slayr.",
+    "A protagonista é a Fade, segundo a própria Riot. A história oficial a coloca numa missão na Terra Ômega, a Terra paralela da história do Valorant, e diante de um passado de pesadelo. Nightfall, aliás, é o nome da ultimate dela. O trailer é todo focado nela, e a Riot ainda não disse quem mais aparece.",
+    "A Fade entrou no jogo em 27 de abril de 2022, como a 19ª agente entre os 30 de hoje. Ela não é a mais antiga nem a mais recente: Phoenix e Sage são de 2020, e a Reyna veio no lançamento, em 2 de junho de 2020. A mais nova é a Hush, de 27 de outubro de 2026. A Fade é uma caçadora de recompensas turca, de Istambul, com poderes de pesadelo.",
+    "Na história do jogo, alguém próximo da Fade sumiu. Ela achou que o Protocolo VALORANT, a organização dos agentes, era o culpado e chantageou a equipe inteira, ameaçando expor segredos, nomes reais e medos de cada um. Foi capturada em Istambul, descobriu que o Protocolo não tinha culpa e que existe outra Terra, e entrou para o time para achar essa pessoa, que nunca foi revelada. Essa chantagem é da história do jogo, não do curta.",
+    "Por que a Fade? A Riot não explicou por que ela e não outro agente. Tim Lembke diz que ainda há muita coisa que os jogadores não sabem sobre ela, e que a equipe quer dar novas camadas à história. O mistério dela está aberto desde 2022 e aponta justamente para a outra Terra.",
+    "Ela também sabe segredos de quase todos os agentes que entraram antes dela, menos o Agente 8, entre eles Phoenix, Sage e Reyna, e dá para puxar outros a partir dela. Foi a iniciadora mais usada no Champions 2026, com 41,51% de escolha.",
+    "Duas coisas ficaram em aberto. O trailer tem uma fala sobre um irmão perdido, e há fãs achando que é o irmão da Fade, mas a Riot não explicou, então é teoria. E o Phoenix, que eu esperava ver, já teve a vez dele: o curta COME HOME, de dezembro de 2025, conta o passado dele.",
+    "Eu esperava outros agentes, como a Sage, a Reyna ou o Phoenix, e a escolha da Fade me surpreendeu. Agora, sabendo disso tudo, para mim faz sentido escolher uma personagem que interliga os outros agentes."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Não é série, é curta"
+    },
+    {
+      "antes": 4,
+      "texto": "A Fade no trailer"
+    },
+    {
+      "antes": 7,
+      "texto": "Por que a Fade"
+    },
+    {
+      "antes": 9,
+      "texto": "Dúvidas em aberto"
+    },
+    {
+      "antes": 10,
+      "texto": "Minha opinião"
+    }
+  ]
+}

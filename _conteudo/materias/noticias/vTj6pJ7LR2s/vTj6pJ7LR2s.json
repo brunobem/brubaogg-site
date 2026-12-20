@@ -1,0 +1,97 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-20",
+  "publicar_em": "2026-12-22T15:00:00-03:00",
+  "titulo": "Unreal Engine 5.9: jogo no navegador, sem instalar",
+  "resumo": "A Unreal Engine 5.9 gera versão do jogo que abre no navegador, sem instalar. É experimental e o visual é de celular. Para mim, serve para demos.",
+  "tags": [
+    "Unreal Engine",
+    "Epic Games"
+  ],
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Epic Games, fórum da Unreal",
+      "url": "https://forums.unrealengine.com/t/unreal-engine-5-9-released/2880274"
+    },
+    {
+      "nome": "Epic Games, notas da versão 5.9",
+      "url": "https://dev.epicgames.com/documentation/en-us/unreal-engine/unreal-engine-5-9-release-notes"
+    },
+    {
+      "nome": "Epic Games, guia de WebAssembly",
+      "url": "https://dev.epicgames.com/documentation/unreal-engine/packaging-your-project-for-webassembly"
+    },
+    {
+      "nome": "Epic Games, plataforma web experimental",
+      "url": "https://forums.unrealengine.com/t/web-platform-experimental/2852880"
+    },
+    {
+      "nome": "MDN, WebGPU",
+      "url": "https://developer.mozilla.org/en-US/docs/Web/API/WebGPU_API"
+    },
+    {
+      "nome": "GamingOnLinux",
+      "url": "https://www.gamingonlinux.com/2026/12/epic-games-get-more-generous-with-the-new-unreal-engine-5-9-eula/"
+    },
+    {
+      "nome": "Gaming.net",
+      "url": "https://www.gaming.net/unreal-engine-5-9-adds-experimental-browser-builds-and-ai-tools/"
+    },
+    {
+      "nome": "Wikipédia, Unreal Engine",
+      "url": "https://en.wikipedia.org/wiki/Unreal_Engine"
+    },
+    {
+      "nome": "Digital Citizen",
+      "url": "https://www.digitalcitizen.life/unreal-engine-5-9-introduces-browser-gaming-support-generative-ai-tools-and-improved-nanite-performance/"
+    },
+    {
+      "nome": "Cinevva",
+      "url": "https://app.cinevva.com/news/2026-12-13-unreal-5-9-browser-export"
+    },
+    {
+      "nome": "Steam, The Witcher 4",
+      "url": "https://store.steampowered.com/app/5660540/"
+    }
+  ],
+  "corpo": [
+    "Seus jogos vão começar a rodar dentro do navegador? Não. A Epic lançou, em 10 de dezembro de 2026, a versão 5.9 da Unreal Engine, o programa com que muitos estúdios fazem jogos, e a novidade que mais interessa a quem joga é outra: o estúdio pode gerar uma versão do jogo que abre numa página, sem instalar nada. Essa parte é experimental.",
+    "A Unreal Engine é um motor de jogo, ou engine: o conjunto de ferramentas prontas, de gráfico, física, som e luz, com que se faz um jogo. É da Epic Games, a dona do Fortnite. Nasceu com o tiro Unreal, de 1998. Fortnite, Valorant, Black Myth: Wukong e ARC Raiders foram feitos nela, em versões diferentes.",
+    "O navegador roda o jogo com duas peças. O WebAssembly faz o código do jogo funcionar dentro do navegador, e o WebGPU é a ponte entre a página e a placa de vídeo. O WebGPU não é da Epic: é um padrão da web, que já existe no Chrome, no Edge, no Safari e no Firefox. O jogo roda na máquina da pessoa, usando a placa de vídeo dela.",
+    "Um detalhe importante: é sem instalar, mas não é sem baixar. O navegador baixa os dados do jogo ao abrir a página. No modelo básico da Epic, o arquivo do programa tem 140 MB e desce como uns 26 MB, comprimido, o que não é o tamanho de um jogo completo.",
+    "Também não é automático. O estúdio precisa preparar e publicar a versão web, e o projeto precisa ter código em C++. E não é o mesmo que jogo na nuvem, como o GeForce NOW, em que o jogo roda num servidor e o aparelho só mostra o vídeo. Aqui, a placa de vídeo da pessoa continua contando: PC fraco não vira PC forte.",
+    "O visual é o de celular, mesmo se você abrir no computador. Nanite, sombras virtuais e ray tracing por hardware não funcionam no navegador, e a Epic diz que o visual completo de PC está em investigação. Por isso o estúdio precisa escolher muito bem a parte do jogo que quer mostrar: muita partícula na tela pesa demais.",
+    "Há outros limites. O multiplayer precisa de um servidor intermediário, porque o navegador não pode ser o anfitrião da partida. No iPhone, ainda existe um problema conhecido. Como é experimental, os estúdios já podem testar, mas não dá para contar com isso num jogo pronto.",
+    "Para quem joga, quase nada muda hoje. Os jogos que você já tem não passam a abrir no navegador, e ninguém anunciou The Witcher 4 assim. O que pode mudar aos poucos é a demo que abre num link, ou um jogo pequeno direto na página. Isso é leitura minha: a Epic não deu prazo.",
+    "A 5.9 trouxe mais coisas, para quem faz jogos. Quase todas as ferramentas de IA dentro do editor são experimentais, e a ligação com agentes de outras empresas, como Claude Code e Codex, vem desligada. Na licença, os royalties de jogos seguem em 5% do que passa de US$ 1 milhão, mas a licença por pessoa, fora dos jogos, só vale para quem fatura mais de US$ 10 milhões em 12 meses. O código da engine pode ser publicado, com regras, mas ela não virou código aberto.",
+    "Eu acho que essa funcionalidade faz muito sentido, principalmente para demonstrações, porque você não precisa instalar nada no computador, e isso poupa um pouco de estresse. Talvez pequenos jogos até rodem assim, mas, por enquanto, é uma ferramenta que cada estúdio vai usar com cuidado."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que é a Unreal Engine"
+    },
+    {
+      "antes": 3,
+      "texto": "Como o jogo roda no navegador"
+    },
+    {
+      "antes": 6,
+      "texto": "Os limites de hoje"
+    },
+    {
+      "antes": 8,
+      "texto": "O que muda para quem joga"
+    },
+    {
+      "antes": 9,
+      "texto": "O resto da 5.9"
+    },
+    {
+      "antes": 10,
+      "texto": "Minha opinião"
+    }
+  ]
+}

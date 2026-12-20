@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Colagem de ilustrações em estilo de quadrinho com os personagens de Cyberpunk 2077, entre eles V de cabelo rosa e Judy, e Geralt de The Witcher de espada em punho, com monstros embaixo. Logo vermelho da CD Projekt à direita e selo BGG no canto. Texto na arte: "QUAL ELA LEVA?" e "BRUBAOGG".
+Thumb.png: Versão vertical da mesma colagem: V de cabelo rosa à esquerda, Geralt de cabelo branco à direita e outros personagens de Cyberpunk 2077 ao fundo. Logo da CD Projekt, selo BGG e o texto "QUAL ELA LEVA?" e "BRUBAOGG".
+img-1_steampowered.com.jpg: Geralt de Rívia, de costas e com duas espadas nas costas, caminha por uma campina florida enquanto uma ave de rapina voa ao lado, em captura de The Witcher 3. Sem texto na arte.
+img-2_steampowered.com.jpg: V, de óculos escuros e casaco comprido, aponta uma pistola dourada em uma rua de Night City à noite, com viaturas de polícia ao fundo, em captura de Cyberpunk 2077. Sem texto legível na arte.
+img-3_steampowered.com.jpg: Três companheiros de Dragon Age: The Veilguard posando em um beco azulado, uma arqueira, um guerreiro de espada e um anão com cristais de energia. Sem texto na arte.

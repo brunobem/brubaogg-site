@@ -1,0 +1,5 @@
+Card.png: Geralt de costas, com duas espadas e uma besta nas costas, num campo nevado com corpos pelo chão e uma arqueira ao lado, numa cena do trailer do The Witcher 4. Texto na arte: logo "THE WITCHER IV" e "NA LISTA DE TODOS?", com a marca BRUBAOGG e o logo BGG.
+Thumb.png: Mesma cena, em versão vertical, com Geralt de costas e as espadas à mostra. Texto na arte: logo "THE WITCHER IV" e "NA LISTA DE TODOS?", com a marca BRUBAOGG e o logo BGG.
+img-1_steampowered.com.jpg: Um caçador de monstros de cabelo branco ergue a espada contra uma criatura alada que mergulha do céu roxo e rosa, em paisagem rochosa com neve, em cena do The Witcher 4. Sem texto na arte.
+img-3_steampowered.com.jpg: Geralt em primeiro plano, de casaco de pele e cabelo grisalho, olhando sério para o lado, com um rosto desfocado em penumbra à direita, em cena do trailer do The Witcher 4. Sem texto na arte.
+img-2_steampowered.com.jpg: Cena de The Witcher 4: navios a vela num mar dourado ao pôr do sol, com uma cidade de castelo e torres ao fundo. Sem texto na arte.

@@ -1,0 +1,83 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-20",
+  "publicar_em": "2026-12-25T07:00:00-03:00",
+  "titulo": "Digimon World: fãs refazem o jogo no PC, sem data",
+  "resumo": "Fãs refazem o primeiro Digimon World para PC, com tela larga e texto em português. Não é oficial e não tem data. Para mim, a empolgação vem com os pés no chão.",
+  "tags": [
+    "Digimon World"
+  ],
+  "assunto": "digimon-world",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Flow Games",
+      "url": "https://flowgames.gg/digimon-world-versao-para-pc-com-muitas-melhorias/"
+    },
+    {
+      "nome": "WornOutWill: mods e remakes",
+      "url": "https://www.wornoutwill.com/2026/10/digimon-world-1-mods-remakes.html"
+    },
+    {
+      "nome": "WornOutWill: review",
+      "url": "https://www.wornoutwill.com/2026/08/digimon-world-review-2026.html"
+    },
+    {
+      "nome": "Bandai Namco Europe",
+      "url": "https://en.bandainamcoent.eu/digimon/news/digimon-con-digimon-games-ultimate-information-and-qa-session"
+    },
+    {
+      "nome": "TheSixthAxis",
+      "url": "https://www.thesixthaxis.com/2022/03/01/digimon-world-remake-sequel/"
+    },
+    {
+      "nome": "Game Meca",
+      "url": "https://www.gamemeca.com/view.php?gid=329"
+    },
+    {
+      "nome": "Wikimon: Digimon World",
+      "url": "https://wikimon.net/Digimon_World"
+    },
+    {
+      "nome": "Wikipédia: Digimon World",
+      "url": "https://en.wikipedia.org/wiki/Digimon_World"
+    },
+    {
+      "nome": "Steam",
+      "url": "https://store.steampowered.com/app/1530160/"
+    }
+  ],
+  "corpo": [
+    "O primeiro Digimon World, o de PlayStation, está sendo refeito para o PC. Quem faz é um grupo de fãs, e o projeto, chamado Digimon World Definitive Edition, não é oficial: ainda não saiu e não tem data. A marca é da Bandai Namco, e não achei nenhum posicionamento da empresa sobre ele. A matéria que li é de 12 de dezembro de 2026, mas o trailer é de outubro.",
+    "Segundo o trailer, o jogo está sendo feito do zero em Unity, e não é uma adaptação do código original. Tudo o que vem abaixo é promessa, porque ninguém de fora testou: tela larga em 16:9, no lugar do 4:3 do PlayStation; arte e ícones refeitos em alta resolução; textos em português do Brasil, espanhol e inglês; protagonista menino ou menina; e melhorias que dá para desligar, para jogar como no original.",
+    "A lista segue com novos Digimon, até o nível Mega, novos golpes finalizadores e mapas que tinham sido cortados do original. Fala-se também em 30 espaços de salvamento e em batalhas online, sem emulador. Em 13 de dezembro de 2026, não havia demo pública verificada, nem plataformas ou requisitos confirmados. Sites de fãs avisam sobre arquivos falsos, e sem versão pública verificada eu não baixaria nada com esse nome.",
+    "O Digimon World original saiu no PlayStation em 28 de janeiro de 1999, no Japão, e chegou aos Estados Unidos em 23 de maio de 2000. O centro do jogo era cuidar do parceiro: treinar, alimentar, pôr para descansar e levar ao banheiro. Ele envelhece, morre e volta como ovo, e um erro de cuidado muda a evolução. Dá para entender por que meu pai dizia que eu só jogava aquele jogo de dar comida. Ele fez parte da minha infância.",
+    "Para matar a saudade antes, existe outro projeto de fãs, o Digimon Worlds Re:Compiled. Segundo o próprio projeto, ele faz o 1, o 2 e o 3 de PlayStation iniciarem, funcionarem e salvarem no Windows, no Linux e no Mac, na versão 1.13.11, de 4 de dezembro de 2026. Também não é oficial, não refaz a arte e exige que você tenha a sua própria cópia de cada jogo. Não vou indicar onde achar nada disso.",
+    "Eu gosto mais do 2 e do 3. O carrinho que andava pelos labirintos do 2 é o Digi-Beetle, um tanque usado para explorar as masmorras. O card game do 3 se chama Card Battle, é opcional e tem 314 cartas.",
+    "Pelo que apurei, hoje não existe jeito oficial de jogar o primeiro Digimon World: não achei relançamento digital, e sobra o disco usado. Em 28 de fevereiro de 2022, na Digimon Con, Kazumasa Habu, produtor dos jogos de Digimon na Bandai Namco, disse que considerava de forma positiva um port ou remake e chamou o port de bem viável. Desde então, não achei nenhum anúncio. Curiosidade: houve uma versão oficial de PC, só na Coreia do Sul, em 27 de abril de 2002. Pelo que vi, quase ninguém soube.",
+    "Eu fiquei muito empolgado com essa notícia, mas com os pés no chão. Na minha opinião, é estranho a Bandai Namco não relançar de forma oficial um jogo que tanta gente lembra com carinho, ainda mais depois de ter chamado o port de bem viável em 2022. Eu quero muito que o remake chegue, e que depois venham o 2 e o 3. Por enquanto, é um projeto de fãs sem data, e é assim que eu trato."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que o projeto promete"
+    },
+    {
+      "antes": 4,
+      "texto": "O que o original tinha"
+    },
+    {
+      "antes": 5,
+      "texto": "O 1, o 2 e o 3 já rodam no PC"
+    },
+    {
+      "antes": 7,
+      "texto": "E a versão oficial?"
+    },
+    {
+      "antes": 8,
+      "texto": "Minha opinião"
+    }
+  ]
+}

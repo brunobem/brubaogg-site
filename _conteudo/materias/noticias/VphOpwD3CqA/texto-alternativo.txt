@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Cinco personagens de Counter-Strike 2 posando numa rua molhada em frente a um trem, com uma mulher de bandana vermelha no centro. Logo Counter-Strike 2 no meio, selo BGG no canto superior esquerdo. Texto na arte: "NINGUÉM PERCEBE?" e "BRUBAOGG".
+Thumb.png: Versão vertical da mesma arte: a mulher de bandana vermelha em primeiro plano e um personagem de arma colorida atrás, com o trem ao fundo. Logo Counter-Strike 2, selo BGG e o texto "NINGUÉM PERCEBE?" e "BRUBAOGG".
+img-1_steampowered.com.jpg: Jogador em primeira pessoa com um fuzil, atrás de barris de madeira, em um beco de pedra de um mapa italiano ensolarado do Counter-Strike 2. Sem texto na arte.
+img-2_frisson-labs.com.jpg: Traçado luminoso dourado em linhas finas, no formato de um mapa, sobre fundo escuro, com a curva azul de um planeta na parte de baixo. Imagem de abertura da página do projeto Syte, da Frisson Labs. Sem texto na arte.
+img-3_steampowered.com.jpg: Dois personagens armados correm por uma praça de um mapa italiano do Counter-Strike 2, com casas rosadas, uma torre branca e um cipreste ao fundo. Sem texto na arte.

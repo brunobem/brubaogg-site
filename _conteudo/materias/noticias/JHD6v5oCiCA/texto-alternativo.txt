@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta matéria. Uma linha por imagem: nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Arte de Divinity com seis personagens em pose de combate (um esqueleto de olhos azuis, uma mulher de cabelo vermelho, uma elfa de espada, um homem barbudo de armadura, um pirata de sabre e um lagarto vermelho), com o logo do The Game Awards. Texto na arte: "CADÊ O DIVINITY?" e "BRUBAOGG", com o selo BGG.
+Thumb.png: Versão vertical com a elfa de espada e o homem barbudo de armadura em close, o logo do The Game Awards e o selo BGG. Texto na arte: "CADÊ O DIVINITY?" e "BRUBAOGG".
+img-1_gameinformer.com.png: Swen Vincke de armadura prateada com detalhes vermelhos, sorrindo para a câmera, com uma plateia de pessoas ao fundo e um chapéu de bruxa desfocado em primeiro plano. Imagem do Community Update #1 da Larian, sobre Divinity. Sem texto na arte.
+img-3_80.lv.jpg: Cena do trailer de Divinity: uma figura gigante de galhos com um olho de fogo no peito, diante de uma cidade de torres pontudas sob céu nublado. Sem texto na arte.
+img-2_steampowered.com.jpg: Cena de Baldur's Gate 3 (não é de Divinity): quatro aventureiros no alto de um morro de grama olham um vale cercado de montanhas. Sem texto na arte.

@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Um casal descansando numa praia lotada, em imagem do GTA 6: um homem de óculos escuros com o celular na mão e uma mulher de biquíni vermelho apontando algo. Logo de Grand Theft Auto VI e selo BGG. Texto na arte: "VAI LAVAR A LOUÇA" e "BRUBAOGG".
+Thumb.png: Versão vertical da mesma cena: o casal na espreguiçadeira, ele com o celular, ela apontando. Logo de Grand Theft Auto VI no alto, selo BGG e o texto "VAI LAVAR A LOUÇA" e "BRUBAOGG".
+img-1_rockstargames.com.jpg: Jason e Lucia abraçados dentro de um carro, em luz roxa e azul de boate, ela de olhos fechados e ele com a mão no pescoço dela, em arte oficial de GTA 6. Sem texto na arte.
+img-2_rockstargames.com.jpg: Lucia, de regata rosa, e Jason, de boné e óculos escuros, sentados em um conversível roxo à noite, em arte oficial de GTA 6. Sem texto na arte.

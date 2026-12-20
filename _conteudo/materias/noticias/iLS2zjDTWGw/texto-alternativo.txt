@@ -1,0 +1,5 @@
+Card.png: Cena de Control Resonant: a protagonista de costas, de casaco escuro, diante de um paredão de asfalto com carros colados e um símbolo vermelho pintado, numa rua de Manhattan. Texto na arte: "CONTROL RESONANT" e "OUTRO GÊNERO?", com a marca BRUBAOGG e o logo BGG.
+Thumb.png: Mesma arte, em versão vertical, com a protagonista de costas diante do paredão com carros colados. Texto na arte: "CONTROL RESONANT" e "OUTRO GÊNERO?", com a marca BRUBAOGG e o logo BGG.
+img-1_steampowered.com.jpg: Personagem de casaco longo com a mão envolta em chamas laranja, de costas, enfrenta criaturas de silhueta vermelha em uma rua de Manhattan com cores intensas, em cena de Control Resonant. Sem texto na arte.
+img-2_steampowered.com.jpg: Personagem de arma luminosa em chamas laranja avança contra uma massa de pedras em chamas sobre fundo azul-esverdeado, em cena de Control Resonant. Sem texto na arte.
+img-3_remedygames.com.png: Figura de casaco escuro, de costas, aponta uma pistola para um beco com letreiros de néon vermelho e uma sombra ao fundo, em cena de Alan Wake 2. Sem texto legível na arte.

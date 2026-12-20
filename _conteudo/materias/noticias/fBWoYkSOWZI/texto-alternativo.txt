@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta matéria. Uma linha por imagem: nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Arte oficial de um jogo de Digimon: vários jovens em pose de ação diante de um céu azul, com um Agumon amarelo grande em destaque. Texto na arte: "FÃS ESTÃO REFAZENDO" e "BRUBAOGG", com o selo BGG no canto.
+Thumb.png: Versão vertical da mesma arte: jovens e Digimon em pose de ação, com o Agumon amarelo no centro. Texto na arte: "FÃS ESTÃO REFAZENDO" e "BRUBAOGG", com o selo BGG.
+img-1_wornoutwill.com.webp: Cena do Digimon World de PlayStation em tela larga: o personagem de touca e casaco amarelo ao lado de um Piyomon rosa com uma lança, num piso de pedra.
+img-2_wornoutwill.com.webp: Cena do Digimon World de PlayStation em tela larga: a File City desenvolvida, com o personagem perto de uma fonte com estátua, uma cápsula vermelha gigante e o relógio do jogo no canto. Texto na tela: a hora do jogo.
+img-3_wornoutwill.com.webp: Batalha do Digimon World de PlayStation em tela larga: um Digimon solta raios sobre outro, num campo de grade verde, com as barras de vida e os ícones de comando. Texto na tela: "Your Call" e os números de vida.

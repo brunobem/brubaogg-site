@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Cinco agentes de Valorant em pé, sobre fundo vermelho com o V do jogo, com a Viper de máscara e roupa verde no centro, e o logo do VALORANT embaixo à esquerda. Texto na arte: "SEM INSTALAR" e "BRUBAOGG", com o logo BGG (o texto parece de outro vídeo, o da Unreal Engine).
+Thumb.png: Versão vertical da mesma arte: a Viper de máscara e roupa verde em destaque, com o logo do VALORANT embaixo. Texto na arte: "SEM INSTALAR" e "BRUBAOGG", com o logo BGG (o texto parece de outro vídeo, o da Unreal Engine).
+img-1_playvalorant.com.jpg: Cartela de título sobre uma cidade ao anoitecer, com uma ponte e arranha-céus ao fundo. Texto na arte: "OPERATION NIGHTFALL" e "A VALORANT SHORT FILM".
+img-2_playvalorant.com.jpg: Arte vermelha de uma cidade noturna ao fundo, com quadros mostrando capacetes futuristas e a legenda do card. Texto na arte: "CARD DE JOGADOR PASSEIO NOTURNO", "NEVER SLEEP AGAIN" e a data de resgate.
+img-3_playvalorant.com.jpg: Cena do curta Operation Nightfall: uma agente de cabelo branco e franja aponta uma pistola para a câmera, com luzes de cidade desfocadas ao fundo. Sem texto na arte.

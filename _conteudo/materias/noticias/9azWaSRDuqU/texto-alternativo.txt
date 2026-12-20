@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Guerreiro de elmo com chifres e armadura escura, de braço levantado, com uma espada enorme ao lado, sob um céu nublado com corvos, e o logo de Path of Exile 2 à esquerda. Texto na arte: "ERA PAGO LIBEROU" e "BRUBAOGG", com o logo BGG.
+Thumb.png: Versão vertical da mesma arte: o guerreiro de elmo com chifres e a espada enorme, com o logo de Path of Exile 2 no centro. Texto na arte: "ERA PAGO LIBEROU" e "BRUBAOGG", com o logo BGG.
+img-2_playstation.com.jpg: Figura encapuzada de manto escuro, de braço erguido, diante de um arco gótico de pedra envolto em névoa e sombras. Arte de Path of Exile 2 da PS Store. Sem texto na arte.
+img-1_steampowered.com.jpg: Cena de Path of Exile 2 vista de cima: um personagem envolto numa aura azul enfrenta uma criatura blindada enorme num terreno arenoso à beira de um penhasco, com a interface do jogo. Sem texto além da interface.
+img-3_steampowered.com.jpg: Cena do primeiro Path of Exile vista de cima: um personagem luta num círculo de neve contra uma figura alada branca, com os orbes vermelho e azul da interface. Sem texto além da interface.

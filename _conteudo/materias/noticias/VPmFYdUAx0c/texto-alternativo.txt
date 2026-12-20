@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Cinco capas verticais de jogos do Game Pass lado a lado (um carro amarelo de corrida, uma caveira com árvore e flores, um soldado encapuzado, Indiana Jones de chapéu e um Zeus de barba branca com olhos brilhantes), com o logo do Xbox Game Pass no centro. Texto na arte: "CRIADOR BOICOTA" e "BRUBAOGG", com o logo BGG.
+Thumb.png: Versão vertical da mesma arte: Indiana Jones de chapéu à esquerda e Zeus de barba branca e olhos brilhantes à direita, com o logo do Xbox Game Pass embaixo. Texto na arte: "CRIADOR BOICOTA" e "BRUBAOGG", com o logo BGG.
+img-1_gameinformer.com.jpg: Jake Strasser, da House House, de camisa escura e óculos, sorrindo no palco do The Game Awards 2026 com um microfone ao lado, diante de um painel de formas geométricas roxas. Texto na arte: "#THEGAMEAWARDS" no canto superior direito.
+img-2_bigwalk.game.png: Quatro personagens coloridos de corpo arredondado, com olhos grandes e pernas finas, em um penhasco diante do mar, dois deles carregando mochilas e uma caixa, em captura de Big Walk. Sem texto na arte.
+img-3_xbox.com.jpg: Painel verde do Xbox Wire com os logos do Xbox Game Pass, listando as capas de 14 jogos que chegam ao serviço. Texto na arte: "COMING SOON TO XBOX GAME PASS" e o selo "Xbox Game Pass".

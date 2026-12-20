@@ -1,0 +1,9 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+# As img-N entram quando o garimpo gravar as imagens (o nome exato do arquivo).
+
+Card.png: Ilustração de uma praia com rochedos e um grande morro ao fundo, com um torii branco no meio e macacos de rosto vermelho espalhados, e um samurai de armadura de costas em primeiro plano. Logo da Crunchyroll no alto, selo BGG no canto. Texto na arte: "VIROU ANIME" e "BRUBAOGG".
+Thumb.png: Versão vertical da mesma ilustração: o samurai de costas na praia, os macacos de rosto vermelho em volta e o morro com o torii ao fundo. Logo da Crunchyroll, selo BGG e o texto "VIROU ANIME" e "BRUBAOGG".
+img-1_steampowered.com.jpg: Dois guerreiros samurais de chapéu de palha, de costas e lado a lado, com as espadas em guarda em uma floresta enevoada, em captura de Ghost of Tsushima Director's Cut. Sem texto na arte.
+img-2_steampowered.com.jpg: Dois guerreiros duelando entre árvores e neblina, um de armadura vermelha com brilho vermelho na lâmina e outro de armadura azul-clara, em cena do modo Legends de Ghost of Tsushima. Sem texto na arte.
+img-3_steampowered.com.jpg: Dois combatentes em duelo na neve diante de um portal de templo japonês, um de capa vermelha e capuz, outro de armadura azul, em cena do modo Legends de Ghost of Tsushima. Sem texto na arte.

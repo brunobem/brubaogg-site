@@ -1,0 +1,76 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-20",
+  "publicar_em": "2026-12-23T15:00:00-03:00",
+  "titulo": "Control Resonant: a Remedy não vai repetir a fórmula",
+  "resumo": "O diretor do Control Resonant diz que a Remedy quer o gênero certo para cada história. Para mim, trocar de fórmula é acerto, mas é preciso conquistar o público.",
+  "tags": [
+    "Control Resonant"
+  ],
+  "assunto": "control-resonant",
+  "spoiler": false,
+  "corpo": [
+    "A Remedy tem o jogo que mais rápido vendeu na história do estúdio e, mesmo assim, avisa que não vai repetir a fórmula dele. Em entrevista à GameSpot no The Game Awards, o diretor do Control Resonant e diretor criativo da Remedy, Mikael Kasurinen, disse que a ideia é encontrar o gênero certo, aquele que combina com a história e com o mundo que a equipe quer criar. A matéria saiu em 11 de dezembro de 2026.",
+    "O Control Resonant chegou em 24 de setembro de 2026 e passou de 1 milhão de cópias em 15 de outubro, três semanas depois. Segundo o relatório que a Remedy divulgou em 3 de novembro, cerca de metade dos jogadores era gente nova na franquia.",
+    "Kasurinen chamou a mudança do Control Resonant de uma evolução clara, ou uma revolução também, e o primeiro Control de um suspense de queima lenta. Não consegui abrir a página original da GameSpot, então a fala chega por duas matérias que a citam, a do GameWireDaily e a do GameLoop.gg, de 14 de dezembro.",
+    "Na prática, a ação corpo a corpo do Resonant não precisa virar regra para o próximo jogo. É uma questão de gênero e de jogabilidade, e não de abandonar o universo de Control. Dizer que o jogo não vai ser base dos próximos está certo, mas sozinho parece rejeição, e a fala não é isso. E combina com o histórico: o primeiro Control era tiro em terceira pessoa, o Resonant é um RPG de ação corpo a corpo e o FBC: Firebreak foi cooperativo.",
+    "O relatório de 3 de novembro mostra três frentes: o Control Resonant, em pós-lançamento; um projeto novo, sem nome, gênero ou data, em production readiness, a preparação antes da produção completa; e o remake de Max Payne 1 e 2, publicado pela Rockstar Games, em produção completa, também sem data. O CEO, Jean-Charles Gaudechon, disse que parte da equipe segue no Resonant e parte já foi para outros projetos.",
+    "A Remedy diz que fazer Control e Alan Wake crescerem será parte central do futuro, e que vai publicar ela mesma os próximos jogos das marcas que são dela, sem contar o Max Payne. Qual é o projeto novo, ninguém sabe: Alan Wake 3 não foi anunciado, isso é só teoria. A Eurogamer acha provável que o Max Payne saia primeiro, mas é palpite da imprensa.",
+    "No terceiro trimestre de 2026, a receita foi de 39,6 milhões de euros, alta de 226%, e o lucro operacional foi de 0,6 milhão, contra prejuízo de 16,4 milhões um ano antes. De janeiro a setembro, a receita foi de 62,9 milhões, mas ainda com prejuízo operacional de 2,3 milhões. A meta é dobrar até 2027 a receita de 2024, e o CEO não confirmou que a empresa está no rumo. A previsão de 2027 deve vir por volta de fevereiro.",
+    "Eu acho isso um acerto e muito corajoso. Quando o jogo vende muito, é aí que o estúdio ganha um pouco mais de liberdade para inovar e criar coisas diferentes, pelo menos é o que eu acho. Muita empresa ia querer fazer tudo igual, e a gente está cansado de ver estúdio lançando um jogo só e fazendo dez versões dele.",
+    "O desafio é ter que conquistar o público sempre. A Remedy não tem uma base ou uma comunidade que vá gostar de qualquer jogo dela, mesmo tendo um nome e lançando jogos muito bons. Como cerca de metade de quem jogou o Control Resonant é gente nova na série, o desafio agora é fazer essa galera continuar com a Remedy."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "O que o diretor disse"
+    },
+    {
+      "antes": 5,
+      "texto": "O que a Remedy já tem em andamento"
+    },
+    {
+      "antes": 7,
+      "texto": "Os números do estúdio"
+    },
+    {
+      "antes": 8,
+      "texto": "Minha opinião"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "GameWireDaily",
+      "url": "https://gamewiredaily.net/article/2026-12-14-dont-expect-future-remedy-games-to-follo"
+    },
+    {
+      "nome": "GameLoop.gg",
+      "url": "https://gameloop.gg/articles/remedy-next-game-won-t-simply-repeat-control-resonant-s-combat-shift/"
+    },
+    {
+      "nome": "Remedy Entertainment (relatório de 3 de novembro)",
+      "url": "https://mfn.se/all/a/remedy-entertainment/remedy-entertainment-plc-business-review-january-september-2026-control-resonant-launched-received-excellent-player-reception-and-became-the-fastest-selling-remedy-game-to-date-49b5d247"
+    },
+    {
+      "nome": "Investing.com (conferência de 3 de novembro)",
+      "url": "https://www.investing.com/news/transcripts/earnings-call-transcript-remedys-q3-2026-revenue-surges-on-control-resonant-93CH-4994392"
+    },
+    {
+      "nome": "Remedy (remake de Max Payne)",
+      "url": "https://www.remedygames.com/games/max-payne-remake/"
+    },
+    {
+      "nome": "Inderes (relatório do 1º semestre)",
+      "url": "https://www.inderes.fi/en/releases/remedy-entertainment-plc-half-year-financial-report-january-june-2026-control-resonant-set-to-launch-on-september-24th"
+    },
+    {
+      "nome": "NPR/KUOW (The Game Awards 2026)",
+      "url": "https://www.kuow.org/npr-news/2026-12-10/the-game-awards-all-2026-winners-and-nominees"
+    },
+    {
+      "nome": "Steam",
+      "url": "https://store.steampowered.com/app/3669870/"
+    }
+  ]
+}

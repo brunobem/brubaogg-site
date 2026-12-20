@@ -1,0 +1,82 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-20",
+  "publicar_em": "2026-12-23T07:00:00-03:00",
+  "titulo": "Path of Exile 2 ficou gratuito na versão 1.0",
+  "resumo": "Path of Exile 2 saiu do acesso antecipado em 11 de dezembro de 2026 e virou gratuito, no PC, Mac, PS5 e Xbox. Para mim, vale baixar.",
+  "tags": [
+    "Path of Exile 2"
+  ],
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Path of Exile 2, FAQ da 1.0 na Steam",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851095567585747"
+    },
+    {
+      "nome": "Steam, Path of Exile 2",
+      "url": "https://store.steampowered.com/app/2694490/"
+    },
+    {
+      "nome": "PS Store Brasil",
+      "url": "https://store.playstation.com/pt-br/concept/10010602"
+    },
+    {
+      "nome": "Path of Exile 2, 958 mil jogadores",
+      "url": "https://steamstore-a.akamaihd.net/news/externalpost/steam_community_announcements/1851729137127864"
+    },
+    {
+      "nome": "RPG Site",
+      "url": "https://www.rpgsite.net/news/21936-path-of-exile-2-now-available-free-to-play-1-0-download"
+    },
+    {
+      "nome": "Critical Hits",
+      "url": "https://criticalhits.com.br/games/path-of-exile-2-tera-acesso-gratuito-com-lancamento-da-versao-1-0/"
+    },
+    {
+      "nome": "Notebookcheck",
+      "url": "https://www.notebookcheck.net/Path-of-Exile-2-Steam-player-count-hits-629K-to-break-record-after-1-0-release-date.1475268.0.html"
+    },
+    {
+      "nome": "PoE Vault",
+      "url": "https://www.poe-vault.com/poe2/news/path-of-exile-2-1-0-ships-with-10-classes-not-12-what-ggg-said-about-templar-marauder-and-the-missing-ascendancies"
+    },
+    {
+      "nome": "Steam, Path of Exile",
+      "url": "https://store.steampowered.com/app/238960/"
+    }
+  ],
+  "corpo": [
+    "Path of Exile 2 saiu do acesso antecipado e ficou gratuito. A versão 1.0 chegou em 11 de dezembro de 2026, às 16h de Brasília, em todas as plataformas. Não é um fim de semana de teste: nenhum aviso oficial dá data para acabar, e o jogo aparece como gratuito na Steam e na PS Store brasileira.",
+    "O jogo é um RPG de ação visto de cima, na linha de Diablo, em que você mata monstros, pega itens e monta o seu personagem. É da Grinding Gear Games e se passa em Wraeclast, um continente sombrio tomado por uma corrupção que enlouquece as pessoas. A marca da série é o poder vir de gemas de habilidade combinadas e de uma árvore de habilidades enorme.",
+    "Enquanto estava em acesso antecipado, ele era pago. O acesso começou em 6 de dezembro de 2024, por US$ 29,99, e o pacote dava 300 pontos para gastar na loja do jogo. Quem já jogava não perde os personagens: eles vão para as ligas permanentes do acesso antecipado, e o estúdio recomenda criar um novo. Não vi nada oficial sobre reembolso.",
+    "A campanha agora é completa, com 6 atos: chegam os atos 5 e 6, com 24 áreas e 18 chefes. Entram duas classes novas, a Duelista, de espada, e a Sombra, de adagas, armadilhas e furtividade, com 2 ascendências cada. São 10 classes hoje, de 12 planejadas, e faltam Marauder e Templar, sem data. A liga nova, Conquerors of Wraeclast, deixa você recrutar um exército, ter uma fortaleza, escolher entre 3 facções e tomar castelos.",
+    "Dá para jogar no PC, pelo programa próprio, pela Steam ou pela Epic, no Mac, no PlayStation 5 e no Xbox Series, sozinho ou em grupo de até 6 pessoas, sempre conectado à internet. Tem texto e legenda em português do Brasil, e a voz é só em inglês. O jogo pesa cerca de 150 GB, e a Steam pede 155 GB livres. O mínimo no PC é uma GTX 960 ou RX 470 e 8 GB de RAM, e a classificação no Brasil é de 18 anos.",
+    "O jogo ganha dinheiro assim: pacotes de apoiador, de R$ 79,80 a R$ 266,00 na Steam brasileira (conferido em 15 de dezembro de 2026), com visuais e pontos da loja; a caixa misteriosa, de 50 pontos, com um item visual sorteado entre 60; e as abas de baú, que dão espaço extra para guardar itens. O estúdio diz que as microtransações são só cosméticas e não afetam poder nem progressão, mas a aba de baú é conveniência. Ou seja, não vende poder, vende visual e espaço no baú.",
+    "Muita gente esperava esse momento: em 13 de dezembro de 2026, às 14h de Brasília, foram 958 mil jogadores ao mesmo tempo, somando todas as plataformas. Só na Steam, passou de 629 mil em 12 de dezembro, um recorde. O primeiro Path of Exile também é gratuito, está na Steam desde 23 de outubro de 2013 e continua no ar. Nem tudo coube na 1.0: o diretor Jonathan Rogers disse à Famitsu que centenas de áreas, chefes e habilidades ficaram de fora, para vir depois, se houver tempo.",
+    "Eu acho que quem curte Diablo já conhece o jogo. Quem não conhecia pode baixar na Steam: é gratuito de verdade, não um teste de fim de semana. E o português ajuda bastante, num jogo com tanta coisa para ler e tanta opção para o seu personagem."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que é o jogo"
+    },
+    {
+      "antes": 4,
+      "texto": "O que muda na versão 1.0"
+    },
+    {
+      "antes": 5,
+      "texto": "Onde jogar e o que pede"
+    },
+    {
+      "antes": 6,
+      "texto": "Como o jogo ganha dinheiro"
+    },
+    {
+      "antes": 8,
+      "texto": "Minha opinião"
+    }
+  ]
+}

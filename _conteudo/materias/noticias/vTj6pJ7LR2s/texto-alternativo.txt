@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Tela do editor da Unreal Engine com uma mesa redonda laranja e duas cadeiras, o painel Details e a lista de atores, com o logo da Unreal Engine em primeiro plano. Texto na arte: "SEM INSTALAR" e "BRUBAOGG", com o logo BGG.
+Thumb.png: Versão vertical da mesma arte: recorte do editor da Unreal Engine com uma cadeira laranja selecionada e o painel Details, com o logo da Unreal Engine no centro. Texto na arte: "SEM INSTALAR" e "BRUBAOGG", com o logo BGG.
+img-1_digitalcitizen.life.jpg: Arte roxa com o número 5.9 em letras grandes e brilhantes, cercado de formas de trevo em rosa. Texto na arte: "5.9", "UNREAL ENGINE" e "Preview".
+img-2_cinevva.com.webp: Captura de um projeto da Unreal Engine rodando dentro de uma aba do navegador: um boneco cinza corre num piso de ladrilhos, entre rampas e um cilindro verdes. Sem texto na arte.
+img-3_steampowered.com.jpg: Cena de The Witcher 4: uma vila nevada de casas de madeira à beira de um rio, com uma ponte de pedra e montanhas ao fundo. Sem texto na arte.

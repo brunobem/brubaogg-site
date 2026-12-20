@@ -1,0 +1,8 @@
+# Texto alternativo das imagens desta pasta (acessibilidade e Google Imagens).
+# Uma linha por imagem, no formato:  nome-do-arquivo: descrição
+
+Card.png: Rosto do Johnny Silverhand visto de baixo, em close, com óculos aviador, bigode e cabelo preto, entre prédios de Night City, ao lado do emblema vermelho da SAMURAI. Texto na arte: "VIROU ANIME" e "BRUBAOGG", com o logo BGG.
+Thumb.png: Versão vertical da mesma arte: o nariz e o bigode do Johnny Silverhand em close, com óculos aviador, e o emblema vermelho da SAMURAI no centro. Texto na arte: "VIROU ANIME" e "BRUBAOGG", com o logo BGG.
+img-1_cyberpunk.net.jpg: Silhueta em preto e branco de Johnny Silverhand de guitarra, em um palco enfumaçado com holofotes e a plateia de braços erguidos ao fundo, em arte de Cyberpunk: Night City Stories. Sem texto na arte.
+img-2_cdprojektred.com.png: Três homens de jaquetas coloridas e aparência futurista, de pé em uma rua industrial de Night City, um deles segurando uma arma ao lado do corpo. Imagem oficial do kit de imprensa de Cyberpunk: Night City Stories. Sem texto na arte.
+img-3_cdprojektred.com.png: Mulher de perfil, de cabelo preso e cabos ondulantes no ar, diante de luzes de neon em movimento, em cena animada de Cyberpunk: Night City Stories. Sem texto na arte.

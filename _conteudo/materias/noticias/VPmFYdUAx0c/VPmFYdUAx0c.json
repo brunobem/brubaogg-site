@@ -1,0 +1,89 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-20",
+  "publicar_em": "2026-12-21T21:00:00-03:00",
+  "titulo": "Big Walk: por que o criador pediu para cancelar o Game Pass",
+  "resumo": "O cofundador de Big Walk pediu boicote ao Xbox no The Game Awards. Explico a acusação à Microsoft. Para mim, premiação de jogos não é lugar disso.",
+  "tags": [
+    "Big Walk",
+    "The Game Awards"
+  ],
+  "assunto": "big-walk-boicote-xbox",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Game Informer",
+      "url": "https://gameinformer.com/the-game-awards-2026/2026/12/11/house-house-co-founder-says-to-cancel-game-pass-subscription"
+    },
+    {
+      "nome": "TheGamer",
+      "url": "https://www.thegamer.com/big-walk-developer-boycott-xbox-game-awards/"
+    },
+    {
+      "nome": "Variety Austrália",
+      "url": "https://au.variety.com/2026/more/news/xbox-responds-big-walk-boycott-game-awards-43584/"
+    },
+    {
+      "nome": "Aftermath",
+      "url": "https://aftermath.site/big-walk-game-awards-free-palestine/"
+    },
+    {
+      "nome": "Game Developer",
+      "url": "https://gamedeveloper.com/business/multiple-devs-call-for-free-palestine-at-game-awards-bucking-years-long-trend"
+    },
+    {
+      "nome": "BDS",
+      "url": "https://bdsmovement.net/news/boycott-microsofts-xbox"
+    },
+    {
+      "nome": "Al Jazeera",
+      "url": "https://www.aljazeera.com/news/2025/9/26/why-has-microsoft-cut-israel-off-from-some-of-its-services"
+    },
+    {
+      "nome": "Microsoft",
+      "url": "https://blogs.microsoft.com/on-the-issues/2025/05/15/statement-technology-israel-gaza/"
+    },
+    {
+      "nome": "Big Walk",
+      "url": "https://bigwalk.game/"
+    },
+    {
+      "nome": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/xbox-game-pass/"
+    }
+  ],
+  "corpo": [
+    "Em 10 de dezembro de 2026, Jake Strasser, cofundador e designer da House House, estúdio de Melbourne, na Austrália, subiu ao palco do The Game Awards, em Los Angeles, para receber o prêmio Games for Impact, dado a jogos com mensagem social. No fim do discurso, ele pediu em inglês: \"Cancele sua assinatura do Game Pass, boicote os jogos do Xbox, Palestina livre\", na tradução.",
+    "Antes disso, ele dedicou o prêmio a quem achou sentido no jogo. Depois disse que não dava para falar do impacto que temos uns nos outros sem dizer \"Palestina livre\", e falou em acabar com \"este genocídio\", palavra dele. A plateia aplaudiu forte. O apresentador Geoff Keighley não comentou e seguiu o show.",
+    "A bronca de Strasser não é com o Game Pass em si, e sim com a Microsoft. A House House segue o boicote do BDS (Boicote, Desinvestimento e Sanções), uma coalizão de organizações palestinas. Em uma página de 7 de abril de 2025, o BDS pede para cancelar o Game Pass, boicotar Candy Crush, Minecraft e Call of Duty e, por fim, todos os produtos de games da Microsoft.",
+    "O estúdio já tinha dito isso. Em 15 de outubro de 2026, avisou que Big Walk não sairia no Xbox enquanto a Microsoft ou o Xbox fossem alvo do BDS; o jogo saiu em 4 de agosto de 2026 para PC, Mac, PS5 e Switch 2. Na semana do prêmio, tirou Untitled Goose Game da loja do Xbox e prometeu doar ao BDS a receita do jogo no Xbox desde abril de 2025.",
+    "O BDS acusa a Microsoft de ajudar o exército de Israel, com nuvem e inteligência artificial, na guerra em Gaza. A base é uma investigação de 6 de agosto de 2025 do The Guardian, da +972 Magazine e da Local Call: a Unidade 8200, de inteligência militar de Israel, guardaria no Azure, a nuvem da Microsoft, gravações de milhões de ligações de palestinos. Três fontes da unidade disseram que o sistema ajudou a guiar ataques aéreos, mas são relatos anônimos.",
+    "Em 15 de maio de 2025, a Microsoft dizia não ter achado evidência de que Azure e IA tinham sido usados para ferir pessoas em Gaza. Em 25 de setembro de 2025, cortou parte dos serviços de nuvem e IA do Ministério da Defesa de Israel, e o presidente, Brad Smith, disse que a apuração achou evidências que apoiam partes da reportagem. Ela não rompeu: segue vendendo software, Azure e IA ao ministério, uma relação comercial padrão, segundo a empresa.",
+    "Em 11 de dezembro de 2026, um porta-voz sem nome disse à imprensa que a Microsoft respeita o direito de criadores e jogadores de expressar opiniões, leva direitos humanos a sério e encerrou certos serviços de nuvem e IA para o ministério. O comunicado não trata do pedido de boicote nem do estúdio, e não vi resposta da House House até 15 de dezembro de 2026.",
+    "\"Genocídio\" e BDS são palavras em disputa. Uma comissão independente de inquérito criada pelo Conselho de Direitos Humanos da ONU concluiu em 16 de setembro de 2025 que Israel comete genocídio, sem falar pela ONU inteira; Israel rejeita, e a Corte Internacional de Justiça ainda não decidiu. O BDS nasceu em 2005 e diz usar pressão pacífica; Israel e críticos o chamam de antissemita, e o movimento nega, dizendo que o alvo é o Estado, não os judeus.",
+    "Na minha opinião, uma premiação de jogos não é lugar para isso. O discurso aconteceu, a plateia aplaudiu, e o pedido de boicote agora está feito."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que ele disse no palco"
+    },
+    {
+      "antes": 3,
+      "texto": "Por que o alvo é a Microsoft"
+    },
+    {
+      "antes": 6,
+      "texto": "O que a Microsoft respondeu"
+    },
+    {
+      "antes": 8,
+      "texto": "Palavras em disputa"
+    },
+    {
+      "antes": 9,
+      "texto": "Minha opinião"
+    }
+  ]
+}

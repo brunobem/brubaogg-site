@@ -6,7 +6,25 @@
   <description>Notícias, reviews, lançamentos e histórias de games do canal BRUBAOGG.</description>
   <language>pt-BR</language>
   <atom:link href="https://brubaogg.com.br/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sat, 19 Dec 2026 15:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Sun, 20 Dec 2026 15:00:00 GMT</lastBuildDate>
+  <item>
+    <title>CD Projekt: aberta a comprar franquias, e a lista dos fãs</title>
+    <link>https://brubaogg.com.br/noticias/cd-projekt-aberta-a-comprar-franquias-e-a-lista-dos-fas</link>
+    <guid isPermaLink="true">https://brubaogg.com.br/noticias/cd-projekt-aberta-a-comprar-franquias-e-a-lista-dos-fas</guid>
+    <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+    <category>Notícia</category>
+    <description>A CD Projekt diz que avalia comprar franquias que já existem, e os fãs já sugeriram quais. Para mim, a melhor seria uma do Senhor dos Anéis.</description>
+    <media:thumbnail url="https://img.brubaogg.com.br/m/dfml9eg3gwg/card-c0c2806d-640.webp"/>
+  </item>
+  <item>
+    <title>CS2: IA Syte-80M vence bots Elite e preocupa</title>
+    <link>https://brubaogg.com.br/noticias/cs2-ia-syte-80m-vence-bots-elite-e-preocupa</link>
+    <guid isPermaLink="true">https://brubaogg.com.br/noticias/cs2-ia-syte-80m-vence-bots-elite-e-preocupa</guid>
+    <pubDate>Sun, 20 Dec 2026 15:00:00 GMT</pubDate>
+    <category>Notícia</category>
+    <description>Uma IA chamada Syte-80M ganha dos bots Elite do CS2. Para mim o susto faz sentido, mas não achei nenhum caso de uso em partida de verdade.</description>
+    <media:thumbnail url="https://img.brubaogg.com.br/m/vphopwd3cqa/card-64127fd3-640.webp"/>
+  </item>
   <item>
     <title>Dying Light: The Beast vale a pena? Só o carro não basta</title>
     <link>https://brubaogg.com.br/reviews/dying-light-the-beast-vale-a-pena-so-o-carro-nao-basta</link>
@@ -258,24 +276,6 @@
     <category>Notícia</category>
     <description>A Larian promete opções próprias de cada espécie no criador do Divinity, partes íntimas dos lagartos incluídas. Para mim, é capricho de estúdio.</description>
     <media:thumbnail url="https://img.brubaogg.com.br/m/0uealltownu/card-d565b523-640.webp"/>
-  </item>
-  <item>
-    <title>The Game Awards: o que é o SOUL que vai mudar seu futuro?</title>
-    <link>https://brubaogg.com.br/noticias/the-game-awards-o-que-e-o-soul-que-vai-mudar-seu-futuro</link>
-    <guid isPermaLink="true">https://brubaogg.com.br/noticias/the-game-awards-o-que-e-o-soul-que-vai-mudar-seu-futuro</guid>
-    <pubDate>Wed, 09 Dec 2026 10:00:00 GMT</pubDate>
-    <category>Notícia</category>
-    <description>Geoff Keighley promete estrear no The Game Awards uma tecnologia que muda o seu futuro, e só se sabe a palavra SOUL. Para mim, é cedo para julgar.</description>
-    <media:thumbnail url="https://img.brubaogg.com.br/m/13zd_1utemi/card-60e6cd8e-640.webp"/>
-  </item>
-  <item>
-    <title>Game Awards 2026: GTA 6 mira o recorde do Clair Obscur</title>
-    <link>https://brubaogg.com.br/noticias/game-awards-2026-gta-6-mira-o-recorde-do-clair-obscur</link>
-    <guid isPermaLink="true">https://brubaogg.com.br/noticias/game-awards-2026-gta-6-mira-o-recorde-do-clair-obscur</guid>
-    <pubDate>Tue, 08 Dec 2026 18:00:00 GMT</pubDate>
-    <category>Notícia</category>
-    <description>The Game Awards é na quinta, 10/12, às 22h, de graça no YouTube, na Twitch e no Roblox. Para mim, o GTA 6 leva o Jogo do Ano com folga.</description>
-    <media:thumbnail url="https://img.brubaogg.com.br/m/cxtte-ow2y4/card-92d0f714-640.webp"/>
   </item>
 </channel>
 </rss>

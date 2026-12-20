@@ -4,8 +4,8 @@
   "d": "2026-10-24"
  },
  "arquivo.html": {
-  "m": "d674103332cd",
-  "d": "2026-12-19"
+  "m": "01992b538091",
+  "d": "2026-12-20"
  },
  "arquivo/2024-12.html": {
   "m": "e466686a9d72",
@@ -80,12 +80,12 @@
   "d": "2026-12-03"
  },
  "arquivo/2026-12.html": {
-  "m": "ae4a93863ade",
-  "d": "2026-12-19"
+  "m": "988305ff13d0",
+  "d": "2026-12-20"
  },
  "busca.html": {
-  "m": "8cba670921ac",
-  "d": "2026-12-19"
+  "m": "cd615834f409",
+  "d": "2026-12-20"
  },
  "cortes.html": {
   "m": "2dee98c5f749",
@@ -488,8 +488,8 @@
   "d": "2026-12-19"
  },
  "index.html": {
-  "m": "a4dec5d10fd7",
-  "d": "2026-12-19"
+  "m": "6941511fcbee",
+  "d": "2026-12-20"
  },
  "lancamentos.html": {
   "m": "020d840e5803",
@@ -572,8 +572,8 @@
   "d": "2026-10-24"
  },
  "noticias.html": {
-  "m": "a58e1a670660",
-  "d": "2026-12-19"
+  "m": "6032b0b7b7e8",
+  "d": "2026-12-20"
  },
  "noticias/1666-amsterdam-chegou-ao-acesso-antecipado-em-25-de-agosto.html": {
   "m": "dc0c50b5afb3",
@@ -735,6 +735,10 @@
   "m": "8303617cad2d",
   "d": "2026-12-07"
  },
+ "noticias/cd-projekt-aberta-a-comprar-franquias-e-a-lista-dos-fas.html": {
+  "m": "a06f0800f9ca",
+  "d": "2026-12-20"
+ },
  "noticias/ceo-do-xbox-diz-que-o-corte-de-preco-do-game-pass-funcionou.html": {
   "m": "b3b68cb73eff",
   "d": "2026-12-07"
@@ -770,6 +774,10 @@
  "noticias/cs2-como-conseguir-a-galinha-de-estimacao-de-graca.html": {
   "m": "956260d2bb0f",
   "d": "2026-12-07"
+ },
+ "noticias/cs2-ia-syte-80m-vence-bots-elite-e-preocupa.html": {
+  "m": "b37798c54c88",
+  "d": "2026-12-20"
  },
  "noticias/cs2-tese-de-mestrado-usa-mouse-e-teclado-contra-smurfs.html": {
   "m": "2ded54a53820",
@@ -2196,8 +2204,8 @@
   "d": "2026-12-07"
  },
  "tag/counter-strike-2.html": {
-  "m": "be422579be61",
-  "d": "2026-12-07"
+  "m": "5bd6b09280aa",
+  "d": "2026-12-20"
  },
  "tag/cyberpunk-2077.html": {
   "m": "cce8688ec964",
@@ -2280,8 +2288,8 @@
   "d": "2026-12-07"
  },
  "tag/o-senhor-dos-aneis.html": {
-  "m": "4abf2a3a9471",
-  "d": "2026-12-19"
+  "m": "14b9045214bc",
+  "d": "2026-12-20"
  },
  "tag/od.html": {
   "m": "6ccc24f3d21e",
@@ -2408,8 +2416,8 @@
   "d": "2026-12-07"
  },
  "tags.html": {
-  "m": "609b45d5a5dc",
-  "d": "2026-12-19"
+  "m": "d3c8f2a39c0c",
+  "d": "2026-12-20"
  },
  "termos-tiktok.html": {
   "m": "c1a0d43dd9c1",
