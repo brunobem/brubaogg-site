@@ -121,3 +121,17 @@ export function assuntosDoSite() {
   for (const e of Object.values(registro)) if (!e.retirada && new Date(e.publicado) <= new Date()) soma(e.categoria);
   return { unidades, membroDe, esperadosPorCategoria };
 }
+
+// ---- copia LEVE do site para os testes que rodam o gerador muitas vezes (fuzz, fluxo) ----
+// A copia inteira passou de 2 GB quando as imagens originais foram morar na pasta de cada materia (18/11/2026) e a pasta de envio (_r2) cresceu: com 30 cenarios o teste
+// nao terminava. Aqui ficam de fora o que o gerador nao le (_site, pagefind, _r2) e os ORIGINAIS das imagens (thumb, card, img-N); o gerador da copia roda como no
+// servidor de publicacao, onde os originais tambem nao existem: as imagens saem do registro (_conteudo/imagens.json, IMAGENS_DO_REGISTRO=1).
+// Quem confere as imagens em si e o teste "imagens", que continua com a copia inteira.
+import os from 'node:os';
+const FORA_DA_COPIA_LEVE = /node_modules|[\\/]\.git([\\/]|$)|[\\/](_site|_r2|pagefind)([\\/]|$)|[\\/]_conteudo[\\/]materias[\\/].*[\\/](thumb|card|img-\d+_[^\\/]*)\.(jpe?g|png|webp)$/i;
+export const AMBIENTE_DA_COPIA_LEVE = { IMAGENS_DO_REGISTRO: '1' };
+export function copiaLeve(prefixo) {
+  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), prefixo));
+  fs.cpSync(raiz, tmp, { recursive: true, preserveTimestamps: true, filter: (s) => !FORA_DA_COPIA_LEVE.test(s) });
+  return tmp;
+}

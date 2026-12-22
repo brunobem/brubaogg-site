@@ -26,7 +26,7 @@ export function criarTags(ctx) {
     }
     return out;
   }
-  const tagPage = (slug) => tagsCfg[slug]?.pagina ?? urlDe(`tag/${slug}.html`); // endereco relativo a raiz do site
+  const tagPage = (slug) => urlDe(tagsCfg[slug]?.pagina ?? `tag/${slug}.html`); // endereco relativo a raiz do site
   // so ganha pagina a tag com 2+ materias, com descricao propria ou com pagina fixa
   const temPaginaTag = (slug) => !!tagsCfg[slug]?.pagina || !!tagsCfg[slug]?.descricao || (ctx.contagemTags.get(slug) ?? 0) >= 2;
   return { resolverTags, tagPage, temPaginaTag };

@@ -40,6 +40,31 @@
     rel.forEach((x) => { if (x.score >= corte) fortes[x.id] = true; });
     return dat.filter((x) => fortes[x.id]).concat(dat.filter((x) => !fortes[x.id]));
   }
+  // O Pagefind, quando nao acha a palavra, tenta pedacos cada vez menores dela ate sobrar uma letra ("xyzqwk" virava "x" e trazia 38 materias).
+  // Aqui se confere, nos primeiros resultados (ate CONFERE), se cada palavra digitada existe mesmo nas materias. Se alguma nao existe em
+  // nenhuma delas, a busca nao tem resultado.
+  // O Pagefind procura pela RAIZ da palavra ("jogando" vira "jog" e acha "jogo", "jogar", "jogador"): por isso duas palavras sao a mesma
+  // quando uma e o comeco da outra, quando so as 2 ultimas letras mudam ("jogos" e "jogo", "residnt" e "resident"), ou quando tem o mesmo
+  // comeco (3 letras ou mais) e o que sobra de cada uma e um fim comum do portugues ("jog|ando" e "jog|o", "anunci|ando" e "anunci|ou").
+  // "bananada" nao vale "bananza": "za" nao e fim de palavra.
+  const CONFERE = 10;
+  const FIM_DE_PALAVRA = /^[aeiou]{0,2}(?:s|r|m|u|i|l|ndo|d[ao]s?|v[ae][ms]?|ri[ao]m?|mos|r[ae]m|ss[ae]m?|ment[eo]s?|dor(?:[ae]s?)?|vel|veis|c[ao]o|coes|nt[ae]s?|dades?|is|ns|[rl]es)?$/;
+  function mesmaPalavra(w, x) {
+    if (x.indexOf(w) === 0) return true;
+    let igual = 0;
+    while (igual < w.length && igual < x.length && w[igual] === x[igual]) igual++;
+    if (igual < 3) return false;
+    if (igual >= w.length - 2) return true;
+    return FIM_DE_PALAVRA.test(w.slice(igual)) && FIM_DE_PALAVRA.test(x.slice(igual));
+  }
+  // das palavras digitadas (ja em "chave"), devolve as que NAO existem no texto
+  function palavrasQueFaltam(palavras, textoDaPagina) {
+    const nomes = chave(textoDaPagina).split(' ');
+    return palavras.filter((w) => !nomes.some((x) => mesmaPalavra(w, x)));
+  }
+  function casaDeVerdade(q, textoDaPagina) {
+    return !palavrasQueFaltam(chave(q).split(' ').filter(Boolean), textoDaPagina).length;
+  }
   // estado da pagina de resultados <-> URL
   function estadoDaUrl(search) {
     const p = new URLSearchParams(search);
@@ -74,7 +99,7 @@
   const caminhoSeguro = (u) => typeof u === 'string' && /^[\w-][\w\-./]*$/.test(u) && u.indexOf('..') < 0; // nunca comeca com / (// e outro site)
   const imagemSegura = (u) => typeof u === 'string' && (/^https:\/\/[\w.\-]+\/[\w\-./]+$/.test(u) || /^\/assets\/img\/(?:m\/[a-z0-9_-]+\/)?[\w\-.]+$/.test(u)); // https ou uma imagem do proprio site (capa da Wiki, imagem propria de uma materia em /assets/img/m/<id>/); nunca //outro-site
 
-  const api = { PASSO: PASSO, norm: norm, chave: chave, variantes: variantes, consultaValida: consultaValida, combinar: combinar, estadoDaUrl: estadoDaUrl, urlDoEstado: urlDoEstado, atalhosPara: atalhosPara, casaAtalho: casaAtalho, fmtData: fmtData, caminhoSeguro: caminhoSeguro, imagemSegura: imagemSegura };
+  const api = { PASSO: PASSO, norm: norm, chave: chave, variantes: variantes, consultaValida: consultaValida, combinar: combinar, estadoDaUrl: estadoDaUrl, urlDoEstado: urlDoEstado, atalhosPara: atalhosPara, casaAtalho: casaAtalho, casaDeVerdade: casaDeVerdade, mesmaPalavra: mesmaPalavra, palavrasQueFaltam: palavrasQueFaltam, fmtData: fmtData, caminhoSeguro: caminhoSeguro, imagemSegura: imagemSegura };
   // o navegador de verdade importa modulos assim; os testes trocam esta funcao por uma de mentira
   api.importar = (url) => import(url);
   window.BrubaoBusca = api;
@@ -117,8 +142,29 @@
       if (!r[0].results.length) return { lista: lista, totais: totais };
       // titulo igual ao digitado vai para o topo, mesmo que haja materia mais nova tambem forte
       const melhor = r[0].results[0];
-      return melhor.data().then((d) => ({ lista: chave((d.meta || {}).title) === chave(q) ? [melhor].concat(lista.filter((x) => x.id !== melhor.id)) : lista, totais: totais }));
+      return melhor.data().then((d) => {
+        const meta = d.meta || {};
+        return existeMesmo(q, r[0].results).then((existe) => {
+          if (!existe) return { lista: [], totais: {} }; // a palavra nao existe: o Pagefind so casou um pedaco dela
+          return { lista: chave(meta.title) === chave(q) ? [melhor].concat(lista.filter((x) => x.id !== melhor.id)) : lista, totais: totais };
+        });
+      });
     });
+  }
+  // Cada palavra digitada tem de existir em alguma das primeiras materias (titulo, resumo, endereco ou texto). Olha uma por vez e para
+  // assim que todas as palavras apareceram: na busca comum basta a primeira materia, que ja esta baixada.
+  function existeMesmo(q, resultados) {
+    let faltam = chave(q).split(' ').filter(Boolean);
+    const olhar = (i) => {
+      if (!faltam.length) return Promise.resolve(true);
+      if (i >= resultados.length || i >= CONFERE) return Promise.resolve(false);
+      return resultados[i].data().then((d) => {
+        const meta = d.meta || {};
+        faltam = palavrasQueFaltam(faltam, [meta.title, meta.resumo, meta.end, d.content].join(' '));
+        return olhar(i + 1);
+      });
+    };
+    return olhar(0);
   }
   function pesquisar(q, categoria, todasCats) {
     const vs = variantes(q);
@@ -301,7 +347,12 @@
     let categorias = (filtros.getAttribute('data-categorias') || '').split('|').filter(Boolean); // vem pronto no HTML: os botoes nao "pulam" na tela
     if (estadoBusca.cat && categorias.indexOf(estadoBusca.cat) < 0) estadoBusca.cat = ''; // categoria inventada na URL
 
-    const dizer = (t) => { status.textContent = t; };
+    const dizer = (t) => { frase = null; if (status.textContent !== t) status.textContent = t; };
+    // quantos cartoes estao mesmo na tela: os da ultima fileira incompleta ficam guardados (fileira.js) ate o proximo "Ver mais"
+    const naTela = () => lista.querySelectorAll('.news-card:not([data-sobra])').length;
+    let frase = null; // a frase do alto depende de quantos cartoes estao na tela: e refeita quando a fileira e acertada
+    const dizerContando = (fn) => { dizer(fn()); frase = fn; };
+    document.addEventListener('fileira', () => { if (frase) { const t = frase(); if (status.textContent !== t) status.textContent = t; } });
     function falhou(retentar) {
       dizer('Não foi possível carregar agora. ');
       const b = el('button', { type: 'button', className: 'btn', textContent: 'Tentar de novo' });
@@ -366,7 +417,7 @@
           const fatia = todos.slice(manter ? desenhados : 0, estadoBusca.n);
           const antes = adicionar(fatia);
           if (!todos.length) dizer('Nenhuma matéria encontrada.');
-          else if (manter) dizer('Mostrando ' + desenhados + ' matérias.');
+          else if (manter) dizerContando(() => 'Mostrando ' + naTela() + ' matérias.');
           fim(antes, todos.length, todos.length > estadoBusca.n || proximoMes < meses.length);
         }).catch(() => { if (minha === sequencia) falhou(() => desenhar(manter)); });
       }
@@ -381,6 +432,7 @@
         return Promise.all(fatia.map((x) => x.data())).then((dados) => {
           if (minha !== sequencia) return;
           desenharFiltros(totais);
+          if (!Object.keys(totais).length) filtros.hidden = true; // nada encontrado: sem botoes de filtro ("Todas (0)" nao ajuda)
           const tags = atalhosPara(p[1], estadoBusca.q).filter((a) => a.c === 'Tag').slice(0, 5);
           atalhosEl.textContent = '';
           if (tags.length) {
@@ -391,7 +443,7 @@
           const antes = adicionar(dados.map(itemDoPagefind));
           const total = resultados.length;
           if (!total) dizer('Nenhum resultado ' + (estadoBusca.cat ? 'em ' + estadoBusca.cat + ' ' : '') + 'para "' + estadoBusca.q.trim() + '". ' + (estadoBusca.cat ? 'Escolha outra categoria ou tente outra palavra.' : 'Tente outra palavra.'));
-          else dizer(total + (total === 1 ? ' resultado' : ' resultados') + (estadoBusca.cat ? ' em ' + estadoBusca.cat : '') + ' para "' + estadoBusca.q.trim() + '"' + (desenhados < total ? ' (mostrando ' + desenhados + ')' : ''));
+          else { const q0 = estadoBusca.q.trim(), cat0 = estadoBusca.cat; dizerContando(() => total + (total === 1 ? ' resultado' : ' resultados') + (cat0 ? ' em ' + cat0 : '') + ' para "' + q0 + '"' + (naTela() < total ? ' (mostrando ' + naTela() + ')' : '')); }
           fim(antes, total, estadoBusca.n < total);
         });
       }).catch(() => { if (minha === sequencia) falhou(() => desenhar(manter)); });

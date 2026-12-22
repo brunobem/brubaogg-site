@@ -1,7 +1,7 @@
 // Paginas de player (cortes.html e lives.html): cada playlist de PLAYERS (config.mjs) com o player, o texto e a lista dos ultimos videos (assets/data/players.json).
 // Confere o que o gerador fez (marcadores, um bloco por playlist, a lista certa, os links) e o proprio players.json.
 import { achado, decodificar, existe, ler, limparHtml } from './lib.mjs';
-import { PLAYERS, VIDEOS_POR_PLAYER } from '../../gerador/config.mjs';
+import { PLAYER_DIRETO, PLAYERS, VIDEOS_POR_PLAYER } from '../../gerador/config.mjs';
 
 const T = 'player';
 const ID_DE_VIDEO = /^[\w-]{11}$/;
@@ -33,21 +33,25 @@ export default async function () {
     const [ini, fim] = [bruto.indexOf('<!--players:inicio-->'), bruto.indexOf('<!--players:fim-->')];
     if (ini < 0 || fim < ini) { a.push(achado('alto', T, 'faltam (ou estao fora de ordem) os marcadores <!--players:inicio--> e <!--players:fim-->', pagina)); continue; }
     if ((bruto.match(/<section class="pls">/g) ?? []).length !== 1) a.push(achado('medio', T, 'a pagina deve ter uma so secao class="pls" (sobrou o bloco antigo escrito a mao?)', pagina));
-    const artigos = bruto.slice(ini, fim).split('<article class="pl">').slice(1);
+    const artigos = bruto.slice(ini, fim).split(/<article class="pl(?: pl-pe)?">/).slice(1); // pl-pe = playlist de videos em pe (emPe em PLAYERS)
+    const emPe = (bruto.slice(ini, fim).match(/<article class="pl( pl-pe)?">/g) ?? []).map((x) => x.includes('pl-pe'));
+    lista.forEach((p, i) => { if (artigos[i] && emPe[i] !== !!p.emPe) a.push(achado('alto', T, `"${p.titulo}": a caixa ${p.emPe ? 'devia' : 'nao devia'} ser a de video em pe (emPe em PLAYERS, config.mjs)`, pagina)); });
     if (artigos.length !== lista.length) a.push(achado('alto', T, `${artigos.length} playlist(s) na pagina e ${lista.length} em PLAYERS (config.mjs)`, pagina));
     lista.forEach((p, i) => {
       const art = artigos[i]; if (!art) return; blocos++;
       const h2 = texto((art.match(/<h2>([\s\S]*?)<\/h2>/) ?? [])[1]), par = texto((art.match(/<\/h2>\s*<p>([\s\S]*?)<\/p>/) ?? [])[1]);
       if (h2 !== p.titulo) a.push(achado('alto', T, `titulo "${h2}" e o de PLAYERS e "${p.titulo}"`, pagina));
       if (par !== p.texto) a.push(achado('medio', T, `texto "${par}" difere do de PLAYERS ("${p.texto}")`, pagina));
-      // desde 18/11/2026 o player da playlist (video do canal) vem direto no HTML; a fachada (link com miniatura e play) fica de fundo
-      if ((art.match(/<iframe\b/g) ?? []).length !== 1) a.push(achado('alto', T, `"${p.titulo}" devia ter 1 iframe: o player da playlist vem direto no HTML (video do canal)`, pagina));
-      const fachada = art.match(/<div class="video"><a class="fachada" href="https:\/\/www\.youtube\.com\/playlist\?list=([\w-]+)" target="_blank" rel="noopener" data-embed="https:\/\/www\.youtube-nocookie\.com\/embed\/videoseries\?list=([\w-]+)" data-titulo="([^"]*)" aria-label="Assistir: ([^"]*)" tabindex="-1" aria-hidden="true">(<img src="([^"]*)" alt="" loading="lazy" width="480" height="360">)?<span class="fachada-play">/);
+      // PLAYER_DIRETO (config.mjs): ligado, o player da playlist vem direto no HTML e a fachada (link com miniatura e play) fica de fundo; desligado (visual novo, 22/12/2026),
+      // so a fachada, e o player nasce no clique
+      if ((art.match(/<iframe\b/g) ?? []).length !== (PLAYER_DIRETO ? 1 : 0)) a.push(achado('alto', T, PLAYER_DIRETO ? `"${p.titulo}" devia ter 1 iframe: o player da playlist vem direto no HTML (video do canal)` : `"${p.titulo}" nao devia ter iframe: com PLAYER_DIRETO desligado o player nasce no clique`, pagina));
+      const fachada = art.match(/<div class="video"><a class="fachada" href="https:\/\/www\.youtube\.com\/playlist\?list=([\w-]+)" target="_blank" rel="noopener" data-embed="https:\/\/www\.youtube-nocookie\.com\/embed\/videoseries\?list=([\w-]+)" data-titulo="([^"]*)" aria-label="Assistir: ([^"]*)"( tabindex="-1" aria-hidden="true")?>(<img src="([^"]*)"(?: srcset="[^"]*" sizes="[^"]*"(?: data-reserva)?)? alt="" loading="lazy" width="480" height="360">)?<span class="fachada-play">/);
+      if (fachada && !!fachada[5] !== PLAYER_DIRETO) a.push(achado('alto', T, `a fachada de "${p.titulo}" ${PLAYER_DIRETO ? 'devia sair do teclado (o player esta por cima)' : 'e o proprio botao do video: nao pode estar fora do teclado nem do leitor de tela'}`, pagina));
       if (!fachada || fachada[1] !== p.playlist || fachada[2] !== p.playlist) a.push(achado('alto', T, `a fachada do player de "${p.titulo}" nao existe ou nao aponta (link e player) para a playlist ${p.playlist}`, pagina));
       else {
         if (texto(fachada[3]) !== p.titulo || texto(fachada[4]) !== p.titulo) a.push(achado('medio', T, `titulo da fachada de "${p.titulo}" difere do de PLAYERS ("${texto(fachada[3])}")`, pagina));
         const primeiro = (dados?.[p.playlist] ?? [])[0];
-        if (primeiro && fachada[6] !== `https://i.ytimg.com/vi/${primeiro.id}/hqdefault.jpg`) a.push(achado('medio', T, `a miniatura da fachada de "${p.titulo}" devia ser a do primeiro video da playlist (${primeiro.id})`, pagina));
+        if (primeiro && fachada[7] !== `https://i.ytimg.com/vi/${primeiro.id}/hqdefault.jpg`) a.push(achado('medio', T, `a miniatura da fachada de "${p.titulo}" devia ser a do primeiro video da playlist (${primeiro.id})`, pagina));
       }
       if (!art.includes(`<a class="btn" href="https://www.youtube.com/playlist?list=${p.playlist}" target="_blank" rel="noopener" aria-label="Ver playlist completa no YouTube: `)) a.push(achado('alto', T, `o botao "Ver playlist completa" de "${p.titulo}" nao leva para a playlist`, pagina));
       // a lista dos ultimos videos

@@ -1,4 +1,4 @@
-// Teste do JavaScript do site no NAVEGADOR (busca com Pagefind de verdade, teclado, foco, falha de rede, sem JavaScript, contador).
+// Teste do JavaScript do site no NAVEGADOR (busca com Pagefind de verdade, teclado, foco, falha de rede, sem JavaScript).
 // Precisa do site MONTADO: npm run indexar -- --com-testes, depois abrir _site/ num servidor e esta pagina (js.html).
 // Uso: await jsTeste.rodar() -> { achados: [{ sev, onde, msg }], total }
 (function () {
@@ -226,22 +226,6 @@
       exige(d.getElementById('busca-mais').hidden && d.getElementById('busca-filtros').hidden, 'sem JS: busca.html', 'botao "Ver mais" ou filtros aparecendo sem JavaScript (nao funcionam)');
       exige(/JavaScript/.test(d.querySelector('noscript')?.textContent ?? '') || d.querySelector('.busca-aviso'), 'sem JS: busca.html', 'nao ha aviso de que a busca precisa de JavaScript');
       const form = d.querySelector('form.search'); exige(form.getAttribute('action') === 'busca.html' && form.method === 'get', 'sem JS: formulario', 'o formulario nao leva para busca.html sem JavaScript');
-      f.remove();
-      f = await abrir('/index.html', 420, 800, 'allow-same-origin'); d = f.contentDocument;
-      exige(f.contentWindow.getComputedStyle(d.getElementById('gta-count')).display === 'none', 'sem JS: index.html', 'o contador com "--" aparece sem JavaScript');
-      f.remove();
-    });
-
-    // ---------- contador ----------
-    await cenario('contador', async () => {
-      const f = await abrir('/index.html', 420, 800); const d = f.contentDocument;
-      await esperar(1500);
-      const v = (id) => d.getElementById(id).textContent;
-      exige(/^\d+$/.test(v('cd-d')) && /^\d\d$/.test(v('cd-h')) && /^\d\d$/.test(v('cd-m')) && /^\d\d$/.test(v('cd-s')), 'contador', `valores estranhos: ${v('cd-d')} ${v('cd-h')} ${v('cd-m')} ${v('cd-s')}`);
-      const s1 = v('cd-s'); await esperar(2100); exige(v('cd-s') !== s1, 'contador', 'os segundos nao andam');
-      const alvo = new Date(d.getElementById('gta-count').getAttribute('data-alvo')).getTime(), dias = Math.floor((alvo - Date.now()) / 86400000);
-      exige(Math.abs(Number(v('cd-d')) - dias) <= 1 || alvo < Date.now(), 'contador', `dias mostrados (${v('cd-d')}) diferentes do calculado (${dias})`);
-      exige(f.contentWindow.performance.getEntriesByType('resource').some((e) => e.initiatorType === 'fetch' && /index\.html/.test(e.name)), 'contador', 'a conferencia com a hora do servidor nao foi feita', 'medio');
       f.remove();
     });
 

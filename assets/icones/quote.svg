@@ -1,5 +1,4 @@
-<!-- aspas desenhadas para a secao Opiniao do site -->
-<svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
-  <path d="M3 5h8v7c0 4-2.500 6.500-6.500 7.500L3.500 17c2.500-.800 3.800-2.300 4-4H3Z" />
-  <path d="M13 5h8v7c0 4-2.500 6.500-6.500 7.500L13.500 17c2.500-.800 3.800-2.300 4-4H13Z" />
+<!-- BRUBAOGG: icone do visual novo (22/12/2026), cheio e de canto redondo. class="bgg" faz o gerador marca-lo como ico-bgg -->
+<svg class="bgg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path d="M3.500 5.500A1.500 1.500 0 0 1 5 4h4.500A1.500 1.500 0 0 1 11 5.500V12c0 4-2.300 6.700-6.100 7.800a1 1 0 0 1-1.200-.600l-.500-1.400a1 1 0 0 1 .500-1.200c1.700-.800 2.700-1.800 3.100-3.100H5A1.500 1.500 0 0 1 3.500 12Z"/><path d="M13 5.500A1.500 1.500 0 0 1 14.500 4H19a1.500 1.500 0 0 1 1.500 1.500V12c0 4-2.300 6.700-6.100 7.800a1 1 0 0 1-1.200-.600l-.500-1.400a1 1 0 0 1 .500-1.200c1.700-.800 2.700-1.800 3.100-3.100h-1.800A1.500 1.500 0 0 1 13 12Z"/>
 </svg>

@@ -1,4 +1,4 @@
-// Navegador de mentira, so o bastante para rodar assets/js/busca.js e contador.js SEM alterar o codigo deles e sem navegador.
+// Navegador de mentira, so o bastante para rodar os scripts de assets/js SEM alterar o codigo deles e sem navegador.
 // Serve para fuzz e medicao de escala (rapido). O que depende de navegador de verdade (foco, teclado real, leitor de tela) fica em js.html.
 import fs from 'node:fs';
 import path from 'node:path';
@@ -47,7 +47,7 @@ export class El {
 }
 
 /** monta o documento da pagina de busca/qualquer pagina com cabecalho: form.search > input + div.search-results */
-export function montarPagina({ base = '', comResultados = false, alvoContador = null, lancado = null, fachadas = [] }) {
+export function montarPagina({ base = '', comResultados = false, fachadas = [] }) {
   const doc = { title: '', raiz: new El('body'), ouvintes: {} };
   const novo = (t) => new El(t, doc);
   const form = novo('form'); form.className = 'search'; form.setAttribute('data-base', base);
@@ -55,20 +55,6 @@ export function montarPagina({ base = '', comResultados = false, alvoContador = 
   form.appendChild(input); form.appendChild(box); doc.raiz.appendChild(form);
   let lista = null, contagem = null;
   if (comResultados) { lista = novo('ul'); lista.id = 'busca-resultados'; contagem = novo('p'); contagem.id = 'busca-contagem'; doc.raiz.appendChild(lista); doc.raiz.appendChild(contagem); }
-  let contador = null;
-  if (alvoContador !== undefined && alvoContador !== null) {
-    contador = novo('div'); contador.id = 'gta-count'; contador.setAttribute('data-alvo', alvoContador);
-    for (const [k, rotulo] of [['d', 'dias'], ['h', 'horas'], ['m', 'min'], ['s', 'seg']]) { const b = novo('b'); b.id = `cd-${k}`; b.textContent = '--'; contador.appendChild(b); const r = novo('span'); r.textContent = rotulo; contador.appendChild(r); }
-    const t = novo('h2'); t.id = 'gta-title'; t.className = 'gta-title'; t.textContent = 'GTA VI chega em';
-    if (lancado) { // dentro de uma <section class="gta"> com os textos do estado "lancado" em atributos, como o gerador entrega (paginas.mjs, contagemHtml)
-      const secao = novo('section'); secao.className = 'gta';
-      for (const [k, v] of Object.entries(lancado)) secao.setAttribute(`data-lancado-${k}`, v);
-      const kicker = novo('p'); kicker.className = 'gta-kicker'; kicker.textContent = 'Contagem regressiva';
-      const data = novo('p'); data.className = 'gta-date'; data.textContent = 'Lançamento: 19 de novembro de 2026';
-      for (const f of [kicker, t, contador, data]) secao.appendChild(f);
-      doc.raiz.appendChild(secao);
-    } else { doc.raiz.appendChild(t); doc.raiz.appendChild(contador); }
-  }
   doc.createElement = (t) => novo(t);
   doc.createTextNode = (s) => { const n = novo('#text'); n._text = String(s); return n; };
   doc.querySelector = (s) => doc.raiz.querySelector(s);
@@ -82,7 +68,7 @@ export function montarPagina({ base = '', comResultados = false, alvoContador = 
   }
   doc.getElementById = (id) => doc.raiz.todos().find((n) => n.id === id) ?? null;
   doc.addEventListener = (t, f) => { (doc.ouvintes[t] ??= []).push(f); };
-  return { doc, form, input, box, lista, contagem, contador };
+  return { doc, form, input, box, lista, contagem };
 }
 
 /** roda um script do site (assets/js/*.js) dentro do navegador de mentira.

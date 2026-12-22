@@ -1,4 +1,4 @@
-// JavaScript do site (busca.js e contador.js) e os dados que a busca consome. Sem navegador: roda os scripts num navegador de mentira (dom-falso.mjs).
+// JavaScript do site (busca.js e os outros scripts) e os dados que a busca consome. Sem navegador: roda os scripts num navegador de mentira (dom-falso.mjs).
 // O que depende de navegador de verdade (teclado, foco, leitor de tela, Pagefind de verdade) fica em js.html.
 import vm from 'node:vm';
 import zlib from 'node:zlib';
@@ -33,7 +33,7 @@ export default async function () {
   }
 
   // ---------- 2) paginas: o script certo, no lugar certo ----------
-  let comBusca = 0, comContador = 0;
+  let comBusca = 0;
   for (const [rel, h] of html) {
     if (redirecionamento(h)) continue;
     const limpo = limparHtml(h);
@@ -46,14 +46,6 @@ export default async function () {
       if (!/<script[^>]*src="[^"]*assets\/js\/busca\.js"[^>]*\bdefer\b/.test(h)) a.push(achado('alto', T, 'pagina com busca sem <script src=".../busca.js" defer>', rel));
       if (!/id="search-status"[^>]*aria-live="polite"|aria-live="polite"[^>]*id="search-status"/.test(h)) a.push(achado('medio', T, 'falta a area de aviso para leitor de tela (id="search-status" aria-live="polite")', rel));
     } else if (/busca\.js/.test(h)) a.push(achado('baixo', T, 'carrega busca.js mas nao tem o formulario de busca', rel));
-    if (/\bid="gta-count"/.test(h)) {
-      comContador++;
-      if (!/<script[^>]*src="[^"]*assets\/js\/contador\.js"[^>]*\bdefer\b/.test(h)) a.push(achado('alto', T, 'pagina com contagem regressiva sem <script src=".../contador.js" defer>', rel));
-      for (const id of ['cd-d', 'cd-h', 'cd-m', 'cd-s', 'gta-title']) if (!new RegExp(`id="${id}"`).test(h)) a.push(achado('alto', T, `contagem regressiva sem o elemento id="${id}"`, rel));
-      const alvo = (h.match(/id="gta-count"[^>]*data-alvo="([^"]*)"/) ?? [])[1];
-      if (!/^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(Z|[+-]\d{2}:\d{2})$/.test(alvo ?? '') || Number.isNaN(Date.parse(alvo))) a.push(achado('alto', T, `data-alvo="${alvo}" sem hora e fuso: a contagem acabaria na hora errada`, rel));
-      if (!/<noscript><style>[^<]*#gta-count[^<]*display:\s*none/.test(h)) a.push(achado('baixo', T, 'sem <noscript><style>#gta-count{display:none}</style></noscript>: sem JavaScript aparece "-- dias -- horas"', rel));
-    }
   }
   if (!comBusca) a.push(achado('alto', T, 'nenhuma pagina com formulario de busca'));
 
@@ -380,80 +372,6 @@ export default async function () {
   }
   a.push(achado('info', T, paginasComBusca + ' pagina(s) com mini-busca; ' + itensDeMenuConferidos + ' itens de menu conferidos contra os dados'));
 
-  // ---------- 6) contador, no navegador de mentira ----------
-  const ALVO = Date.parse('2026-11-19T00:00:00-03:00');
-  const ATTR = '2026-11-19T00:00:00-03:00';
-  async function contador({ attr = ATTR, aparelho, servidor = aparelho, falhaServidor = false, semFetch = false, semMinutos = false }) {
-    const p = montarPagina({ alvoContador: attr });
-    if (semMinutos) { const m = p.doc.getElementById('cd-m'); m.parent.children = m.parent.children.filter((c) => c !== m); }
-    const resposta = falhaServidor ? new Error('sem rede') : { ok: true, headers: { get: (k) => (k.toLowerCase() === 'date' ? new Date(servidor).toUTCString() : null) } };
-    let erro = null, s = null;
-    try { s = rodarScript('contador.js', { doc: p.doc, relogio: () => aparelho, resposta, semFetch }); } catch (e) { erro = `${e.constructor.name}: ${e.message}`; }
-    await new Promise((r) => setTimeout(r, 15));
-    const v = (id) => p.doc.getElementById(id)?.textContent;
-    const titulo = p.doc.getElementById('gta-title');
-    return { erro, d: v('cd-d'), h: v('cd-h'), m: v('cd-m'), s: v('cd-s'), rotD: p.doc.getElementById('cd-d')?.nextElementSibling?.textContent, rotH: p.doc.getElementById('cd-h')?.nextElementSibling?.textContent, chegou: titulo.getAttribute('data-chegou') === '1', titulo: titulo.textContent, relogioParado: s ? s.intervalos.every((i) => i.parado) || !s.intervalos.length : null, pedidos: s?.chamadas.map((c) => c.metodo) ?? [] };
-  }
-  const c = (nome, obtido, esperado) => { if (!iguais(obtido, esperado)) a.push(achado('alto', T, `contador, ${nome}: esperado ${JSON.stringify(esperado)}, veio ${JSON.stringify(obtido)}`, 'assets/js/contador.js')); };
-  let r = await contador({ aparelho: ALVO - (43 * 86400 + 10 * 3600 + 38 * 60 + 4) * 1000 });
-  c('43d 10h 38m 04s', [r.erro, r.d, r.h, r.m, r.s, r.rotD, r.rotH, r.chegou, r.pedidos], [null, '43', '10', '38', '04', 'dias', 'horas', false, ['HEAD']]);
-  r = await contador({ aparelho: ALVO - (86400 + 3600) * 1000 });
-  c('1 dia e 1 hora (singular)', [r.d, r.h, r.rotD, r.rotH], ['1', '01', 'dia', 'hora']);
-  r = await contador({ aparelho: ALVO - 1000 });
-  c('falta 1 segundo', [r.d, r.h, r.m, r.s, r.chegou], ['0', '00', '00', '01', false]);
-  r = await contador({ aparelho: ALVO + 86400000 });
-  c('pagina aberta depois do lancamento', [r.d, r.s, r.chegou, r.titulo, r.relogioParado], ['0', '00', true, 'GTA VI já chegou!', true]);
-  r = await contador({ aparelho: Date.parse('2100-01-01'), servidor: ALVO - 5 * 86400000 });
-  c('aparelho em 2100 mas o servidor diz que faltam 5 dias (nao pode dizer "ja chegou")', [r.d, r.chegou, r.titulo], ['5', false, 'GTA VI chega em']);
-  r = await contador({ aparelho: 0, servidor: ALVO - 10 * 86400000 });
-  c('aparelho em 1970, servidor diz 10 dias', [r.d, r.chegou], ['10', false]);
-  r = await contador({ aparelho: ALVO - 7 * 86400000, servidor: ALVO - 7 * 86400000 + 90 * 1000 });
-  c('diferenca pequena (90 s) nao mexe: vale o relogio do aparelho', [r.d, r.h], ['7', '00']);
-  r = await contador({ aparelho: Date.parse('2100-01-01'), falhaServidor: true });
-  c('servidor inacessivel: vale o relogio do aparelho', [r.erro, r.chegou], [null, true]);
-  r = await contador({ aparelho: ALVO - 3 * 86400000, semFetch: true });
-  c('navegador sem fetch', [r.erro, r.d], [null, '3']);
-  r = await contador({ attr: 'banana', aparelho: ALVO - 5000 });
-  c('data-alvo invalido', [r.erro, r.d, r.s], [null, '--', '--']);
-  r = await contador({ aparelho: ALVO - 5000, semMinutos: true });
-  c('falta um elemento no HTML', [r.erro, r.d], [null, '--']);
-
-  // ---------- 6b) o estado "lancado": so aparece na hora H (com a hora do servidor conferida), montado so com texto ----------
-  const LANC = { kicker: 'Já disponível', titulo: 'já saiu!', texto: 'Lançado em 19 de novembro de 2026 · PS5 e Xbox Series X|S' };
-  const LANC_HOME = { ...LANC, botao: 'Ver as novidades', href: 'gta6.html' };
-  async function virada({ aparelho, servidor = aparelho, falhaServidor = false, lancado = LANC }) {
-    const p = montarPagina({ alvoContador: ATTR, lancado });
-    const resposta = falhaServidor ? new Error('sem rede') : { ok: true, headers: { get: (k) => (k.toLowerCase() === 'date' ? new Date(servidor).toUTCString() : null) } };
-    let erro = null;
-    try { rodarScript('contador.js', { doc: p.doc, relogio: () => aparelho, resposta }); } catch (e) { erro = `${e.constructor.name}: ${e.message}`; }
-    await new Promise((r) => setTimeout(r, 15));
-    const secao = p.doc.querySelector('section'), antes = secao.children.length;
-    for (const f of p.doc.ouvintes.visibilitychange ?? []) f({}); // voltar para a aba depois do lancamento nao pode refazer nem duplicar nada
-    return { erro, estado: secao.getAttribute('data-estado'), classe: [...new Set([...secao.className.split(/\s+/), ...secao._classes])].filter(Boolean).join(' '), filhos: secao.children.map((c) => `${c.tagName.toLowerCase()}.${c.className}:${c.textContent}`), temContagem: !!p.doc.getElementById('gta-count'), href: secao.querySelector('a')?.getAttribute('href') ?? null, titulo: p.doc.getElementById('gta-title')?.textContent, estavel: secao.children.length === antes, todoTexto: secao.textContent, innerHTML: p.doc.raiz.todos().some((n) => n.innerHTMLUsado) };
-  }
-  const v = (nome, obtido, esperado) => { if (!iguais(obtido, esperado)) a.push(achado('alto', T, `estado lancado, ${nome}: esperado ${JSON.stringify(esperado)}, veio ${JSON.stringify(obtido)}`, 'assets/js/contador.js')); };
-  const DEPOIS = ['p.gta-kicker:Já disponível', 'h2.gta-title:GTA VI já saiu!', 'p.gta-date:Lançado em 19 de novembro de 2026 · PS5 e Xbox Series X|S'];
-  let w = await virada({ aparelho: ALVO - 43 * 86400000 });
-  v('43 dias antes: continua a contagem e NADA do lancado aparece', [w.erro, w.estado, w.classe, w.temContagem, w.titulo, /Já disponível|já saiu/.test(w.todoTexto)], [null, null, 'gta', true, 'GTA VI chega em', false]);
-  w = await virada({ aparelho: ALVO - 1000 });
-  v('1 segundo antes: ainda nao', [w.estado, w.temContagem], [null, true]);
-  w = await virada({ aparelho: ALVO });
-  v('na hora H (pagina do GTA 6, sem botao)', [w.erro, w.estado, w.classe, w.filhos, w.temContagem, w.href, w.estavel], [null, 'lancado', 'gta gta-lancado', DEPOIS, false, null, true]);
-  w = await virada({ aparelho: ALVO + 3 * 86400000, lancado: LANC_HOME });
-  v('3 dias depois (home, com botao para as novidades)', [w.estado, w.classe, w.filhos, w.href], ['lancado', 'gta gta-lancado', [...DEPOIS, 'a.btn primary gta-botao:Ver as novidades'], 'gta6.html']);
-  w = await virada({ aparelho: Date.parse('2100-01-01'), servidor: ALVO - 5 * 86400000 });
-  v('aparelho em 2100, servidor diz que faltam 5 dias: NAO lanca', [w.estado, w.temContagem, w.titulo], [null, true, 'GTA VI chega em']);
-  w = await virada({ aparelho: ALVO - 2 * 3600000, servidor: ALVO + 60000 });
-  v('aparelho 2 h atrasado, servidor ja passou da hora: lanca', [w.estado], ['lancado']);
-  w = await virada({ aparelho: ALVO + 86400000, falhaServidor: true });
-  v('servidor inacessivel, relogio do aparelho depois da data: lanca', [w.estado], ['lancado']);
-  w = await virada({ aparelho: ALVO, lancado: { ...LANC, texto: '<b>x</b> & "y" <img src=x onerror=1>' } });
-  v('texto com HTML aparece como texto (nada e interpretado)', [w.estado, w.filhos[2], w.innerHTML], ['lancado', 'p.gta-date:<b>x</b> & "y" <img src=x onerror=1>', false]);
-  w = await virada({ aparelho: ALVO, lancado: { kicker: 'Já disponível', titulo: 'já saiu!' } });
-  v('faltou o texto da data: volta ao comportamento antigo (so o titulo)', [w.estado, w.titulo], [null, 'GTA VI já chegou!']);
-  w = await virada({ aparelho: ALVO, lancado: {} });
-  v('pagina sem atributos de lancado: so o titulo muda', [w.estado, w.titulo, w.temContagem], [null, 'GTA VI já chegou!', true]);
-
   // ---------- 6c) fachada do player (fachada.js): o iframe so nasce no clique ----------
   async function fachada({ fachadas, acao }) {
     const p = montarPagina({ fachadas });
@@ -492,6 +410,6 @@ export default async function () {
   fx = await fachada({ fachadas: [UM], acao: (links, doc) => { links[0].dispararEvento('click', {}); links[0].dispararEvento('click', {}); } });
   f6('clicar de novo na fachada que ja virou player nao duplica', [fx.quadros.length, fx.naCaixa], [1, [['iframe']]]);
 
-  a.push(achado('info', T, `${comBusca} paginas com busca, ${comContador} com contagem regressiva; ${todas.length} materias em ${manifesto.meses.length} lista(s) por mes; busca.js ${(gz('assets/js/busca.js') / 1024).toFixed(1)} KB e contador.js ${(gz('assets/js/contador.js') / 1024).toFixed(1)} KB comprimidos`));
+  a.push(achado('info', T, `${comBusca} paginas com busca; ${todas.length} materias em ${manifesto.meses.length} lista(s) por mes; busca.js ${(gz('assets/js/busca.js') / 1024).toFixed(1)} KB comprimido`));
   return a;
 }

@@ -13,7 +13,8 @@ export function criarIcones(site) {
     if (!m) throw new Error(`assets/icones/${nome}.svg nao e um SVG valido`);
     const viewBox = (m[1].match(/viewBox="([^"]+)"/) ?? [])[1] ?? '0 0 24 24';
     const linha = /\bstroke="/.test(m[1]); // estilo Lucide (contorno) ou Simple Icons (preenchido)
+    const bgg = /\bclass="bgg"/.test(m[1]); // icone do canal (visual novo, 22/12/2026): cheio, de canto redondo; o CSS e o da classe ico-bgg (style.css, secao 19)
     const interno = m[2].replace(/\s+/g, ' ').trim();
-    return (_icones[nome] = `<svg class="ico ${linha ? 'ico-linha' : 'ico-cheio'}" viewBox="${viewBox}" aria-hidden="true" focusable="false">${interno}</svg>`);
+    return (_icones[nome] = `<svg class="ico ${bgg ? 'ico-bgg' : linha ? 'ico-linha' : 'ico-cheio'}" viewBox="${viewBox}" aria-hidden="true" focusable="false">${interno}</svg>`);
   };
 }

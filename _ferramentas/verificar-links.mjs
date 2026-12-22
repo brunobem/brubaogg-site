@@ -70,7 +70,7 @@ if (fs.existsSync(reg) && !fs.existsSync(path.join(raiz, '_ferramentas', 'cache'
     for (const velho of e.antigos ?? []) if (!fs.existsSync(path.join(raiz, `${velho.includes('/') ? velho : `${e.categoria}/${velho}`}.html`))) { console.log(`REDIRECIONAMENTO AUSENTE  ${velho.includes('/') ? velho : `${e.categoria}/${velho}`}.html (endereco antigo da materia ${id}; rode npm run gerar)`); quebrados++; }
   }
 }
-for (const f of ['assets/data/playlists.json', 'assets/data/atalhos.json', 'assets/data/lista/manifesto.json', 'assets/css/style.css', 'assets/js/busca.js', 'assets/js/contador.js', 'assets/img/logo.png', 'assets/img/rodape/cena.svg', 'CNAME', '404.html']) {
+for (const f of ['assets/data/playlists.json', 'assets/data/atalhos.json', 'assets/data/lista/manifesto.json', 'assets/css/style.css', 'assets/js/busca.js', 'assets/img/logo.png', 'CNAME', '404.html']) {
   if (!fs.existsSync(path.join(raiz, f))) { console.log(`FALTANDO  ${f}`); quebrados++; }
 }
 console.log(`${paginas.length} paginas verificadas, ${quebrados} problema(s).`);

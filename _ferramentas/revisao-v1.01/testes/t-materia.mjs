@@ -3,7 +3,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { achado, arquivoDe, urlPublica, arquivosPublicados, assuntosDoSite, conteudosDaWiki, decodificar, existe, ler, limparHtml, materias, paginasHtml, raiz, DOMINIO } from './lib.mjs';
-import { AUTOR, AUTOR_FOTO, PALAVRAS_POR_MINUTO, RECOMENDACOES, categorias } from '../../gerador/config.mjs';
+import { AUTOR, AUTOR_FOTO, PALAVRAS_POR_MINUTO, PLAYER_DIRETO, RECOMENDACOES, categorias } from '../../gerador/config.mjs';
 import { esperar, montarPagina, rodarScript } from './dom-falso.mjs';
 
 const T = 'materia';
@@ -28,7 +28,7 @@ export default async function () {
   // ---------- 0) Opiniao: a pagina diz que e opiniao, sem nota; e sem materia de opiniao NADA da secao aparece no site ----------
   const opinioes = paginas.filter((p) => p.rel.startsWith('opiniao/'));
   for (const { rel, bruto } of opinioes) {
-    if (!/<p class="aviso-opiniao"/.test(bruto)) a.push(achado('alto', T, 'materia de opiniao sem o aviso de que e opiniao', rel));
+    if (!/<p class="aviso-linha"[^>]*role="note">Este texto é a minha opinião sobre o assunto, não é uma notícia\.<\/p>/.test(bruto)) a.push(achado('alto', T, 'materia de opiniao sem a linha que diz que e opiniao (embaixo da assinatura do alto)', rel));
     if (/class="veredito"|"@type":"Review"/.test(bruto)) a.push(achado('alto', T, 'materia de opiniao nao leva nota nem veredito', rel));
     if (!bruto.includes('"@type":"OpinionNewsArticle"')) a.push(achado('alto', T, 'materia de opiniao sem OpinionNewsArticle nos dados estruturados', rel));
   }
@@ -43,10 +43,10 @@ export default async function () {
     const h = limparHtml(bruto);
     const canonical = (h.match(/<link rel="canonical" href="([^"]+)"/) ?? [])[1];
     const titulo = decodificar((h.match(/<h1 class="art-title">([^<]*)<\/h1>/) ?? [])[1] ?? '');
-    const relacionadas = (h.match(/<section class="related"(?! data-irmas)[\s\S]*?<\/section>/) ?? [''])[0]; // so o "Veja tambem": o bloco do assunto (data-irmas) e conferido em 1d
+    const relacionadas = (h.match(/<section class="related"(?! data-(?:irmas|opinioes))[\s\S]*?<\/section>/) ?? [''])[0]; // so o "Veja tambem": o bloco do assunto (data-irmas) e conferido em 1d
     const alvos = [...relacionadas.matchAll(/<a class="news-card[^"]*" href="\.\.\/([^"]+)"/g)].map((m) => arquivoDe(m[1]));
     const irmas = [...((h.match(/<section class="related" data-irmas[\s\S]*?<\/section>/) ?? [''])[0]).matchAll(/<a class="news-card[^"]*" href="\.\.\/([^"]+)"/g)].map((m) => arquivoDe(m[1])); // links do bloco "Mais sobre este assunto"
-    dados.set(rel, { rel, h, canonical, titulo, publicado: (h.match(/<p class="autoria"[^>]*>[\s\S]*?<time[^>]*datetime="([^"]+)"/) ?? [])[1], tags: nomesDasTags(h), alvos, irmas, titSecao: decodificar((relacionadas.match(/class="section-title">([^<]*)</) ?? [])[1] ?? '') });
+    dados.set(rel, { rel, h, canonical, titulo, publicado: (h.match(/<p class="autoria autoria-topo"[^>]*>[\s\S]*?<time[^>]*datetime="([^"]+)"/) ?? [])[1], tags: nomesDasTags(h), alvos, irmas, titSecao: decodificar((relacionadas.match(/class="section-title">([^<]*)</) ?? [])[1] ?? '') });
 
     const blocos = h.match(/<section class="compartilhar"[\s\S]*?<\/section>/g) ?? [];
     if (blocos.length !== 1) { a.push(achado('alto', T, `${blocos.length} bloco(s) "compartilhar" (deve ter 1)`, rel)); continue; }
@@ -68,20 +68,22 @@ export default async function () {
     // Os Shorts anexados ("shorts" do JSON) tambem usam fachada: cada um conta uma a mais.
     const fachadas = h.match(/<a class="fachada"[^>]*>/g) ?? [], temScript = /<script src="\.\.\/assets\/js\/fachada\.js" defer><\/script>/.test(bruto);
     const nShorts = jsonDaPagina.get(rel)?.shorts?.length ?? 0, temPrincipal = fachadas.length > nShorts;
-    // desde 18/11/2026 todo video DO CANAL traz tambem o iframe no HTML (o Google nao clica na pagina) e a fachada fica de fundo: o video principal e cada Short anexado.
-    // So video de FORA do canal citado no texto fica no clique (hoje nenhuma materia tem).
+    // PLAYER_DIRETO (config.mjs). Ligado (regra de 18/11/2026): todo video DO CANAL traz tambem o iframe no HTML e a fachada fica de fundo, fora do teclado.
+    // Desligado (visual novo, 22/12/2026): nenhum iframe no HTML; a fachada (capa e botao) e o proprio controle e o player nasce no clique (fachada.js).
     const quadros = h.match(/<iframe\b/g) ?? [];
-    const quadrosEsperados = (temPrincipal ? 1 : 0) + nShorts;
-    if (quadros.length !== quadrosEsperados) a.push(achado('alto', T, `${quadros.length} iframe(s) no HTML (deve ter ${quadrosEsperados}: o do video principal e um por Short anexado)`, rel));
+    const quadrosEsperados = PLAYER_DIRETO ? (temPrincipal ? 1 : 0) + nShorts : 0;
+    if (quadros.length !== quadrosEsperados) a.push(achado('alto', T, `${quadros.length} iframe(s) no HTML (deve ter ${quadrosEsperados}: ${PLAYER_DIRETO ? 'o do video principal e um por Short anexado' : 'com PLAYER_DIRETO desligado o player nasce no clique'})`, rel));
     if (fachadas.length > 1 + nShorts) a.push(achado('alto', T, `${fachadas.length} fachadas de player (deve ter 1${nShorts ? ` + ${nShorts} Short(s) anexado(s)` : ''})`, rel));
     if (!fachadas.length) { if (temScript) a.push(achado('medio', T, 'carrega fachada.js mas nao tem player', rel)); }
     else {
-      const m = h.match(/<div class="art-video(?: is-short)?" id="video"><a class="fachada" href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})" target="_blank" rel="noopener" data-embed="https:\/\/www\.youtube-nocookie\.com\/embed\/([\w-]{11})" data-titulo="([^"]*)" aria-label="Assistir: ([^"]*)" tabindex="-1" aria-hidden="true">(?:<img src="https:\/\/i\.ytimg\.com\/vi\/([\w-]{11})\/hqdefault\.jpg" alt="" fetchpriority="high" width="480" height="360">|<img src="https:\/\/img\.brubaogg\.com\.br\/m\/([a-z0-9_-]{11})\/thumb-[0-9a-f]{8}-\d+\.webp" srcset="[^"]+" sizes="[^"]+" alt="[^"]*" fetchpriority="high" width="\d+" height="\d+">)<span class="fachada-play"><svg [^>]*>[\s\S]*?<\/svg><\/span><\/a><iframe src="https:\/\/www\.youtube-nocookie\.com\/embed\/([\w-]{11})" title="([^"]*)" loading="lazy" allow="[^"]*" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen><\/iframe><\/div>/);
+      const m = h.match(/<div class="art-video(?: is-short)?" id="video"><a class="fachada" href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})" target="_blank" rel="noopener" data-embed="https:\/\/www\.youtube-nocookie\.com\/embed\/([\w-]{11})" data-titulo="([^"]*)" aria-label="Assistir: ([^"]*)"(?: tabindex="-1" aria-hidden="true")?>(?:<img src="https:\/\/i\.ytimg\.com\/vi\/([\w-]{11})\/hqdefault\.jpg"(?: srcset="[^"]+" sizes="[^"]+"(?: data-reserva)?)? alt="" fetchpriority="high" width="480" height="360">|<img src="https:\/\/img\.brubaogg\.com\.br\/m\/([a-z0-9_-]{11})\/thumb-[0-9a-f]{8}-\d+\.webp" srcset="[^"]+" sizes="[^"]+" alt="[^"]*" fetchpriority="high" width="\d+" height="\d+">)<span class="fachada-play"><svg [^>]*>[\s\S]*?<\/svg><\/span><\/a>(?:<iframe src="https:\/\/www\.youtube-nocookie\.com\/embed\/([\w-]{11})" title="([^"]*)" loading="lazy" allow="[^"]*" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen><\/iframe>)?<\/div>/);
+      const foraDoTeclado = /<div class="art-video(?: is-short)?" id="video"><a class="fachada"[^>]* tabindex="-1" aria-hidden="true">/.test(h);
       if (!temPrincipal) { /* pagina so de texto com Shorts anexados: sem player principal (os Shorts sao conferidos abaixo) */ }
-      else if (!m) a.push(achado('alto', T, 'o player principal esta fora do formato (fachada de fundo com link, data-embed, data-titulo, aria-label, miniatura e play, seguida do iframe do YouTube)', rel));
+      else if (!m) a.push(achado('alto', T, 'o player principal esta fora do formato (fachada com link, data-embed, data-titulo, aria-label, miniatura e play; com PLAYER_DIRETO ligado, seguida do iframe do YouTube)', rel));
+      else if (!!m[7] !== PLAYER_DIRETO || foraDoTeclado !== PLAYER_DIRETO) a.push(achado('alto', T, PLAYER_DIRETO ? 'PLAYER_DIRETO ligado: o player principal devia vir com o iframe e a fachada fora do teclado' : 'PLAYER_DIRETO desligado: o player principal nao pode ter iframe, e a fachada e o botao do video (nao pode sair do teclado nem do leitor de tela)', rel));
       else {
-        if (new Set([m[1], m[2], m[5] ?? m[6], m[7]].map((x) => x.toLowerCase())).size !== 1) a.push(achado('alto', T, `o player mistura videos: link ${m[1]}, fachada ${m[2]}, miniatura ${m[5] ?? m[6]}, iframe ${m[7]}`, rel));
-        if (decodificar(m[3]) !== titulo || decodificar(m[4]) !== titulo || decodificar(m[8]) !== titulo) a.push(achado('medio', T, 'o titulo da fachada ou do iframe difere do titulo da pagina', rel));
+        if (new Set([m[1], m[2], m[5] ?? m[6], ...(m[7] ? [m[7]] : [])].map((x) => x.toLowerCase())).size !== 1) a.push(achado('alto', T, `o player mistura videos: link ${m[1]}, fachada ${m[2]}, miniatura ${m[5] ?? m[6]}, iframe ${m[7] ?? '(sem)'}`, rel));
+        if (decodificar(m[3]) !== titulo || decodificar(m[4]) !== titulo || (m[8] !== undefined && decodificar(m[8]) !== titulo)) a.push(achado('medio', T, 'o titulo da fachada ou do iframe difere do titulo da pagina', rel));
         const ld = (bruto.match(/"embedUrl":"https:\/\/www\.youtube-nocookie\.com\/embed\/([\w-]{11})"/) ?? [])[1];
         if (ld && ld !== m[2]) a.push(achado('alto', T, `o VideoObject aponta para o video ${ld} e a fachada toca o ${m[2]}`, rel));
       }
@@ -94,11 +96,11 @@ export default async function () {
       if (!convites[0].includes(`href="${CANAL}" target="_blank" rel="noopener"`)) a.push(achado('alto', T, `o convite nao leva para ${CANAL} em nova aba`, rel));
       if (/data-pagefind-body/.test(h) && !/<div class="convite" data-pagefind-ignore>/.test(h)) a.push(achado('medio', T, 'o convite entra no indice da busca (falta data-pagefind-ignore)', rel));
     }
-    // ordem: texto, botoes, Shorts anexados, "Mais sobre este assunto", compartilhar, convite, relacionadas (Shorts e assunto so existem em algumas paginas)
+    // ordem (molde novo, 22/12/2026): botoes, Shorts anexados, fontes, assinatura do fim, compartilhar; fora do <article>: "Mais opinioes", "Mais sobre este assunto", "Veja tambem" e, por ultimo, o convite
     const pos = (re) => h.search(re);
-    const [iLinks, iShorts, iAssunto, iComp, iConv, iRel] = [pos(/<div class="links"/), pos(/<section class="shorts"/), pos(/<section class="related" data-irmas/), pos(/<section class="compartilhar"/), pos(/<div class="convite"/), pos(/<section class="related"(?! data-irmas)/)];
-    const sequencia = [iLinks, iShorts, iAssunto, iComp, iConv, iRel].filter((i) => i >= 0);
-    if (iLinks < 0 || iComp < 0 || iConv < 0 || sequencia.some((x, k) => k && x < sequencia[k - 1])) a.push(achado('medio', T, 'ordem errada no fim da pagina (o certo: botoes, Shorts anexados, "Mais sobre este assunto", compartilhar, convite, relacionadas)', rel));
+    const [iLinks, iShorts, iFim, iComp, iFecha, iOpinioes, iAssunto, iRel, iConv] = [pos(/<div class="links"/), pos(/<section class="shorts"/), pos(/<div class="art-fim"/), pos(/<section class="compartilhar"/), pos(/<\/article>/), pos(/<section class="related" data-opinioes/), pos(/<section class="related" data-irmas/), pos(/<section class="related"(?! data-(?:irmas|opinioes))/), pos(/<div class="convite"/)];
+    const sequencia = [iLinks, iShorts, iFim, iComp, iFecha, iOpinioes, iAssunto, iRel, iConv].filter((i) => i >= 0);
+    if (iLinks < 0 || iFim < 0 || iComp < 0 || iFecha < 0 || iConv < 0 || sequencia.some((x, k) => k && x < sequencia[k - 1])) a.push(achado('medio', T, 'ordem errada no fim da pagina (o certo: botoes, Shorts anexados, assinatura do fim, compartilhar; depois do </article>: "Mais opinioes", "Mais sobre este assunto", "Veja tambem" e o convite)', rel));
   }
 
   // ---------- 1b) ficha de veredito, fontes e botao de comentar: a pagina mostra exatamente o que o JSON da materia diz ----------
@@ -110,7 +112,7 @@ export default async function () {
     if (!d || !p) continue;
     const h = p.h, bruto = ler(rel), ld = (bruto.match(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g) ?? []).flatMap((s) => { try { return JSON.parse(s.replace(/<\/?script[^>]*>/g, ''))['@graph'] ?? []; } catch { return []; } });
     // fontes
-    const fontes = Array.isArray(d.fontes) ? d.fontes : [], blocoFontes = (h.match(/<section class="fontes"[\s\S]*?<\/section>/g) ?? []);
+    const fontes = Array.isArray(d.fontes) ? d.fontes : [], blocoFontes = (h.match(/<details class="fontes"[\s\S]*?<\/details>/g) ?? []);
     if (!fontes.length) { if (blocoFontes.length) a.push(achado('alto', T, 'a pagina mostra "Fontes" mas o JSON nao tem fontes', rel)); }
     else {
       comFontes++;
@@ -119,7 +121,10 @@ export default async function () {
         const itens = [...blocoFontes[0].matchAll(/<li><a href="([^"]*)" target="_blank" rel="noopener">([\s\S]*?)<span class="sr-only"> \(abre em nova aba\)<\/span><\/a><\/li>/g)].map((m) => [decodificar(m[1]), decodificar(m[2])]);
         if (JSON.stringify(itens) !== JSON.stringify(fontes.map((f) => [f.url, f.nome]))) a.push(achado('alto', T, `as fontes da pagina nao sao as do JSON (pagina: ${itens.map((x) => x[1]).join(', ')}; JSON: ${fontes.map((f) => f.nome).join(', ')})`, rel));
         if (!/data-pagefind-ignore/.test(blocoFontes[0].split('>')[0])) a.push(achado('medio', T, 'as fontes entram no indice da busca (falta data-pagefind-ignore)', rel));
-        if (!(h.indexOf('class="art-body"') < h.indexOf('class="fontes"') && h.indexOf('class="fontes"') < h.indexOf('<p class="autoria"') && h.indexOf('<p class="autoria"') < h.indexOf('<div class="links"'))) a.push(achado('medio', T, 'as fontes devem vir depois do texto, antes da assinatura e dos botoes', rel));
+        const posDoTexto = h.search(/class="art-body/);
+        if (!(posDoTexto < h.indexOf('class="fontes"') && h.indexOf('<div class="links"') < h.indexOf('class="fontes"') && h.indexOf('class="fontes"') < h.indexOf('<p class="autoria autoria-fim"'))) a.push(achado('medio', T, 'as fontes devem vir depois do texto e dos botoes, antes da assinatura do fim', rel));
+        const abertas = / open>/.test(blocoFontes[0].split('>')[0] + '>');
+        if (abertas !== (fontes.length <= 4) || !new RegExp(`<summary class="fontes-titulo">Fontes <span>\\(${fontes.length}\\)</span></summary>`).test(blocoFontes[0])) a.push(achado('medio', T, `o bloco de fontes devia dizer "Fontes (${fontes.length})" e vir ${fontes.length <= 4 ? 'aberto (ate 4 fontes)' : 'fechado (mais de 4 fontes)'}`, rel));
       }
       const citacao = (ld.find((x) => ARTIGO.includes(x['@type'])) ?? {}).citation ?? [];
       if (JSON.stringify(citacao.map((c) => [c.url, c.name])) !== JSON.stringify(fontes.map((f) => [f.url, f.nome]))) a.push(achado('medio', T, 'o "citation" dos dados estruturados nao bate com as fontes', rel));
@@ -137,9 +142,10 @@ export default async function () {
         const esperados = [['Plataforma', v.plataforma], ['Preço', v.preco], ['Horas de jogo', v.horas], ['Para quem é', v.paraQuem]].filter(([, t]) => t), achados = [...b.matchAll(/<dt>([^<]*)<\/dt><dd>([\s\S]*?)<\/dd>/g)].map((m) => [m[1], decodificar(m[2])]);
         if (JSON.stringify(achados) !== JSON.stringify(esperados)) a.push(achado('alto', T, `os dados da ficha (${achados.map((x) => x[0]).join(', ')}) nao sao os do JSON (${esperados.map((x) => x[0]).join(', ')})`, rel));
         if (!/data-pagefind-ignore/.test(b.split('>')[0])) a.push(achado('medio', T, 'a ficha de veredito entra no indice da busca (falta data-pagefind-ignore)', rel));
-        if (!(h.indexOf('class="art-body"') < h.indexOf('class="veredito"') && h.indexOf('class="veredito"') < h.indexOf('<p class="autoria"'))) a.push(achado('medio', T, 'o veredito deve vir depois do texto e antes da assinatura (junto das fontes, no fecho da materia)', rel));
-        const fecho = (h.match(/<div class="materia-fim( com-dois)?">[\s\S]*?<p class="autoria"/) ?? [])[0] ?? '';
-        if (!(/class="veredito"/.test(fecho) && (fontes.length ? /<div class="materia-fim com-dois">/.test(fecho) && fecho.indexOf('class="veredito"') < fecho.indexOf('class="fontes"') : true))) a.push(achado('alto', T, 'o veredito deve ficar no fecho da materia (materia-fim), ao lado das fontes e antes delas', rel));
+        const lado = (h.match(/<aside class="art-lado">[\s\S]*?<\/aside>/) ?? [''])[0];
+        if (!lado.includes('<section class="veredito" id="veredito"')) a.push(achado('alto', T, 'o veredito deve ficar na lateral da materia (aside.art-lado), com id="veredito"', rel));
+        const faixa = h.match(/<a class="nota-faixa" data-pagefind-ignore href="#veredito"><span class="nota-n"><span class="sr-only">Nota <\/span><b>([^<]*)<\/b>\/10<\/span>(?:<span class="nota-plat">([\s\S]*?)<\/span>)?<span class="nota-ir">/);
+        if (!faixa || faixa[1] !== brasil(v.nota) || (faixa[2] === undefined ? '' : decodificar(faixa[2])) !== String(v.plataforma ?? '').replace(/\s*\(.*$/, '').trim() || h.indexOf('class="nota-faixa"') > posDoTextoDaFicha(h)) a.push(achado('alto', T, 'falta no alto da review a faixa com a nota e a plataforma principal da ficha (sem o que vem entre parenteses), que leva ao veredito (antes do texto)', rel));
       }
       const rv = ld.find((x) => x['@type'] === 'Review');
       if (!rv) a.push(achado('medio', T, 'review com nota sem o "Review" nos dados estruturados', rel));
@@ -147,7 +153,7 @@ export default async function () {
     }
     // botao "Comentar no video"
     const idDoVideo = (h.match(/<a class="fachada" href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})"/) ?? [])[1];
-    const comentar = h.match(/<a class="btn" href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})#comments" target="_blank" rel="noopener">Comentar no vídeo<\/a>/);
+    const comentar = h.match(/<a class="btn(?: primary)?" href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})#comments" target="_blank" rel="noopener">Comentar no vídeo<\/a>/);
     if (idDoVideo && (!comentar || comentar[1] !== idDoVideo)) a.push(achado('alto', T, 'falta o botao "Comentar no vídeo" (ou ele leva para outro video)', rel));
     if (!idDoVideo && /Comentar no vídeo/.test(h)) a.push(achado('alto', T, 'materia sem video tem o botao "Comentar no vídeo"', rel));
   }
@@ -165,7 +171,7 @@ export default async function () {
       if (blocosS.length !== 1) a.push(achado('alto', T, `${blocosS.length} bloco(s) de Shorts (deve ter 1)`, rel));
       else {
         const b = blocosS[0], esperado = rel.startsWith('reviews/') ? 'Shorts desta review' : 'Shorts desta matéria';
-        const itens = [...b.matchAll(/<li class="short-item"><div class="art-video is-short"><a class="fachada" href="https:\/\/www\.youtube\.com\/shorts\/([\w-]{11})" target="_blank" rel="noopener" data-embed="https:\/\/www\.youtube-nocookie\.com\/embed\/([\w-]{11})" data-titulo="([^"]*)" aria-label="Assistir: ([^"]*)" tabindex="-1" aria-hidden="true"><img src="https:\/\/i\.ytimg\.com\/vi\/([\w-]{11})\/hqdefault\.jpg" alt="" loading="lazy" width="480" height="360"><span class="fachada-play"><svg [^>]*>[\s\S]*?<\/svg><\/span><\/a><iframe src="https:\/\/www\.youtube-nocookie\.com\/embed\/[^"]+" title="[^"]*" loading="lazy" allow="[^"]*" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen><\/iframe><\/div><p class="short-legenda">([^<]*)<\/p><\/li>/g)];
+        const itens = [...b.matchAll(/<li class="short-item"><div class="art-video is-short"><a class="fachada" href="https:\/\/www\.youtube\.com\/shorts\/([\w-]{11})" target="_blank" rel="noopener" data-embed="https:\/\/www\.youtube-nocookie\.com\/embed\/([\w-]{11})" data-titulo="([^"]*)" aria-label="Assistir: ([^"]*)"(?: tabindex="-1" aria-hidden="true")?><img src="https:\/\/i\.ytimg\.com\/vi\/([\w-]{11})\/hqdefault\.jpg"(?: srcset="[^"]+" sizes="[^"]+"(?: data-reserva)?)? alt="" loading="lazy" width="480" height="360"><span class="fachada-play"><svg [^>]*>[\s\S]*?<\/svg><\/span><\/a>(?:<iframe src="https:\/\/www\.youtube-nocookie\.com\/embed\/[^"]+" title="[^"]*" loading="lazy" allow="[^"]*" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen><\/iframe>)?<\/div><p class="short-legenda">([^<]*)<\/p><\/li>/g)];
         if (itens.length !== S.length) a.push(achado('alto', T, `${itens.length} Short(s) no formato certo na pagina e ${S.length} no JSON (fachada com link /shorts/ID em nova aba, data-embed, miniatura lazy e legenda)`, rel));
         else itens.forEach((m, k) => {
           if (new Set([m[1], m[2], m[5]]).size !== 1) a.push(achado('alto', T, `o Short ${k + 1} mistura videos: link ${m[1]}, player ${m[2]}, miniatura ${m[5]}`, rel));
@@ -212,10 +218,10 @@ export default async function () {
       const links = [...b.matchAll(/<a class="news-card[^"]*" href="\.\.\/([^"]+)"/g)].map((x) => x[1]);
       if (JSON.stringify(links) !== JSON.stringify(irmas.map((x) => urlPublica(paginaDe(x))))) a.push(achado('alto', T, `"Mais sobre este assunto" leva a [${links.join(', ')}] e devia levar, da mais nova para a mais velha, as outras ${irmas.length} do assunto`, rel));
       if (!/data-pagefind-ignore/.test(b.split('>')[0])) a.push(achado('medio', T, 'o bloco "Mais sobre este assunto" entra no indice da busca (falta data-pagefind-ignore)', rel));
-      const vt = h.match(/<section class="related"(?! data-irmas)[\s\S]*?<\/section>/); // "Veja tambem" nao repete o que ja esta no bloco do assunto
+      const vt = h.match(/<section class="related"(?! data-(?:irmas|opinioes))[\s\S]*?<\/section>/); // "Veja tambem" nao repete o que ja esta no bloco do assunto
       if (vt && irmas.some((x) => vt[0].includes(`href="../${urlPublica(paginaDe(x))}"`))) a.push(achado('medio', T, '"Veja tambem" repete uma materia que ja esta em "Mais sobre este assunto"', rel));
-      const [iB, iL, iC] = [h.indexOf('data-irmas'), h.indexOf('<div class="links"'), h.indexOf('<section class="compartilhar"')];
-      if (!(iB > iL && iB < iC)) a.push(achado('medio', T, 'o bloco "Mais sobre este assunto" deve vir depois dos botoes e antes de compartilhar', rel));
+      const [iB, iC, iV] = [h.indexOf('data-irmas'), h.indexOf('<section class="compartilhar"'), h.indexOf('<div class="convite"')];
+      if (!(iB > iC && iB < iV)) a.push(achado('medio', T, 'o bloco "Mais sobre este assunto" deve vir depois do compartilhar (fora do <article>) e antes do convite do canal', rel));
       nBlocos++;
     }
   }
@@ -239,7 +245,10 @@ export default async function () {
     for (const [c, arquivos] of quem) a.push(achado('alto', T, `${arquivos.length} arquivo(s) ainda apontam para ${c}, ${enderecosAntigos.get(c)} (agora so um redirecionamento): ${arquivos.slice(0, 2).join(', ')}`, c));
   }
 
-  // ---------- 1e) topo e assinatura: o tempo de leitura fica no alto, ao lado da categoria; "Por Bruno Bem", a data e o apoio de IA ficam no fim, perto das fontes ----------
+  // ---------- 1e) topo e assinatura (molde novo, 22/12/2026): no alto, a categoria com o tempo de leitura e, logo abaixo do titulo, "Por Bruno Bem · data curta"; no fim do texto, "Texto de Bruno Bem" com o apoio de IA ----------
+  const MESES_CURTOS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+  const dataBreve = (iso) => { const [ano, mes, dia] = new Date(iso).toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' }).split('-').map(Number); return `${dia} ${MESES_CURTOS[mes - 1]} ${ano}`; };
+  function posDoTextoDaFicha(h) { const i = h.search(/class="art-body/); return i < 0 ? Infinity : i; } // onde o texto comeca (usada tambem na conferencia da faixa da nota, mais acima)
   const dataLonga = (iso) => new Date(iso).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Sao_Paulo' });
   const contarPalavras = (...t) => t.flat(Infinity).filter((x) => typeof x === 'string').join(' ').split(/\s+/).filter(Boolean).length;
   const unidadeDaPagina = new Map(unidades.map((u) => [u.pagina, u]));
@@ -249,24 +258,27 @@ export default async function () {
     if (!u && !d) continue;
     comAssinatura++;
     const topo = (h.match(/<p class="art-meta">[\s\S]*?<\/p>/) ?? [''])[0];
-    if (/byline|<time|Claudio|<small>IA<\/small>/.test(topo) || /Por <b>Claudio/.test(h)) a.push(achado('alto', T, 'o alto da materia ainda mostra a assinatura antiga ("Claudio IA") ou a data: agora vao no fim, perto das fontes', rel));
+    if (/byline|<time|Claudio|<small>IA<\/small>/.test(topo) || /Por <b>Claudio/.test(h)) a.push(achado('alto', T, 'a linha da categoria ainda mostra a assinatura antiga ("Claudio IA") ou a data: a data vai na assinatura do alto, embaixo do titulo', rel));
     const palavras = u ? contarPalavras(u.membros.map((m) => [m.dados.resumo, m.dados.corpo])) : contarPalavras(d.resumo, d.corpo);
     const minutos = Math.max(1, Math.ceil(palavras / PALAVRAS_POR_MINUTO));
     const leitura = [...topo.matchAll(/<span class="leitura" data-pagefind-ignore><svg[\s\S]*?<\/svg> (\d+) min de leitura<\/span>/g)].map((m) => Number(m[1]));
     if (palavras && (leitura.length !== 1 || leitura[0] !== minutos)) a.push(achado('alto', T, `tempo de leitura ${leitura.join(', ') || 'ausente'} (min) e o certo e ${minutos} (${palavras} palavras a ${PALAVRAS_POR_MINUTO} por minuto)`, rel));
-    const assinaturas = h.match(/<p class="autoria"[^>]*>[\s\S]*?<\/p>/g) ?? [];
-    if (assinaturas.length !== 1) { a.push(achado('alto', T, `${assinaturas.length} assinatura(s) no fim da materia (deve ter 1)`, rel)); continue; }
+    const doAlto = h.match(/<p class="autoria autoria-topo"[^>]*>[\s\S]*?<\/p>/g) ?? [], doFim = h.match(/<p class="autoria autoria-fim"[^>]*>[\s\S]*?<\/p>/g) ?? [];
+    if (doAlto.length !== 1 || doFim.length !== 1) { a.push(achado('alto', T, `${doAlto.length} assinatura(s) no alto e ${doFim.length} no fim da materia (deve ter 1 e 1)`, rel)); continue; }
     const data = u ? u.membros[0].e.publicado : registro[idDaPagina.get(rel)]?.publicado;
     // com "atualizado" no JSON a assinatura mostra as duas datas; a busca ordena pelo <time> da publicacao
     const atualizado = u ? null : d.atualizado;
     const busca = 'data-pagefind-sort="data[datetime]" data-pagefind-meta="data[datetime]" data-pagefind-ignore';
-    const refeito = atualizado ? ` &middot; Atualizado em <time datetime="${atualizado}">${dataLonga(`${atualizado}T12:00:00-03:00`)}</time>` : '';
-    const quando = `${u ? 'Atualizado em' : 'Publicado em'} <time ${busca} datetime="${data}">${dataLonga(data)}</time>${refeito}`;
-    const esperada = `<p class="autoria" data-pagefind-ignore><span class="avatar" aria-hidden="true">${AUTOR_FOTO ? `<img src="../${AUTOR_FOTO}" alt="" width="32" height="32">` : AUTOR[0]}</span><span>Por <b>${AUTOR}</b> &middot; ${quando}</span><a class="autoria-ia" href="../sobre">Texto com apoio de IA</a></p>`;
-    if (assinaturas[0] !== esperada) a.push(achado('alto', T, 'a assinatura do fim da materia esta fora do formato (Por Bruno Bem, a data da materia e o apoio de IA com link para Sobre)', rel));
-    const iA = h.indexOf('<p class="autoria"');
-    const depois = u ? h.lastIndexOf('<section class="bloco"') : Math.max(h.indexOf('class="art-body"'), h.indexOf('class="fontes"')), antes = u ? h.indexOf('<section class="compartilhar"') : h.indexOf('<div class="links"');
-    if (!(iA > depois && iA < antes)) a.push(achado('medio', T, u ? 'a assinatura deve vir depois dos blocos e antes do compartilhar' : 'a assinatura deve vir depois do texto e das fontes e antes dos botoes', rel));
+    const refeito = atualizado ? ` &middot; atualizado em <time datetime="${atualizado}">${dataBreve(`${atualizado}T12:00:00-03:00`)}</time>` : '';
+    const avatar = `<span class="avatar" aria-hidden="true">${AUTOR_FOTO ? `<img src="../${AUTOR_FOTO}" alt="" width="32" height="32">` : AUTOR[0]}</span>`;
+    const esperada = `<p class="autoria autoria-topo" data-pagefind-ignore>${avatar}<span>Por <b>${AUTOR}</b> &middot; <time ${busca} datetime="${data}">${dataBreve(data)}</time>${refeito}</span></p>`;
+    if (doAlto[0] !== esperada) a.push(achado('alto', T, 'a assinatura do alto esta fora do formato (foto, "Por Bruno Bem", a data curta da materia e, se houver, "atualizado em")', rel));
+    const semEspaco = (s) => s.replace(/>\s+</g, '><');
+    const fimCerto = `<p class="autoria autoria-fim">${avatar}<span>Texto de <b>${AUTOR}</b></span><a class="autoria-ia" href="../sobre">Texto com apoio de IA</a>`;
+    if (![`${fimCerto}</p>`, `${fimCerto}<a class="autoria-mais" href="../opiniao">Mais opiniões</a></p>`].includes(semEspaco(doFim[0]))) a.push(achado('alto', T, 'a assinatura do fim esta fora do formato ("Texto de Bruno Bem" e o apoio de IA com link para Sobre)', rel));
+    const iAlto = h.indexOf('<p class="autoria autoria-topo"'), iFim = h.indexOf('<p class="autoria autoria-fim"'), iTexto = h.search(/class="art-body/);
+    const depoisDe = Math.max(iTexto, h.indexOf('class="fontes"')), antesDe = h.indexOf('<section class="compartilhar"');
+    if (!(iAlto > h.indexOf('<h1 class="art-title"') && (iTexto < 0 || iAlto < iTexto) && iFim > depoisDe && iFim < antesDe)) a.push(achado('medio', T, 'a assinatura do alto vem logo depois do titulo (antes do texto) e a do fim, depois do texto e das fontes e antes do compartilhar', rel));
     const autores = ldDe(ler(rel)).filter((x) => ARTIGO.includes(x['@type']) || x['@type'] === 'Review').map((x) => x.author);
     if (!autores.length || autores.some((x) => !x || x['@type'] !== 'Person' || x.name !== AUTOR)) a.push(achado('alto', T, `o autor nos dados estruturados devia ser a pessoa ${AUTOR} (Person)`, rel));
   }
@@ -359,13 +371,6 @@ export default async function () {
     conf('navigator.share que lanca erro nao quebra', c.aviso.textContent, '');
   } catch (e) { a.push(achado('critico', T, `compartilhar.js lancou erro no navegador de mentira: ${e.message}`, 'assets/js/compartilhar.js')); }
 
-  // ---------- 3b) o destaque da pagina do GTA 6 (gta6.html) tambem usa a fachada ----------
-  if (existe('gta6.html')) {
-    const g = ler('gta6.html'), facs = g.match(/<a class="fachada"[^>]*data-embed="https:\/\/www\.youtube-nocookie\.com\/embed\/([\w-]{11})"[^>]*>/g) ?? [];
-    if ((limparHtml(g).match(/<iframe\b/g) ?? []).length !== 1) a.push(achado('alto', T, 'gta6.html devia ter 1 iframe: o player do destaque vem direto no HTML (video do canal)', 'gta6.html'));
-    if (facs.length !== 1) a.push(achado('alto', T, `${facs.length} fachada(s) de player no destaque do GTA 6 (deve ter 1)`, 'gta6.html'));
-    if (!/<script src="assets\/js\/fachada\.js" defer><\/script>/.test(g)) a.push(achado('alto', T, 'gta6.html sem <script src="assets/js/fachada.js" defer>', 'gta6.html'));
-  }
 
   // ---------- 4) categoria que "tambemEm" outra (config.mjs): tudo de GTA 6 tambem e noticia ----------
   let dupla = 0;

@@ -1,7 +1,7 @@
 // Modelos de HTML reutilizados pelo gerador: cabecalho (com a faixa de secoes), rodape, pagina completa, cartao.
 // Dependem do estado do site (abas visiveis, se ha tags), por isso recebem o contexto.
-import { ADS_ATIVOS, ADS_BLOCO, ADS_CLIENTE, DOMINIO, GTA6, SOCIAIS, abas, categorias } from './config.mjs';
-import { LINK_DE_PREFERENCIAS, situacaoDosAds } from './anuncio.mjs';
+import { DOMINIO, GTA6, SOCIAIS, abas, categorias } from './config.mjs';
+import { LINK_DE_PREFERENCIAS } from './anuncio.mjs';
 import { SIZES_CARTAO, SIZES_CARTAO_DESTAQUE, SIZES_CARTAO_GRANDE, SIZES_CARTAO_PEQUENO, cortar, dataCurta, dataLonga, esc, imagemDoCartao, urlDe } from './util.mjs';
 
 export function criarModelos(ctx) {
@@ -15,7 +15,6 @@ export function criarModelos(ctx) {
     'gta6-preload': diaMes(GTA6.preload),       // 12 de novembro
     'gta6-plataformas': GTA6.plataformas,
     'gta6-plataformas-curto': GTA6.plataformasCurto,
-    'gta6-alvo': GTA6.alvo,                     // data e hora exatas da contagem regressiva (atributo data-alvo)
   };
   const dado = (nome) => DADOS[nome]; // undefined se o nome nao existe
   // modelo de texto com {nome}: usado em atributos (ex.: <meta name="description" data-modelo="GTA 6 chega em {gta6-data}.">)
@@ -65,13 +64,16 @@ ${JSON.stringify(obj, null, 2)}
   // trilha de navegacao (Pagina inicial > Categoria > Pagina) para o Google: itens [{ nome, url }] (url absoluta; o ultimo pode ficar sem url)
   const trilha = (itens) => ({ '@type': 'BreadcrumbList', itemListElement: itens.map((it, i) => ({ '@type': 'ListItem', position: i + 1, name: it.nome, ...(it.url ? { item: it.url } : {}) })) });
 
+  // FICHA: a moeda amarela com volume onde fica o icone do titulo de uma secao ou de uma pagina (visual novo, 22/12/2026; style.css, secao 19). O texto vem colado nela.
+  const ficha = (nome) => `<span class="sec-ficha">${icone(nome)}</span>`;
+
   const redesHtml = () =>
     `<div class="social-bar">${SOCIAIS.map((s) => `<a href="${s.url}" target="_blank" rel="noopener" aria-label="${s.nome}" title="${s.nome}" data-rede="${s.icone}">${icone(s.icone)}${s.etiqueta ? `<span class="social-tag" aria-hidden="true">${s.etiqueta}</span>` : ''}</a>`).join('')}</div>`;
 
   function formBusca(base) {
     return `<form class="search" role="search" action="${base}busca.html" method="get" data-base="${base}">
         <svg class="s-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 1 0 4.900 14.300l5.400 5.400 1.400-1.400-5.400-5.400A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
-        <input type="search" name="q" placeholder="Buscar matérias..." aria-label="Buscar no site" maxlength="200" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list">
+        <input type="search" name="q" placeholder="Buscar matérias..." data-curto="Buscar…" aria-label="Buscar no site" maxlength="200" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list">
         <button type="submit" class="sr-only" tabindex="-1">Buscar</button>
         <div class="search-results" id="search-results" role="listbox" hidden></div>
         <span class="sr-only" id="search-status" role="status" aria-live="polite"></span>
@@ -82,6 +84,8 @@ ${JSON.stringify(obj, null, 2)}
   // categoria so aparece depois da primeira materia). A secao da pagina atual fica marcada (class "ativo"; aria-current na propria pagina). As maiusculas e a barra
   // amarela do mouse estao no style.css (secao 5). Quando as secoes NAO cabem numa linha (celular, texto aumentado), assets/js/nav.js mostra o botao "Menu", que abre o
   // painel <dialog> com todas as secoes e mais Inicio, Tags, Arquivo e Sobre e contato; ele mede o conteudo, nao o aparelho. Sem JavaScript fica so a faixa, que rola.
+  // Visual novo (22/12/2026): ate 820 px o cabecalho e uma linha so (marca, busca e Menu; style.css, secao 20). Junto do nav.js entram dois scripts pequenos de toda pagina:
+  // fileira.js (fecha a ultima fileira das listas) e ajustes.js (texto de exemplo curto no campo de busca em tela estreita).
   // A home e linkada como "/" (o canonical dela ja e "/"): o arquivo continua sendo index.html, so o link interno muda (BL-03).
   const paraHome = (base, href) => (href === 'index.html' ? '/' : `${base}${href}`);
   function headerHtml(base, rel = '') {
@@ -123,7 +127,9 @@ ${lis(extras, '          ')}
         </ul>
       </div>
     </dialog>
-    <script src="${base}assets/js/nav.js" defer></script>`;
+    <script src="${base}assets/js/nav.js" defer></script>
+    <script src="${base}assets/js/fileira.js" defer></script>
+    <script src="${base}assets/js/ajustes.js" defer></script>`;
   }
 
   // O rodape tem 3 colunas (marca, Navegar e Legal) em TODAS as paginas; a lista de Navegar e longa e corre em duas colunas. As paginas do MCP TikTok e do MCP YouTube (mcp-*.html, termos-*.html e privacidade-*.html)
@@ -132,16 +138,12 @@ ${lis(extras, '          ')}
     const navegar = [{ href: 'index.html', nome: 'Início' }, ...abas.filter((a) => !a.pasta || ctx.visiveis.has(a.pasta)), ...(ctx.temTags ? [{ href: 'tags.html', nome: 'Tags' }] : []), ...(ctx.temArquivo ? [{ href: 'arquivo.html', nome: 'Arquivo' }] : []), { href: 'feed.xml', nome: 'Feed RSS' }, { href: 'sobre.html', nome: 'Sobre e contato' }] // feed.xml: gerado por feedRss (saida.mjs)
       .map((a) => `<a href="${paraHome(base, a.href)}">${a.nome}</a>`).join('\n        ');
     return `<footer class="site-footer">
-    <div class="footer-scene" aria-hidden="true">
-      <img class="fp fp-grupo fp-grupo-esq" src="${base}assets/img/rodape/palmeiras-grupo.webp" alt="" loading="lazy">
-      <img class="fp fp-grupo fp-grupo-dir" src="${base}assets/img/rodape/palmeiras-grupo.webp" alt="" loading="lazy">
-      <img class="fp fp-a" src="${base}assets/img/rodape/palmeira-a.webp" alt="" loading="lazy">
-      <img class="fp fp-b" src="${base}assets/img/rodape/palmeira-b.webp" alt="" loading="lazy">
+    <div class="footer-faixa" aria-hidden="true">
+      <span class="footer-marca"><img class="footer-barba" src="${base}assets/img/marca/barba.svg" alt="" width="37" height="58" loading="lazy">BRUBAOGG</span>
     </div>
     <div class="footer-body">
       <div class="wrap footer-grid">
         <div class="footer-col footer-brand">
-          <a class="brand" href="/"><img src="${base}assets/img/logo-96.png" alt="Logo BRUBAOGG" width="44" height="44"> BRUBAOGG</a>
           <p>Notícias, reviews, lançamentos e cortes de games.</p>
           ${redesHtml()}
         </div>
@@ -154,7 +156,8 @@ ${lis(extras, '          ')}
         <nav class="footer-col" aria-label="Legal">
           <p class="footer-titulo">Legal</p>
           <a href="${base}termos.html">Termos de Serviço</a>
-          <a href="${base}privacidade.html">Política de Privacidade</a>${situacaoDosAds({ ativos: ADS_ATIVOS, cliente: ADS_CLIENTE, bloco: ADS_BLOCO }).anuncios ? `\n          <a href="${base}${LINK_DE_PREFERENCIAS}" data-cookies-preferencias>Preferências de cookies</a>` : ''}
+          <a href="${base}privacidade.html">Política de Privacidade</a>
+          <a href="${base}${LINK_DE_PREFERENCIAS}" data-cookies-preferencias>Preferências de cookies</a>
         </nav>
       </div>
       <p class="wrap footer-copy">&copy; 2026 BRUBAOGG</p>
@@ -163,7 +166,8 @@ ${lis(extras, '          ')}
   }
 
   // scripts: JavaScript so desta pagina (alem do busca.js, que todas carregam), por nome de arquivo em assets/js (ex.: ['compartilhar.js'])
-  function pagina({ base, titulo, descricao, og, corpo, caminho, noindex = false, tipo = 'website', publicado, estruturados = [], scripts = [] }) {
+  // `materia: true` = pagina de materia: o <body> leva a classe pg-materia (o molde da materia, style.css, secao 27)
+  function pagina({ base, titulo, descricao, og, corpo, caminho, noindex = false, tipo = 'website', publicado, estruturados = [], scripts = [], materia = false }) {
     // protecao contra texto absurdo: o <title> e a descricao do Google nunca passam desses limites (texto normal nao muda)
     const previa = social({ titulo, descricao, og, url: caminho ? `${DOMINIO}/${urlDe(caminho)}` : undefined, tipo, publicado });
     titulo = cortar(prepararTitulo(titulo), 70); // <title>: ate 70 letras (o Google mostra uns 60); a previa de compartilhamento aceita 100
@@ -180,7 +184,7 @@ ${previa}${noindex ? `\n<meta name="robots" content="${noindex === 'follow' ? 'n
 <link rel="icon" type="image/png" href="${base}assets/img/logo-96.png">
 <link rel="stylesheet" href="${base}assets/css/style.css">
 </head>
-<body>
+<body${materia ? ' class="pg-materia"' : ''}>
   <div class="wrap">
     <!--site:header--><!--/site:header-->
 
@@ -197,11 +201,12 @@ ${corpo}
   const abasVisiveis = () => abas.filter((a) => !a.pasta || ctx.visiveis.has(a.pasta));
 
   // destaque: false (cartao normal), 'pequeno' (cartao pequeno ao lado do grande nos blocos da home: igual ao normal, so a imagem pede menos pixels), true (cartao em destaque das listas, imagem ao lado do texto) ou 'grande' (cartao grande dos blocos da home: 1 grande + 3 pequenos; so titulo, resumo e data, sem o paragrafo da materia, para o bloco ficar baixo)
+  const capaDeFundo = (im) => { const src = im.atributos.match(/\bsrc="([^"]+)"/)?.[1]; return src ? ` style="--capa:url('${src}')"` : ''; };
   function cartao(m, cat, base, destaque = false) {
     const href = `${base}${urlDe(`${cat.pasta}/${m.slug}.html`)}`;
     const im = imagemDoCartao(m.id, destaque === 'grande' ? SIZES_CARTAO_GRANDE : destaque === 'pequeno' ? SIZES_CARTAO_PEQUENO : destaque === true ? SIZES_CARTAO_DESTAQUE : SIZES_CARTAO);
     return `          <a class="news-card${destaque === 'grande' ? ' grande' : destaque === true ? ' featured' : ''}" href="${href}">
-            <span class="thumb${im.vertical ? ' vert' : ''}"><img ${im.atributos} alt="${esc(im.alt)}" loading="lazy"></span>
+            <span class="thumb${im.vertical ? ' vert' : ''}"${im.vertical ? capaDeFundo(im) : ''}><img ${im.atributos} alt="${esc(im.alt)}" loading="lazy"></span>
             <span class="news-body">
               <span class="tag">${icone(cat.icone)} ${esc(m.rotulo ?? cat.rotulo)}</span>
               <b class="news-title">${esc(m.titulo)}</b>
@@ -236,5 +241,5 @@ ${previa}
 `;
   }
 
-  return { redesHtml, formBusca, headerHtml, footerHtml, pagina, cartao, redirecionamento, social, jsonLd, dado, modelo, dadosEstruturados, trilha };
+  return { redesHtml, formBusca, headerHtml, footerHtml, pagina, cartao, ficha, redirecionamento, social, jsonLd, dado, modelo, dadosEstruturados, trilha };
 }

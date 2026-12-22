@@ -1,9 +1,9 @@
 // Monta as paginas do site em memoria (nada e gravado aqui; quem grava e saida.mjs):
-// materias e listas de categoria, paginas de tag, GTA 6 (destaque), feed da home, 404, busca (pagina e listas por mes) e atalhos da busca.
-import { ADS_ATIVOS, ADS_NAS_LISTAS, AO_VIVO, AUTOR, AUTOR_FOTO, BUSCA_DA_SECAO, CARROSSEL, COBERTURA, DOMINIO, GTA6, PALAVRAS_POR_MINUTO, PLAYERS, RECOMENDACOES, SOCIAIS, TAG_MIN_MATERIAS_INDEXAVEL, VIDEOS_POR_PLAYER, WIKI, abas, categorias, lorem, paginasFixasNaBusca, resumosLorem } from './config.mjs';
+// materias e listas de categoria, paginas de tag, Wiki, feed da home, 404, busca (pagina e listas por mes) e atalhos da busca.
+import { ADS_ATIVOS, ADS_NAS_LISTAS, AO_VIVO, AUTOR, AUTOR_FOTO, BUSCA_DA_SECAO, CARROSSEL, COBERTURA, DOMINIO, ENDERECOS_QUE_MUDARAM, PALAVRAS_POR_MINUTO, PLAYER_DIRETO, PLAYERS, RECOMENDACOES, SOCIAIS, TAG_MIN_MATERIAS_INDEXAVEL, VIDEOS_POR_PLAYER, WIKI, abas, categorias, lorem, paginasFixasNaBusca, resumosLorem } from './config.mjs';
 import { caminhoAntigo } from './enderecos.mjs';
 import { posicoesDasImagens, fonteDaImagem } from './imagens.mjs';
-import { redeDoLink, SIZES_CARROSSEL, SIZES_CARTAO, SIZES_CARTAO_GRANDE, SIZES_CARTAO_PEQUENO, cortar, dataCurta, dataLonga, duracaoIso, esc, imagemDoCartao, limparTitulo, mesDe, miniatura, miniaturaGrande, slugify, urlDe } from './util.mjs';
+import { redeDoLink, SIZES_CARROSSEL, SIZES_CARTAO, SIZES_CARTAO_GRANDE, SIZES_CARTAO_PEQUENO, SIZES_CARTAO_WIKI, capaDoYouTube, cortar, dataCurta, dataLonga, duracaoIso, esc, imagemDoCartao, limparTitulo, mesDe, miniatura, miniaturaGrande, slugify, urlDe } from './util.mjs';
 
 // ---- "Ver mais" das listas ----
 // A pagina mostra os 30 primeiros (ja no HTML: rapido, indexavel, funciona sem JavaScript). O resto vai em arquivos de 90 itens
@@ -24,7 +24,7 @@ function colecao(ctx, id, lista, { gravar = true } = {}) {
 function modeloDeIcones(ctx, rotulos = null, id = 'busca-icones') {
   // os tipos de conteudo da Wiki ("Historia", "Personagem"...) usam o icone do livro
   const tipos = Object.values(WIKI.tipos).filter((n) => !rotulos || rotulos.includes(n)).map((n) => `<span data-cat="${esc(n)}">${ctx.icone('book-open')}</span>`);
-  return `<template id="${id}">${[...categorias.filter((c) => (rotulos ? rotulos.includes(c.rotulo) : !c.soComMateria || ctx.visiveis.has(c.pasta))).map((c) => `<span data-cat="${esc(c.rotulo)}">${ctx.icone(c.icone)}</span>`), ...tipos].join('')}</template>`;
+  return `<template id="${id}">${[...categorias.filter((c, i) => categorias.findIndex((x) => x.rotulo === c.rotulo) === i).filter((c) => (rotulos ? rotulos.includes(c.rotulo) : !c.soComMateria || ctx.visiveis.has(c.pasta))).map((c) => `<span data-cat="${esc(c.rotulo)}">${ctx.icone(c.icone)}</span>`), ...tipos].join('')}</template>`;
 }
 
 // ---- Mini-busca de cada secao (Noticias, Reviews, Lancamentos e Wiki): campo de busca e, em Reviews e na Wiki, um menu lateral ----
@@ -91,7 +91,7 @@ function dadosDaSecao(ctx, id, lista, meta = {}) {
  * O HTML da mini-busca. `estatico` = a lista de sempre (HTML), que fica dentro da coluna de conteudo, visivel, e o JavaScript esconde enquanto ha busca ativa.
  * O menu pode ter DOIS NIVEIS (Wiki): um item com `subs` abre, logo abaixo dele, a lista dos itens dele (`.secao-sub`); os jogos sem conteudo ficam `.vazio`.
  */
-function htmlDaSecao(ctx, dados, estatico) {
+function htmlDaSecao(ctx, dados, estatico, hero = '') {
   const { id, cfg, menu } = dados;
   const botao = (o) => `          <button type="button" class="secao-item" data-v="${esc(o.v)}"${o.href ? ` data-href="${esc(o.href)}"` : ''} aria-pressed="false"${o.subs ? ` aria-expanded="false" aria-controls="secao-sub-${esc(o.v)}"` : ''}>${esc(o.nome)} <small>${o.n}</small></button>`;
   const subitem = (s) => `            <button type="button" class="secao-subitem${s.n ? '' : ' vazio'}" data-v="${esc(s.v)}"${s.href ? ` data-href="${esc(s.href)}"` : ''} aria-pressed="false">${esc(s.nome)} <small>${s.n}</small></button>`;
@@ -112,17 +112,18 @@ ${menu.opcoes.map(opcao).join('\n')}
                 <option value="az">De A a Z</option>
               </select>
             </label>` : '';
-  return `      <section class="secao-busca" data-secao="${id}" data-src="assets/data/secao/${id}.json" data-um="${esc(cfg.um)}" data-varios="${esc(cfg.varios)}">
+  // `hero` (o titulo e a frase da secao): entra DENTRO da busca, na caixa .secao-topo, para dividir a linha com o campo em tela larga (visual novo, D2)
+  return `      <section class="secao-busca" data-secao="${id}" data-src="assets/data/secao/${id}.json" data-um="${esc(cfg.um)}" data-varios="${esc(cfg.varios)}">${hero ? `\n        <div class="secao-topo">\n        <div class="cat-hero">${hero}</div>` : ''}
         <form class="secao-form" role="search" aria-label="Buscar em ${esc(cfg.varios)}" novalidate hidden>
           <div class="secao-linha">
             <div class="secao-campo">
               ${ctx.icone('search')}
               <label class="sr-only" for="secao-q">${esc(cfg.campo.replace('…', ''))}</label>
-              <input id="secao-q" name="q" type="search" placeholder="${esc(cfg.campo)}" maxlength="100" autocomplete="off" enterkeyhint="search">
+              <input id="secao-q" name="q" type="search" placeholder="${esc(cfg.campo)}"${cfg.curto ? ` data-curto="${esc(cfg.curto)}"` : ''} maxlength="100" autocomplete="off" enterkeyhint="search">
             </div>${ordem}
           </div>
           <p class="busca-status" role="status" aria-live="polite"></p>
-        </form>
+        </form>${hero ? '\n        </div>' : ''}
 ${adsHtml(`${id}-apos-filtro`)}
         <div class="secao-layout">
 ${itensDoMenu}          <div class="secao-conteudo">
@@ -227,9 +228,9 @@ function tituloDasRelacionadas(m, outras, contagemTags) {
 }
 
 export function construirMaterias(ctx) {
-  const { flags, videosDe, temArquivo, lerMateria, icone, resolverTags, temPaginaTag, tagPage, tagsCfg, pagina, cartao, escrever } = ctx;
+  const { flags, videosDe, temArquivo, lerMateria, icone, resolverTags, temPaginaTag, tagPage, tagsCfg, pagina, cartao, ficha: fichaDoIcone, escrever } = ctx;
   const { RASCUNHO, COM_RASCUNHOS, SO_COM_MATERIA } = flags;
-  // o jogo da Wiki a que uma materia pertence (a tag dela ou uma tag "filha"): a materia ganha o link "Wiki <jogo>" (o GTA 6, que tem pagina propria, fica de fora)
+  // o jogo da Wiki a que uma materia pertence (a tag dela ou uma tag "filha"): a materia ganha o link "Wiki <jogo>"
   const wikiDe = (m) => WIKI.jogos.find((j) => !paginaPropria(ctx, j) && m.tags.some((x) => slugsDoJogo(ctx, j).has(x.slug))) ?? null;
 
   // pre-passagem: conta as materias de cada tag (inclui a franquia dos jogos com "pai")
@@ -325,56 +326,126 @@ ${irmas.map(({ m: o, cat: c }) => cartao(o, c, '../')).join('\n')}
 ${outras.map((o) => cartao(o, catDe.get(o), '../')).join('\n')}
         </div>
       </section>` : '';
-      // Short (vertical) com texto: player ao lado do texto. Video horizontal ou sem texto: player centralizado.
+      // ===== O MOLDE UNICO DA MATERIA (visual novo, 22/12/2026; aprovado no prototipo de portal\tecnologia\prototipo-inicial; o CSS e a secao 27 do style.css) =====
+      // Alto: etiqueta e tempo de leitura, titulo, assinatura com a data, aviso, (review: faixa com a nota), abertura. Texto de um lado e uma LATERAL que acompanha a rolagem
+      // (noticia: o video; review: veredito e video; opiniao e historia: video e indice). Depois do texto: botoes do video, Shorts anexados, fontes que abrem ao toque,
+      // assinatura com os assuntos e compartilhar. Fora do <article>: anuncio, relacionadas e, por ultimo, o convite do canal.
+      // Lancamentos com fotos nao tem lateral: video, abertura e indice dos jogos no alto, e cada jogo com o nome em titulo e a foto intercalada (corpoEmJogos).
+      // Tudo sai do que a materia ja traz; o que uma materia antiga nao tem simplesmente nao aparece (sem nota, sem indice, sem nome de jogo: desenho simples, sem buraco).
+      // Short (vertical) com texto: o video fica ao lado do texto desde o tablet (has-split); no celular vai para depois do texto e o alto ganha o cartao "Ver o video".
       const dividido = m.video && m.short && (m.resumo || m.corpo.length);
-      const lead = m.resumo ? `<p class="art-lead"${m.ficticio || m.semTexto || m.rascunho ? '' : ' data-pagefind-meta="resumo"'}>${esc(m.resumo)}</p>` : '';
-      const video = !m.video ? '' : `<div class="art-video${m.short ? ' is-short' : ''}" id="video">${fachadaHtml(ctx, { embed: `https://www.youtube-nocookie.com/embed/${m.video}`, href: `https://www.youtube.com/watch?v=${m.video}`, titulo: m.titulo, imagem: capaDoPlayer(ctx, m), direto: true })}</div>`;
+      const semBusca = m.ficticio || m.semTexto || m.rascunho; // pagina fora da busca (exemplo, so video ou rascunho): nada de marcas do Pagefind
+      const lead = m.resumo ? `<p class="art-lead"${semBusca ? '' : ' data-pagefind-meta="resumo"'}>${esc(m.resumo)}</p>` : '';
+      const capa = m.video ? capaDoPlayer(ctx, m) : '';
+      const video = !m.video ? '' : `<div class="art-video${m.short ? ' is-short' : ''}" id="video">${fachadaHtml(ctx, { embed: `https://www.youtube-nocookie.com/embed/${m.video}`, href: `https://www.youtube.com/watch?v=${m.video}`, titulo: m.titulo, imagem: capa, direto: true })}</div>`;
       // ANUNCIO NA MATERIA (18/11/2026): UM espaco por materia, o minimo. Materia longa (2 subtitulos ou mais, texto em coluna inteira): no MEIO do texto,
-      // antes do subtitulo do meio (corpoComImagens). As outras: antes de "Veja tambem". Materia fora da busca (sem texto, de mentira, rascunho) nao leva.
-      const podeAnuncio = !(m.ficticio || m.semTexto || m.rascunho);
-      const corpoHtml = m.corpo.length ? corpoComImagens(ctx, m, cat.pasta, podeAnuncio && !dividido) : '';
-      const anuncioNoFim = podeAnuncio && !corpoHtml.includes('data-ads="materia-meio"') ? `\n      ${adsDaMateria('materia-antes-relacionadas')}` : '';
+      // antes do subtitulo do meio (corpoComImagens). As outras: antes das relacionadas. Materia fora da busca (sem texto, de mentira, rascunho) nao leva.
+      const podeAnuncio = !semBusca;
+      const emLista = cat.pasta === 'lancamentos'; // candidata ao desenho de lista de jogos (so vale se o texto tiver blocos de jogo: abaixo)
+      let corpoHtml = m.corpo.length ? corpoComImagens(ctx, m, cat.pasta, podeAnuncio && !dividido) : '';
+      const nomesDosBlocos = []; // corpoEmJogos deixa o nome de cada jogo em data-nome: sai do HTML aqui e vai para o indice
+      corpoHtml = corpoHtml.replace(/(<div class="jogo(?: jogo-inv)?" id="jogo-\d+") data-nome="([^"]*)">/g, (todo, abre, nome) => { nomesDosBlocos.push(nome); return `${abre}>`; });
+      const jogos = emLista ? [...corpoHtml.matchAll(/<div class="jogo(?: jogo-inv)?" id="jogo-(\d+)">/g)].map((x, i) => ({ n: Number(x[1]), nome: nomesDosBlocos[i], pos: x.index })) : [];
+      const anuncioNoFim = podeAnuncio && !corpoHtml.includes('data-ads="materia-meio"') ? adsDaMateria('materia-antes-relacionadas') : '';
+      const ign = semBusca ? '' : ' data-pagefind-ignore';
+      // indice dos subtitulos (opiniao e historia, textos longos, com 4 partes ou mais): cada subtitulo ganha um id e a lateral, a lista deles
+      const subs = [...corpoHtml.matchAll(/<h2 class="art-sub">([\s\S]*?)<\/h2>/g)].map((x) => x[1]);
+      let indice = '';
+      if (!jogos.length && (cat.pasta === 'opiniao' || cat.pasta === 'series') && subs.length >= 4) {
+        let k = 0;
+        corpoHtml = corpoHtml.replace(/<h2 class="art-sub">/g, () => `<h2 class="art-sub" id="parte-${++k}">`);
+        indice = `<details class="indice" id="indice"${ign}>
+        <summary class="indice-titulo">Neste texto <span>(${subs.length} partes)</span></summary>
+        <ol>
+${subs.map((s, i) => `          <li><a href="#parte-${i + 1}">${s}</a></li>`).join('\n')}
+        </ol>
+      </details>`;
+      } else if (jogos.length) {
+        // lista de jogos: o indice e a propria lista ("Os 10 jogos"), com os subtitulos do texto como divisoes
+        const itens = [...jogos.map((j) => ({ pos: j.pos, html: `          <li><a href="#jogo-${j.n}"><b>${j.n}</b>${j.nome}</a></li>` })), ...[...corpoHtml.matchAll(/<h2 class="art-sub">([\s\S]*?)<\/h2>/g)].map((x) => ({ pos: x.index, html: `          <li class="indice-grupo">${x[1]}</li>` }))].sort((a, b) => a.pos - b.pos);
+        indice = `<nav class="indice indice-jogos" id="indice" aria-label="Jogos desta lista"${ign}>
+        <h2 class="indice-titulo">Os ${jogos.length} jogos</h2>
+        <ol>
+${itens.map((x) => x.html).join('\n')}
+        </ol>
+      </nav>`;
+      }
       const texto = m.corpo.length ? `<div class="art-body${corpoHtml.includes('class="jogo') ? ' art-jogos' : ''}">\n${corpoHtml}\n      </div>` : '';
-      const ignDaFicha = m.ficticio || m.semTexto || m.rascunho ? '' : ' data-pagefind-ignore';
-      const miolo = dividido
-        ? `<div class="art-split">\n        <div class="art-text">\n          ${lead}\n          ${texto}\n        </div>\n        ${video}\n      </div>`
-        : `<div class="art-flow">\n        ${lead}\n        ${video}\n        ${texto}\n      </div>`;
-      // fecho da materia: o veredito (so review) ao lado das fontes, depois a assinatura (Bruno Bem, a data e o apoio de IA); depois dos botoes vem o resto
-      const ficha = vereditoHtml(ctx, m, ignDaFicha), fontes = fontesHtml(m, ignDaFicha), blocoShorts = shortsHtml(ctx, m, cat, ignDaFicha);
-      const fecho = [ficha, fontes].filter(Boolean);
-      const blocoFecho = fecho.length ? `<div class="materia-fim${fecho.length > 1 ? ' com-dois' : ''}">\n        ${fecho.join('\n        ')}\n      </div>` : '';
       // Pagefind (busca): so a materia real e indexada. A categoria e as tags viram filtros; a data, a ordenacao; a miniatura e o resumo, dados
       // para o cartao do resultado. O que e so navegacao (voltar, assinatura, relacionadas, botoes) fica de fora do texto indexado.
-      const indexavel = !(m.ficticio || m.semTexto || m.rascunho);
+      const indexavel = !semBusca;
       const pf = indexavel ? ` data-pagefind-body data-pagefind-filter="categoria:${esc(cat.rotulo)}" data-pagefind-meta="image:${miniatura(m.id)}"` : '';
-      const ign = indexavel ? ' data-pagefind-ignore' : '';
       const tagsMostradas = [...m.tags].sort((a, b) => Number(temPaginaTag(b.slug)) - Number(temPaginaTag(a.slug))).slice(0, 8);
       const url = `${DOMINIO}/${urlDe(`${cat.pasta}/${m.slug}.html`)}`;
       const jogoDaWiki = wikiDe(m);
       const linkDaWiki = jogoDaWiki ? `<li><a href="../${paginaDaWiki(ctx, jogoDaWiki)}">${icone('book-open')} Wiki ${esc(jogoDaWiki.nome)}</a></li>` : '';
       // as tags viram FILTROS da busca; o texto da lista fica fora do indice (senao o trecho do resultado mostraria "Resident Evil. Silent Hill.")
-      // <article> (18/11/2026): envolve SO a materia em si (categoria, titulo, tags, resumo, video, texto, veredito, fontes e assinatura). Leitor
-      // automatico usa essa marca para achar o texto principal. Voltar, botoes, Shorts, compartilhar, convite e relacionadas ficam FORA dela.
-      // O <main> continua sendo o dono do data-pagefind-body e da conta da data do sitemap (mioloDaPagina, em saida.mjs).
+      const assuntos = tagsMostradas.length ? `<ul class="tag-list"${ign} aria-label="Tags">${linkDaWiki}${tagsMostradas.map((x) => temPaginaTag(x.slug) ? `<li><a${indexavel ? ` data-pagefind-filter="tag:${esc(x.nome)}"` : ''} href="../${tagPage(x.slug)}">${icone('tag')} ${esc(x.nome)}</a></li>` : `<li><span${indexavel ? ` data-pagefind-filter="tag:${esc(x.nome)}"` : ''}>${icone('tag')} ${esc(x.nome)}</span></li>`).join('')}</ul>` : '';
+      // --- alto ---
+      const etiqueta = `<p class="art-meta"><span class="tag"${ign}>${icone(cat.icone)} ${esc(m.rotulo ?? cat.rotulo)}</span>${leituraHtml(ctx, contarPalavras(m.resumo, m.corpo), ign)}</p>`;
+      const titulo = `<h1 class="art-title">${esc(m.titulo)}</h1>`;
+      const assinatura = autoriaHtml({ publicado: m.publicado, atualizado: m.atualizado, indexavel, ign });
+      // opiniao: uma linha embaixo da assinatura (a etiqueta ja diz "Opiniao"); spoiler continua caixa
+      const aviso = `${cat.pasta === 'opiniao' ? `<p class="aviso-linha"${ign} role="note">Este texto é a minha opinião sobre o assunto, não é uma notícia.</p>` : ''}${m.spoiler ? `${cat.pasta === 'opiniao' ? '\n      ' : ''}<p class="aviso-spoiler"${ign} role="note">${icone('triangle-alert')} <span><b>Contém spoilers.</b> Esta matéria revela partes da história.</span></p>` : ''}`;
+      // review: a nota e a plataforma no alto, com atalho para a caixa do veredito (so com ficha de veredito)
+      const ficha = vereditoHtml(ctx, m, ign);
+      const faixa = ficha ? `<a class="nota-faixa"${ign} href="#veredito"><span class="nota-n"><span class="sr-only">Nota </span><b>${notaBr(m.veredito.nota)}</b>/10</span>${plataformaCurta(m.veredito.plataforma) ? `<span class="nota-plat">${esc(plataformaCurta(m.veredito.plataforma))}</span>` : ''}<span class="nota-ir">Ver o veredito &darr;</span></a>` : '';
+      // video em pe: no celular ele fica depois do texto, entao o alto ganha um cartao que leva ate ele (a capa aqui e enfeite: fica fora das imagens do sitemap)
+      const srcDaCapa = typeof capa === 'string' ? capa : capa?.src;
+      const cartaoDoVideo = dividido && m.corpo.length && srcDaCapa ? `<a class="video-cartao"${ign} href="#video"><img class="video-cartao-capa" src="${srcDaCapa}" alt="" width="63" height="112" loading="lazy"><span class="video-cartao-texto"><b>Ver o vídeo</b><small>Está no fim do texto</small></span><span class="fachada-play">${icone('play')}</span></a>` : '';
+      // --- fim do texto ---
+      const assistir = (classe) => `<a class="${classe}" href="https://www.youtube.com/watch?v=${m.video}" target="_blank" rel="noopener">Assistir no YouTube</a>`;
+      const comentar = (classe) => `<a class="${classe}" href="https://www.youtube.com/watch?v=${m.video}#comments" target="_blank" rel="noopener">Comentar no vídeo</a>`;
+      // na opiniao o convite principal e comentar
+      const botoes = !m.video
+        ? `<div class="links"${ign}>\n        <a class="btn primary" href="${cat.aba ? `../${cat.aba}` : '/'}">Voltar para ${esc(abas.find((a) => a.href === cat.aba)?.nome ?? 'o início')}</a>\n      </div>`
+        : cat.pasta === 'opiniao'
+          ? `<div class="links"${ign}>\n        <h2 class="links-titulo">Concorda? Discorda?</h2>\n        ${comentar('btn primary')}\n        ${assistir('btn')}\n      </div>`
+          : `<div class="links"${ign}>\n        ${assistir('btn primary')}\n        ${comentar('btn')}\n      </div>`;
+      const blocoShorts = shortsHtml(ctx, m, cat, ign);
+      const fontes = fontesHtml(m, ign);
+      const fim = `<div class="art-fim"${ign}>
+        <p class="autoria autoria-fim">${avatarHtml()}<span>Texto de <b>${AUTOR}</b></span> <a class="autoria-ia" href="../sobre.html">Texto com apoio de IA</a>${cat.pasta === 'opiniao' && ctx.visiveis.has('opiniao') ? ' <a class="autoria-mais" href="../opiniao.html">Mais opiniões</a>' : ''}</p>${assuntos ? `\n        ${assuntos}` : ''}
+      </div>`;
+      const pe = [botoes, blocoShorts, fontes, fim, compartilharHtml(ctx, { titulo: m.titulo, url }).trim()].filter(Boolean);
+      const juntar = (linhas) => linhas.filter(Boolean).join('\n      ');
+      let dentro;
+      if (emLista && corpoHtml.includes('<div class="jogo')) {
+        // lista de jogos. Sem o nome de cada jogo (materia antiga), o desenho e o mesmo, so sem o titulo por jogo e sem o indice
+        dentro = juntar(['<header class="art-topo">', etiqueta, titulo, assinatura, aviso, '</header>',
+          '<div class="lanc-alto">', video, '<div class="lanc-chamada">', lead, indice, '</div>', '</div>',
+          texto, '<div class="art-pe">', ...pe, '</div>', indice ? '<a class="volta-indice" href="#indice" hidden>&uarr; Jogos</a>' : '']);
+      } else {
+        const lado = [ficha, video, indice].filter(Boolean);
+        dentro = juntar([`<div class="art-grade${lado.length ? '' : ' sem-lado'}">`, '<div class="art-col">', '<header class="art-topo">', etiqueta, titulo, assinatura, aviso, faixa, lead, cartaoDoVideo, '</header>',
+          texto, ...pe, '</div>', ...(lado.length ? ['<aside class="art-lado">', ...lado, '</aside>'] : []), '</div>',
+          indice ? '<a class="volta-indice" href="#indice" hidden>&uarr; Índice</a>' : '']);
+      }
+      // "Mais opinioes": as outras opinioes do site (ate 3), antes das relacionadas; o que ja esta aqui nao se repete em "Veja tambem". So existe quando ha outra opiniao.
+      const outrasOpinioes = cat.pasta === 'opiniao' ? itens.filter((o) => o !== m && !irmasSet.has(o) && !(o.ficticio || o.semTexto || o.rascunho)).slice(0, 3) : [];
+      const opinioesHtml = outrasOpinioes.length ? `
+      <section class="related" data-opinioes${ign}>
+        <h2 class="section-title">Mais opiniões</h2>
+        <div class="news-grid">
+${outrasOpinioes.map((o) => cartao(o, cat, '../')).join('\n')}
+        </div>
+      </section>` : '';
+      const outrasSemRepetir = outras.filter((o) => !outrasOpinioes.includes(o));
+      const relacionadasFinal = outrasSemRepetir.length === outras.length ? relacionadasHtml : outrasSemRepetir.length ? `
+      <section class="related"${ign}>
+        <h2 class="section-title">${esc(tituloDasRelacionadas(m, outrasSemRepetir, ctx.contagemTags))}</h2>
+        <div class="news-grid">
+${outrasSemRepetir.map((o) => cartao(o, catDe.get(o), '../')).join('\n')}
+        </div>
+      </section>` : '';
+      // <article> (18/11/2026): envolve a materia em si (alto, texto, lateral e o fim do texto). Leitor automatico usa essa marca para achar o texto principal.
+      // Voltar, anuncio, relacionadas e convite ficam FORA dela. O <main> continua sendo o dono do data-pagefind-body e da conta da data do sitemap (mioloDaPagina, em saida.mjs).
       const corpo = `    <main class="article art-${cat.pasta}${dividido ? ' has-split' : ''}"${pf}>${indexavel && urlDe(`${cat.pasta}/${m.slug}.html`) !== `${cat.pasta}/${m.slug}.html` ? `<span hidden data-pagefind-meta="end:${urlDe(`${cat.pasta}/${m.slug}.html`)}"></span>` : ''}
       ${(cat.lista || ctx.visiveis.has(cat.pasta)) ? `<a class="back"${ign} href="../${cat.lista ?? `${cat.pasta}.html`}">&larr; ${esc(cat.nomeCurto ?? cat.nome)}</a>` : `<a class="back"${ign} href="/">&larr; Início</a>`}
       <article>
-      <p class="art-meta"><span class="tag"${ign}>${icone(cat.icone)} ${esc(m.rotulo ?? cat.rotulo)}</span>${leituraHtml(ctx, contarPalavras(m.resumo, m.corpo), ign)}</p>
-      <h1 class="art-title">${esc(m.titulo)}</h1>
-      ${tagsMostradas.length ? `<ul class="tag-list"${ign} aria-label="Tags">${linkDaWiki}${tagsMostradas.map((x) => temPaginaTag(x.slug) ? `<li><a${indexavel ? ` data-pagefind-filter="tag:${esc(x.nome)}"` : ''} href="../${tagPage(x.slug)}">${icone('tag')} ${esc(x.nome)}</a></li>` : `<li><span${indexavel ? ` data-pagefind-filter="tag:${esc(x.nome)}"` : ''}>${icone('tag')} ${esc(x.nome)}</span></li>`).join('')}</ul>` : ''}
-      ${cat.pasta === 'opiniao' ? `<p class="aviso-opiniao"${ign} role="note">${icone('quote')} <span><b>Opinião.</b> Este texto é a minha opinião sobre o assunto, não é uma notícia.</span></p>\n      ` : ''}${m.spoiler ? `<p class="aviso-spoiler"${ign} role="note">${icone('triangle-alert')} <span><b>Contém spoilers.</b> Esta matéria revela partes da história.</span></p>` : ''}
-      ${dividido ? `<a class="ir-video"${ign} href="#video">&darr; Ir para o vídeo</a>` : ''}
-      ${miolo}${blocoFecho ? `\n      ${blocoFecho}` : ''}
-      ${autoriaHtml({ publicado: m.publicado, atualizado: m.atualizado, indexavel, ign })}
-      </article>
-      <div class="links"${ign}>
-        ${m.video ? `<a class="btn primary" href="https://www.youtube.com/watch?v=${m.video}" target="_blank" rel="noopener">Assistir no YouTube</a>
-        <a class="btn" href="https://www.youtube.com/watch?v=${m.video}#comments" target="_blank" rel="noopener">Comentar no vídeo</a>` : `<a class="btn primary" href="${cat.aba ? `../${cat.aba}` : '/'}">Voltar para ${esc(abas.find((a) => a.href === cat.aba)?.nome ?? 'o início')}</a>`}
-      </div>${blocoShorts ? `\n      ${blocoShorts}` : ''}
-${irmasHtml}
-${compartilharHtml(ctx, { titulo: m.titulo, url })}
-${conviteHtml(ctx, ign)}${anuncioNoFim}
-${relacionadasHtml}
+      ${dentro}
+      </article>${anuncioNoFim ? `\n      ${anuncioNoFim}` : ''}${opinioesHtml}${irmasHtml}${relacionadasFinal}
+${conviteHtml(ctx, ign)}
     </main>`;
       // dados estruturados (so para materia de verdade): artigo + video + trilha. Aparecem no Google como resultado de artigo e de video.
       const comLista = cat.lista || ctx.visiveis.has(cat.pasta);
@@ -392,7 +463,7 @@ ${relacionadasHtml}
       escrever(`${cat.pasta}/${m.slug}.html`, pagina({
         base: '../', titulo: `${m.titulo} | BRUBAOGG`, descricao: m.resumo || (m.video ? `Assista: ${m.titulo}. Vídeo do canal BRUBAOGG.` : m.titulo), og: miniaturaGrande(m.id), corpo, caminho: `${cat.pasta}/${m.slug}.html`,
         noindex: m.ficticio || m.semTexto || m.rascunho, // exemplo, so video ou rascunho: fora do Google
-        tipo: indexavel ? 'article' : 'website', publicado: m.publicado, estruturados, scripts: scriptsDaMateria(m),
+        tipo: indexavel ? 'article' : 'website', publicado: m.publicado, estruturados, scripts: [...scriptsDaMateria(m), ...(indice ? ['materia.js'] : [])], materia: true,
       }));
       total++;
     }
@@ -412,12 +483,12 @@ ${pares.slice(0, PASSO_DA_LISTA).map(({ m, cat: origem }, i) => cartao(m, origem
       </section>
 ${colecao(ctx, `cat-${cat.pasta}`, pares)}`;
       const dadosBusca = dadosDaSecao(ctx, cat.pasta, pares);
-      const lista = `    <main>
-      <section class="cat-hero">
-        ${aba ? `<a class="back" href="${aba.href}">&larr; ${esc(aba.nome)}</a>\n        ` : ''}<h1>${icone(cat.icone)} ${esc(cat.nome)}</h1>
+      const hero = `
+        ${aba ? `<a class="back" href="${aba.href}">&larr; ${esc(aba.nome)}</a>\n        ` : ''}<h1>${fichaDoIcone(cat.icone)}${esc(cat.nome)}</h1>
         <p class="lead">${esc(cat.desc)}</p>
-      </section>
-${dadosBusca ? htmlDaSecao(ctx, dadosBusca, gradeEMais) : `\n${gradeEMais}`}
+      `;
+      const lista = `    <main>
+${dadosBusca ? htmlDaSecao(ctx, dadosBusca, gradeEMais, hero) : `      <section class="cat-hero">${hero}</section>\n\n${gradeEMais}`}
       <div class="links">
         ${principal}
         <a class="btn" href="https://discord.gg/tQkkXMqAnU" target="_blank" rel="noopener">Entrar no Discord</a>
@@ -465,6 +536,11 @@ export function construirRedirecionamentos(ctx) {
     if (!alvo) continue; // a pagina nao sera gerada (o aviso de removidas cobre esse caso)
     levar(e.antigos ?? [], alvo);
   }
+  // paginas que mudaram de endereco (config.mjs: /gta6 -> /wiki/gta): o arquivo antigo vira um redirecionamento, se o destino existe
+  for (const e of ENDERECOS_QUE_MUDARAM) {
+    if (ctx.saidas.has(e.para)) escrever(e.de, redirecionamento({ para: e.para, titulo: e.titulo, descricao: e.descricao }));
+    else ctx.avisos.push(`endereco que mudou: ${e.de} devia levar para ${e.para}, que nao foi gerada (a pagina antiga ficou como estava).`);
+  }
   // o endereco do proprio assunto (pagina agregada ate a v1.02) leva a materia mais nova dele; a previa de compartilhamento usa o titulo e o resumo de assuntos.json, se houver
   for (const { chave, pasta, nova } of ctx.assuntosAgrupados ?? []) {
     const ficha = ctx.assuntos?.[chave];
@@ -472,49 +548,6 @@ export function construirRedirecionamentos(ctx) {
   }
 }
 
-// secao "Ultimas novidades" da gta6.html: destaque (o video mais recente, com player e trecho do texto) + cartoes
-export function gta6Html(ctx) {
-  const { icone, cartao } = ctx;
-  const dados = ctx.itensPorCategoria['gta6-novidades'];
-  if (!dados) return '';
-  const catGta = dados.cat;
-  const todos = listaDoHub(ctx);
-  if (!todos.length) return '';
-  const { m: d, cat } = todos[0];
-  const href = urlDe(`${cat.pasta}/${d.slug}.html`);
-  const player = `<div class="art-video${d.short ? ' is-short' : ''}">${fachadaHtml(ctx, { embed: `https://www.youtube-nocookie.com/embed/${d.id}`, href: `https://www.youtube.com/watch?v=${d.id}`, titulo: d.titulo, imagem: miniatura(d.id), direto: true })}</div>`;
-  const texto = `<p class="art-meta"><span class="tag">${icone(cat.icone)} ${esc(cat.rotulo)}</span> <time datetime="${d.publicado}">${dataLonga(d.publicado)}</time></p>
-          <h3 class="gd-title"><a href="${href}">${esc(d.titulo)}</a></h3>
-          ${d.resumo ? `<p class="art-lead">${esc(d.resumo)}</p>` : ''}
-          ${d.corpo.length ? `<p>${esc(d.corpo[0])}</p>` : ''}
-          <a class="btn primary" href="${href}">${d.semTexto ? 'Ver a página do vídeo' : 'Ler a matéria completa'} &rarr;</a>`;
-  const destaque = d.short
-    ? `<article class="gta-destaque art-split">
-        <div class="art-text">
-          ${texto}
-        </div>
-        ${player}
-      </article>`
-    : `<article class="gta-destaque art-flow">
-        ${texto}
-        ${player}
-      </article>`;
-  const outros = todos.slice(1);
-  // espacos de ADS: depois da contagem (antes desta secao), depois do destaque e depois do botao da playlist
-  return `${adsHtml('gta6-apos-contagem')}
-      <section class="gta-news" aria-labelledby="gta-novidades">
-        <h2 class="section-title" id="gta-novidades">${icone(catGta.icone)} Últimas novidades de GTA 6</h2>
-        ${destaque}
-${adsHtml('gta6-apos-destaque')}
-${outros.length ? `        <h3 class="gd-mais">Mais novidades</h3>
-        <div class="news-grid" data-lista="hub-gta6">
-${outros.slice(0, PASSO_DA_LISTA).map(({ m, cat: c }) => cartao(m, c, '')).join('\n')}
-        </div>
-${colecao(ctx, 'hub-gta6', outros, { gravar: false })}` : ''}
-        <p class="gd-todas"><a class="btn" href="https://www.youtube.com/playlist?list=${catGta.playlist}" target="_blank" rel="noopener">Ver a playlist completa no YouTube</a></p>
-${adsHtml('gta6-apos-playlist')}
-      </section>`;
-}
 
 // bloco da home: 1 cartao grande (o mais novo) + os pequenos ao lado. lado = onde fica o grande: 'esquerda' (padrao) ou 'direita'. So o visual muda:
 // no HTML o grande vem sempre primeiro (leitor de tela e Google leem na mesma ordem). `cartoes` = HTML dos cartoes, o primeiro ja como 'grande'.
@@ -572,45 +605,18 @@ function aoVivoHtml() {
 `;
 }
 
-// contagem regressiva do GTA 6: a faixa da home (faixa: true) e o bloco grande de gta6.html. Marcadores <!--contagem:inicio-->...<!--contagem:fim--> nas duas paginas.
-// ANTES de GTA6.alvo (comparado com ctx.agora, o instante da geracao) sai a contagem, com os textos do estado "lancado" so em atributos data-lancado-* (nao aparecem; o contador.js
-// os monta na hora H). DEPOIS, o estado lancado ja sai pronto no HTML, sem numeros: o mesmo desenho que o contador.js monta (conferido pelo teste "js").
-export function contagemHtml(ctx, { faixa = false } = {}) {
-  const L = GTA6.lancado, classe = `gta${faixa ? ' gta-faixa' : ''}`;
-  const textoLancado = ctx.modelo(L.texto), tituloLancado = `GTA <span>VI</span> ${esc(L.titulo)}`;
-  const botao = faixa ? `\n        <a class="btn primary gta-botao" href="gta6.html">${esc(L.botao)}</a>` : '';
-  if (ctx.agora >= new Date(GTA6.alvo)) {
-    if (!GTA6.cardLancado) return ''; // card desligado em config.mjs
-    return `      <section class="${classe} gta-lancado" aria-labelledby="gta-title" data-estado="lancado">
-        <p class="gta-kicker">${esc(L.kicker)}</p>
-        <h2 id="gta-title" class="gta-title">${tituloLancado}</h2>
-        <p class="gta-date">${esc(textoLancado)}</p>${botao}
-      </section>`;
-  }
-  const atributos = `data-lancado-kicker="${esc(L.kicker)}" data-lancado-titulo="${esc(L.titulo)}" data-lancado-texto="${esc(textoLancado)}"${faixa ? ` data-lancado-botao="${esc(L.botao)}" data-lancado-href="gta6.html"` : ''}`;
-  return `      <section class="${classe}" aria-labelledby="gta-title" ${atributos}>
-        <p class="gta-kicker">Contagem regressiva</p>
-        <h2 id="gta-title" class="gta-title">GTA <span>VI</span> chega em</h2>
-        <div class="count" id="gta-count" data-alvo="${GTA6.alvo}" role="timer" aria-live="off">
-          <div class="unit"><b id="cd-d">--</b><span>dias</span></div>
-          <div class="unit"><b id="cd-h">--</b><span>horas</span></div>
-          <div class="unit"><b id="cd-m">--</b><span>min</span></div>
-          <div class="unit"><b id="cd-s">--</b><span>seg</span></div>
-        </div>
-        <p class="gta-date">Lançamento: <!--dado:gta6-data-->${ctx.dado('gta6-data')}<!--/dado--> · <!--dado:gta6-plataformas-curto-->${ctx.dado('gta6-plataformas-curto')}<!--/dado--></p>
-      </section>`;
-}
-
 // ---- Ficha de veredito (reviews) e fontes (todas as materias): campos "veredito" e "fontes" do JSON, validados em contrato.mjs ----
 // O veredito sai no alto da pagina (logo depois do resumo): nota em destaque, a recomendacao e so o que estiver preenchido (plataforma, preco, horas, para quem e).
 // As fontes saem no fim do texto, com link (nova aba). As duas partes ficam fora do indice da busca (data-pagefind-ignore): so o texto da materia entra nos resultados.
 const notaBr = (n) => String(n).replace('.', ',');
+// a plataforma na faixa da nota (alto da review): so a principal, sem o que vem entre parenteses ("PC (também em consoles e celular)" -> "PC"); a ficha do veredito mostra o texto inteiro
+const plataformaCurta = (t) => (typeof t === 'string' ? t.replace(/\s*\(.*$/, '').trim() : '');
 function vereditoHtml({ icone }, m, ign) {
   const v = m.veredito;
   if (!v || typeof v.nota !== 'number') return '';
   const recomendacao = v.recomendacao ? RECOMENDACOES[v.recomendacao] : '';
   const dados = [['Plataforma', v.plataforma], ['Preço', v.preco], ['Horas de jogo', v.horas], ['Para quem é', v.paraQuem]].filter(([, t]) => t);
-  return `<section class="veredito" aria-labelledby="veredito-titulo"${ign}>
+  return `<section class="veredito" id="veredito" aria-labelledby="veredito-titulo"${ign}>
           <h2 class="veredito-titulo" id="veredito-titulo">Veredito do Brubão</h2>
           <p class="veredito-nota"><span class="sr-only">Nota </span><b>${notaBr(v.nota)}</b><span>/10</span></p>${recomendacao ? `
           <p class="veredito-rec">${icone('star')} ${esc(recomendacao)}</p>` : ''}${dados.length ? `
@@ -625,27 +631,31 @@ function leituraHtml({ icone }, palavras, ign) {
   if (!palavras) return ''; // pagina so com o video (previa): nao ha texto para ler
   return ` <span class="leitura"${ign}>${icone('clock')} ${Math.max(1, Math.ceil(palavras / PALAVRAS_POR_MINUTO))} min de leitura</span>`;
 }
-// "Por Bruno Bem · Publicado em <data> · Texto com apoio de IA": a data fica aqui (nao mais no alto) e a ordenacao da busca le este <time>; o link do apoio de IA leva a Sobre
+// ASSINATURA NO ALTO (visual novo, 22/12/2026): "foto · Por Bruno Bem · 3 set 2026 [· atualizado em 9 set 2026]", logo abaixo do titulo. A ordenacao da busca le este <time>.
+// O aviso "Texto com apoio de IA" (link para a Sobre) e os assuntos ficam na assinatura do FIM do texto (construirMaterias).
 // o circulo do autor: a foto (AUTOR_FOTO em config.mjs; decorativa, o nome vem escrito ao lado) ou, sem foto, a inicial do nome
 export const avatarHtml = () => `<span class="avatar" aria-hidden="true">${AUTOR_FOTO ? `<img src="../${AUTOR_FOTO}" alt="" width="32" height="32">` : AUTOR[0]}</span>`;
-// Com "atualizado" (AAAA-MM-DD) a assinatura mostra as duas datas, "Publicado em ... · Atualizado em ..."; a busca continua ordenando pela PUBLICACAO.
+// "3 set 2026": dia sem zero, mes em tres letras sem ponto, ano (dias de Sao Paulo)
+const MESES_CURTOS = ['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'];
+export const dataBreve = (iso) => { const [a, mes, d] = new Date(iso).toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' }).split('-').map(Number); return `${d} ${MESES_CURTOS[mes - 1]} ${a}`; };
+// Com "atualizado" (AAAA-MM-DD) a assinatura mostra as duas datas; a busca continua ordenando pela PUBLICACAO.
 function autoriaHtml({ publicado, atualizado, indexavel, ign }) {
   const busca = indexavel ? ' data-pagefind-sort="data[datetime]" data-pagefind-meta="data[datetime]" data-pagefind-ignore' : '';
-  const refeito = atualizado ? ` &middot; Atualizado em <time datetime="${atualizado}">${dataLonga(`${atualizado}T12:00:00-03:00`)}</time>` : ''; // meio-dia: so o dia viraria a vespera em Brasilia
-  const data = `Publicado em <time${busca} datetime="${publicado}">${dataLonga(publicado)}</time>${refeito}`;
-  return `<p class="autoria"${ign}>${avatarHtml()}<span>Por <b>${AUTOR}</b> &middot; ${data}</span><a class="autoria-ia" href="../sobre.html">Texto com apoio de IA</a></p>`;
+  const refeito = atualizado ? ` &middot; atualizado em <time datetime="${atualizado}">${dataBreve(`${atualizado}T12:00:00-03:00`)}</time>` : ''; // meio-dia: so o dia viraria a vespera em Brasilia
+  return `<p class="autoria autoria-topo"${ign}>${avatarHtml()}<span>Por <b>${AUTOR}</b> &middot; <time${busca} datetime="${publicado}">${dataBreve(publicado)}</time>${refeito}</span></p>`;
 }
 
 // sufixo e nivel: na pagina de assunto cada bloco tem as proprias fontes (ids unicos, titulo h3)
-function fontesHtml(m, ign, { sufixo = '', nivel = 2 } = {}) {
+function fontesHtml(m, ign, { sufixo = '' } = {}) {
   const fontes = Array.isArray(m.fontes) ? m.fontes : [];
   if (!fontes.length) return '';
-  return `<section class="fontes" ${sufixo ? `aria-label="Fontes: ${esc(m.titulo)}"` : `aria-labelledby="fontes-titulo${sufixo}"`}${ign}>
-        <h${nivel} class="fontes-titulo" id="fontes-titulo${sufixo}">Fontes</h${nivel}>
+  // visual novo (22/12/2026): a lista abre ao toque (<details>); com ate 4 fontes ja vem aberta. Sem JavaScript.
+  return `<details class="fontes" id="fontes${sufixo}"${ign}${fontes.length <= 4 ? ' open' : ''}>
+        <summary class="fontes-titulo">Fontes <span>(${fontes.length})</span></summary>
         <ul class="fontes-lista">
 ${fontes.map((f) => `          <li><a href="${esc(f.url)}" target="_blank" rel="noopener">${esc(f.nome)}<span class="sr-only"> (abre em nova aba)</span></a></li>`).join('\n')}
         </ul>
-      </section>`;
+      </details>`;
 }
 
 // ---- Shorts anexados (campo "shorts" do JSON, validado em contrato.mjs) ----
@@ -697,7 +707,7 @@ function corpoComImagens(ctx, m, pasta, anuncioNoMeio = false) {
   const reg = ctx.imagens?.get(m.id);
   const fotos = [...(reg?.fotos ?? [])].sort((a, b) => a[0] - b[0]);
   const ign = m.ficticio || m.semTexto || m.rascunho ? '' : ' data-pagefind-ignore';
-  if (emJogos(pasta, fotos)) return corpoEmJogos(m, fotos, ign);
+  if (emJogos(pasta, fotos)) return corpoEmJogos(ctx, m, fotos, ign);
   const depois = posicoesDasImagens(reg?.tipo, m.corpo, fotos.map(([n]) => n));
   // o anuncio do meio entra antes do subtitulo do meio (o 2o de 2, o 3o de 3 ou de 4...), e so se a materia tem 2 subtitulos ou mais
   const comSub = m.corpo.map((_, i) => i + 1).filter((n) => subtituloAntes(m, n));
@@ -749,6 +759,7 @@ function embedHtml(ctx, e, ign) {
 // (1o: texto a esquerda e imagem a direita; 2o: imagem a esquerda e texto a direita...). O paragrafo SEM imagem (a introducao do mes) fica centralizado, sem bloco. No fim do texto do
 // jogo, "Steam: https://..." sai do paragrafo e vira um link proprio, em linha separada. No celular o bloco empilha (imagem em cima, texto embaixo). O CSS esta em style.css (.jogo).
 const emJogos = (pasta, fotos) => pasta === 'lancamentos' && fotos.length > 0;
+const SIZES_DA_FOTO_DO_JOGO = '(max-width: 699px) 100vw, (max-width: 1099px) 46vw, min(55vw, 1000px)'; // a foto do jogo cresce com a tela (D24)
 const LINK_DA_STEAM = /\s*Steam:\s*(https:\/\/\S+?)\s*$/;
 function separarLinkDaSteam(p) {
   const m = p.match(LINK_DA_STEAM);
@@ -756,24 +767,44 @@ function separarLinkDaSteam(p) {
 }
 // um item de `corpo` pode ter mais de um paragrafo: uma linha em branco (\n\n) dentro do texto separa os paragrafos (o jogo com mais texto, ou o fechamento em 2 trechos)
 const paragrafosHtml = (texto, recuo) => texto.split(/\n\s*\n/).map((x) => `${recuo}<p>${esc(x.trim())}</p>`).join('\n');
-function corpoEmJogos(m, fotos, ign) {
+// NOME DE CADA JOGO (visual novo, 22/12/2026): a materia nao traz o nome do jogo num campo; ele sai do que ela ja traz: a FONTE com o mesmo endereco do botao da loja
+// ("Steam: Nome do Jogo" -> "Nome do Jogo") ou, sem botao, o nome de fonte que aparece primeiro no texto do jogo. Se algum jogo da materia ficar sem nome, a materia inteira
+// sai no desenho simples (foto e texto, sem titulo por jogo e sem indice) e o gerador avisa qual: e o caso de lista antiga, e o conserto e a materia passar a trazer o nome.
+const COMECO_DO_BLOCO = 200; // letras: o nome achado no texto so vale no comeco do bloco, onde a materia apresenta o jogo; mais adiante pode ser outro jogo, citado de passagem
+const nomeDaFonte = (nome) => String(nome).trim().replace(/^[^:,]{2,20}: /, '').replace(/,\s+[a-zç].*$|\s*\([^)]*\)$/, '').trim();
+function nomesDosJogos(ctx, m, blocos) {
+  const fontes = Array.isArray(m.fontes) ? m.fontes : [];
+  const porUrl = new Map(fontes.map((f) => [f.url, nomeDaFonte(f.nome)]));
+  const nomes = [...new Set([...fontes.map((f) => nomeDaFonte(f.nome)), ...(m.tags ?? []).map((x) => x.nome)].filter(Boolean))]; // as fontes e, na falta, os assuntos (tags) da materia
+  const achados = blocos.map(({ texto, link }) => {
+    if (link && porUrl.get(link)) return porUrl.get(link);
+    const noTexto = nomes.filter((x) => texto.includes(x) && texto.indexOf(x) < COMECO_DO_BLOCO).sort((a, b) => texto.indexOf(a) - texto.indexOf(b) || b.length - a.length);
+    return noTexto[0] ?? null;
+  });
+  if (achados.every(Boolean)) return achados;
+  if (achados.some(Boolean) || blocos.length) ctx.avisos.push(`lancamentos: ${m.id} ("${cortar(m.titulo, 50)}") ficou no desenho simples: nao achei nas fontes o nome de ${achados.filter((x) => !x).length} de ${blocos.length} jogo(s).`);
+  return null;
+}
+function corpoEmJogos(ctx, m, fotos, ign) {
   const foto = new Map(fotos); // posicao N da imagem -> imagem; o paragrafo N (1, 2, 3...) leva a imagem N
+  const partes = m.corpo.map((p, i) => ({ ...separarLinkDaSteam(p), f: foto.get(i + 1), sub: subtituloAntes(m, i + 1) }));
+  const blocos = partes.filter((x) => x.f);
+  const nomes = nomesDosJogos(ctx, m, blocos); // null = desenho simples
   const linhas = [];
   let jogos = 0;
-  m.corpo.forEach((p, i) => {
-    const { texto, link } = separarLinkDaSteam(p);
-    const f = foto.get(i + 1);
-    const sub = subtituloAntes(m, i + 1);
+  for (const { texto, link, f, sub } of partes) {
     if (sub) linhas.push(sub);
     const linkHtml = link ? `<p class="jogo-link"${ign}><a href="${esc(link)}" target="_blank" rel="noopener">Ver na Steam &rarr;</a></p>` : '';
-    if (!f) { linhas.push(`${paragrafosHtml(texto, '        ')}${linkHtml ? `\n        ${linkHtml}` : ''}`); return; }
-    linhas.push(`        <div class="jogo${jogos++ % 2 ? ' jogo-inv' : ''}">
-          <div class="jogo-texto">
+    if (!f) { linhas.push(`${paragrafosHtml(texto, '        ')}${linkHtml ? `\n        ${linkHtml}` : ''}`); continue; }
+    const n = ++jogos;
+    // com nome: o bloco leva o id (o indice aponta para ele) e, de passagem, o nome em data-nome, que construirMaterias le para montar o indice e tira do HTML
+    linhas.push(`        <div class="jogo${(n - 1) % 2 ? ' jogo-inv' : ''}"${nomes ? ` id="jogo-${n}" data-nome="${esc(nomes[n - 1])}"` : ''}>
+${figuraDaMateria(m, f, ign, SIZES_DA_FOTO_DO_JOGO)}
+          <div class="jogo-texto">${nomes ? `\n            <h3 class="jogo-nome"><small>${n} de ${blocos.length}</small>${esc(nomes[n - 1])}</h3>` : ''}
 ${paragrafosHtml(texto, '            ')}${linkHtml ? `\n            ${linkHtml}` : ''}
           </div>
-${figuraDaMateria(m, f, ign, '(max-width: 760px) 100vw, 500px')}
         </div>`);
-  });
+  }
   for (const [n, f] of fotos) if (n > m.corpo.length) linhas.push(figuraDaMateria(m, f, ign)); // imagem de uma posicao que nao tem paragrafo: vai solta, no fim
   return linhas.join('\n');
 }
@@ -784,7 +815,7 @@ function figuraDaMateria(m, f, ign, sizes) {
   const daFonte = (m.fontes ?? []).find((s) => host(s.url) === f.fonte || host(s.url).endsWith(`.${f.fonte}`));
   const credito = daFonte ? `<a href="${esc(daFonte.url)}" target="_blank" rel="noopener">${esc(f.fonte)}</a>` : esc(f.fonte);
   return `        <figure class="art-foto">
-          <img src="${x.src}" srcset="${x.srcset}" sizes="${sizes ?? (m.short ? '(max-width: 860px) 100vw, 620px' : '(max-width: 1000px) 100vw, 1000px')}" alt="${esc(f.alt ?? '')}" loading="lazy" width="${x.w}" height="${x.h}">
+          <img src="${x.src}" srcset="${x.srcset}" sizes="${sizes ?? '(max-width: 700px) calc(100vw - 32px), 760px'}" alt="${esc(f.alt ?? '')}" loading="lazy" width="${x.w}" height="${x.h}">
           <figcaption${ign}>Imagem: ${credito}</figcaption>
         </figure>`;
 }
@@ -792,10 +823,11 @@ function figuraDaMateria(m, f, ign, sizes) {
 // FACHADA do player: no lugar do iframe do YouTube (que, so de existir na pagina, ja carrega o player inteiro e dezenas de pedidos ao Google) entra um link com a miniatura e o
 // botao de play. SEM JavaScript e um link para o video (ou a playlist) no YouTube, em nova aba. COM assets/js/fachada.js o clique troca a fachada pelo player (youtube-nocookie,
 // ja tocando) ali mesmo. `embed` e o endereco do player; `href`, o do video; `imagem` pode faltar (playlist sem dados: sobra o fundo escuro com o play); `lazy` so abaixo da dobra.
-// `direto` (todo video DO CANAL): alem da fachada, o player de verdade ja vem no HTML (playerDiretoHtml) e carrega por cima dela; a fachada vira so a imagem de fundo e sai do
+// `direto` (todo video DO CANAL), SO COM PLAYER_DIRETO LIGADO em config.mjs: alem da fachada, o player de verdade ja vem no HTML (playerDiretoHtml) e carrega por cima dela; a fachada vira so a imagem de fundo e sai do
 // teclado e do leitor de tela. Sem `direto` (video de FORA do canal): so a fachada, e o player nasce no clique.
 function fachadaHtml({ icone }, { embed, href, titulo, imagem = '', lazy = false, direto = false }) {
-  const foto = !imagem ? '' : typeof imagem === 'string' ? `<img src="${imagem}" alt="" ${lazy ? 'loading="lazy"' : 'fetchpriority="high"'} width="480" height="360">`
+  direto = direto && PLAYER_DIRETO; // config.mjs: com a chave desligada (visual novo), todo video sai so com a capa e o player nasce no clique
+  const foto = !imagem ? '' : typeof imagem === 'string' ? `<img ${capaDoYouTube(imagem, true)} alt="" ${lazy ? 'loading="lazy"' : 'fetchpriority="high"'} width="480" height="360">`
     : `<img src="${imagem.src}" srcset="${imagem.srcset}" sizes="${imagem.sizes}" alt="${esc(imagem.alt ?? '')}" ${lazy ? 'loading="lazy"' : 'fetchpriority="high"'} width="${imagem.w}" height="${imagem.h}">`; // imagem propria (thumb.jpg da pasta da materia): varias larguras, sem aumentar a original
   return `<a class="fachada" href="${href}" target="_blank" rel="noopener" data-embed="${embed}" data-titulo="${esc(titulo)}" aria-label="Assistir: ${esc(titulo)}"${direto ? ' tabindex="-1" aria-hidden="true"' : ''}>${foto}<span class="fachada-play">${icone('play')}</span></a>${direto ? playerDiretoHtml({ embed, titulo }) : ''}`;
 }
@@ -866,14 +898,14 @@ ${blocoHtml(cards, COBERTURA.lado)}` : ''}
 // Marcadores <!--players:inicio-->...<!--players:fim--> em cortes.html e lives.html. A lista vem de assets/data/players.json; sem dados, a playlist fica so com o player.
 // Cada video abre no YouTube (nova aba), dentro da playlist; o titulo na pagina e o que o Google le (antes a pagina era so um player, sem texto).
 export function playersHtml(ctx, pagina) {
-  const blocos = (PLAYERS[pagina] ?? []).map(({ playlist, titulo, texto }) => {
+  const blocos = (PLAYERS[pagina] ?? []).map(({ playlist, titulo, texto, emPe }) => {
     const videos = (ctx.players[playlist] ?? []).slice(0, VIDEOS_POR_PLAYER);
     const lista = videos.length ? `
           <h3 class="pl-recentes">Últimos vídeos</h3>
           <ul class="pl-videos">
 ${videos.map((v) => `            <li><a href="https://www.youtube.com/watch?v=${v.id}&amp;list=${playlist}" target="_blank" rel="noopener"><span class="pl-thumb"><img src="${miniatura(v.id)}" alt="" loading="lazy" width="160" height="90"></span><span class="pl-texto"><b>${esc(v.title)}</b><small>${dataCurta(v.published)}</small></span><span class="sr-only"> (abre o YouTube em nova aba)</span></a></li>`).join('\n')}
           </ul>` : '';
-    return `        <article class="pl">
+    return `        <article class="pl${emPe ? ' pl-pe' : ''}">
           <h2>${esc(titulo)}</h2>
           <p>${esc(texto)}</p>
           <div class="video">${fachadaHtml(ctx, { embed: `https://www.youtube-nocookie.com/embed/videoseries?list=${playlist}`, href: `https://www.youtube.com/playlist?list=${playlist}`, titulo, imagem: videos[0] ? miniatura(videos[0].id) : '', lazy: true, direto: true })}</div>${lista}
@@ -930,7 +962,7 @@ function cartaoWiki(ctx, g, grande) {
   const texto = g.j.texto ? ctx.modelo(g.j.texto) : ''; // o texto aceita os dados de config (ex.: {gta6-dia-mes})
   const resumo = g.subtitulo || (grande ? '' : texto);  // o cartao pequeno usa o texto como resumo quando o jogo nao tem subtitulos
   return `          <a class="news-card wiki-card${grande ? ' grande' : ''}" href="${g.href}">
-            <span class="thumb">${(() => { const im = imagemDoCartao(g.capa.m.id, grande ? SIZES_CARTAO_GRANDE : SIZES_CARTAO_PEQUENO); return `<img ${im.atributos} alt="${esc(im.alt)}" loading="lazy">`; })()}</span>
+            <span class="thumb">${(() => { const im = imagemDoCartao(g.capa.m.id, grande ? SIZES_CARTAO_GRANDE : SIZES_CARTAO_WIKI); return `<img ${im.atributos} alt="${esc(im.alt)}" loading="lazy">`; })()}</span>
             <span class="news-body">
               <span class="tag">${ctx.icone('book-open')} Wiki</span>
               <b class="news-title">${esc(g.j.nome)}</b>
@@ -963,7 +995,7 @@ function seriesDaWikiHtml(ctx) {
 ${adsHtml('wiki-antes-das-series')}
         <section class="feed-sec">
           <div class="feed-head">
-            <h2 class="section-title">${ctx.icone(cat.icone)} ${esc(cat.nome)}</h2>
+            <h2 class="section-title">${ctx.ficha(cat.icone)}${esc(cat.nome)}</h2>
             <a class="feed-all" href="${cat.pasta}.html" aria-label="Ver todas: ${esc(cat.nome)}">Ver todas &rarr;</a>
           </div>
           <p class="wiki-aviso">${esc(cat.desc)}</p>
@@ -980,7 +1012,7 @@ function wikiBlocoHtml(ctx, lado) {
   const cards = [cartaoWiki(ctx, primeiro, true), ...outros.map((g) => cartaoWiki(ctx, g, false)), vazio];
   return `      <section class="feed-sec">
         <div class="feed-head">
-          <h2 class="section-title">${ctx.icone('book-open')} Wiki</h2>
+          <h2 class="section-title">${ctx.ficha('book-open')}Wiki</h2>
           <a class="feed-all" href="wiki.html">Ver a Wiki &rarr;</a>
         </div>
 ${blocoHtml(cards, lado)}
@@ -1028,7 +1060,7 @@ export function feedHtml(ctx) {
     const todas = interna ? `${cat.pasta}.html` : `https://www.youtube.com/playlist?list=${cat.playlist}`;
     return `      <section class="feed-sec">
         <div class="feed-head">
-          <h2 class="section-title">${icone(cat.icone)} ${titulo}</h2>
+          <h2 class="section-title">${ctx.ficha(cat.icone)}${titulo}</h2>
           <a class="feed-all" href="${todas}" aria-label="Ver todas${interna ? '' : ' no YouTube'}: ${esc(titulo)}"${interna ? '' : ' target="_blank" rel="noopener"'}>Ver todas${interna ? '' : ' no YouTube'} &rarr;</a>
         </div>
 ${blocoHtml(cards, lado)}
@@ -1036,6 +1068,9 @@ ${blocoHtml(cards, lado)}
 ${adsHtml(ads)}`;
   }).concat(wiki ? [`${wiki}\n${adsHtml('apos-wiki')}`] : []).filter(Boolean).join('\n');
 }
+
+// o ponto que separa um LINK do resto numa linha de numeros ("29 conteudos · 15 historias · todas as materias"): no celular cada link vai para a sua linha e o ponto some (D40)
+const PONTO = '<span class="tc-sep">&middot; </span>';
 
 // ---- paginas de tag (so materias com texto) e a lista de todas as tags ----
 export function construirTags(ctx) {
@@ -1056,12 +1091,12 @@ export function construirTags(ctx) {
     if (!jogo) return '';
     const cat = categorias.find((c) => c.aba === 'wiki.html');
     const n = cat ? tg.itens.filter((x) => x.cat === cat).length : 0;
-    return ` &middot; <a href="../${paginaDaWiki(ctx, jogo)}">Wiki ${esc(jogo.nome)}</a>${n ? ` &middot; <a href="../${cat.lista ?? `${cat.pasta}.html`}">${n} ${n === 1 ? 'história' : 'histórias'} da série</a>` : ''}`;
+    return ` ${PONTO}<a href="../${paginaDaWiki(ctx, jogo)}">Wiki ${esc(jogo.nome)}</a>${n ? ` ${PONTO}<a href="../${cat.lista ?? `${cat.pasta}.html`}">${n} ${n === 1 ? 'história' : 'histórias'} da série</a>` : ''}`;
   };
   for (const tg of ctx.porTag.values()) {
     tg.itens.sort((a, b) => b.m.publicado.localeCompare(a.m.publicado));
     if (!temPaginaTag(tg.slug)) continue;      // tag com 1 materia: continua na busca, mas nao ganha pagina (seria muito curta)
-    if (tagsCfg[tg.slug]?.pagina) continue;    // a pagina propria (ex.: gta6.html) cumpre esse papel
+    if (tagsCfg[tg.slug]?.pagina) continue;    // a tag aponta para outra pagina (GTA 6: a Wiki de GTA), que cumpre esse papel
     const n = tg.itens.length;
     const desc = tagsCfg[tg.slug]?.descricao ?? `Notícias, reviews e vídeos sobre ${tg.nome} no BRUBAOGG.`;
     const indexavel = n >= TAG_MIN_MATERIAS_INDEXAVEL; // menos que isso: noindex, follow e fora do sitemap (config.mjs)
@@ -1071,9 +1106,9 @@ export function construirTags(ctx) {
       estruturados: dadosDeColecao(ctx, { caminho: `tag/${tg.slug}.html`, nome: `${tg.nome}: notícias, reviews e vídeos`, descricao: desc, migalhas: [{ nome: 'Início', url: `${DOMINIO}/` }, { nome: 'Tags', url: `${DOMINIO}/tags.html` }, { nome: tg.nome }] }),
       corpo: `    <main>
       <section class="cat-hero">
-        <h1>${icone('tag')} ${esc(tg.nome)}</h1>
+        <h1>${ctx.ficha('tag')}${esc(tg.nome)}</h1>
         <p class="lead">${esc(desc)}</p>
-        <p class="tag-count">${n} ${n === 1 ? 'matéria' : 'matérias'}${historias(tg)} &middot; <a href="../tags.html">todas as tags</a></p>
+        <p class="tag-count">${n} ${n === 1 ? 'matéria' : 'matérias'}${historias(tg)} ${PONTO}<a href="../tags.html">todas as tags</a></p>
       </section>
       <section class="news-grid" data-lista="tag-${tg.slug}">
 ${tg.itens.slice(0, PASSO_DA_LISTA).map(({ m, cat }, i) => cartao(m, cat, '../', i === 0 && n > 1)).join('\n')}
@@ -1090,7 +1125,7 @@ ${colecao(ctx, `tag-${tg.slug}`, tg.itens)}
       estruturados: dadosDeColecao(ctx, { caminho: 'tags.html', nome: 'Tags', descricao: 'Todos os jogos e assuntos com matérias no BRUBAOGG.', migalhas: [{ nome: 'Início', url: `${DOMINIO}/` }, { nome: 'Tags' }] }),
       corpo: `    <main>
       <section class="cat-hero">
-        <h1>${icone('tag')} Tags</h1>
+        <h1>${ctx.ficha('tag')}Tags</h1>
         <p class="lead">Encontre as matérias por jogo ou assunto.</p>
       </section>
       <ul class="tag-cloud">
@@ -1114,7 +1149,7 @@ export function dadosDeColecao(ctx, { caminho, nome, descricao, migalhas, sobre 
   }];
 }
 
-// ---- paginas da Wiki: wiki/<jogo>.html, uma por jogo de WIKI.jogos (o GTA 6 tem a propria, gta6.html) ----
+// ---- paginas da Wiki: wiki/<jogo>.html, uma por jogo de WIKI.jogos ----
 // E a pagina que responde a "wiki <jogo>" no Google: o nome do jogo e a palavra wiki no titulo, texto proprio, o indice jogo a jogo da serie (historia, review e
 // noticias de cada um) e, separados, as historias, os reviews e as noticias da franquia inteira. Ligada a partir de wiki.html, da pagina da tag e de cada materia do jogo.
 const ROTULO_NA_WIKI = { series: 'História', reviews: 'Review', noticias: 'Notícia', lancamentos: 'Lançamento', opiniao: 'Opinião', 'gta6-novidades': 'Notícia' };
@@ -1141,7 +1176,7 @@ export function construirWiki(ctx) {
   }
   ctx.buscaDaWiki = dadosDaSecao(ctx, 'wiki', [...daWiki.values()].filter((e) => !e.m.semTexto && !e.m.ficticio).sort((a, b) => b.m.publicado.localeCompare(a.m.publicado)), { menu: { g: 'jogo', titulo: BUSCA_DA_SECAO.wiki.menu.titulo, todos: BUSCA_DA_SECAO.wiki.menu.todos, opcoes: menu } });
   for (const j of WIKI.jogos) {
-    if (paginaPropria(ctx, j)) continue; // a pagina propria da franquia (GTA: gta6.html) cumpre esse papel
+    if (paginaPropria(ctx, j)) continue; // franquia com pagina propria escrita a mao (hoje nenhuma)
     const { serie: jogosDaSerieDoJogo, todos } = familiaDoJogo(ctx, j);
     if (!todos.length) continue;
     todos.sort((a, b) => b.m.publicado.localeCompare(a.m.publicado));
@@ -1169,7 +1204,7 @@ ${itens.join('\n')}
     const secaoJogos = linhas.length ? `
       <section class="feed-sec" id="jogos">
         <div class="feed-head">
-          <h2 class="section-title">${icone('book-open')} Jogos de ${esc(j.nome)}</h2>
+          <h2 class="section-title">${ctx.ficha('book-open')}Jogos de ${esc(j.nome)}</h2>
         </div>
         <p class="wiki-aviso">Cada jogo da série com a história, o review e as notícias dele.</p>
         <ul class="wiki-lista">
@@ -1193,21 +1228,27 @@ ${linhas.join('\n')}
       return `
       <section class="feed-sec" id="${b.id}">
         <div class="feed-head">
-          <h2 class="section-title">${icone(cat.icone)} ${esc(b.titulo)}</h2>${b.todas ? `\n          <a class="feed-all" href="../${b.todas}" aria-label="Ver todas: ${esc(b.titulo)}">Ver todas &rarr;</a>` : ''}
+          <h2 class="section-title">${ctx.ficha(cat.icone)}${esc(b.titulo)}</h2>${b.todas ? `\n          <a class="feed-all" href="../${b.todas}" aria-label="Ver todas: ${esc(b.titulo)}">Ver todas &rarr;</a>` : ''}
         </div>
 ${blocoHtml(cards, b.lado)}
       </section>`;
     }).join('');
 
+    // perguntas frequentes da franquia (config.mjs, WIKI.jogos[].faq): hoje, as do lancamento do GTA 6, que moravam na pagina /gta6
+    const perguntas = j.faq ? `
+      <section class="gta-faq" id="perguntas" aria-labelledby="perguntas-titulo">
+        <h2 class="section-title" id="perguntas-titulo">${esc(j.faq.titulo)}</h2>
+${j.faq.itens.map((q) => `        <h3>${esc(q.pergunta)}</h3>\n        <p>${ctx.modelo(q.resposta)}</p>`).join('\n')}${j.faq.fontes ? `\n        <p class="gta-fontes">${j.faq.fontes}</p>` : ''}
+      </section>` : '';
     const nTipo = (pasta, um, varios) => { const n = da(pasta).length; return n ? ` &middot; ${n} ${n === 1 ? um : varios}` : ''; };
     const corpo = `    <main>
       <section class="cat-hero">
         <a class="back" href="../wiki.html">&larr; Wiki</a>
-        <h1>${icone('book-open')} ${esc(j.nome)}</h1>
+        <h1>${ctx.ficha('book-open')}${esc(j.nome)}</h1>
         <p class="lead">${esc(desc)}</p>
-        <p class="tag-count">${todos.length} ${todos.length === 1 ? 'conteúdo' : 'conteúdos'}${nTipo('series', 'história', 'histórias')}${nTipo('reviews', 'review', 'reviews')}${nTipo('noticias', 'notícia', 'notícias')}${nTipo('opiniao', 'artigo de opinião', 'artigos de opinião')}${temPaginaTag(j.tag) ? ` &middot; <a href="../${tagPage(j.tag)}">todas as matérias de ${esc(j.nome)}</a>` : ''}</p>
+        <p class="tag-count">${todos.length} ${todos.length === 1 ? 'conteúdo' : 'conteúdos'}${nTipo('series', 'história', 'histórias')}${nTipo('reviews', 'review', 'reviews')}${nTipo('noticias', 'notícia', 'notícias')}${nTipo('opiniao', 'artigo de opinião', 'artigos de opinião')}${temPaginaTag(j.tag) ? ` ${PONTO}<a href="../${tagPage(j.tag)}">todas as matérias de ${esc(j.nome)}</a>` : ''}</p>
       </section>
-${secaoJogos}${secoes}
+${secaoJogos}${secoes}${perguntas}
     </main>`;
     escrever(caminho, pagina({
       base: '../', titulo: `${titulo} | BRUBAOGG`, descricao: desc, og: miniatura(todos[0].m.id), corpo, caminho,
@@ -1244,7 +1285,7 @@ export function construirArquivo(ctx) {
     estruturados: [{ '@context': 'https://schema.org', '@graph': [ctx.trilha([inicio, { nome: 'Arquivo' }])] }],
     corpo: `    <main>
       <section class="cat-hero">
-        <h1>${icone('calendar-days')} Arquivo</h1>
+        <h1>${ctx.ficha('calendar-days')}Arquivo</h1>
         <p class="lead">Todas as ${todas.length} matérias, mês a mês.</p>
       </section>
 ${anos.map((ano) => `      <h2 class="section-title">${ano}</h2>
@@ -1257,7 +1298,8 @@ ${meses.filter((k) => k.startsWith(ano)).map((k) => `        <li><a href="${urlD
   // uma pagina por mes
   meses.forEach((k, i) => {
     const doMes = porMes.get(k), nome = nomeDoMes(k);
-    const grupos = categorias.map((cat) => ({ cat, itens: doMes.filter((x) => x.cat === cat) })).filter((g) => g.itens.length);
+    const grupoDe = (cat) => categorias.find((c) => c.pasta === cat.juntoCom) ?? cat;
+    const grupos = categorias.filter((cat) => !cat.juntoCom).map((cat) => ({ cat, itens: doMes.filter((x) => grupoDe(x.cat) === cat) })).filter((g) => g.itens.length);
     const mais_velho = meses[i + 1], mais_novo = meses[i - 1];
     escrever(`arquivo/${k}.html`, pagina({
       base: '../', titulo: `Matérias de ${nome} | BRUBAOGG`, descricao: `${doMes.length} ${doMes.length === 1 ? 'matéria publicada' : 'matérias publicadas'} em ${nome}: notícias, reviews${doMes.some((x) => x.cat.pasta === 'opiniao') ? ', opinião' : ''} e lançamentos de games no BRUBAOGG.`, og: null, caminho: `arquivo/${k}.html`, noindex: 'follow',
@@ -1265,12 +1307,12 @@ ${meses.filter((k) => k.startsWith(ano)).map((k) => `        <li><a href="${urlD
       corpo: `    <main>
       <a class="back" href="../arquivo.html">&larr; Arquivo</a>
       <section class="cat-hero">
-        <h1>${icone('calendar-days')} ${esc(nome)}</h1>
+        <h1>${ctx.ficha('calendar-days')}${esc(nome)}</h1>
         <p class="lead">${doMes.length} ${doMes.length === 1 ? 'matéria publicada' : 'matérias publicadas'} neste mês.</p>
       </section>
-${grupos.map(({ cat, itens }) => `      <h2 class="section-title">${icone(cat.icone)} ${esc(cat.nome)} <small>(${itens.length})</small></h2>
+${grupos.map(({ cat, itens }) => `      <h2 class="section-title">${ctx.ficha(cat.icone)}${esc(cat.nome)} <small>(${itens.length})</small></h2>
       <ul class="arquivo-lista">
-${itens.map(({ m }) => `        <li><time datetime="${m.publicado}">${dia(m.publicado)}</time> <a href="../${urlDe(`${cat.pasta}/${m.slug}.html`)}">${esc(m.titulo)}</a></li>`).join('\n')}
+${itens.map(({ m, cat }) => `        <li><time datetime="${m.publicado}">${dia(m.publicado)}</time> <a href="../${urlDe(`${cat.pasta}/${m.slug}.html`)}">${esc(m.titulo)}</a></li>`).join('\n')}
       </ul>`).join('\n')}
       <nav class="arquivo-nav" aria-label="Outros meses">
         ${mais_velho ? `<a rel="prev" href="${urlDe(`arquivo/${mais_velho}.html`).slice(8)}">&larr; ${esc(nomeDoMes(mais_velho))}</a>` : '<span></span>'}
@@ -1292,7 +1334,7 @@ export function construirFixas(ctx) {
     base: '/', titulo: 'Página não encontrada | BRUBAOGG', descricao: 'Esta página não existe ou mudou de endereço. Volte para o início do BRUBAOGG ou use a busca do site.', og: null, noindex: true,
     corpo: `    <main>
       <section class="cat-hero">
-        <h1>${icone('frown')} Página não encontrada</h1>
+        <h1>${ctx.ficha('frown')}Página não encontrada</h1>
         <p class="lead">Esse endereço não existe (ou mudou de lugar). Use a busca acima ou volte para a página inicial.</p>
       </section>
       <div class="links">
@@ -1305,7 +1347,7 @@ export function construirFixas(ctx) {
   // todas as materias, da mais nova para a mais antiga (empate: pelo endereco, para a ordem nao mudar de uma geracao para outra)
   const endereco = ({ m, cat }) => `${cat.pasta}/${m.slug}.html`;
   const todas = [...ctx.listaMaterias].sort((a, b) => b.m.publicado.localeCompare(a.m.publicado) || endereco(a).localeCompare(endereco(b)));
-  const rotulos = categorias.map((c) => c.rotulo).filter((r) => todas.some(({ cat }) => cat.rotulo === r));
+  const rotulos = [...new Set(categorias.map((c) => c.rotulo))].filter((r) => todas.some(({ cat }) => cat.rotulo === r));
 
   // listas por mes: assets/data/lista/AAAA-MM.json (todas as categorias misturadas) + manifesto com o que existe
   const porMes = new Map();
@@ -1318,9 +1360,6 @@ export function construirFixas(ctx) {
   for (const k of meses) escrever(`assets/data/lista/${k}.json`, JSON.stringify(porMes.get(k)));
   escrever('assets/data/lista/manifesto.json', JSON.stringify({ passo: PASSO_DA_LISTA, categorias: rotulos, meses: meses.map((k) => ({ m: k, n: porMes.get(k).length })) }));
 
-  // colecao do hub do GTA 6 (a pagina gta6.html e escrita a mao e recebe so o botao)
-  colecao(ctx, 'hub-gta6', listaDoHub(ctx).slice(1));
-
   // pagina de resultados da busca
   const abas = ['noticias', 'reviews', 'lancamentos', 'opiniao'].filter((a) => ctx.visiveis.has(a));
   const nomeAba = { noticias: 'Notícias', reviews: 'Reviews', lancamentos: 'Lançamentos', opiniao: 'Opinião' };
@@ -1330,7 +1369,7 @@ export function construirFixas(ctx) {
     corpo: `    <script>if (/[?&](q|cat|n)=/.test(location.search)) document.documentElement.classList.add('com-busca');</script>
     <main>
       <section class="cat-hero">
-        <h1>${icone('search')} Busca</h1>
+        <h1>${ctx.ficha('search')}Busca</h1>
         <p class="lead" id="busca-titulo">Matérias mais recentes</p>
       </section>
       <div class="busca-filtros" id="busca-filtros" role="group" aria-label="Filtrar por categoria" data-categorias="${esc(rotulos.join('|'))}" hidden></div>

@@ -44,19 +44,34 @@ export const urlDe = (rel) => {
 export const miniatura = (id) => imagensPropias.get(id) ?? cartoesPropios.get(id)?.src ?? `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;
 // larguras aproximadas em que a imagem aparece na tela (o navegador usa isto para escolher a versao do srcset): cartao de lista, cartao grande da home e slide do carrossel
 // (medido no navegador: celular de 390 px = cartao e carrossel com 355 px; computador de 1440 px = carrossel 686, cartao grande 653, destaque da lista 602, cartao de lista 262 a 330, cartao pequeno dos blocos 128 a 150)
+// Visual novo (22/12/2026): a pagina cresce com a tela (ate 1760 px), entao as fotos grandes aparecem maiores que os 620 a 700 px de antes; o tamanho declarado acompanha
+// (medido no prototipo, item D24 dos testes de tela), senao o navegador baixaria uma versao pequena e a esticaria.
 export const SIZES_CARTAO = '(max-width: 700px) calc(100vw - 32px), 300px';
-export const SIZES_CARTAO_DESTAQUE = '(max-width: 700px) calc(100vw - 32px), 620px';
-export const SIZES_CARTAO_GRANDE = '(max-width: 700px) calc(100vw - 32px), 660px';
+export const SIZES_CARTAO_DESTAQUE = '(max-width: 700px) calc(100vw - 32px), (max-width: 899px) calc(100vw - 48px), min(52vw, 760px)';
+export const SIZES_CARTAO_GRANDE = '(max-width: 700px) calc(100vw - 32px), (max-width: 1099px) calc(100vw - 48px), min(58vw, 1040px)';
 export const SIZES_CARTAO_PEQUENO = '150px';
-export const SIZES_CARROSSEL = '(max-width: 700px) calc(100vw - 32px), 700px';
+export const SIZES_CARTAO_WIKI = '(max-width: 700px) calc(100vw - 32px), 480px'; // o cartao de um jogo na Wiki: sempre a capa deitada (a em pe, pedida com 150 px, saia borrada: D4 e D7)
+export const SIZES_CARROSSEL = SIZES_CARTAO_GRANDE;
+// CAPA DO YOUTUBE (video sem imagem propria): a de 480 px (hqdefault) era esticada nos lugares grandes (D5). Quando _conteudo/miniaturas-grandes.json diz que o video TEM a capa
+// de 1280 px (maxresdefault), o HTML oferece as duas e o navegador escolhe; sem essa certeza fica so a de 480, que todo video tem. Onde a foto e grande, `grande`.
+export const SIZES_CAPA_YT_GRANDE = '(max-width: 700px) 100vw, (max-width: 1199px) 60vw, 1000px';
+export const SIZES_CAPA_YT_CARTAO = '(min-width: 2200px) 640px, (min-width: 1200px) 300px, 160px';
+export function capaDoYouTube(url, grande = false) {
+  const m = String(url).match(/^(https:\/\/i\.ytimg\.com\/vi\/([\w-]{11}))\/hqdefault\.jpg$/);
+  const tem = m ? miniaturasGrandes.get(m[2]) : false; // true, false, ou undefined = video que a lista nao conhece (os das playlists de Cortes e Lives)
+  // sem a certeza, so onde a foto e grande: o HTML oferece as duas e marca data-reserva; se o video nao tiver a capa grande, assets/js/ajustes.js volta para a de 480
+  if (!m || tem === false || (tem === undefined && !grande)) return `src="${url}"`;
+  return `src="${url}" srcset="${url} 480w, ${m[1]}/maxresdefault.jpg 1280w" sizes="${grande ? SIZES_CAPA_YT_GRANDE : SIZES_CAPA_YT_CARTAO}"${tem === true ? '' : ' data-reserva'}`;
+}
 /** Os atributos do <img> de um cartao: src (e srcset + sizes + tamanho, quando a imagem e propria; assim o navegador baixa so a largura que a tela precisa). */
 export function imagemDoCartao(id, sizes) {
   const c = cartoesPropios.get(id);
-  if (imagensPropias.has(id) || !c) return { atributos: `src="${miniatura(id)}"`, w: 480, h: 360, alt: "" };
+  const doYouTube = () => ({ atributos: capaDoYouTube(miniatura(id), sizes === SIZES_CARTAO_GRANDE || sizes === SIZES_CARTAO_DESTAQUE || sizes === SIZES_CARTAO_WIKI), w: 480, h: 360, alt: "" });
+  if (imagensPropias.has(id) || !c) return doYouTube();
   // cartao PEQUENO (a lista ao lado do grande, nos blocos da home e da Wiki): a caixa da imagem e quase quadrada ou vertical (128 a 150 px de largura), entao entra a THUMB
   // (vertical nos Shorts) em vez do card horizontal, que ali seria cortado nas laterais
   if (sizes === SIZES_CARTAO_PEQUENO && c.p) return { atributos: `src="${c.p.src}" srcset="${c.p.srcset}" sizes="${sizes}"`, w: c.p.w, h: c.p.h, alt: c.p.alt, vertical: c.p.h > c.p.w };
-  if (!c.src) return { atributos: `src="${miniatura(id)}"`, w: 480, h: 360, alt: "" }; // so existe a vertical: a caixa grande fica com a miniatura do YouTube
+  if (!c.src) return doYouTube(); // so existe a vertical: a caixa grande fica com a miniatura do YouTube
   return { atributos: `src="${c.src}" srcset="${c.srcset}" sizes="${sizes}"`, w: c.w, h: c.h, alt: c.alt ?? "" };
 }
 // Imagem GRANDE (maxresdefault, 1280x720) so para a previa de compartilhamento (og:image) e Article.image das materias (BL-05). Os cartoes e as fachadas continuam com a

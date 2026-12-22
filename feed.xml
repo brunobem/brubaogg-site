@@ -6,7 +6,52 @@
   <description>Notícias, reviews, lançamentos e histórias de games do canal BRUBAOGG.</description>
   <language>pt-BR</language>
   <atom:link href="https://brubaogg.com.br/feed.xml" rel="self" type="application/rss+xml"/>
-  <lastBuildDate>Sun, 20 Dec 2026 15:00:00 GMT</lastBuildDate>
+  <lastBuildDate>Tue, 22 Dec 2026 10:00:00 GMT</lastBuildDate>
+  <item>
+    <title>Cyberpunk: Night City Stories terá episódio do Johnny</title>
+    <link>https://brubaogg.com.br/noticias/cyberpunk-night-city-stories-tera-episodio-do-johnny</link>
+    <guid isPermaLink="true">https://brubaogg.com.br/noticias/cyberpunk-night-city-stories-tera-episodio-do-johnny</guid>
+    <pubDate>Tue, 22 Dec 2026 10:00:00 GMT</pubDate>
+    <category>Notícia</category>
+    <description>A antologia animada da Netflix sai em 2027, e um dos 8 episódios é a turnê do Johnny Silverhand, com Keanu Reeves. Estou animado.</description>
+    <media:thumbnail url="https://img.brubaogg.com.br/m/5ujtwczyyo4/card-ec587e30-640.webp"/>
+  </item>
+  <item>
+    <title>Big Walk: por que o criador pediu para cancelar o Game Pass</title>
+    <link>https://brubaogg.com.br/noticias/big-walk-por-que-o-criador-pediu-para-cancelar-o-game-pass</link>
+    <guid isPermaLink="true">https://brubaogg.com.br/noticias/big-walk-por-que-o-criador-pediu-para-cancelar-o-game-pass</guid>
+    <pubDate>Tue, 22 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Notícia</category>
+    <description>O cofundador de Big Walk pediu boicote ao Xbox no The Game Awards. Explico a acusação à Microsoft. Para mim, premiação de jogos não é lugar disso.</description>
+    <media:thumbnail url="https://img.brubaogg.com.br/m/vpmfyduax0c/card-0fc7a238-640.webp"/>
+  </item>
+  <item>
+    <title>Armored Core Prisoner's Vigil: o co-op me preocupa</title>
+    <link>https://brubaogg.com.br/noticias/armored-core-prisoner-s-vigil-o-co-op-me-preocupa</link>
+    <guid isPermaLink="true">https://brubaogg.com.br/noticias/armored-core-prisoner-s-vigil-o-co-op-me-preocupa</guid>
+    <pubDate>Mon, 21 Dec 2026 18:00:00 GMT</pubDate>
+    <category>Notícia</category>
+    <description>O novo Armored Core tem cooperativo e crossplay, e isso me preocupa. Mas há campanha single player, e o co-op é para duas pessoas. O jogo sai em 2027.</description>
+    <media:thumbnail url="https://img.brubaogg.com.br/m/xorkuml-lso/card-20953763-640.webp"/>
+  </item>
+  <item>
+    <title>Ghost of Tsushima: anime tem trailer e estreia em 2028</title>
+    <link>https://brubaogg.com.br/noticias/ghost-of-tsushima-anime-tem-trailer-e-estreia-em-2028</link>
+    <guid isPermaLink="true">https://brubaogg.com.br/noticias/ghost-of-tsushima-anime-tem-trailer-e-estreia-em-2028</guid>
+    <pubDate>Mon, 21 Dec 2026 10:00:00 GMT</pubDate>
+    <category>Notícia</category>
+    <description>O anime de Ghost of Tsushima ganhou o primeiro trailer, será exclusivo da Crunchyroll e estreia em 2028. Ele adapta o modo Legends, não a história do Jin.</description>
+    <media:thumbnail url="https://img.brubaogg.com.br/m/llcl_sibx80/card-da228f66-640.webp"/>
+  </item>
+  <item>
+    <title>GTA 6: app transforma tarefas em missões para o namorado</title>
+    <link>https://brubaogg.com.br/gta6-novidades/gta-6-app-transforma-tarefas-em-missoes-para-o-namorado</link>
+    <guid isPermaLink="true">https://brubaogg.com.br/gta6-novidades/gta-6-app-transforma-tarefas-em-missoes-para-o-namorado</guid>
+    <pubDate>Mon, 21 Dec 2026 00:00:00 GMT</pubDate>
+    <category>Notícia</category>
+    <description>Jess Yin criou um app que manda o namorado em missões com a cara do GTA 6. Eu não nego: se minha mulher fizer isso, eu vou estar lá e seguir.</description>
+    <media:thumbnail url="https://img.brubaogg.com.br/m/5kv86kpvsw4/card-565fb305-640.webp"/>
+  </item>
   <item>
     <title>CD Projekt: aberta a comprar franquias, e a lista dos fãs</title>
     <link>https://brubaogg.com.br/noticias/cd-projekt-aberta-a-comprar-franquias-e-a-lista-dos-fas</link>
@@ -48,7 +93,7 @@
     <link>https://brubaogg.com.br/gta6-novidades/gta-6-e-jogo-do-ano-e-a-rockstar-defende-o-single-player</link>
     <guid isPermaLink="true">https://brubaogg.com.br/gta6-novidades/gta-6-e-jogo-do-ano-e-a-rockstar-defende-o-single-player</guid>
     <pubDate>Fri, 18 Dec 2026 18:00:00 GMT</pubDate>
-    <category>GTA 6</category>
+    <category>Notícia</category>
     <description>No The Game Awards, Rob Nelson pediu tempo e recursos para os times. Para mim, é o oposto de quem diz que jogo grande não se paga.</description>
     <media:thumbnail url="https://img.brubaogg.com.br/m/leiirjdwetq/card-9b0a5951-640.webp"/>
   </item>
@@ -210,7 +255,7 @@
     <link>https://brubaogg.com.br/gta6-novidades/gta-6-ao-vivo-canais-quase-dobram-e-o-publico-cai-90</link>
     <guid isPermaLink="true">https://brubaogg.com.br/gta6-novidades/gta-6-ao-vivo-canais-quase-dobram-e-o-publico-cai-90</guid>
     <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
-    <category>GTA 6</category>
+    <category>Notícia</category>
     <description>Em nove dias, os canais fazendo live de GTA 6 quase dobraram e o público caiu quase 90%. Para mim, é ótimo de jogar e difícil de crescer fazendo live.</description>
     <media:thumbnail url="https://img.brubaogg.com.br/m/v-wd1xrjco4/card-fcf1be58-640.webp"/>
   </item>
@@ -219,7 +264,7 @@
     <link>https://brubaogg.com.br/gta6-novidades/gta-6-x-wolverine-8-duelos-no-jogo-do-ano-do-ps-blog</link>
     <guid isPermaLink="true">https://brubaogg.com.br/gta6-novidades/gta-6-x-wolverine-8-duelos-no-jogo-do-ano-do-ps-blog</guid>
     <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
-    <category>GTA 6</category>
+    <category>Notícia</category>
     <description>GTA 6 está em 9 categorias do Jogo do Ano do PlayStation Blog, e o Wolverine disputa 8 delas contra ele. Eu aposto que o GTA leva quase tudo.</description>
     <media:thumbnail url="https://img.brubaogg.com.br/m/mxprzeblbfm/card-e37c2cd0-640.webp"/>
   </item>
@@ -231,51 +276,6 @@
     <category>Notícia</category>
     <description>Ananta, o mundo aberto da NetEase, sai de graça em 15/01/2027 no PS5, PC e celular. Para mim, toda essa liberdade só vale se as atividades divertirem.</description>
     <media:thumbnail url="https://img.brubaogg.com.br/m/wlsdmqzivwi/card-2305211f-640.webp"/>
-  </item>
-  <item>
-    <title>League of Legends libera chat de voz com o time no Brasil</title>
-    <link>https://brubaogg.com.br/noticias/league-of-legends-libera-chat-de-voz-com-o-time-no-brasil</link>
-    <guid isPermaLink="true">https://brubaogg.com.br/noticias/league-of-legends-libera-chat-de-voz-com-o-time-no-brasil</guid>
-    <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
-    <category>Notícia</category>
-    <description>O chat de voz com o time todo chegou ao Brasil no LoL, com travas de Honra e áudio gravado. Para mim, a toxicidade sempre explicou a demora.</description>
-    <media:thumbnail url="https://img.brubaogg.com.br/m/wnj4hax-_78/card-a8ee5112-640.webp"/>
-  </item>
-  <item>
-    <title>PlayStation Portal Player: novo Portal sai só no Japão</title>
-    <link>https://brubaogg.com.br/noticias/playstation-portal-player-novo-portal-sai-so-no-japao</link>
-    <guid isPermaLink="true">https://brubaogg.com.br/noticias/playstation-portal-player-novo-portal-sai-so-no-japao</guid>
-    <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
-    <category>Notícia</category>
-    <description>A Sony lança no Japão o Portal Player, com armazenamento interno e sistema só em japonês. Para mim, o input lag do Portal incomoda mais que FPS baixo.</description>
-    <media:thumbnail url="https://img.brubaogg.com.br/m/8ksjsrzxwr8/card-66fdaa92-640.webp"/>
-  </item>
-  <item>
-    <title>Resident Evil: fã faz o filme novo virar jogo de PS1</title>
-    <link>https://brubaogg.com.br/noticias/resident-evil-fa-faz-o-filme-novo-virar-jogo-de-ps1</link>
-    <guid isPermaLink="true">https://brubaogg.com.br/noticias/resident-evil-fa-faz-o-filme-novo-virar-jogo-de-ps1</guid>
-    <pubDate>Fri, 11 Dec 2026 15:00:00 GMT</pubDate>
-    <category>Notícia</category>
-    <description>Julian Zamora recria o filme de Zach Cregger com câmera fixa e cara de PS1, e outro fã já tem demo. Para mim, vale jogar logo, antes que a Capcom derrube.</description>
-    <media:thumbnail url="https://img.brubaogg.com.br/m/d9bezkucuku/card-2a614958-640.webp"/>
-  </item>
-  <item>
-    <title>Ghostlights: rumor de souls com mecha da FromSoftware</title>
-    <link>https://brubaogg.com.br/noticias/ghostlights-rumor-de-souls-com-mecha-da-fromsoftware</link>
-    <guid isPermaLink="true">https://brubaogg.com.br/noticias/ghostlights-rumor-de-souls-com-mecha-da-fromsoftware</guid>
-    <pubDate>Wed, 09 Dec 2026 18:00:00 GMT</pubDate>
-    <category>Notícia</category>
-    <description>Vazador diz que a FromSoftware mostra no The Game Awards um jogo a pé com mechas pelo mapa. Nada confirmado, mas me deu vontade de olhar.</description>
-    <media:thumbnail url="https://img.brubaogg.com.br/m/pnriizegy5a/card-a06e5d36-640.webp"/>
-  </item>
-  <item>
-    <title>Divinity: o criador de personagem vai longe nos lagartos</title>
-    <link>https://brubaogg.com.br/noticias/divinity-o-criador-de-personagem-vai-longe-nos-lagartos</link>
-    <guid isPermaLink="true">https://brubaogg.com.br/noticias/divinity-o-criador-de-personagem-vai-longe-nos-lagartos</guid>
-    <pubDate>Wed, 09 Dec 2026 14:00:00 GMT</pubDate>
-    <category>Notícia</category>
-    <description>A Larian promete opções próprias de cada espécie no criador do Divinity, partes íntimas dos lagartos incluídas. Para mim, é capricho de estúdio.</description>
-    <media:thumbnail url="https://img.brubaogg.com.br/m/0uealltownu/card-d565b523-640.webp"/>
   </item>
 </channel>
 </rss>

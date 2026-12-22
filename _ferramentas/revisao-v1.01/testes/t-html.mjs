@@ -119,7 +119,7 @@ export default async function () {
 
     // dados que se repetem (config.mjs): a data do GTA 6 nas paginas escritas a mao so pode aparecer dentro de <!--dado:...--> ou de data-modelo
     if (['index.html', 'gta6.html', 'cortes.html', 'lives.html'].includes(rel)) {
-      const semDados = bruto.replace(/<!--dado:[\w-]+-->[\s\S]*?<!--\/dado-->/g, '').replace(/\bdata-modelo="[^"]*"/g, '').replace(/\bcontent="[^"]*"/g, '').replace(/\bdata-alvo="[^"]*"/g, '').replace(/\bdata-lancado-texto="[^"]*"/g, '').replace(/<!--(gta6|feed|contagem):inicio-->[\s\S]*?<!--(gta6|feed|contagem):fim-->/g, '').replace(/<!--site:jsonld-->[\s\S]*?<!--\/site:jsonld-->/g, ''); // o bloco jsonld e gerado a cada geracao, da meta description (que ja vem do config.mjs) // as regioes geradas (novidades, feed, contagem/lancado) vem do config.mjs ou tem texto de materias
+      const semDados = bruto.replace(/<!--dado:[\w-]+-->[\s\S]*?<!--\/dado-->/g, '').replace(/\bdata-modelo="[^"]*"/g, '').replace(/\bcontent="[^"]*"/g, '').replace(/<!--(gta6|feed):inicio-->[\s\S]*?<!--(gta6|feed):fim-->/g, '').replace(/<!--site:jsonld-->[\s\S]*?<!--\/site:jsonld-->/g, ''); // o bloco jsonld e gerado a cada geracao, da meta description (que ja vem do config.mjs) // as regioes geradas (novidades, feed) vem do config.mjs ou tem texto de materias
       const longa = new Date(GTA6.alvo).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Sao_Paulo' });
       if (semDados.includes(longa)) a.push(achado('medio', T, `a data do GTA 6 (${longa}) esta escrita a mao fora de marcador; use <!--dado:gta6-data--> para ela vir do config.mjs`, rel));
     }

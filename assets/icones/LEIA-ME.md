@@ -23,5 +23,4 @@ Para trocar um deles, substitua o arquivo mantendo o mesmo nome.
 
 ## Ícone próprio
 - `quote.svg`: aspas, desenhadas para a seção Opinião (preenchidas, sem cor fixa).
-- `tree-palm.svg`: palmeira **desenhada à mão a partir da arte de coqueiros do Bruno**: 7 folhas longas e caídas em forma de lua crescente, 2 cocos e tronco curvo. É preenchida (silhueta), leve e legível em 16 px. A versão anterior (vetorização direta da imagem) ficou volumosa demais e foi descartada.
 - Backups: o ícone de contorno original (Lucide) em `_marca/icones-originais/`. O roteiro de desenho, com os parâmetros das folhas e do tronco, em `_marca/coqueiros/desenhar-icone.py`.

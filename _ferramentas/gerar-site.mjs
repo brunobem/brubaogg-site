@@ -42,7 +42,7 @@ const ctx = {
   indice: [], listaMaterias: [], itensPorCategoria: {}, publicadas: new Map(), // o que as paginas produzem (indice = atalhos da busca: tags e paginas)
   contagemTags: new Map(), porTag: new Map(), temTags: false,
   contadores: { total: 0, reais: 0, aguardando: 0 },
-  // o instante em que o site esta sendo gerado: so decide entre a contagem e o estado "lancado" do GTA 6 (config.mjs, GTA6). Para ver como o site fica em outra data (teste ou
+  // o instante em que o site esta sendo gerado: decide o que ja esta publicado (materia agendada so entra quando chega a hora dela). Para ver como o site fica em outra data (teste ou
   // previa): BRUBAO_AGORA=2026-11-19T00:00:01-03:00 node _ferramentas/gerar-site.mjs  (nao grave o resultado: o site de verdade usa a data de hoje)
   agora: process.env.BRUBAO_AGORA ? new Date(process.env.BRUBAO_AGORA) : new Date(),
 };

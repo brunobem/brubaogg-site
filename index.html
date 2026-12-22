@@ -4,11 +4,11 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>BRUBAOGG | Notícias, reviews, lançamentos e cortes de games</title>
-<meta name="description" content="BRUBAOGG (Brubão Good Game): canal de games com notícias, reviews, lançamentos, cortes e lives. Contagem regressiva do GTA 6 e todos os vídeos.">
+<meta name="description" content="BRUBAOGG (Brubão Good Game): canal de games com notícias, reviews, lançamentos, cortes e lives. Todos os vídeos do canal.">
 <meta name="theme-color" content="#302D33">
 <!--site:social-->
 <meta property="og:title" content="BRUBAOGG | Notícias, reviews, lançamentos e cortes de games">
-<meta property="og:description" content="BRUBAOGG (Brubão Good Game): canal de games com notícias, reviews, lançamentos, cortes e lives. Contagem regressiva do GTA 6 e todos os vídeos.">
+<meta property="og:description" content="BRUBAOGG (Brubão Good Game): canal de games com notícias, reviews, lançamentos, cortes e lives. Todos os vídeos do canal.">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="BRUBAOGG">
 <meta property="og:url" content="https://brubaogg.com.br/">
@@ -57,6 +57,7 @@
 </script>
 <!--/site:jsonld-->
 <link rel="icon" type="image/png" href="assets/img/logo-96.png">
+<link rel="stylesheet" href="assets/css/style.css">
 <!--site:recursos-->
 <meta name="robots" content="max-image-preview:large">
 <link rel="preload" href="assets/fonts/lilita-one-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -64,9 +65,8 @@
 <link rel="alternate" type="application/rss+xml" title="BRUBAOGG: últimas matérias" href="https://brubaogg.com.br/feed.xml">
 <link rel="preconnect" href="https://i.ytimg.com">
 <meta name="google-adsense-account" content="ca-pub-5696215612784371">
+<noscript><style>@media (max-width: 820px) { .topbar { padding-right: 0; } .nav-site { position: static; margin: 0 0 12px; overflow: hidden; } .nav-site-links { display: flex; } .nav-menu, .nav-menu[hidden] { display: none; } }</style></noscript>
 <!--/site:recursos-->
-<link rel="stylesheet" href="assets/css/style.css">
-<noscript><style>#gta-count { display: none; }</style></noscript>
 </head>
 <body class="home">
   <div class="wrap">
@@ -74,7 +74,7 @@
       <a class="brand" href="/" aria-label="BRUBAOGG, página inicial"><img src="assets/img/logo-96.png" alt="" width="44" height="44"> BRUBAOGG</a>
       <form class="search" role="search" action="busca.html" method="get" data-base="">
         <svg class="s-ico" viewBox="0 0 24 24" aria-hidden="true"><path d="M10 2a8 8 0 1 0 4.900 14.300l5.400 5.400 1.400-1.400-5.400-5.400A8 8 0 0 0 10 2zm0 2a6 6 0 1 1 0 12 6 6 0 0 1 0-12z"/></svg>
-        <input type="search" name="q" placeholder="Buscar matérias..." aria-label="Buscar no site" maxlength="200" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list">
+        <input type="search" name="q" placeholder="Buscar matérias..." data-curto="Buscar…" aria-label="Buscar no site" maxlength="200" autocomplete="off" role="combobox" aria-expanded="false" aria-controls="search-results" aria-autocomplete="list">
         <button type="submit" class="sr-only" tabindex="-1">Buscar</button>
         <div class="search-results" id="search-results" role="listbox" hidden></div>
         <span class="sr-only" id="search-status" role="status" aria-live="polite"></span>
@@ -84,8 +84,7 @@
     <nav class="nav-site" aria-label="Seções do site">
       <button class="nav-menu" type="button" aria-haspopup="dialog" aria-controls="menu-painel" aria-expanded="false" hidden><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M4 5h16" /> <path d="M4 12h16" /> <path d="M4 19h16" /></svg> Menu</button>
       <ul class="nav-site-links">
-        <li><a class="nav-casa ativo" href="/" aria-label="Início" aria-current="page"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 21v-8a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v8" /> <path d="M3 10a2 2 0 0 1 .709-1.528l7-5.999a2 2 0 0 1 2.582 0l7 5.999A2 2 0 0 1 21 10v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z" /></svg></a></li>
-        <li><a href="gta6">GTA 6</a></li>
+        <li><a class="nav-casa ativo" href="/" aria-label="Início" aria-current="page"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.900 2.900a1.400 1.400 0 0 0-1.800 0l-8.100 7a1.500 1.500 0 0 0-.500 1.100V20A1.500 1.500 0 0 0 4 21.500h4.500a1 1 0 0 0 1-1V15.500a1 1 0 0 1 1-1h3a1 1 0 0 1 1 1v5a1 1 0 0 0 1 1H20a1.500 1.500 0 0 0 1.500-1.500v-9a1.500 1.500 0 0 0-.500-1.100Z"/></svg></a></li>
         <li><a href="noticias">Notícias</a></li>
         <li><a href="reviews">Reviews</a></li>
         <li><a href="lancamentos">Lançamentos</a></li>
@@ -102,7 +101,6 @@
           <button class="menu-fechar" type="button" aria-label="Fechar menu" autofocus><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M18 6 6 18" /> <path d="m6 6 12 12" /></svg></button>
         </div>
         <ul class="menu-lista">
-          <li><a href="gta6">GTA 6</a></li>
           <li><a href="noticias">Notícias</a></li>
           <li><a href="reviews">Reviews</a></li>
           <li><a href="lancamentos">Lançamentos</a></li>
@@ -119,7 +117,9 @@
         </ul>
       </div>
     </dialog>
-    <script src="assets/js/nav.js" defer></script><!--/site:header-->
+    <script src="assets/js/nav.js" defer></script>
+    <script src="assets/js/fileira.js" defer></script>
+    <script src="assets/js/ajustes.js" defer></script><!--/site:header-->
 
     <main id="conteudo" tabindex="-1">
 
@@ -127,22 +127,22 @@
       <section class="carrossel" aria-roledescription="carrossel" aria-label="Últimas publicações" data-segundos="8">
         <div class="car-pista">
           <div class="car-slide" role="group" aria-roledescription="slide" aria-label="1 de 7">
-            <a class="car-link" href="noticias/cd-projekt-aberta-a-comprar-franquias-e-a-lista-dos-fas">
-              <span class="car-thumb"><img src="https://img.brubaogg.com.br/m/dfml9eg3gwg/card-c0c2806d-640.webp" srcset="https://img.brubaogg.com.br/m/dfml9eg3gwg/card-c0c2806d-480.webp 480w, https://img.brubaogg.com.br/m/dfml9eg3gwg/card-c0c2806d-640.webp 640w, https://img.brubaogg.com.br/m/dfml9eg3gwg/card-c0c2806d-800.webp 800w, https://img.brubaogg.com.br/m/dfml9eg3gwg/card-c0c2806d-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 32px), 700px" alt="Colagem de ilustrações em estilo de quadrinho com os personagens de Cyberpunk 2077, entre eles V de cabelo rosa e Judy, e Geralt de The Witcher de espada em punho, com monstros embaixo. Logo vermelho da CD Projekt à direita e selo BGG no canto. Texto na arte: &quot;QUAL ELA LEVA?&quot; e &quot;BRUBAOGG&quot;." width="640" height="360" fetchpriority="high"></span>
+            <a class="car-link" href="noticias/cyberpunk-night-city-stories-tera-episodio-do-johnny">
+              <span class="car-thumb"><img src="https://img.brubaogg.com.br/m/5ujtwczyyo4/card-ec587e30-640.webp" srcset="https://img.brubaogg.com.br/m/5ujtwczyyo4/card-ec587e30-480.webp 480w, https://img.brubaogg.com.br/m/5ujtwczyyo4/card-ec587e30-640.webp 640w, https://img.brubaogg.com.br/m/5ujtwczyyo4/card-ec587e30-800.webp 800w, https://img.brubaogg.com.br/m/5ujtwczyyo4/card-ec587e30-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1099px) calc(100vw - 48px), min(58vw, 1040px)" alt="Rosto do Johnny Silverhand visto de baixo, em close, com óculos aviador, bigode e cabelo preto, entre prédios de Night City, ao lado do emblema vermelho da SAMURAI. Texto na arte: &quot;VIROU ANIME&quot; e &quot;BRUBAOGG&quot;, com o logo BGG." width="640" height="360" fetchpriority="high"></span>
               <span class="car-texto">
-                <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18h-5" /> <path d="M18 14h-8" /> <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2" /> <rect width="8" height="4" x="10" y="6" rx="1" /></svg> Notícia</span>
-                <b class="car-titulo">CD Projekt: aberta a comprar franquias, e a lista dos fãs</b>
-                <span class="car-resumo">A CD Projekt diz que avalia comprar franquias que já existem, e os fãs já sugeriram quais. Para mim, a melhor seria uma do Senhor dos Anéis.</span>
-                <small class="car-data">20 de dez. de 2026</small>
+                <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M5.500 2.500h10A2.500 2.500 0 0 1 18 5v14a2.500 2.500 0 0 1-2.500 2.500h-10A2.500 2.500 0 0 1 3 19V5a2.500 2.500 0 0 1 2.500-2.500ZM6.500 6v4.500h8V6ZM6.500 13v2h8v-2ZM6.500 16.800v2h5v-2Z"/><path d="M19.300 9h.700a1.500 1.500 0 0 1 1.500 1.500V19a2.500 2.500 0 0 1-2.200 2.500Z"/></svg> Notícia</span>
+                <b class="car-titulo">Cyberpunk: Night City Stories terá episódio do Johnny</b>
+                <span class="car-resumo">A antologia animada da Netflix sai em 2027, e um dos 8 episódios é a turnê do Johnny Silverhand, com Keanu Reeves. Estou animado.</span>
+                <small class="car-data">22 de dez. de 2026</small>
                 <span class="car-cta">Ler a matéria &rarr;</span>
               </span>
             </a>
           </div>
           <div class="car-slide" role="group" aria-roledescription="slide" aria-label="2 de 7">
             <a class="car-link" href="reviews/dying-light-the-beast-vale-a-pena-so-o-carro-nao-basta">
-              <span class="car-thumb"><img src="https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-640.webp" srcset="https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-480.webp 480w, https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-640.webp 640w, https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-800.webp 800w, https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 32px), 700px" alt="Bruno de camiseta preta, olhando de lado, desconfiado; à esquerda, Kyle Crane com um facão e, atrás, uma picape verde num campo de capim alto; logo &quot;Dying Light The Beast&quot; e o selo BGG" width="640" height="360" fetchpriority="low"></span>
+              <span class="car-thumb"><img src="https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-640.webp" srcset="https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-480.webp 480w, https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-640.webp 640w, https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-800.webp 800w, https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1099px) calc(100vw - 48px), min(58vw, 1040px)" alt="Bruno de camiseta preta, olhando de lado, desconfiado; à esquerda, Kyle Crane com um facão e, atrás, uma picape verde num campo de capim alto; logo &quot;Dying Light The Beast&quot; e o selo BGG" width="640" height="360" fetchpriority="low"></span>
               <span class="car-texto">
-                <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg> Review</span>
+                <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-width="2.200" stroke-linejoin="round" d="m12 3.600 2.500 5.200 5.700.800-4.100 4 1 5.700-5.100-2.700-5.100 2.700 1-5.700-4.100-4 5.700-.800Z"/></svg> Review</span>
                 <b class="car-titulo">Dying Light: The Beast vale a pena? Só o carro não basta</b>
                 <span class="car-resumo">Zerei em cerca de 20 horas no PC e dou 7 de 10: lindo e tenso à noite, mas com menos parkour e um vilão fraco. Para mim, só em promoção.</span>
                 <small class="car-data">19 de dez. de 2026</small>
@@ -152,9 +152,9 @@
           </div>
           <div class="car-slide" role="group" aria-roledescription="slide" aria-label="3 de 7">
             <a class="car-link" href="lancamentos/lancamentos-de-dezembro-de-2026-rayman-e-monster-hunter">
-              <span class="car-thumb"><img src="https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-640.webp" srcset="https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-480.webp 480w, https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-640.webp 640w, https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-960.webp 960w, https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-1280.webp 1280w" sizes="(max-width: 700px) calc(100vw - 32px), 700px" alt="Rayman correndo à esquerda, um guerreiro alado com lança sobre a muralha de um castelo em chamas, uma personagem e sua montaria diante de um arco de pedra, Bruno Bem com a mão no queixo à direita e o texto &quot;10 jogos pra dezembro, o Rayman voltou!&quot;" width="640" height="360" fetchpriority="low"></span>
+              <span class="car-thumb"><img src="https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-640.webp" srcset="https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-480.webp 480w, https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-640.webp 640w, https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-960.webp 960w, https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-1280.webp 1280w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1099px) calc(100vw - 48px), min(58vw, 1040px)" alt="Rayman correndo à esquerda, um guerreiro alado com lança sobre a muralha de um castelo em chamas, uma personagem e sua montaria diante de um arco de pedra, Bruno Bem com a mão no queixo à direita e o texto &quot;10 jogos pra dezembro, o Rayman voltou!&quot;" width="640" height="360" fetchpriority="low"></span>
               <span class="car-texto">
-                <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /> <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" /> <path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" /> <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" /></svg> Lançamento</span>
+                <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M21.500 2.500c-5 0-9.200 2-12 6.200L7.300 12a1 1 0 0 0 .100 1.300l3.300 3.300a1 1 0 0 0 1.300.100l3.300-2.200c4.200-2.800 6.200-7 6.200-12ZM15.600 6.500a1.900 1.900 0 1 0 0 3.800 1.900 1.900 0 0 0 0-3.800Z"/><path d="M8 8.300 4.700 8.700c-.600.100-1.200.400-1.500 1L1.900 12c-.200.400.100.900.500.900l3.300.400Z"/><path d="m15.700 16-.400 3.300c-.100.600-.400 1.200-1 1.500L12 22.100c-.400.200-.900-.100-.900-.500l-.400-3.300Z"/><path d="M6.200 14.800c-1.500.300-2.700 1.500-3.100 3L2.400 21c-.100.400.200.700.600.600l3.200-.700c1.500-.400 2.700-1.600 3-3.100Z"/></svg> Lançamento</span>
                 <b class="car-titulo">Lançamentos de dezembro de 2026: Rayman e Monster Hunter</b>
                 <span class="car-resumo">Rayman Legends Retold, Monster Hunter Wilds no Switch 2, Path of Exile 2 de graça e mais 7 jogos de dezembro. Para mim, o Rayman vale mais: leva dois jogos.</span>
                 <small class="car-data">30 de nov. de 2026</small>
@@ -164,9 +164,9 @@
           </div>
           <div class="car-slide" role="group" aria-roledescription="slide" aria-label="4 de 7">
             <a class="car-link" href="opiniao/the-witcher-4-nao-e-gta-6-e-isso-nao-o-torna-ruim">
-              <span class="car-thumb"><img src="https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-640.webp" srcset="https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-480.webp 480w, https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-640.webp 640w, https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-960.webp 960w, https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-1280.webp 1280w" sizes="(max-width: 700px) calc(100vw - 32px), 700px" alt="À esquerda, o rosto de Ciri com o logo The Witcher IV; no centro, Bruno Bem de camiseta preta com cara de surpresa; à direita, o logo grande de Grand Theft Auto VI, sobre uma cidade ao anoitecer. Texto na arte: &quot;OUTRO TAMANHO&quot;." width="640" height="360" fetchpriority="low"></span>
+              <span class="car-thumb"><img src="https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-640.webp" srcset="https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-480.webp 480w, https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-640.webp 640w, https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-960.webp 960w, https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-1280.webp 1280w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1099px) calc(100vw - 48px), min(58vw, 1040px)" alt="À esquerda, o rosto de Ciri com o logo The Witcher IV; no centro, Bruno Bem de camiseta preta com cara de surpresa; à direita, o logo grande de Grand Theft Auto VI, sobre uma cidade ao anoitecer. Texto na arte: &quot;OUTRO TAMANHO&quot;." width="640" height="360" fetchpriority="low"></span>
               <span class="car-texto">
-                <span class="tag"><svg class="ico ico-cheio" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5h8v7c0 4-2.500 6.500-6.500 7.500L3.500 17c2.500-.800 3.800-2.300 4-4H3Z" /> <path d="M13 5h8v7c0 4-2.500 6.500-6.500 7.500L13.500 17c2.500-.800 3.800-2.300 4-4H13Z" /></svg> Opinião</span>
+                <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.500 5.500A1.500 1.500 0 0 1 5 4h4.500A1.500 1.500 0 0 1 11 5.500V12c0 4-2.300 6.700-6.100 7.800a1 1 0 0 1-1.200-.600l-.500-1.400a1 1 0 0 1 .500-1.200c1.700-.800 2.700-1.800 3.100-3.100H5A1.500 1.500 0 0 1 3.500 12Z"/><path d="M13 5.500A1.500 1.500 0 0 1 14.500 4H19a1.500 1.500 0 0 1 1.500 1.500V12c0 4-2.300 6.700-6.100 7.800a1 1 0 0 1-1.200-.600l-.500-1.400a1 1 0 0 1 .500-1.200c1.700-.800 2.700-1.800 3.100-3.100h-1.800A1.500 1.500 0 0 1 13 12Z"/></svg> Opinião</span>
                 <b class="car-titulo">The Witcher 4 não é GTA 6, e isso não o torna ruim</b>
                 <span class="car-resumo">O GTA 6 chegou em quem nem joga videogame. Acredito no salto do The Witcher 4, mas RPG pede mais de quem joga, e a porta dele é mais estreita.</span>
                 <small class="car-data">14 de dez. de 2026</small>
@@ -175,22 +175,22 @@
             </a>
           </div>
           <div class="car-slide" role="group" aria-roledescription="slide" aria-label="5 de 7">
-            <a class="car-link" href="noticias/cs2-ia-syte-80m-vence-bots-elite-e-preocupa">
-              <span class="car-thumb"><img src="https://img.brubaogg.com.br/m/vphopwd3cqa/card-64127fd3-640.webp" srcset="https://img.brubaogg.com.br/m/vphopwd3cqa/card-64127fd3-480.webp 480w, https://img.brubaogg.com.br/m/vphopwd3cqa/card-64127fd3-640.webp 640w, https://img.brubaogg.com.br/m/vphopwd3cqa/card-64127fd3-800.webp 800w, https://img.brubaogg.com.br/m/vphopwd3cqa/card-64127fd3-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 32px), 700px" alt="Cinco personagens de Counter-Strike 2 posando numa rua molhada em frente a um trem, com uma mulher de bandana vermelha no centro. Logo Counter-Strike 2 no meio, selo BGG no canto superior esquerdo. Texto na arte: &quot;NINGUÉM PERCEBE?&quot; e &quot;BRUBAOGG&quot;." width="640" height="360" fetchpriority="low"></span>
+            <a class="car-link" href="noticias/big-walk-por-que-o-criador-pediu-para-cancelar-o-game-pass">
+              <span class="car-thumb"><img src="https://img.brubaogg.com.br/m/vpmfyduax0c/card-0fc7a238-640.webp" srcset="https://img.brubaogg.com.br/m/vpmfyduax0c/card-0fc7a238-480.webp 480w, https://img.brubaogg.com.br/m/vpmfyduax0c/card-0fc7a238-640.webp 640w, https://img.brubaogg.com.br/m/vpmfyduax0c/card-0fc7a238-800.webp 800w, https://img.brubaogg.com.br/m/vpmfyduax0c/card-0fc7a238-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1099px) calc(100vw - 48px), min(58vw, 1040px)" alt="Cinco capas verticais de jogos do Game Pass lado a lado (um carro amarelo de corrida, uma caveira com árvore e flores, um soldado encapuzado, Indiana Jones de chapéu e um Zeus de barba branca com olhos brilhantes), com o logo do Xbox Game Pass no centro. Texto na arte: &quot;CRIADOR BOICOTA&quot; e &quot;BRUBAOGG&quot;, com o logo BGG." width="640" height="360" fetchpriority="low"></span>
               <span class="car-texto">
-                <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18h-5" /> <path d="M18 14h-8" /> <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2" /> <rect width="8" height="4" x="10" y="6" rx="1" /></svg> Notícia</span>
-                <b class="car-titulo">CS2: IA Syte-80M vence bots Elite e preocupa</b>
-                <span class="car-resumo">Uma IA chamada Syte-80M ganha dos bots Elite do CS2. Para mim o susto faz sentido, mas não achei nenhum caso de uso em partida de verdade.</span>
-                <small class="car-data">20 de dez. de 2026</small>
+                <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M5.500 2.500h10A2.500 2.500 0 0 1 18 5v14a2.500 2.500 0 0 1-2.500 2.500h-10A2.500 2.500 0 0 1 3 19V5a2.500 2.500 0 0 1 2.500-2.500ZM6.500 6v4.500h8V6ZM6.500 13v2h8v-2ZM6.500 16.800v2h5v-2Z"/><path d="M19.300 9h.700a1.500 1.500 0 0 1 1.500 1.500V19a2.500 2.500 0 0 1-2.200 2.500Z"/></svg> Notícia</span>
+                <b class="car-titulo">Big Walk: por que o criador pediu para cancelar o Game Pass</b>
+                <span class="car-resumo">O cofundador de Big Walk pediu boicote ao Xbox no The Game Awards. Explico a acusação à Microsoft. Para mim, premiação de jogos não é lugar disso.</span>
+                <small class="car-data">21 de dez. de 2026</small>
                 <span class="car-cta">Ler a matéria &rarr;</span>
               </span>
             </a>
           </div>
           <div class="car-slide" role="group" aria-roledescription="slide" aria-label="6 de 7">
             <a class="car-link" href="reviews/humanitz-vale-a-pena-joguei-40-horas-no-modo-errado">
-              <span class="car-thumb"><img src="https://img.brubaogg.com.br/m/8864km8zxfe/thumb-93a5da16-640.webp" srcset="https://img.brubaogg.com.br/m/8864km8zxfe/thumb-93a5da16-480.webp 480w, https://img.brubaogg.com.br/m/8864km8zxfe/thumb-93a5da16-640.webp 640w, https://img.brubaogg.com.br/m/8864km8zxfe/thumb-93a5da16-960.webp 960w, https://img.brubaogg.com.br/m/8864km8zxfe/thumb-93a5da16-1280.webp 1280w" sizes="(max-width: 700px) calc(100vw - 32px), 700px" alt="Montagem horizontal da review de HumanitZ: Bruno de camiseta preta à direita, olhando de lado, desconfiado; à esquerda, uma zumbi de olhos brancos e um sobrevivente de gorro com o rosto ferido, com um acampamento e um lago ao fundo; textos &quot;HUMANITZ&quot; e &quot;BGG&quot;" width="640" height="360" fetchpriority="low"></span>
+              <span class="car-thumb"><img src="https://img.brubaogg.com.br/m/8864km8zxfe/thumb-93a5da16-640.webp" srcset="https://img.brubaogg.com.br/m/8864km8zxfe/thumb-93a5da16-480.webp 480w, https://img.brubaogg.com.br/m/8864km8zxfe/thumb-93a5da16-640.webp 640w, https://img.brubaogg.com.br/m/8864km8zxfe/thumb-93a5da16-960.webp 960w, https://img.brubaogg.com.br/m/8864km8zxfe/thumb-93a5da16-1280.webp 1280w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1099px) calc(100vw - 48px), min(58vw, 1040px)" alt="Montagem horizontal da review de HumanitZ: Bruno de camiseta preta à direita, olhando de lado, desconfiado; à esquerda, uma zumbi de olhos brancos e um sobrevivente de gorro com o rosto ferido, com um acampamento e um lago ao fundo; textos &quot;HUMANITZ&quot; e &quot;BGG&quot;" width="640" height="360" fetchpriority="low"></span>
               <span class="car-texto">
-                <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg> Review</span>
+                <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-width="2.200" stroke-linejoin="round" d="m12 3.600 2.500 5.200 5.700.800-4.100 4 1 5.700-5.100-2.700-5.100 2.700 1-5.700-4.100-4 5.700-.800Z"/></svg> Review</span>
                 <b class="car-titulo">HumanitZ vale a pena? Joguei 40 horas no modo errado</b>
                 <span class="car-resumo">Dou 6 de 10: o loot e a evolução são bem feitos, mas a câmera de cima, os errinhos no combate e a falta de novidade pesam. Com amigos, diverte bem mais.</span>
                 <small class="car-data">14 de dez. de 2026</small>
@@ -200,9 +200,9 @@
           </div>
           <div class="car-slide" role="group" aria-roledescription="slide" aria-label="7 de 7">
             <a class="car-link" href="lancamentos/lancamentos-indie-de-dezembro-de-2026-15-jogos">
-              <span class="car-thumb"><img src="https://img.brubaogg.com.br/m/achajjeqgpk/thumb-ccb2d5f0-640.webp" srcset="https://img.brubaogg.com.br/m/achajjeqgpk/thumb-ccb2d5f0-480.webp 480w, https://img.brubaogg.com.br/m/achajjeqgpk/thumb-ccb2d5f0-640.webp 640w, https://img.brubaogg.com.br/m/achajjeqgpk/thumb-ccb2d5f0-960.webp 960w, https://img.brubaogg.com.br/m/achajjeqgpk/thumb-ccb2d5f0-1280.webp 1280w" sizes="(max-width: 700px) calc(100vw - 32px), 700px" alt="Bruno de capacete amarelo, sorrindo com uma marreta no ombro, numa avenida com prédios, um dragão preto, miniaturas de RPG, dados e uma personagem sentada no chão; o texto diz &quot;JOGOS INDIES QUE LANÇAM EM DEZEMBRO&quot; e há o selo BGG no canto." width="640" height="360" fetchpriority="low"></span>
+              <span class="car-thumb"><img src="https://img.brubaogg.com.br/m/achajjeqgpk/thumb-ccb2d5f0-640.webp" srcset="https://img.brubaogg.com.br/m/achajjeqgpk/thumb-ccb2d5f0-480.webp 480w, https://img.brubaogg.com.br/m/achajjeqgpk/thumb-ccb2d5f0-640.webp 640w, https://img.brubaogg.com.br/m/achajjeqgpk/thumb-ccb2d5f0-960.webp 960w, https://img.brubaogg.com.br/m/achajjeqgpk/thumb-ccb2d5f0-1280.webp 1280w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1099px) calc(100vw - 48px), min(58vw, 1040px)" alt="Bruno de capacete amarelo, sorrindo com uma marreta no ombro, numa avenida com prédios, um dragão preto, miniaturas de RPG, dados e uma personagem sentada no chão; o texto diz &quot;JOGOS INDIES QUE LANÇAM EM DEZEMBRO&quot; e há o selo BGG no canto." width="640" height="360" fetchpriority="low"></span>
               <span class="car-texto">
-                <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /> <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" /> <path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" /> <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" /></svg> Lançamento</span>
+                <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M21.500 2.500c-5 0-9.200 2-12 6.200L7.300 12a1 1 0 0 0 .100 1.300l3.300 3.300a1 1 0 0 0 1.300.100l3.300-2.200c4.200-2.800 6.200-7 6.200-12ZM15.600 6.500a1.900 1.900 0 1 0 0 3.800 1.900 1.900 0 0 0 0-3.800Z"/><path d="M8 8.300 4.700 8.700c-.600.100-1.200.400-1.500 1L1.900 12c-.200.400.100.900.500.900l3.300.400Z"/><path d="m15.700 16-.400 3.300c-.100.600-.400 1.200-1 1.500L12 22.100c-.400.200-.900-.100-.900-.500l-.400-3.300Z"/><path d="M6.200 14.800c-1.500.300-2.700 1.500-3.100 3L2.400 21c-.100.400.200.700.600.600l3.200-.700c1.500-.400 2.700-1.600 3-3.100Z"/></svg> Lançamento</span>
                 <b class="car-titulo">Lançamentos indie de dezembro de 2026: 15 jogos</b>
                 <span class="car-resumo">15 jogos indie com português que saem em dezembro de 2026, de Clear the Snow ao brasileiro Blood of Rome, com a data da Steam e o link de cada um.</span>
                 <small class="car-data">28 de nov. de 2026</small>
@@ -228,52 +228,50 @@
       <h1 class="sr-only">BRUBAOGG: notícias, reviews, lançamentos e opinião sobre games</h1>
       <!--cobertura:fim-->
 
-      <!--contagem:inicio-->
 
-      <!--contagem:fim-->
 
       <!--feed:inicio-->
       <section class="feed-sec">
         <div class="feed-head">
-          <h2 class="section-title"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18h-5" /> <path d="M18 14h-8" /> <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2" /> <rect width="8" height="4" x="10" y="6" rx="1" /></svg> Últimas notícias</h2>
+          <h2 class="section-title"><span class="sec-ficha"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M5.500 2.500h10A2.500 2.500 0 0 1 18 5v14a2.500 2.500 0 0 1-2.500 2.500h-10A2.500 2.500 0 0 1 3 19V5a2.500 2.500 0 0 1 2.500-2.500ZM6.500 6v4.500h8V6ZM6.500 13v2h8v-2ZM6.500 16.800v2h5v-2Z"/><path d="M19.300 9h.700a1.500 1.500 0 0 1 1.500 1.500V19a2.500 2.500 0 0 1-2.200 2.500Z"/></svg></span>Últimas notícias</h2>
           <a class="feed-all" href="noticias" aria-label="Ver todas: Últimas notícias">Ver todas &rarr;</a>
         </div>
         <div class="bloco-grade bloco-invertido">
-          <a class="news-card grande" href="noticias/cd-projekt-aberta-a-comprar-franquias-e-a-lista-dos-fas">
-            <span class="thumb"><img src="https://img.brubaogg.com.br/m/dfml9eg3gwg/card-c0c2806d-640.webp" srcset="https://img.brubaogg.com.br/m/dfml9eg3gwg/card-c0c2806d-480.webp 480w, https://img.brubaogg.com.br/m/dfml9eg3gwg/card-c0c2806d-640.webp 640w, https://img.brubaogg.com.br/m/dfml9eg3gwg/card-c0c2806d-800.webp 800w, https://img.brubaogg.com.br/m/dfml9eg3gwg/card-c0c2806d-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 32px), 660px" alt="Colagem de ilustrações em estilo de quadrinho com os personagens de Cyberpunk 2077, entre eles V de cabelo rosa e Judy, e Geralt de The Witcher de espada em punho, com monstros embaixo. Logo vermelho da CD Projekt à direita e selo BGG no canto. Texto na arte: &quot;QUAL ELA LEVA?&quot; e &quot;BRUBAOGG&quot;." loading="lazy"></span>
+          <a class="news-card grande" href="noticias/cyberpunk-night-city-stories-tera-episodio-do-johnny">
+            <span class="thumb"><img src="https://img.brubaogg.com.br/m/5ujtwczyyo4/card-ec587e30-640.webp" srcset="https://img.brubaogg.com.br/m/5ujtwczyyo4/card-ec587e30-480.webp 480w, https://img.brubaogg.com.br/m/5ujtwczyyo4/card-ec587e30-640.webp 640w, https://img.brubaogg.com.br/m/5ujtwczyyo4/card-ec587e30-800.webp 800w, https://img.brubaogg.com.br/m/5ujtwczyyo4/card-ec587e30-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1099px) calc(100vw - 48px), min(58vw, 1040px)" alt="Rosto do Johnny Silverhand visto de baixo, em close, com óculos aviador, bigode e cabelo preto, entre prédios de Night City, ao lado do emblema vermelho da SAMURAI. Texto na arte: &quot;VIROU ANIME&quot; e &quot;BRUBAOGG&quot;, com o logo BGG." loading="lazy"></span>
             <span class="news-body">
-              <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18h-5" /> <path d="M18 14h-8" /> <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2" /> <rect width="8" height="4" x="10" y="6" rx="1" /></svg> Notícia</span>
-              <b class="news-title">CD Projekt: aberta a comprar franquias, e a lista dos fãs</b>
-              <span class="news-excerpt">A CD Projekt diz que avalia comprar franquias que já existem, e os fãs já sugeriram quais. Para mim, a melhor seria uma do Senhor dos Anéis.</span>
-              <small class="news-date">20 de dez. de 2026</small>
+              <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M5.500 2.500h10A2.500 2.500 0 0 1 18 5v14a2.500 2.500 0 0 1-2.500 2.500h-10A2.500 2.500 0 0 1 3 19V5a2.500 2.500 0 0 1 2.500-2.500ZM6.500 6v4.500h8V6ZM6.500 13v2h8v-2ZM6.500 16.800v2h5v-2Z"/><path d="M19.300 9h.700a1.500 1.500 0 0 1 1.500 1.500V19a2.500 2.500 0 0 1-2.200 2.500Z"/></svg> Notícia</span>
+              <b class="news-title">Cyberpunk: Night City Stories terá episódio do Johnny</b>
+              <span class="news-excerpt">A antologia animada da Netflix sai em 2027, e um dos 8 episódios é a turnê do Johnny Silverhand, com Keanu Reeves. Estou animado.</span>
+              <small class="news-date">22 de dez. de 2026</small>
             </span>
           </a>
           <div class="bloco-lista">
-          <a class="news-card" href="noticias/cs2-ia-syte-80m-vence-bots-elite-e-preocupa">
-            <span class="thumb vert"><img src="https://img.brubaogg.com.br/m/vphopwd3cqa/thumb-f541d113-480.webp" srcset="https://img.brubaogg.com.br/m/vphopwd3cqa/thumb-f541d113-480.webp 480w, https://img.brubaogg.com.br/m/vphopwd3cqa/thumb-f541d113-640.webp 640w, https://img.brubaogg.com.br/m/vphopwd3cqa/thumb-f541d113-960.webp 960w, https://img.brubaogg.com.br/m/vphopwd3cqa/thumb-f541d113-1080.webp 1080w" sizes="150px" alt="Versão vertical da mesma arte: a mulher de bandana vermelha em primeiro plano e um personagem de arma colorida atrás, com o trem ao fundo. Logo Counter-Strike 2, selo BGG e o texto &quot;NINGUÉM PERCEBE?&quot; e &quot;BRUBAOGG&quot;." loading="lazy"></span>
+          <a class="news-card" href="noticias/big-walk-por-que-o-criador-pediu-para-cancelar-o-game-pass">
+            <span class="thumb vert" style="--capa:url('https://img.brubaogg.com.br/m/vpmfyduax0c/thumb-de909a0d-480.webp')"><img src="https://img.brubaogg.com.br/m/vpmfyduax0c/thumb-de909a0d-480.webp" srcset="https://img.brubaogg.com.br/m/vpmfyduax0c/thumb-de909a0d-480.webp 480w, https://img.brubaogg.com.br/m/vpmfyduax0c/thumb-de909a0d-640.webp 640w, https://img.brubaogg.com.br/m/vpmfyduax0c/thumb-de909a0d-960.webp 960w, https://img.brubaogg.com.br/m/vpmfyduax0c/thumb-de909a0d-1080.webp 1080w" sizes="150px" alt="Versão vertical da mesma arte: Indiana Jones de chapéu à esquerda e Zeus de barba branca e olhos brilhantes à direita, com o logo do Xbox Game Pass embaixo. Texto na arte: &quot;CRIADOR BOICOTA&quot; e &quot;BRUBAOGG&quot;, com o logo BGG." loading="lazy"></span>
             <span class="news-body">
-              <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18h-5" /> <path d="M18 14h-8" /> <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2" /> <rect width="8" height="4" x="10" y="6" rx="1" /></svg> Notícia</span>
-              <b class="news-title">CS2: IA Syte-80M vence bots Elite e preocupa</b>
-              <span class="news-excerpt">Uma IA chamada Syte-80M ganha dos bots Elite do CS2. Para mim o susto faz sentido, mas não achei nenhum caso de uso em partida de verdade.</span>
-              <small class="news-date">20 de dez. de 2026</small>
+              <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M5.500 2.500h10A2.500 2.500 0 0 1 18 5v14a2.500 2.500 0 0 1-2.500 2.500h-10A2.500 2.500 0 0 1 3 19V5a2.500 2.500 0 0 1 2.500-2.500ZM6.500 6v4.500h8V6ZM6.500 13v2h8v-2ZM6.500 16.800v2h5v-2Z"/><path d="M19.300 9h.700a1.500 1.500 0 0 1 1.500 1.500V19a2.500 2.500 0 0 1-2.200 2.500Z"/></svg> Notícia</span>
+              <b class="news-title">Big Walk: por que o criador pediu para cancelar o Game Pass</b>
+              <span class="news-excerpt">O cofundador de Big Walk pediu boicote ao Xbox no The Game Awards. Explico a acusação à Microsoft. Para mim, premiação de jogos não é lugar disso.</span>
+              <small class="news-date">21 de dez. de 2026</small>
             </span>
           </a>
-          <a class="news-card" href="noticias/resident-evil-requiem-quem-e-canino-o-sosia-do-leon">
-            <span class="thumb vert"><img src="https://img.brubaogg.com.br/m/anq7tepn-l8/thumb-017b6a7c-480.webp" srcset="https://img.brubaogg.com.br/m/anq7tepn-l8/thumb-017b6a7c-480.webp 480w, https://img.brubaogg.com.br/m/anq7tepn-l8/thumb-017b6a7c-640.webp 640w, https://img.brubaogg.com.br/m/anq7tepn-l8/thumb-017b6a7c-960.webp 960w, https://img.brubaogg.com.br/m/anq7tepn-l8/thumb-017b6a7c-1080.webp 1080w" sizes="150px" alt="Versão vertical com o rosto do Canino em close, cabelo castanho e barba rala, sobre fundo marrom, e o selo BGG. Texto na arte: &quot;RESIDENT EVIL&quot;, &quot;QUEM É O NOVATO?&quot; e &quot;BRUBAOGG&quot;." loading="lazy"></span>
+          <a class="news-card" href="noticias/armored-core-prisoner-s-vigil-o-co-op-me-preocupa">
+            <span class="thumb vert" style="--capa:url('https://img.brubaogg.com.br/m/xorkuml-lso/thumb-7b8d63f8-480.webp')"><img src="https://img.brubaogg.com.br/m/xorkuml-lso/thumb-7b8d63f8-480.webp" srcset="https://img.brubaogg.com.br/m/xorkuml-lso/thumb-7b8d63f8-480.webp 480w, https://img.brubaogg.com.br/m/xorkuml-lso/thumb-7b8d63f8-640.webp 640w, https://img.brubaogg.com.br/m/xorkuml-lso/thumb-7b8d63f8-960.webp 960w, https://img.brubaogg.com.br/m/xorkuml-lso/thumb-7b8d63f8-1080.webp 1080w" sizes="150px" alt="Versão vertical da mesma cena: um robô escuro em primeiro plano à direita e a estrutura industrial enevoada ao fundo. Selo BGG, logo Armored Core Prisoner's Vigil e o texto &quot;JOGAR SOZINHO?&quot; e &quot;BRUBAOGG&quot;." loading="lazy"></span>
             <span class="news-body">
-              <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M15 18h-5" /> <path d="M18 14h-8" /> <path d="M4 22h16a2 2 0 0 0 2-2V4a2 2 0 0 0-2-2H8a2 2 0 0 0-2 2v16a2 2 0 0 1-4 0v-9a2 2 0 0 1 2-2h2" /> <rect width="8" height="4" x="10" y="6" rx="1" /></svg> Notícia</span>
-              <b class="news-title">Resident Evil Requiem: quem é Canino, o sósia do Leon</b>
-              <span class="news-excerpt">O herói da DLC Ecos de Spencer é um novato do time do Chris, e não o Leon. Eu me confundi no trailer, mas a primeira impressão foi boa.</span>
-              <small class="news-date">18 de dez. de 2026</small>
+              <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M5.500 2.500h10A2.500 2.500 0 0 1 18 5v14a2.500 2.500 0 0 1-2.500 2.500h-10A2.500 2.500 0 0 1 3 19V5a2.500 2.500 0 0 1 2.500-2.500ZM6.500 6v4.500h8V6ZM6.500 13v2h8v-2ZM6.500 16.800v2h5v-2Z"/><path d="M19.300 9h.700a1.500 1.500 0 0 1 1.500 1.500V19a2.500 2.500 0 0 1-2.200 2.500Z"/></svg> Notícia</span>
+              <b class="news-title">Armored Core Prisoner's Vigil: o co-op me preocupa</b>
+              <span class="news-excerpt">O novo Armored Core tem cooperativo e crossplay, e isso me preocupa. Mas há campanha single player, e o co-op é para duas pessoas. O jogo sai em 2027.</span>
+              <small class="news-date">21 de dez. de 2026</small>
             </span>
           </a>
-          <a class="news-card" href="gta6-novidades/gta-6-e-jogo-do-ano-e-a-rockstar-defende-o-single-player">
-            <span class="thumb vert"><img src="https://img.brubaogg.com.br/m/leiirjdwetq/thumb-45bbbab6-480.webp" srcset="https://img.brubaogg.com.br/m/leiirjdwetq/thumb-45bbbab6-480.webp 480w, https://img.brubaogg.com.br/m/leiirjdwetq/thumb-45bbbab6-640.webp 640w, https://img.brubaogg.com.br/m/leiirjdwetq/thumb-45bbbab6-960.webp 960w, https://img.brubaogg.com.br/m/leiirjdwetq/thumb-45bbbab6-1080.webp 1080w" sizes="150px" alt="Versão vertical com o mesmo personagem do GTA 6, de óculos e jaqueta de couro, espantado dentro do carro, com o logo de Grand Theft Auto VI e o selo BGG. Texto na arte: &quot;DÊ TEMPO AO JOGO&quot; e &quot;BRUBAOGG&quot;." loading="lazy"></span>
+          <a class="news-card" href="noticias/ghost-of-tsushima-anime-tem-trailer-e-estreia-em-2028">
+            <span class="thumb vert" style="--capa:url('https://img.brubaogg.com.br/m/llcl_sibx80/thumb-51afca50-480.webp')"><img src="https://img.brubaogg.com.br/m/llcl_sibx80/thumb-51afca50-480.webp" srcset="https://img.brubaogg.com.br/m/llcl_sibx80/thumb-51afca50-480.webp 480w, https://img.brubaogg.com.br/m/llcl_sibx80/thumb-51afca50-640.webp 640w, https://img.brubaogg.com.br/m/llcl_sibx80/thumb-51afca50-960.webp 960w, https://img.brubaogg.com.br/m/llcl_sibx80/thumb-51afca50-1080.webp 1080w" sizes="150px" alt="Versão vertical da mesma ilustração: o samurai de costas na praia, os macacos de rosto vermelho em volta e o morro com o torii ao fundo. Logo da Crunchyroll, selo BGG e o texto &quot;VIROU ANIME&quot; e &quot;BRUBAOGG&quot;." loading="lazy"></span>
             <span class="news-body">
-              <span class="tag"><svg class="ico ico-cheio" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 8.6Q6.0 2.2 1.8 12.5Q6.58 7.63 12 8.6ZM12.00 8.60Q18.00 2.20 22.20 12.50Q17.42 7.63 12.00 8.60ZM12 8.6Q6.8 2.4 4.2 3.2Q7.64 4.68 12 8.6ZM12.00 8.60Q17.20 2.40 19.80 3.20Q16.36 4.68 12.00 8.60ZM12 8.6Q9.0 3.8 9.5 1.6Q10.14 4.64 12 8.6ZM12.00 8.60Q15.00 3.80 14.50 1.60Q13.86 4.64 12.00 8.60ZM12 8.6Q6.8 7.6 4.6 15.0Q7.78 10.33 12 8.6ZM12.00 8.60Q17.20 7.60 19.40 15.00Q16.22 10.33 12.00 8.60ZM11.0 9.8C12.6 13 12.9 18 11.4 22.6L13.0 22.6C14.4 18 14.0 13 12.9 9.8ZM10.3 9.799999999999999a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0-2.2 0ZM12.6 10.2a1.1 1.1 0 1 0 2.2 0a1.1 1.1 0 1 0-2.2 0Z"/></svg> GTA 6</span>
-              <b class="news-title">GTA 6 é Jogo do Ano, e a Rockstar defende o single player</b>
-              <span class="news-excerpt">No The Game Awards, Rob Nelson pediu tempo e recursos para os times. Para mim, é o oposto de quem diz que jogo grande não se paga.</span>
-              <small class="news-date">18 de dez. de 2026</small>
+              <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M5.500 2.500h10A2.500 2.500 0 0 1 18 5v14a2.500 2.500 0 0 1-2.500 2.500h-10A2.500 2.500 0 0 1 3 19V5a2.500 2.500 0 0 1 2.500-2.500ZM6.500 6v4.500h8V6ZM6.500 13v2h8v-2ZM6.500 16.800v2h5v-2Z"/><path d="M19.300 9h.700a1.500 1.500 0 0 1 1.500 1.500V19a2.500 2.500 0 0 1-2.200 2.500Z"/></svg> Notícia</span>
+              <b class="news-title">Ghost of Tsushima: anime tem trailer e estreia em 2028</b>
+              <span class="news-excerpt">O anime de Ghost of Tsushima ganhou o primeiro trailer, será exclusivo da Crunchyroll e estreia em 2028. Ele adapta o modo Legends, não a história do Jin.</span>
+              <small class="news-date">21 de dez. de 2026</small>
             </span>
           </a>
           </div>
@@ -282,14 +280,14 @@
       <div class="ads" data-ads="apos-noticias" aria-hidden="true" hidden>ADS</div>
       <section class="feed-sec">
         <div class="feed-head">
-          <h2 class="section-title"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg> Últimos reviews</h2>
+          <h2 class="section-title"><span class="sec-ficha"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-width="2.200" stroke-linejoin="round" d="m12 3.600 2.500 5.200 5.700.800-4.100 4 1 5.700-5.100-2.700-5.100 2.700 1-5.700-4.100-4 5.700-.800Z"/></svg></span>Últimos reviews</h2>
           <a class="feed-all" href="reviews" aria-label="Ver todas: Últimos reviews">Ver todas &rarr;</a>
         </div>
         <div class="bloco-grade">
           <a class="news-card grande" href="reviews/dying-light-the-beast-vale-a-pena-so-o-carro-nao-basta">
-            <span class="thumb"><img src="https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-640.webp" srcset="https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-480.webp 480w, https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-640.webp 640w, https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-800.webp 800w, https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 32px), 660px" alt="Bruno de camiseta preta, olhando de lado, desconfiado; à esquerda, Kyle Crane com um facão e, atrás, uma picape verde num campo de capim alto; logo &quot;Dying Light The Beast&quot; e o selo BGG" loading="lazy"></span>
+            <span class="thumb"><img src="https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-640.webp" srcset="https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-480.webp 480w, https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-640.webp 640w, https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-800.webp 800w, https://img.brubaogg.com.br/m/bsmrdk26lb4/card-a1ebe9b4-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1099px) calc(100vw - 48px), min(58vw, 1040px)" alt="Bruno de camiseta preta, olhando de lado, desconfiado; à esquerda, Kyle Crane com um facão e, atrás, uma picape verde num campo de capim alto; logo &quot;Dying Light The Beast&quot; e o selo BGG" loading="lazy"></span>
             <span class="news-body">
-              <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg> Review</span>
+              <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-width="2.200" stroke-linejoin="round" d="m12 3.600 2.500 5.200 5.700.800-4.100 4 1 5.700-5.100-2.700-5.100 2.700 1-5.700-4.100-4 5.700-.800Z"/></svg> Review</span>
               <b class="news-title">Dying Light: The Beast vale a pena? Só o carro não basta</b>
               <span class="news-excerpt">Zerei em cerca de 20 horas no PC e dou 7 de 10: lindo e tenso à noite, mas com menos parkour e um vilão fraco. Para mim, só em promoção.</span>
               <small class="news-date">19 de dez. de 2026</small>
@@ -297,27 +295,27 @@
           </a>
           <div class="bloco-lista">
           <a class="news-card" href="reviews/humanitz-vale-a-pena-joguei-40-horas-no-modo-errado">
-            <span class="thumb vert"><img src="https://img.brubaogg.com.br/m/8864km8zxfe/card-69b0c07e-480.webp" srcset="https://img.brubaogg.com.br/m/8864km8zxfe/card-69b0c07e-480.webp 480w, https://img.brubaogg.com.br/m/8864km8zxfe/card-69b0c07e-640.webp 640w, https://img.brubaogg.com.br/m/8864km8zxfe/card-69b0c07e-800.webp 800w, https://img.brubaogg.com.br/m/8864km8zxfe/card-69b0c07e-1080.webp 1080w" sizes="150px" alt="Montagem vertical da review de HumanitZ: Bruno de camiseta preta olhando de lado, desconfiado, entre um sobrevivente de gorro com o rosto ferido e uma zumbi de olhos brancos, com um lago e uma torre de energia ao fundo; textos &quot;HUMANITZ&quot; e &quot;BGG&quot;" loading="lazy"></span>
+            <span class="thumb vert" style="--capa:url('https://img.brubaogg.com.br/m/8864km8zxfe/card-69b0c07e-480.webp')"><img src="https://img.brubaogg.com.br/m/8864km8zxfe/card-69b0c07e-480.webp" srcset="https://img.brubaogg.com.br/m/8864km8zxfe/card-69b0c07e-480.webp 480w, https://img.brubaogg.com.br/m/8864km8zxfe/card-69b0c07e-640.webp 640w, https://img.brubaogg.com.br/m/8864km8zxfe/card-69b0c07e-800.webp 800w, https://img.brubaogg.com.br/m/8864km8zxfe/card-69b0c07e-1080.webp 1080w" sizes="150px" alt="Montagem vertical da review de HumanitZ: Bruno de camiseta preta olhando de lado, desconfiado, entre um sobrevivente de gorro com o rosto ferido e uma zumbi de olhos brancos, com um lago e uma torre de energia ao fundo; textos &quot;HUMANITZ&quot; e &quot;BGG&quot;" loading="lazy"></span>
             <span class="news-body">
-              <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg> Review</span>
+              <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-width="2.200" stroke-linejoin="round" d="m12 3.600 2.500 5.200 5.700.800-4.100 4 1 5.700-5.100-2.700-5.100 2.700 1-5.700-4.100-4 5.700-.800Z"/></svg> Review</span>
               <b class="news-title">HumanitZ vale a pena? Joguei 40 horas no modo errado</b>
               <span class="news-excerpt">Dou 6 de 10: o loot e a evolução são bem feitos, mas a câmera de cima, os errinhos no combate e a falta de novidade pesam. Com amigos, diverte bem mais.</span>
               <small class="news-date">14 de dez. de 2026</small>
             </span>
           </a>
           <a class="news-card" href="reviews/serve-or-die-vale-a-pena-joguei-o-terror-de-lanchonete">
-            <span class="thumb vert"><img src="https://img.brubaogg.com.br/m/4pxz9uow2nk/card-4bf161fb-480.webp" srcset="https://img.brubaogg.com.br/m/4pxz9uow2nk/card-4bf161fb-480.webp 480w, https://img.brubaogg.com.br/m/4pxz9uow2nk/card-4bf161fb-640.webp 640w, https://img.brubaogg.com.br/m/4pxz9uow2nk/card-4bf161fb-800.webp 800w, https://img.brubaogg.com.br/m/4pxz9uow2nk/card-4bf161fb-1080.webp 1080w" sizes="150px" alt="Mascote de Serve Or Die, um sanduíche gigante de olhos arregalados e luvas brancas, em fundo escuro com textura de fita VHS; no alto, o texto &quot;JOGO MEME?&quot; e, embaixo, o logo vermelho escorrendo &quot;SERVE OR DIE&quot;; selo BGG no canto." loading="lazy"></span>
+            <span class="thumb vert" style="--capa:url('https://img.brubaogg.com.br/m/4pxz9uow2nk/card-4bf161fb-480.webp')"><img src="https://img.brubaogg.com.br/m/4pxz9uow2nk/card-4bf161fb-480.webp" srcset="https://img.brubaogg.com.br/m/4pxz9uow2nk/card-4bf161fb-480.webp 480w, https://img.brubaogg.com.br/m/4pxz9uow2nk/card-4bf161fb-640.webp 640w, https://img.brubaogg.com.br/m/4pxz9uow2nk/card-4bf161fb-800.webp 800w, https://img.brubaogg.com.br/m/4pxz9uow2nk/card-4bf161fb-1080.webp 1080w" sizes="150px" alt="Mascote de Serve Or Die, um sanduíche gigante de olhos arregalados e luvas brancas, em fundo escuro com textura de fita VHS; no alto, o texto &quot;JOGO MEME?&quot; e, embaixo, o logo vermelho escorrendo &quot;SERVE OR DIE&quot;; selo BGG no canto." loading="lazy"></span>
             <span class="news-body">
-              <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg> Review</span>
+              <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-width="2.200" stroke-linejoin="round" d="m12 3.600 2.500 5.200 5.700.800-4.100 4 1 5.700-5.100-2.700-5.100 2.700 1-5.700-4.100-4 5.700-.800Z"/></svg> Review</span>
               <b class="news-title">Serve Or Die vale a pena? Joguei o terror de lanchonete</b>
               <span class="news-excerpt">Zerei Serve Or Die e dou 7 de 10: terror curto de lanchonete com visual VHS e final bizarro, mas a história deixa pontas soltas. Vale mais na promoção.</span>
               <small class="news-date">03 de dez. de 2026</small>
             </span>
           </a>
           <a class="news-card" href="reviews/dying-light-2-joguei-ate-o-final-e-dou-nota-8">
-            <span class="thumb vert"><img src="https://img.brubaogg.com.br/m/69lz9amzn0o/card-cc060eda-480.webp" srcset="https://img.brubaogg.com.br/m/69lz9amzn0o/card-cc060eda-480.webp 480w, https://img.brubaogg.com.br/m/69lz9amzn0o/card-cc060eda-640.webp 640w, https://img.brubaogg.com.br/m/69lz9amzn0o/card-cc060eda-800.webp 800w, https://img.brubaogg.com.br/m/69lz9amzn0o/card-cc060eda-1080.webp 1080w" sizes="150px" alt="Bruno de braços cruzados, com roupa de peregrino, num terraço de Villedor ao pôr do sol, com uma besta na mesa; textos &quot;VALE A PENA EM 2026?&quot; e o logo &quot;Dying Light 2 Stay Human&quot; (arte vertical, repetida duas vezes)" loading="lazy"></span>
+            <span class="thumb vert" style="--capa:url('https://img.brubaogg.com.br/m/69lz9amzn0o/card-cc060eda-480.webp')"><img src="https://img.brubaogg.com.br/m/69lz9amzn0o/card-cc060eda-480.webp" srcset="https://img.brubaogg.com.br/m/69lz9amzn0o/card-cc060eda-480.webp 480w, https://img.brubaogg.com.br/m/69lz9amzn0o/card-cc060eda-640.webp 640w, https://img.brubaogg.com.br/m/69lz9amzn0o/card-cc060eda-800.webp 800w, https://img.brubaogg.com.br/m/69lz9amzn0o/card-cc060eda-1080.webp 1080w" sizes="150px" alt="Bruno de braços cruzados, com roupa de peregrino, num terraço de Villedor ao pôr do sol, com uma besta na mesa; textos &quot;VALE A PENA EM 2026?&quot; e o logo &quot;Dying Light 2 Stay Human&quot; (arte vertical, repetida duas vezes)" loading="lazy"></span>
             <span class="news-body">
-              <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z" /></svg> Review</span>
+              <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-width="2.200" stroke-linejoin="round" d="m12 3.600 2.500 5.200 5.700.800-4.100 4 1 5.700-5.100-2.700-5.100 2.700 1-5.700-4.100-4 5.700-.800Z"/></svg> Review</span>
               <b class="news-title">Dying Light 2: joguei até o final e dou nota 8</b>
               <span class="news-excerpt">Joguei Dying Light 2 até o fim e dou 8 de 10: cidade e parkour muito melhores que no primeiro, mas o combate quase não mudou. Vale em promoção.</span>
               <small class="news-date">27 de nov. de 2026</small>
@@ -329,14 +327,14 @@
       <div class="ads" data-ads="apos-reviews" aria-hidden="true" hidden>ADS</div>
       <section class="feed-sec">
         <div class="feed-head">
-          <h2 class="section-title"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /> <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" /> <path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" /> <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" /></svg> Lançamentos</h2>
+          <h2 class="section-title"><span class="sec-ficha"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M21.500 2.500c-5 0-9.200 2-12 6.200L7.300 12a1 1 0 0 0 .100 1.300l3.300 3.300a1 1 0 0 0 1.300.100l3.300-2.200c4.200-2.800 6.200-7 6.200-12ZM15.600 6.500a1.900 1.900 0 1 0 0 3.800 1.900 1.900 0 0 0 0-3.800Z"/><path d="M8 8.300 4.700 8.700c-.600.100-1.200.400-1.500 1L1.900 12c-.200.400.100.900.500.900l3.300.400Z"/><path d="m15.700 16-.400 3.300c-.100.600-.400 1.200-1 1.500L12 22.100c-.400.200-.900-.100-.900-.500l-.400-3.300Z"/><path d="M6.200 14.800c-1.500.300-2.700 1.500-3.100 3L2.400 21c-.100.400.200.700.600.600l3.200-.700c1.500-.400 2.700-1.600 3-3.100Z"/></svg></span>Lançamentos</h2>
           <a class="feed-all" href="lancamentos" aria-label="Ver todas: Lançamentos">Ver todas &rarr;</a>
         </div>
         <div class="bloco-grade bloco-invertido">
           <a class="news-card grande" href="lancamentos/lancamentos-de-dezembro-de-2026-rayman-e-monster-hunter">
-            <span class="thumb"><img src="https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-640.webp" srcset="https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-480.webp 480w, https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-640.webp 640w, https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-960.webp 960w, https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-1280.webp 1280w" sizes="(max-width: 700px) calc(100vw - 32px), 660px" alt="Rayman correndo à esquerda, um guerreiro alado com lança sobre a muralha de um castelo em chamas, uma personagem e sua montaria diante de um arco de pedra, Bruno Bem com a mão no queixo à direita e o texto &quot;10 jogos pra dezembro, o Rayman voltou!&quot;" loading="lazy"></span>
+            <span class="thumb"><img src="https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-640.webp" srcset="https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-480.webp 480w, https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-640.webp 640w, https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-960.webp 960w, https://img.brubaogg.com.br/m/niqasc1mupo/thumb-463548fc-1280.webp 1280w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1099px) calc(100vw - 48px), min(58vw, 1040px)" alt="Rayman correndo à esquerda, um guerreiro alado com lança sobre a muralha de um castelo em chamas, uma personagem e sua montaria diante de um arco de pedra, Bruno Bem com a mão no queixo à direita e o texto &quot;10 jogos pra dezembro, o Rayman voltou!&quot;" loading="lazy"></span>
             <span class="news-body">
-              <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /> <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" /> <path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" /> <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" /></svg> Lançamento</span>
+              <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M21.500 2.500c-5 0-9.200 2-12 6.200L7.300 12a1 1 0 0 0 .100 1.300l3.300 3.300a1 1 0 0 0 1.300.100l3.300-2.200c4.200-2.800 6.200-7 6.200-12ZM15.600 6.500a1.900 1.900 0 1 0 0 3.800 1.900 1.900 0 0 0 0-3.800Z"/><path d="M8 8.300 4.700 8.700c-.600.100-1.200.400-1.500 1L1.900 12c-.200.400.100.900.500.900l3.300.400Z"/><path d="m15.700 16-.400 3.300c-.100.600-.400 1.200-1 1.500L12 22.100c-.400.200-.900-.100-.900-.500l-.400-3.300Z"/><path d="M6.200 14.800c-1.500.300-2.700 1.500-3.100 3L2.400 21c-.100.400.200.700.600.600l3.200-.700c1.500-.400 2.700-1.600 3-3.100Z"/></svg> Lançamento</span>
               <b class="news-title">Lançamentos de dezembro de 2026: Rayman e Monster Hunter</b>
               <span class="news-excerpt">Rayman Legends Retold, Monster Hunter Wilds no Switch 2, Path of Exile 2 de graça e mais 7 jogos de dezembro. Para mim, o Rayman vale mais: leva dois jogos.</span>
               <small class="news-date">30 de nov. de 2026</small>
@@ -344,27 +342,27 @@
           </a>
           <div class="bloco-lista">
           <a class="news-card" href="lancamentos/lancamentos-indie-de-dezembro-de-2026-15-jogos">
-            <span class="thumb vert"><img src="https://img.brubaogg.com.br/m/achajjeqgpk/card-17bf4494-480.webp" srcset="https://img.brubaogg.com.br/m/achajjeqgpk/card-17bf4494-480.webp 480w, https://img.brubaogg.com.br/m/achajjeqgpk/card-17bf4494-640.webp 640w, https://img.brubaogg.com.br/m/achajjeqgpk/card-17bf4494-800.webp 800w, https://img.brubaogg.com.br/m/achajjeqgpk/card-17bf4494-1080.webp 1080w" sizes="150px" alt="Bruno de capacete amarelo e camiseta preta, sorrindo com uma marreta no ombro, no meio de uma avenida com prédios, árvores e uma montanha ao fundo; o texto diz &quot;JOGOS INDIES QUE LANÇAM EM DEZEMBRO&quot; e há o selo BGG no canto." loading="lazy"></span>
+            <span class="thumb vert" style="--capa:url('https://img.brubaogg.com.br/m/achajjeqgpk/card-17bf4494-480.webp')"><img src="https://img.brubaogg.com.br/m/achajjeqgpk/card-17bf4494-480.webp" srcset="https://img.brubaogg.com.br/m/achajjeqgpk/card-17bf4494-480.webp 480w, https://img.brubaogg.com.br/m/achajjeqgpk/card-17bf4494-640.webp 640w, https://img.brubaogg.com.br/m/achajjeqgpk/card-17bf4494-800.webp 800w, https://img.brubaogg.com.br/m/achajjeqgpk/card-17bf4494-1080.webp 1080w" sizes="150px" alt="Bruno de capacete amarelo e camiseta preta, sorrindo com uma marreta no ombro, no meio de uma avenida com prédios, árvores e uma montanha ao fundo; o texto diz &quot;JOGOS INDIES QUE LANÇAM EM DEZEMBRO&quot; e há o selo BGG no canto." loading="lazy"></span>
             <span class="news-body">
-              <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /> <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" /> <path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" /> <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" /></svg> Lançamento</span>
+              <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M21.500 2.500c-5 0-9.200 2-12 6.200L7.300 12a1 1 0 0 0 .100 1.300l3.300 3.300a1 1 0 0 0 1.300.100l3.300-2.200c4.200-2.800 6.200-7 6.200-12ZM15.600 6.500a1.900 1.900 0 1 0 0 3.800 1.900 1.900 0 0 0 0-3.800Z"/><path d="M8 8.300 4.700 8.700c-.600.100-1.200.400-1.500 1L1.900 12c-.200.400.100.900.500.900l3.300.400Z"/><path d="m15.700 16-.400 3.300c-.100.600-.400 1.200-1 1.500L12 22.100c-.400.200-.900-.100-.900-.500l-.400-3.300Z"/><path d="M6.200 14.800c-1.500.300-2.700 1.500-3.100 3L2.400 21c-.100.400.200.700.600.600l3.200-.700c1.500-.400 2.700-1.600 3-3.100Z"/></svg> Lançamento</span>
               <b class="news-title">Lançamentos indie de dezembro de 2026: 15 jogos</b>
               <span class="news-excerpt">15 jogos indie com português que saem em dezembro de 2026, de Clear the Snow ao brasileiro Blood of Rome, com a data da Steam e o link de cada um.</span>
               <small class="news-date">28 de nov. de 2026</small>
             </span>
           </a>
           <a class="news-card" href="lancamentos/lancamentos-indie-de-novembro-de-2026-21-jogos">
-            <span class="thumb vert"><img src="https://img.brubaogg.com.br/m/dbnmutq_yic/card-896cfe77-480.webp" srcset="https://img.brubaogg.com.br/m/dbnmutq_yic/card-896cfe77-480.webp 480w, https://img.brubaogg.com.br/m/dbnmutq_yic/card-896cfe77-640.webp 640w, https://img.brubaogg.com.br/m/dbnmutq_yic/card-896cfe77-800.webp 800w, https://img.brubaogg.com.br/m/dbnmutq_yic/card-896cfe77-1080.webp 1080w" sizes="150px" alt="Homem de olhos arregalados ao lado de arte de jogos indie, com um personagem de pinheiro armado e um console portátil. Texto na arte: &quot;OS INDIES DE NOVEMBRO&quot;. Versão vertical." loading="lazy"></span>
+            <span class="thumb vert" style="--capa:url('https://img.brubaogg.com.br/m/dbnmutq_yic/card-896cfe77-480.webp')"><img src="https://img.brubaogg.com.br/m/dbnmutq_yic/card-896cfe77-480.webp" srcset="https://img.brubaogg.com.br/m/dbnmutq_yic/card-896cfe77-480.webp 480w, https://img.brubaogg.com.br/m/dbnmutq_yic/card-896cfe77-640.webp 640w, https://img.brubaogg.com.br/m/dbnmutq_yic/card-896cfe77-800.webp 800w, https://img.brubaogg.com.br/m/dbnmutq_yic/card-896cfe77-1080.webp 1080w" sizes="150px" alt="Homem de olhos arregalados ao lado de arte de jogos indie, com um personagem de pinheiro armado e um console portátil. Texto na arte: &quot;OS INDIES DE NOVEMBRO&quot;. Versão vertical." loading="lazy"></span>
             <span class="news-body">
-              <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /> <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" /> <path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" /> <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" /></svg> Lançamento</span>
+              <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M21.500 2.500c-5 0-9.200 2-12 6.200L7.300 12a1 1 0 0 0 .100 1.300l3.300 3.300a1 1 0 0 0 1.300.100l3.300-2.200c4.200-2.800 6.200-7 6.200-12ZM15.600 6.500a1.900 1.900 0 1 0 0 3.800 1.900 1.900 0 0 0 0-3.800Z"/><path d="M8 8.300 4.700 8.700c-.600.100-1.200.400-1.500 1L1.900 12c-.200.400.100.900.500.900l3.300.400Z"/><path d="m15.700 16-.400 3.300c-.100.600-.400 1.200-1 1.500L12 22.100c-.400.200-.900-.100-.900-.500l-.400-3.300Z"/><path d="M6.200 14.800c-1.500.300-2.700 1.500-3.100 3L2.400 21c-.100.400.200.700.600.600l3.200-.700c1.500-.400 2.700-1.600 3-3.100Z"/></svg> Lançamento</span>
               <b class="news-title">Lançamentos indie de novembro de 2026: 21 jogos</b>
               <span class="news-excerpt">21 jogos indie com data em novembro de 2026, de DREADMOOR e Cozy Game Restoration a Reshine, com a data conferida na Steam e o link de cada um.</span>
               <small class="news-date">31 de out. de 2026</small>
             </span>
           </a>
           <a class="news-card" href="lancamentos/lancamentos-de-outubro-de-2026-modern-warfare-4-e-mais">
-            <span class="thumb"><img src="https://i.ytimg.com/vi/3EfvUSgNuPQ/hqdefault.jpg" alt="" loading="lazy"></span>
+            <span class="thumb"><img src="https://i.ytimg.com/vi/3EfvUSgNuPQ/hqdefault.jpg" srcset="https://i.ytimg.com/vi/3EfvUSgNuPQ/hqdefault.jpg 480w, https://i.ytimg.com/vi/3EfvUSgNuPQ/maxresdefault.jpg 1280w" sizes="(min-width: 2200px) 640px, (min-width: 1200px) 300px, 160px" alt="" loading="lazy"></span>
             <span class="news-body">
-              <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 15v5s3.03-.55 4-2c1.08-1.62 0-5 0-5" /> <path d="M4.5 16.5c-1.5 1.26-2 5-2 5s3.74-.5 5-2c.71-.84.7-2.13-.09-2.91a2.18 2.18 0 0 0-2.91-.09" /> <path d="M9 12a22 22 0 0 1 2-3.95A12.88 12.88 0 0 1 22 2c0 2.72-.78 7.5-6 11a22.4 22.4 0 0 1-4 2z" /> <path d="M9 12H4s.55-3.03 2-4c1.62-1.08 5 .05 5 .05" /></svg> Lançamento</span>
+              <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path fill-rule="evenodd" d="M21.500 2.500c-5 0-9.200 2-12 6.200L7.300 12a1 1 0 0 0 .100 1.300l3.300 3.300a1 1 0 0 0 1.300.100l3.300-2.200c4.200-2.800 6.200-7 6.200-12ZM15.600 6.500a1.900 1.900 0 1 0 0 3.800 1.900 1.900 0 0 0 0-3.800Z"/><path d="M8 8.300 4.700 8.700c-.600.100-1.200.400-1.500 1L1.900 12c-.200.400.100.900.500.900l3.300.400Z"/><path d="m15.700 16-.400 3.300c-.100.600-.400 1.200-1 1.500L12 22.100c-.400.200-.900-.100-.900-.500l-.400-3.300Z"/><path d="M6.200 14.800c-1.500.300-2.700 1.500-3.100 3L2.400 21c-.100.400.200.700.600.600l3.200-.700c1.500-.400 2.700-1.600 3-3.100Z"/></svg> Lançamento</span>
               <b class="news-title">Lançamentos de outubro de 2026: Modern Warfare 4 e mais</b>
               <span class="news-excerpt">Gears, Castlevania, Final Fantasy, Phantom Blade Zero e mais 4 jogos de outubro de 2026. Para mim, o Modern Warfare 4 é o mais difícil de enfrentar.</span>
               <small class="news-date">28 de set. de 2026</small>
@@ -376,14 +374,14 @@
       <div class="ads" data-ads="apos-lancamentos" aria-hidden="true" hidden>ADS</div>
       <section class="feed-sec">
         <div class="feed-head">
-          <h2 class="section-title"><svg class="ico ico-cheio" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5h8v7c0 4-2.500 6.500-6.500 7.500L3.500 17c2.500-.800 3.800-2.300 4-4H3Z" /> <path d="M13 5h8v7c0 4-2.500 6.500-6.500 7.500L13.500 17c2.500-.800 3.800-2.300 4-4H13Z" /></svg> Opinião</h2>
+          <h2 class="section-title"><span class="sec-ficha"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.500 5.500A1.500 1.500 0 0 1 5 4h4.500A1.500 1.500 0 0 1 11 5.500V12c0 4-2.300 6.700-6.100 7.800a1 1 0 0 1-1.200-.600l-.500-1.400a1 1 0 0 1 .500-1.200c1.700-.800 2.700-1.800 3.100-3.100H5A1.500 1.500 0 0 1 3.500 12Z"/><path d="M13 5.500A1.500 1.500 0 0 1 14.500 4H19a1.500 1.500 0 0 1 1.500 1.500V12c0 4-2.300 6.700-6.100 7.800a1 1 0 0 1-1.200-.600l-.500-1.400a1 1 0 0 1 .500-1.200c1.700-.800 2.700-1.800 3.100-3.100h-1.800A1.500 1.500 0 0 1 13 12Z"/></svg></span>Opinião</h2>
           <a class="feed-all" href="opiniao" aria-label="Ver todas: Opinião">Ver todas &rarr;</a>
         </div>
         <div class="bloco-grade">
           <a class="news-card grande" href="opiniao/the-witcher-4-nao-e-gta-6-e-isso-nao-o-torna-ruim">
-            <span class="thumb"><img src="https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-640.webp" srcset="https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-480.webp 480w, https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-640.webp 640w, https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-960.webp 960w, https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-1280.webp 1280w" sizes="(max-width: 700px) calc(100vw - 32px), 660px" alt="À esquerda, o rosto de Ciri com o logo The Witcher IV; no centro, Bruno Bem de camiseta preta com cara de surpresa; à direita, o logo grande de Grand Theft Auto VI, sobre uma cidade ao anoitecer. Texto na arte: &quot;OUTRO TAMANHO&quot;." loading="lazy"></span>
+            <span class="thumb"><img src="https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-640.webp" srcset="https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-480.webp 480w, https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-640.webp 640w, https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-960.webp 960w, https://img.brubaogg.com.br/m/gt7ddkml1em/thumb-06de1905-1280.webp 1280w" sizes="(max-width: 700px) calc(100vw - 32px), (max-width: 1099px) calc(100vw - 48px), min(58vw, 1040px)" alt="À esquerda, o rosto de Ciri com o logo The Witcher IV; no centro, Bruno Bem de camiseta preta com cara de surpresa; à direita, o logo grande de Grand Theft Auto VI, sobre uma cidade ao anoitecer. Texto na arte: &quot;OUTRO TAMANHO&quot;." loading="lazy"></span>
             <span class="news-body">
-              <span class="tag"><svg class="ico ico-cheio" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3 5h8v7c0 4-2.500 6.500-6.500 7.500L3.500 17c2.500-.800 3.800-2.300 4-4H3Z" /> <path d="M13 5h8v7c0 4-2.500 6.500-6.500 7.500L13.500 17c2.500-.800 3.800-2.300 4-4H13Z" /></svg> Opinião</span>
+              <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M3.500 5.500A1.500 1.500 0 0 1 5 4h4.500A1.500 1.500 0 0 1 11 5.500V12c0 4-2.300 6.700-6.100 7.800a1 1 0 0 1-1.200-.600l-.500-1.400a1 1 0 0 1 .500-1.200c1.700-.800 2.700-1.800 3.100-3.100H5A1.500 1.500 0 0 1 3.500 12Z"/><path d="M13 5.500A1.500 1.500 0 0 1 14.500 4H19a1.500 1.500 0 0 1 1.500 1.500V12c0 4-2.300 6.700-6.100 7.800a1 1 0 0 1-1.200-.600l-.500-1.400a1 1 0 0 1 .500-1.200c1.700-.800 2.700-1.800 3.100-3.100h-1.800A1.500 1.500 0 0 1 13 12Z"/></svg> Opinião</span>
               <b class="news-title">The Witcher 4 não é GTA 6, e isso não o torna ruim</b>
               <span class="news-excerpt">O GTA 6 chegou em quem nem joga videogame. Acredito no salto do The Witcher 4, mas RPG pede mais de quem joga, e a porta dele é mais estreita.</span>
               <small class="news-date">14 de dez. de 2026</small>
@@ -394,14 +392,14 @@
       <div class="ads" data-ads="apos-opiniao" aria-hidden="true" hidden>ADS</div>
       <section class="feed-sec">
         <div class="feed-head">
-          <h2 class="section-title"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 7v14" /> <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /></svg> Wiki</h2>
+          <h2 class="section-title"><span class="sec-ficha"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5.500A1.500 1.500 0 0 1 3.500 4H8a3 3 0 0 1 3 3v13.300a.500.500 0 0 1-.900.300 3.500 3.500 0 0 0-2.600-1.100h-4A1.500 1.500 0 0 1 2 18Z"/><path d="M22 5.500A1.500 1.500 0 0 0 20.500 4H16a3 3 0 0 0-3 3v13.300a.500.500 0 0 0 .900.300 3.500 3.500 0 0 1 2.600-1.100h4A1.500 1.500 0 0 0 22 18Z"/></svg></span>Wiki</h2>
           <a class="feed-all" href="wiki">Ver a Wiki &rarr;</a>
         </div>
         <div class="bloco-grade bloco-invertido">
           <a class="news-card wiki-card grande" href="wiki/resident-evil">
-            <span class="thumb"><img src="https://i.ytimg.com/vi/wzuyfZcf-9U/hqdefault.jpg" alt="" loading="lazy"></span>
+            <span class="thumb"><img src="https://i.ytimg.com/vi/wzuyfZcf-9U/hqdefault.jpg" srcset="https://i.ytimg.com/vi/wzuyfZcf-9U/hqdefault.jpg 480w, https://i.ytimg.com/vi/wzuyfZcf-9U/maxresdefault.jpg 1280w" sizes="(max-width: 700px) 100vw, (max-width: 1199px) 60vw, 1000px" alt="" loading="lazy"></span>
             <span class="news-body">
-              <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 7v14" /> <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /></svg> Wiki</span>
+              <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5.500A1.500 1.500 0 0 1 3.500 4H8a3 3 0 0 1 3 3v13.300a.500.500 0 0 1-.900.300 3.500 3.500 0 0 0-2.600-1.100h-4A1.500 1.500 0 0 1 2 18Z"/><path d="M22 5.500A1.500 1.500 0 0 0 20.500 4H16a3 3 0 0 0-3 3v13.300a.500.500 0 0 0 .900.300 3.500 3.500 0 0 1 2.600-1.100h4A1.500 1.500 0 0 0 22 18Z"/></svg> Wiki</span>
               <b class="news-title">Resident Evil</b>
               <span class="news-excerpt">Resident Evil 0 · Resident Evil 1 Remake · Resident Evil 2 e mais 11</span>
               <span class="news-mais">Reviews, histórias e notícias de toda a série, do Resident Evil 0 ao Village, reunidas num lugar só.</span>
@@ -410,13 +408,13 @@
           </a>
           <div class="bloco-lista">
           <a class="news-card wiki-card" href="wiki/gta">
-            <span class="thumb"><img src="https://img.brubaogg.com.br/m/leiirjdwetq/thumb-45bbbab6-480.webp" srcset="https://img.brubaogg.com.br/m/leiirjdwetq/thumb-45bbbab6-480.webp 480w, https://img.brubaogg.com.br/m/leiirjdwetq/thumb-45bbbab6-640.webp 640w, https://img.brubaogg.com.br/m/leiirjdwetq/thumb-45bbbab6-960.webp 960w, https://img.brubaogg.com.br/m/leiirjdwetq/thumb-45bbbab6-1080.webp 1080w" sizes="150px" alt="Versão vertical com o mesmo personagem do GTA 6, de óculos e jaqueta de couro, espantado dentro do carro, com o logo de Grand Theft Auto VI e o selo BGG. Texto na arte: &quot;DÊ TEMPO AO JOGO&quot; e &quot;BRUBAOGG&quot;." loading="lazy"></span>
+            <span class="thumb"><img src="https://img.brubaogg.com.br/m/5kv86kpvsw4/card-565fb305-640.webp" srcset="https://img.brubaogg.com.br/m/5kv86kpvsw4/card-565fb305-480.webp 480w, https://img.brubaogg.com.br/m/5kv86kpvsw4/card-565fb305-640.webp 640w, https://img.brubaogg.com.br/m/5kv86kpvsw4/card-565fb305-800.webp 800w, https://img.brubaogg.com.br/m/5kv86kpvsw4/card-565fb305-1200.webp 1200w" sizes="(max-width: 700px) calc(100vw - 32px), 480px" alt="Um casal descansando numa praia lotada, em imagem do GTA 6: um homem de óculos escuros com o celular na mão e uma mulher de biquíni vermelho apontando algo. Logo de Grand Theft Auto VI e selo BGG. Texto na arte: &quot;VAI LAVAR A LOUÇA&quot; e &quot;BRUBAOGG&quot;." loading="lazy"></span>
             <span class="news-body">
-              <span class="tag"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12 7v14" /> <path d="M3 18a1 1 0 0 1-1-1V4a1 1 0 0 1 1-1h5a4 4 0 0 1 4 4 4 4 0 0 1 4-4h5a1 1 0 0 1 1 1v13a1 1 0 0 1-1 1h-6a3 3 0 0 0-3 3 3 3 0 0 0-3-3z" /></svg> Wiki</span>
+              <span class="tag"><svg class="ico ico-bgg" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M2 5.500A1.500 1.500 0 0 1 3.500 4H8a3 3 0 0 1 3 3v13.300a.500.500 0 0 1-.900.300 3.500 3.500 0 0 0-2.600-1.100h-4A1.500 1.500 0 0 1 2 18Z"/><path d="M22 5.500A1.500 1.500 0 0 0 20.500 4H16a3 3 0 0 0-3 3v13.300a.500.500 0 0 0 .900.300 3.500 3.500 0 0 1 2.600-1.100h4A1.500 1.500 0 0 0 22 18Z"/></svg> Wiki</span>
               <b class="news-title">GTA</b>
               <span class="news-excerpt">GTA 1 · GTA 2 · GTA 3 e mais 5</span>
 
-              <small class="news-date">97 conteúdos</small>
+              <small class="news-date">98 conteúdos</small>
             </span>
           </a>
           <div class="bloco-vazio"><svg class="ico ico-linha" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><rect x="2" y="6" width="20" height="8" rx="1" /> <path d="M17 14v7" /> <path d="M7 14v7" /> <path d="M17 3v3" /> <path d="M7 3v3" /> <path d="M10 14 2.3 6.3" /> <path d="m14 6 7.7 7.7" /> <path d="m8 6 8 8" /></svg><b>Em construção</b><span>Mais jogos entram aqui em breve.</span></div>
@@ -426,7 +424,7 @@
       <div class="ads" data-ads="apos-wiki" aria-hidden="true" hidden>ADS</div>
       <!--feed:fim-->
 
-      <div class="ticker" aria-hidden="true"><span>Notícias ★ Cortes de gameplay ★ Opiniões ★ Notícias ★ Cortes de gameplay ★ Opiniões ★ Notícias ★ Cortes de gameplay ★ Opiniões</span></div>
+      <div class="ticker" aria-hidden="true"><span>Notícias <i>★</i> Cortes de gameplay <i>★</i> Opiniões <i>★</i> Notícias <i>★</i> Cortes de gameplay <i>★</i> Opiniões <i>★</i> Notícias <i>★</i> Cortes de gameplay <i>★</i> Opiniões</span></div>
 
       <section class="hero sobre" aria-labelledby="sobre-title">
         <div>
@@ -454,16 +452,12 @@
 
   </div>
   <!--site:footer--><footer class="site-footer">
-    <div class="footer-scene" aria-hidden="true">
-      <img class="fp fp-grupo fp-grupo-esq" src="assets/img/rodape/palmeiras-grupo.webp" alt="" loading="lazy">
-      <img class="fp fp-grupo fp-grupo-dir" src="assets/img/rodape/palmeiras-grupo.webp" alt="" loading="lazy">
-      <img class="fp fp-a" src="assets/img/rodape/palmeira-a.webp" alt="" loading="lazy">
-      <img class="fp fp-b" src="assets/img/rodape/palmeira-b.webp" alt="" loading="lazy">
+    <div class="footer-faixa" aria-hidden="true">
+      <span class="footer-marca"><img class="footer-barba" src="assets/img/marca/barba.svg" alt="" width="37" height="58" loading="lazy">BRUBAOGG</span>
     </div>
     <div class="footer-body">
       <div class="wrap footer-grid">
         <div class="footer-col footer-brand">
-          <a class="brand" href="/"><img src="assets/img/logo-96.png" alt="Logo BRUBAOGG" width="44" height="44"> BRUBAOGG</a>
           <p>Notícias, reviews, lançamentos e cortes de games.</p>
           <div class="social-bar"><a href="https://youtube.com/@brubaogg" target="_blank" rel="noopener" aria-label="YouTube do BRUBAOGG" title="YouTube do BRUBAOGG" data-rede="youtube"><svg class="ico ico-cheio" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><span class="social-tag" aria-hidden="true">GG</span></a><a href="https://www.tiktok.com/@brubaogameplay" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok" data-rede="tiktok"><svg class="ico ico-cheio" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a href="https://www.instagram.com/brubaogg" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram" data-rede="instagram"><svg class="ico ico-cheio" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M7.0301.084c-1.2768.0602-2.1487.264-2.911.5634-.7888.3075-1.4575.72-2.1228 1.3877-.6652.6677-1.075 1.3368-1.3802 2.127-.2954.7638-.4956 1.6365-.552 2.914-.0564 1.2775-.0689 1.6882-.0626 4.947.0062 3.2586.0206 3.6671.0825 4.9473.061 1.2765.264 2.1482.5635 2.9107.308.7889.72 1.4573 1.388 2.1228.6679.6655 1.3365 1.0743 2.1285 1.38.7632.295 1.6361.4961 2.9134.552 1.2773.056 1.6884.069 4.9462.0627 3.2578-.0062 3.668-.0207 4.9478-.0814 1.28-.0607 2.147-.2652 2.9098-.5633.7889-.3086 1.4578-.72 2.1228-1.3881.665-.6682 1.0745-1.3378 1.3795-2.1284.2957-.7632.4966-1.636.552-2.9124.056-1.2809.0692-1.6898.063-4.948-.0063-3.2583-.021-3.6668-.0817-4.9465-.0607-1.2797-.264-2.1487-.5633-2.9117-.3084-.7889-.72-1.4568-1.3876-2.1228C21.2982 1.33 20.628.9208 19.8378.6165 19.074.321 18.2017.1197 16.9244.0645 15.6471.0093 15.236-.005 11.977.0014 8.718.0076 8.31.0215 7.0301.0839m.1402 21.6932c-1.17-.0509-1.8053-.2453-2.2287-.408-.5606-.216-.96-.4771-1.3819-.895-.422-.4178-.6811-.8186-.9-1.378-.1644-.4234-.3624-1.058-.4171-2.228-.0595-1.2645-.072-1.6442-.079-4.848-.007-3.2037.0053-3.583.0607-4.848.05-1.169.2456-1.805.408-2.2282.216-.5613.4762-.96.895-1.3816.4188-.4217.8184-.6814 1.3783-.9003.423-.1651 1.0575-.3614 2.227-.4171 1.2655-.06 1.6447-.072 4.848-.079 3.2033-.007 3.5835.005 4.8495.0608 1.169.0508 1.8053.2445 2.228.408.5608.216.96.4754 1.3816.895.4217.4194.6816.8176.9005 1.3787.1653.4217.3617 1.056.4169 2.2263.0602 1.2655.0739 1.645.0796 4.848.0058 3.203-.0055 3.5834-.061 4.848-.051 1.17-.245 1.8055-.408 2.2294-.216.5604-.4763.96-.8954 1.3814-.419.4215-.8181.6811-1.3783.9-.4224.1649-1.0577.3617-2.2262.4174-1.2656.0595-1.6448.072-4.8493.079-3.2045.007-3.5825-.006-4.848-.0608M16.953 5.5864A1.44 1.44 0 1 0 18.39 4.144a1.44 1.44 0 0 0-1.437 1.4424M5.8385 12.012c.0067 3.4032 2.7706 6.1557 6.173 6.1493 3.4026-.0065 6.157-2.7701 6.1506-6.1733-.0065-3.4032-2.771-6.1565-6.174-6.1498-3.403.0067-6.156 2.771-6.1496 6.1738M8 12.0077a4 4 0 1 1 4.008 3.9921A3.9996 3.9996 0 0 1 8 12.0077"/></svg></a><a href="https://www.twitch.tv/brubaogg" target="_blank" rel="noopener" aria-label="Twitch" title="Twitch" data-rede="twitch"><svg class="ico ico-cheio" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M11.571 4.714h1.715v5.143H11.57zm4.715 0H18v5.143h-1.714zM6 0L1.714 4.286v15.428h5.143V24l4.286-4.286h3.428L22.286 12V0zm14.571 11.143l-3.428 3.428h-3.429l-3 3v-3H6.857V1.714h13.714Z"/></svg></a><a href="https://kick.com/brubaogg" target="_blank" rel="noopener" aria-label="Kick" title="Kick" data-rede="kick"><svg class="ico ico-cheio" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M1.333 0h8v5.333H12V2.667h2.667V0h8v8H20v2.667h-2.667v2.666H20V16h2.667v8h-8v-2.667H12v-2.666H9.333V24h-8Z"/></svg></a><a href="https://www.youtube.com/@brubaofgp" target="_blank" rel="noopener" aria-label="YouTube do BRUBAOFGP" title="YouTube do BRUBAOFGP" data-rede="youtube"><svg class="ico ico-cheio" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M23.498 6.186a3.016 3.016 0 0 0-2.122-2.136C19.505 3.545 12 3.545 12 3.545s-7.505 0-9.377.505A3.017 3.017 0 0 0 .502 6.186C0 8.07 0 12 0 12s0 3.93.502 5.814a3.016 3.016 0 0 0 2.122 2.136c1.871.505 9.376.505 9.376.505s7.505 0 9.377-.505a3.015 3.015 0 0 0 2.122-2.136C24 15.93 24 12 24 12s0-3.93-.502-5.814zM9.545 15.568V8.432L15.818 12l-6.273 3.568z"/></svg><span class="social-tag" aria-hidden="true">FGP</span></a><a href="https://discord.gg/tQkkXMqAnU" target="_blank" rel="noopener" aria-label="Discord" title="Discord" data-rede="discord"><svg class="ico ico-cheio" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path d="M20.317 4.3698a19.7913 19.7913 0 00-4.8851-1.5152.0741.0741 0 00-.0785.0371c-.211.3753-.4447.8648-.6083 1.2495-1.8447-.2762-3.68-.2762-5.4868 0-.1636-.3933-.4058-.8742-.6177-1.2495a.077.077 0 00-.0785-.037 19.7363 19.7363 0 00-4.8852 1.515.0699.0699 0 00-.0321.0277C.5334 9.0458-.319 13.5799.0992 18.0578a.0824.0824 0 00.0312.0561c2.0528 1.5076 4.0413 2.4228 5.9929 3.0294a.0777.0777 0 00.0842-.0276c.4616-.6304.8731-1.2952 1.226-1.9942a.076.076 0 00-.0416-.1057c-.6528-.2476-1.2743-.5495-1.8722-.8923a.077.077 0 01-.0076-.1277c.1258-.0943.2517-.1923.3718-.2914a.0743.0743 0 01.0776-.0105c3.9278 1.7933 8.18 1.7933 12.0614 0a.0739.0739 0 01.0785.0095c.1202.099.246.1981.3728.2924a.077.077 0 01-.0066.1276 12.2986 12.2986 0 01-1.873.8914.0766.0766 0 00-.0407.1067c.3604.698.7719 1.3628 1.225 1.9932a.076.076 0 00.0842.0286c1.961-.6067 3.9495-1.5219 6.0023-3.0294a.077.077 0 00.0313-.0552c.5004-5.177-.8382-9.6739-3.5485-13.6604a.061.061 0 00-.0312-.0286zM8.02 15.3312c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9555-2.4189 2.157-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.9555 2.4189-2.1569 2.4189zm7.9748 0c-1.1825 0-2.1569-1.0857-2.1569-2.419 0-1.3332.9554-2.4189 2.1569-2.4189 1.2108 0 2.1757 1.0952 2.1568 2.419 0 1.3332-.946 2.4189-2.1568 2.4189Z"/></svg></a></div>
         </div>
@@ -471,7 +465,6 @@
           <p class="footer-titulo">Navegar</p>
           <div class="footer-links">
         <a href="/">Início</a>
-        <a href="gta6">GTA 6</a>
         <a href="noticias">Notícias</a>
         <a href="reviews">Reviews</a>
         <a href="lancamentos">Lançamentos</a>
@@ -489,13 +482,13 @@
           <p class="footer-titulo">Legal</p>
           <a href="termos.html">Termos de Serviço</a>
           <a href="privacidade.html">Política de Privacidade</a>
+          <a href="privacidade.html#cookies" data-cookies-preferencias>Preferências de cookies</a>
         </nav>
       </div>
       <p class="wrap footer-copy">&copy; 2026 BRUBAOGG</p>
     </div>
   </footer><!--/site:footer-->
   <script src="assets/js/carrossel.js" defer></script>
-  <script src="assets/js/contador.js" defer></script>
   <script src="assets/js/busca.js" defer></script>
 </body>
 </html>

@@ -4,19 +4,15 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { achado, aprovada, materias, raiz } from './lib.mjs';
+import { AMBIENTE_DA_COPIA_LEVE, achado, aprovada, copiaLeve, materias, raiz } from './lib.mjs';
 import { arquivoDaMateria } from '../../gerador/pastas.mjs';
 
 const T = 'fluxo';
 const CATS = ['noticias', 'reviews', 'lancamentos', 'opiniao', 'gta6-novidades'];
 
-const copiar = () => {
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'brubaogg-fluxo-'));
-  fs.cpSync(raiz, tmp, { recursive: true, preserveTimestamps: true, filter: (s) => !/node_modules|[\\/]\.git([\\/]|$)/.test(s) });
-  return tmp;
-};
+const copiar = () => copiaLeve('brubaogg-fluxo-'); // sem os originais das imagens nem a pasta de envio (lib.mjs)
 const rodar = (tmp, script, args = []) => {
-  const r = spawnSync(process.execPath, [`_ferramentas/${script}`, ...args], { cwd: tmp, encoding: 'utf8', timeout: 90000 });
+  const r = spawnSync(process.execPath, [`_ferramentas/${script}`, ...args], { cwd: tmp, encoding: 'utf8', timeout: 90000, env: { ...process.env, ...AMBIENTE_DA_COPIA_LEVE } });
   return { status: r.status, saida: `${r.stdout ?? ''}${r.stderr ?? ''}`.trim() };
 };
 const mat = (tmp, id) => arquivoDaMateria(tmp, id) ?? path.join(tmp, '_conteudo', 'materias', 'noticias', id, `${id}.json`); // onde a materia mora (_conteudo/materias/<tipo>/<ID>/<ID>.json); a que ainda nao existe e criada em noticias
@@ -175,7 +171,7 @@ export default async function () {
       const g = rodar(tmp, 'gerar-site.mjs');
       const stub = path.join(tmp, e.categoria, `${e.slug}.html`), html = fs.existsSync(stub) ? fs.readFileSync(stub, 'utf8') : '';
       if (g.status !== 0) a.push(achado('alto', T, `[retirar --para] o gerador falhou depois da retirada: ${g.saida.slice(-160)}`));
-      else if (!html.includes(`<meta http-equiv="refresh" content="0; url=/${d.categoria}/${d.slug}.html">`)) a.push(achado('alto', T, `[retirar --para] ${e.categoria}/${e.slug}.html devia levar para ${d.categoria}/${d.slug}.html`));
+      else if (!html.includes(`<meta http-equiv="refresh" content="0; url=/${d.categoria}/${d.slug}">`)) a.push( /* endereco sem .html desde 25/10/2026 (urlDe) */achado('alto', T, `[retirar --para] ${e.categoria}/${e.slug}.html devia levar para ${d.categoria}/${d.slug}.html`));
       if (!fs.existsSync(path.join(tmp, d.categoria, `${d.slug}.html`))) a.push(achado('alto', T, '[retirar --para] a pagina de destino deixou de existir'));
       if (rodar(tmp, 'verificar-links.mjs').status !== 0) a.push(achado('alto', T, '[retirar --para] o verificar acusou problema depois da retirada'));
       if (rodar(tmp, 'retirar-materia.mjs', [destino, '--para', origem]).status === 0) a.push(achado('alto', T, '[retirar --para] aceitou como destino uma materia ja retirada'));
@@ -200,9 +196,9 @@ export default async function () {
       const g = rodar(tmp, 'gerar-site.mjs');
       if (g.status !== 0) a.push(achado('alto', T, `[atualizado] o gerador recusou o campo: ${g.saida.slice(-200)}`));
       else {
-        const h = txt(rel), longa = new Date(`${hoje}T12:00:00-03:00`).toLocaleDateString('pt-BR', { day: 'numeric', month: 'long', year: 'numeric', timeZone: 'America/Sao_Paulo' });
-        if (!h.includes(`</time> &middot; Atualizado em <time datetime="${hoje}">${longa}</time>`)) a.push(achado('alto', T, '[atualizado] a assinatura devia mostrar "Atualizado em" com a data do campo, depois da publicacao', rel));
-        if (!h.includes(`Publicado em <time data-pagefind-sort="data[datetime]" data-pagefind-meta="data[datetime]" data-pagefind-ignore datetime="${e.publicado}">`)) a.push(achado('alto', T, '[atualizado] a publicacao devia aparecer, no <time> que a busca ordena', rel));
+        const h = txt(rel), [ano, mes, dia] = hoje.split('-').map(Number), breve = `${dia} ${['jan', 'fev', 'mar', 'abr', 'mai', 'jun', 'jul', 'ago', 'set', 'out', 'nov', 'dez'][mes - 1]} ${ano}`; // a assinatura do alto usa a data curta (molde novo)
+        if (!h.includes(`</time> &middot; atualizado em <time datetime="${hoje}">${breve}</time>`)) a.push(achado('alto', T, '[atualizado] a assinatura devia mostrar "Atualizado em" com a data do campo, depois da publicacao', rel));
+        if (!h.includes(`</b> &middot; <time data-pagefind-sort="data[datetime]" data-pagefind-meta="data[datetime]" data-pagefind-ignore datetime="${e.publicado}">`)) a.push(achado('alto', T, '[atualizado] a publicacao devia aparecer, no <time> que a busca ordena', rel));
         const mod = hoje > new Date(e.publicado).toLocaleDateString('sv-SE', { timeZone: 'America/Sao_Paulo' }) ? hoje : publicadoNoArtigo;
         if (!h.includes(`"datePublished":"${publicadoNoArtigo}","dateModified":"${mod}"`)) a.push(achado('alto', T, `[atualizado] datePublished devia ficar ${publicadoNoArtigo} e dateModified ser ${mod}`, rel));
         if (txt('sitemap.xml').match(endereco)?.[1] !== hoje) a.push(achado('alto', T, `[atualizado] o lastmod do sitemap devia ser ${hoje}`, rel));

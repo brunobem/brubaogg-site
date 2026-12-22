@@ -2,6 +2,7 @@
 import { posix } from 'node:path';
 import { achado, arquivoDe, arquivosPublicados, conteudosDaWiki, DOMINIO, existe, existeExato, ler, limparHtml, paginasHtml, raiz, aprovada, materias, urlPublica } from './lib.mjs';
 import { ENDERECO_DAS_IMAGENS, PASTA_NO_R2, chaveNoR2, lerEnviadas } from '../../gerador/imagens.mjs';
+import { ENDERECOS_QUE_MUDARAM } from '../../gerador/config.mjs';
 
 const T = 'seo';
 
@@ -60,7 +61,7 @@ export default async function () {
     }
     if (/<main class="article /.test(html)) {
       const artigo = html.match(/<article>([\s\S]*?)<\/article>/)?.[1] ?? '';
-      const naPagina = (artigo.match(/<img\b[^>]*\bsrc="https:\/\/img\.brubaogg\.com\.br\/m\/[^"]+"[^>]*>/g) ?? []).length;
+      const naPagina = (artigo.match(/<img\b[^>]*\bsrc="https:\/\/img\.brubaogg\.com\.br\/m\/[^"]+"[^>]*>/g) ?? []).filter((tag) => !/class="video-cartao-capa"/.test(tag)).length; // a capa pequena do cartao "Ver o video" repete a do player
       if (naPagina !== imgs.length) a.push(achado('medio', T, `a materia mostra ${naPagina} imagem(ns) propria(s) e o sitemap lista ${imgs.length}`, rel));
     } else if (imgs.length) a.push(achado('medio', T, 'pagina que nao e materia com imagem no sitemap', rel));
     totalImagens += imgs.length;
@@ -80,7 +81,16 @@ export default async function () {
   for (const p of ['index.html', 'gta6.html', 'termos.html', 'privacidade.html', 'termos-tiktok.html', 'privacidade-tiktok.html', 'termos-youtube.html', 'privacidade-youtube.html', 'mcp-tiktok.html', 'mcp-youtube.html']) {
     if (existeExato(p) !== 'ok') a.push(achado('critico', T, 'URL protegida ausente (ja indexada ou cadastrada em servico externo)', p));
   }
-  for (const p of ['index.html', 'gta6.html']) if (existe(p) && !doSitemap.has(p)) a.push(achado('alto', T, 'URL protegida fora do sitemap', p));
+  for (const p of ['index.html']) if (existe(p) && !doSitemap.has(p)) a.push(achado('alto', T, 'URL protegida fora do sitemap', p));
+  // ENDERECO QUE MUDOU (config.mjs, ENDERECOS_QUE_MUDARAM: /gta6 -> /wiki/gta, 22/12/2026): o arquivo antigo continua existindo como redirecionamento para o novo, o novo existe
+  // e esta no sitemap, e a Cloudflare tem a regra 301 dos dois jeitos de escrever o endereco antigo (com e sem .html)
+  const regras = existe('_ferramentas/cloudflare/_redirects') ? ler('_ferramentas/cloudflare/_redirects').split('\n').map((l) => l.trim().split(/\s+/)) : [];
+  for (const e of ENDERECOS_QUE_MUDARAM) {
+    const para = `/${urlPublica(e.para)}`, h = existe(e.de) ? ler(e.de) : '';
+    if (!h.includes(`<meta http-equiv="refresh" content="0; url=${para}">`) || !h.includes(`<link rel="canonical" href="${DOMINIO}${para}">`)) a.push(achado('alto', T, `o endereco antigo devia ser um redirecionamento para ${para} (rode npm run gerar)`, e.de));
+    if (!existe(e.para) || !doSitemap.has(e.para)) a.push(achado('alto', T, `o destino do endereco que mudou (${e.para}) nao existe ou esta fora do sitemap`, e.de));
+    for (const de of [`/${urlPublica(e.de)}`, `/${e.de}`]) if (!regras.some(([d, p, c]) => d === de && p === para && c === '301')) a.push(achado('alto', T, `falta em _ferramentas/cloudflare/_redirects a regra "${de} ${para} 301"`, e.de));
+  }
 
   // as datas do sitemap vem de _conteudo/lastmod.json (a data da ultima MUDANCA da pagina), nao da data do arquivo
   if (!existe('_conteudo/lastmod.json')) a.push(achado('medio', T, '_conteudo/lastmod.json ausente: as datas do sitemap voltariam a depender da data dos arquivos (rode npm run gerar)'));

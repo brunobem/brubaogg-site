@@ -25,7 +25,7 @@ export const ADS_BLOCO = '';
 // ---- Espacos de anuncio (ADS) nas listas de cartoes ----
 // Por enquanto so o marcador "ADS" (o anuncio de verdade entra na v1.03). Nas listas das secoes o marcador entra ENTRE as linhas de cartoes: assets/js/ads.js mede quantos
 // cartoes cabem por linha (muda com a largura da tela) e coloca o primeiro depois de "primeiro" linhas e os seguintes a cada "cada" linhas. O cartao destaque (o primeiro, de
-// largura toda) conta como uma linha. Vale para a lista de sempre e para o resultado da busca/filtro da secao. Fora das listas (depois do filtro, da contagem do GTA 6,
+// largura toda) conta como uma linha. Vale para a lista de sempre e para o resultado da busca/filtro da secao. Fora das listas (depois do filtro,
 // entre playlists...) os marcadores ficam fixos no HTML (adsHtml, em paginas.mjs).
 export const ADS_NAS_LISTAS = { noticias: { primeiro: 3, cada: 2 }, reviews: { primeiro: 4, cada: 4 }, lancamentos: { primeiro: 2, cada: 2 }, opiniao: { primeiro: 4, cada: 4 } };
 
@@ -48,10 +48,11 @@ export const categorias = [
   // peloArquivo: o "categoria": "opiniao" do JSON vale mesmo que o video esteja numa playlist de outra categoria.
   // soComMateria: sem materia aprovada NADA da secao aparece (nem menu, bloco, pagina ou icone). tipoLd: o tipo do schema.org da pagina.
   { pasta: 'opiniao',     nome: 'Opinião',     rotulo: 'Opinião',    icone: 'quote', peloArquivo: true, soComMateria: true, tipoLd: 'OpinionNewsArticle', desc: 'O que o Brubão pensa sobre o que acontece nos games.', meta: 'Artigos de opinião do Brubão sobre jogos e a indústria de games, com o vídeo do canal BRUBAOGG.' },
-  // playlist "GTA 6 NOVIDADES": as matérias moram em /gta6-novidades/ e a lista e a pagina fixa gta6.html (nao e gerada, nao pode mudar de endereco).
-  // tambemEm: toda materia desta categoria TAMBEM e uma noticia, entao aparece (com o rotulo "GTA 6") na lista e na mini-busca de Noticias e no bloco "Ultimas noticias" da home;
-  // o endereco continua em /gta6-novidades/. A lista de destino so existe se a categoria de destino tem materia propria.
-  { pasta: 'gta6-novidades', nome: 'GTA 6 Novidades', nomeCurto: 'GTA 6', rotulo: 'GTA 6', icone: 'tree-palm', playlist: 'PLYgWUqxV5Uao', lista: 'gta6.html', tambemEm: 'noticias', desc: 'As últimas novidades de GTA 6.' },
+  // playlist "GTA 6 NOVIDADES": as matérias moram em /gta6-novidades/ (o ENDERECO DE CADA UMA NAO MUDA). Desde o visual novo (22/12/2026) o GTA 6 nao e mais secao:
+  // sao noticias como as outras (rotulo "Notícia", icone do jornal, "voltar" e aba acesa em Noticias: `lista`), e a franquia mora na Wiki (wiki/gta.html).
+  // tambemEm: toda materia desta categoria aparece na lista e na mini-busca de Noticias e no bloco "Ultimas noticias" da home.
+  // juntoCom: no arquivo do mes e nos filtros da busca ela entra no grupo da categoria de destino, sem bloco proprio.
+  { pasta: 'gta6-novidades', nome: 'Notícias de GTA 6', nomeCurto: 'Notícias', rotulo: 'Notícia', icone: 'newspaper', playlist: 'PLYgWUqxV5Uao', lista: 'noticias.html', tambemEm: 'noticias', juntoCom: 'noticias', desc: 'As últimas novidades de GTA 6.' },
   // SERIES (as historias de cada jogo da serie, ex.: Resident Evil): vivem DENTRO da Wiki, nao tem aba propria. `aba` = a aba do menu a marcar nas paginas dela (a Wiki).
   // Nao tem `playlist`: nao vem do feed do YouTube, entao cada materia traz "categoria": "series" e "publicado" no proprio JSON. A lista e series.html (gerada);
   // a Wiki e a pagina da tag do jogo apontam para ela.
@@ -60,7 +61,6 @@ export const categorias = [
 // abas do menu de categorias (as sem materia seguem como paginas de player)
 // A ORDEM daqui e a ordem em todo lugar: faixa da home, menu lateral, rodape e botoes de categoria.
 export const abas = [
-  { href: 'gta6.html', nome: 'GTA 6', icone: 'tree-palm', pasta: null },
   { href: 'noticias.html', nome: 'Notícias', icone: 'newspaper', pasta: 'noticias' },
   { href: 'reviews.html', nome: 'Reviews', icone: 'star', pasta: 'reviews' },
   { href: 'lancamentos.html', nome: 'Lançamentos', icone: 'rocket', pasta: 'lancamentos' },
@@ -80,18 +80,12 @@ export const SOCIAIS = [
   { nome: 'Discord', icone: 'discord', url: 'https://discord.gg/tQkkXMqAnU', handle: 'Comunidade' },
 ];
 
-// ---- GTA 6: a data de lancamento mora AQUI e so aqui. Contagem regressiva, textos, FAQ e descricao leem desta configuracao. ----
+// ---- GTA 6: a data de lancamento mora AQUI e so aqui. Textos, FAQ e descricao leem desta configuracao. ----
 export const GTA6 = {
-  alvo: '2026-11-19T00:00:00-03:00',     // lancamento: meia-noite no horario de Brasilia (alimenta a contagem regressiva)
+  alvo: '2026-11-19T00:00:00-03:00',     // lancamento: meia-noite no horario de Brasilia (o jogo ja saiu; a data alimenta os textos)
   preload: '2026-11-12T12:00:00-03:00',  // inicio do pre-load
   plataformas: 'PlayStation 5 e Xbox Series X|S',
   plataformasCurto: 'PS5 e Xbox Series X|S',
-  // Estado "LANCADO": a partir de `alvo` a contagem (home e gta6.html) da lugar a isto. ANTES da data nao aparece nada: o texto fica so em atributos data-lancado-* (o Google
-  // nao le) e o assets/js/contador.js o monta na hora H, depois de conferir a hora do servidor. Se o site for gerado (npm run gerar) depois da data, o HTML ja sai assim.
-  // O titulo vira "GTA VI <titulo>". {nome} = dados do GTA 6 (ex.: {gta6-data}, {gta6-plataformas-curto}). `botao` so aparece na home e leva para gta6.html.
-  // `cardLancado: false` (o Bruno, 14/12/2026): depois da data o card nao aparece em pagina nenhuma; `true` traz de volta.
-  cardLancado: false,
-  lancado: { kicker: 'Já disponível', titulo: 'já saiu!', texto: 'Lançado em {gta6-data} · {gta6-plataformas-curto}', botao: 'Ver as novidades' },
 };
 
 // ---- Cobertura em andamento: o lancamento que o canal cobre com exclusividade (abre a home com titulo, texto e as ultimas novidades). ----
@@ -100,7 +94,7 @@ export const GTA6 = {
 export const COBERTURA = {
   ativa: false,                       // desligada pelo Bruno em 14/12/2026 (o GTA 6 ja saiu)
   jogo: 'GTA 6',
-  pagina: 'gta6.html',                // pagina do jogo (endereco protegido)
+  pagina: 'wiki/gta.html',            // pagina do jogo (a Wiki de GTA; /gta6 leva para ela)
   categoria: 'gta6-novidades',        // de onde vem as novidades (mais as materias com a tag do jogo, como no hub)
   rotulo: 'Em cobertura',
   titulo: 'Cobertura do GTA 6',
@@ -114,7 +108,7 @@ export const COBERTURA = {
 // em que aparecem no menu lateral da Wiki: um slug de tag do tags.json ('resident-evil-4') ou { tag, nome } para um jogo que ainda nao tem materia nem tag (GTA 1). Um jogo sem
 // conteudo aparece no menu mesmo assim (vazio). No menu cada jogo mostra o conteudo dele que NAO e noticia (hoje a historia; depois reviews, personagens...) e, no fim,
 // "Notícias" junta as noticias da franquia inteira. Sem `serie`, valem as tags "filhas" (`"pai"` no tags.json) por nome. `pagina` (opcional) = pagina propria da franquia, no
-// lugar de wiki/<tag>.html (o GTA usa gta6.html). `video` (opcional) = ID do video cuja miniatura vira a capa do cartao. `texto` (opcional) = frase que o cartao grande da home
+// lugar de wiki/<tag>.html (hoje nenhuma usa). `video` (opcional) = ID do video cuja miniatura vira a capa do cartao. `texto` (opcional) = frase que o cartao grande da home
 // mostra a mais quando ha largura. `descricao` (opcional) = o texto de abertura da pagina da franquia e a descricao dela no Google. Para acrescentar uma franquia, um bloco aqui.
 // A home mostra a primeira no cartao grande e as demais nos pequenos.
 export const WIKI = {
@@ -128,30 +122,59 @@ export const WIKI = {
       descricao: 'Resident Evil é a série de survival horror da Capcom que começou em 1996. Aqui estão a história de cada jogo contada pelo Brubão, os reviews e as notícias da franquia, do Resident Evil 0 ao Village.',
       serie: ['resident-evil-0', 'resident-evil-1-remake', 'resident-evil-2', 'resident-evil-2-remake', 'resident-evil-3', 'resident-evil-3-remake', 'resident-evil-veronica', 'resident-evil-4', 'resident-evil-4-remake', 'resident-evil-5', 'resident-evil-6', 'resident-evil-7', 'resident-evil-village', 'resident-evil-requiem'],
     },
-    // O GTA: hoje so o GTA 6 tem conteudo (noticias). A pagina da franquia e wiki/gta.html (como a do Resident Evil); a pagina do GTA 6 (gta6.html, com a contagem) segue como esta e
-    // a cobertura segue na home. Os outros jogos ja aparecem no menu, vazios, esperando conteudo (quando chegar, ponha a tag do jogo na materia: "GTA 5" vira gta-5).
+    // O GTA: hoje so o GTA 6 tem conteudo (noticias). A pagina da franquia e wiki/gta.html (como a do Resident Evil); o endereco antigo /gta6 leva para ela (ENDERECOS_QUE_MUDARAM, abaixo).
+    // Os outros jogos ja aparecem no menu, vazios, esperando conteudo (quando chegar, ponha a tag do jogo na materia: "GTA 5" vira gta-5).
     {
       nome: 'GTA', tag: 'gta',
-      texto: 'Tudo o que se sabe sobre o GTA VI até o lançamento, em {gta6-dia-mes}: o que a Rockstar confirma e o que o Brubão acha.',
+      texto: 'Tudo sobre o GTA VI, lançado em {gta6-dia-mes}: o que a Rockstar confirma e o que o Brubão acha.',
       descricao: 'GTA (Grand Theft Auto) é a série de mundo aberto da Rockstar Games. Aqui estão as novidades do GTA 6 e, aos poucos, a história de cada jogo da franquia contada pelo Brubão.',
       serie: [{ tag: 'gta-1', nome: 'GTA 1' }, { tag: 'gta-2', nome: 'GTA 2' }, { tag: 'gta-3', nome: 'GTA 3' }, { tag: 'gta-vice-city', nome: 'GTA Vice City' }, { tag: 'gta-san-andreas', nome: 'GTA San Andreas' }, { tag: 'gta-4', nome: 'GTA 4' }, { tag: 'gta-5', nome: 'GTA 5' }, 'gta-6'],
+      // PERGUNTAS FREQUENTES (22/12/2026): o texto que morava na pagina /gta6, que deixou de ser secao e hoje leva para ca. As respostas sao as mesmas de la, palavra por palavra;
+      // {nome} = os dados do GTA 6 (GTA6, acima). `resposta` e `fontes` sao HTML escrito aqui (nao vem de materia): so <strong> e links.
+      faq: {
+        titulo: 'Perguntas frequentes sobre o lançamento do GTA 6',
+        itens: [
+          { pergunta: 'Quando GTA 6 foi lançado?', resposta: 'GTA 6 foi lançado em <strong>{gta6-data}</strong>, para {gta6-plataformas}.' },
+          { pergunta: 'Que horas GTA 6 libera no Brasil?', resposta: 'A versão digital é liberada à meia-noite no horário local de cada região. No Brasil, isso significa <strong>00:00 de {gta6-dia-mes}</strong>, pelo horário de Brasília.' },
+          { pergunta: 'Quando começa o pré-load de GTA 6?', resposta: 'O pré-carregamento começa em <strong>{gta6-preload}</strong>, para quem comprou a versão digital e também para quem tem o código de download da edição física.' },
+        ],
+        fontes: 'Fontes: <a href="https://fastcompanybrasil.com/games/lancamento-gta-6-horario-estreia-saiba-quando-jogo-sera-liberado/" target="_blank" rel="noopener">Fast Company Brasil</a>, <a href="https://gameoverdrive.com.br/gta-6-horario-lancamento-brasil-preload-xbox/" target="_blank" rel="noopener">Game Overdrive</a> e <a href="https://opencritic.com/news/33551/gta-6-pre-load-date-officially-confirmed-start-making-space-now" target="_blank" rel="noopener">OpenCritic</a>. Datas e horários podem mudar por decisão da Rockstar e da Take-Two.',
+      },
     },
   ],
 };
 
+// ---- Paginas que mudaram de endereco: o endereco antigo continua respondendo e leva para o novo ----
+// A pagina /gta6 (indexacao pedida no Google em 06/10/2026) deixou de ser secao em 22/12/2026: o conteudo foi para a Wiki de GTA. O gerador grava no lugar dela uma pagina de
+// redirecionamento (vale em qualquer hospedagem e na previa local) e a Cloudflare responde com 301 antes disso: a MESMA regra tem de estar em _ferramentas/cloudflare/_redirects
+// (o teste "seo" confere). `de` e `para` sao arquivos, como no resto do gerador.
+export const ENDERECOS_QUE_MUDARAM = [
+  { de: 'gta6.html', para: 'wiki/gta.html', titulo: 'GTA: wiki com histórias, reviews e notícias | BRUBAOGG', descricao: 'A página do GTA 6 agora faz parte da Wiki de GTA no BRUBAOGG: as notícias do jogo e as perguntas frequentes sobre o lançamento.' },
+];
+
+// ---- Player do YouTube: direto na pagina ou so no clique ----
+// false (visual novo, 22/12/2026): todo video sai so com a capa e o botao amarelo; o player do YouTube nasce no clique (assets/js/fachada.js). A pagina abre sem baixar o
+// player (uns 500 KB e dezenas de pedidos ao Google por video), o que pesa a favor da velocidade e do anuncio.
+// true: a regra de 17 e 18/11/2026: o player ja vem no HTML em todo video DO CANAL, porque o Google nao clica na pagina e, com o player so no clique, o Search Console pode
+// acusar "nao foi possivel determinar a posicao e o tamanho do video" (pesquisa em portal/tecnologia/pesquisa-site/video-player-no-clique-x-direto.md, na pasta do canal).
+// Os dados estruturados (VideoObject, com embedUrl) saem iguais nos dois modos. Para voltar ao player direto, troque para true e rode npm run gerar: nada mais muda.
+// 22/12/2026, o Bruno, ao ver a previa do visual novo: volta o player direto (a indexacao do video pesa mais que o ganho de velocidade).
+export const PLAYER_DIRETO = true;
+
 // ---- Mini-busca de cada secao (Noticias, Reviews, Lancamentos e Wiki): um campo de busca acima da lista (assets/js/secao.js) ----
-// GTA 6, Cortes e Lives nao tem. Reviews e Wiki tem tambem um MENU LATERAL, com os cartoes ao lado: `menu.filtro` diz o que vira item do menu (pl = plataforma principal do
+// Cortes e Lives nao tem. Reviews e Wiki tem tambem um MENU LATERAL, com os cartoes ao lado: `menu.filtro` diz o que vira item do menu (pl = plataforma principal do
 // review, de veredito.plataforma no JSON; jogo = os jogos de WIKI.jogos, na ordem em que estao la: um jogo novo la entra no menu sozinho). Clicar num item mostra so o que
 // e dele; "Todos"/"Todas" volta a lista de sempre. `ordem: true` poe "Ordenar por" (mais recentes / de A a Z) ao lado do campo. `um`/`varios` = o que e contado ("12 reviews").
+// `curto` = o texto de exemplo do campo em tela estreita, onde o comprido nao cabe (assets/js/ajustes.js troca).
 // O texto digitado procura no titulo, no resumo, nas tags e no "assunto" da materia. Um item de plataforma so aparece com `minimo` materias; o menu mostra no maximo `maxItens`.
 export const BUSCA_DA_SECAO = {
   maxItens: 12,
   minimo: 2,
-  noticias: { um: 'notícia', varios: 'notícias', campo: 'Buscar nas notícias…' },
-  reviews: { um: 'review', varios: 'reviews', campo: 'Buscar pelo nome do jogo…', menu: { filtro: 'pl', titulo: 'Plataforma', todos: 'Todas' }, ordem: true },
-  lancamentos: { um: 'lançamento', varios: 'lançamentos', campo: 'Buscar jogo ou lista de lançamentos…' },
-  opiniao: { um: 'artigo de opinião', varios: 'artigos de opinião', campo: 'Buscar nas opiniões…' },
-  wiki: { um: 'conteúdo', varios: 'conteúdos', campo: 'Buscar na Wiki: jogo, personagem, história…', menu: { filtro: 'jogo', titulo: 'Jogos', todos: 'Todos' } },
+  noticias: { um: 'notícia', varios: 'notícias', campo: 'Buscar nas notícias…', curto: 'Buscar notícia…' },
+  reviews: { um: 'review', varios: 'reviews', campo: 'Buscar pelo nome do jogo…', curto: 'Buscar jogo…', menu: { filtro: 'pl', titulo: 'Plataforma', todos: 'Todas' }, ordem: true },
+  lancamentos: { um: 'lançamento', varios: 'lançamentos', campo: 'Buscar jogo ou lista de lançamentos…', curto: 'Buscar jogo…' },
+  opiniao: { um: 'artigo de opinião', varios: 'artigos de opinião', campo: 'Buscar nas opiniões…', curto: 'Buscar opinião…' },
+  wiki: { um: 'conteúdo', varios: 'conteúdos', campo: 'Buscar na Wiki: jogo, personagem, história…', curto: 'Buscar na Wiki…', menu: { filtro: 'jogo', titulo: 'Jogos', todos: 'Todos' } },
 };
 
 // ---- Carrossel do topo da home: as ultimas publicacoes do site, de qualquer uma das categorias abaixo (cortes e lives sao so paginas de player: nao entram). ----
@@ -170,11 +193,12 @@ export const CARROSSEL = {
 
 // ---- Paginas de player (cortes.html e lives.html): cada uma mostra as playlists abaixo, cada playlist com o player, o texto e a lista dos ultimos videos dela. ----
 // A lista vem de assets/data/players.json (npm run videos, ou node _ferramentas/atualizar-videos.mjs --players). Playlist nova: uma linha aqui e rode o comando.
-// O texto e o titulo sao seus (aparecem na pagina e no Google); cada video da lista abre no YouTube, dentro da playlist.
+// O texto e o titulo sao seus (aparecem na pagina e no Google); cada video da lista abre no YouTube, dentro da playlist. `emPe: true` = playlist de videos em pe (os cortes):
+// a caixa do video fica em pe, com a lista "Ultimos videos" ao lado.
 export const PLAYERS = {
   'cortes.html': [
-    { playlist: 'PL44WUlM7naLXPfZoHsV5ejHXVweeCDZ22', titulo: 'Cortes da gameplay', texto: 'Os melhores momentos das gameplays.' },
-    { playlist: 'PL44WUlM7naLWXStLdqekZuUAX9LVNtfBt', titulo: 'Dando Bala!', texto: 'Cortes de ação e tiro.' },
+    { playlist: 'PL44WUlM7naLXPfZoHsV5ejHXVweeCDZ22', titulo: 'Cortes da gameplay', texto: 'Os melhores momentos das gameplays.', emPe: true },
+    { playlist: 'PL44WUlM7naLWXStLdqekZuUAX9LVNtfBt', titulo: 'Dando Bala!', texto: 'Cortes de ação e tiro.', emPe: true },
   ],
   'lives.html': [
     { playlist: 'PL44WUlM7naLVOZUdNnpOw0b4crbwtw75o', titulo: 'Lives do Brubão 2026', texto: 'As lives de 2026.' },
@@ -186,7 +210,6 @@ export const VIDEOS_POR_PLAYER = 6; // quantos videos aparecem na lista de cada 
 // paginas fixas que tambem aparecem na busca. As paginas do MCP TikTok e do MCP YouTube (mcp-*, termos-*, privacidade-*) ficam de FORA de proposito: continuam no
 // ar, no mesmo endereco, mas o site nao as mostra (nem no rodape nem na busca).
 export const paginasFixasNaBusca = [
-  ['gta6.html', 'GTA 6', 'Tudo sobre o GTA VI no canal: novidades, mapa, dicas e curiosidades.'],
   ['lancamentos.html', 'Lançamentos', 'Os lançamentos de jogos que estão chegando.'],
   ['reviews.html', 'Reviews', 'O veredito do Brubão: vale a pena ou não?'],
   ['opiniao.html', 'Opinião', 'O que o Brubão pensa sobre o que acontece nos games.'],

@@ -8,7 +8,6 @@ Esta pasta **não é publicada**.
 1. `logo.svg`: o logo em vetor (círculo com a barba e o BGG). Fica nítido em qualquer tamanho e pesa uma fração do PNG de hoje.
 2. `favicon.svg`: versão **bem simples** do logo para o ícone da aba do navegador (aparece em 16 px, então sem detalhes finos; a silhueta da barba funciona bem).
 3. `compartilhamento.png`: imagem **1200 × 630** que aparece quando o link do site é colado no WhatsApp, Discord, X etc. (não aceita SVG).
-4. `cena.svg`: se quiser trocar a ilustração do rodapé pela sua (veja `assets/img/rodape/LEIA-ME.md`).
 5. Opcionais: `404.svg` (ilustração da página de erro), `padrao.svg` (o padrão de pontinhos roxos da sua marca como fundo), `hero.svg` (arte da home), ícones de categoria próprios.
 
 ## Como exportar o SVG (Illustrator, Figma, Inkscape)

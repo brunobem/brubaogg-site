@@ -1,0 +1,45 @@
+// Pagina de materia (molde novo). Ajudas pequenas; sem JavaScript a pagina continua inteira.
+// 1. O indice ("Neste texto") vem fechado, bom para o celular; em tela larga ele mora na lateral e ja abre.
+// 2. O botao "voltar ao indice" so aparece quando o indice ja ficou para tras E a pessoa rola para cima (quem esta lendo para baixo
+//    nao tem botao em cima do texto), e some quando o fim da materia (botoes, assuntos, compartilhar) entra na tela.
+// 3. O botao leva ao indice ja aberto, com uma folga acima.
+(function () {
+  'use strict';
+  var indice = document.getElementById('indice');
+  if (!indice) return;
+  var larga = window.matchMedia('(min-width: 1000px)');
+  if (indice.tagName === 'DETAILS') {
+    if (larga.matches) indice.open = true;
+    // girou o aparelho ou mudou o tamanho da janela: aberto na lateral em tela larga, fechado no celular
+    var acompanhar = function () { if (indice.open !== larga.matches) indice.open = larga.matches; };
+    if (larga.addEventListener) larga.addEventListener('change', acompanhar); else if (larga.addListener) larga.addListener(acompanhar);
+  }
+
+  var volta = document.querySelector('.volta-indice');
+  if (!volta) return;
+  var fim = document.querySelector('.art-pe') || document.querySelector('.art-grade .links') || document.querySelector('.art-fim');
+  var subindo = false, ultimo = window.scrollY;
+  function acertar() {
+    var passou = indice.getBoundingClientRect().bottom < 0; // o indice saiu da tela por cima (no alto da pagina, antes de chegar nele, nao conta)
+    var noFim = fim && fim.getBoundingClientRect().top < window.innerHeight;
+    esconder(!(passou && subindo && !noFim));
+  }
+  // so grava quando muda: regravar o mesmo valor a cada rolagem acordava o fileira.js, que vigia "hidden" na pagina inteira
+  function esconder(sim) { if (volta.hidden !== sim) volta.hidden = sim; }
+  window.addEventListener('scroll', function () {
+    var y = window.scrollY;
+    if (Math.abs(y - ultimo) < 12) return;
+    subindo = y < ultimo;
+    ultimo = y;
+    acertar();
+  }, { passive: true });
+  volta.addEventListener('click', function (ev) {
+    ev.preventDefault();
+    if (indice.tagName === 'DETAILS') indice.open = true; // abre antes de rolar: a lista nao "cresce para cima" depois
+    esconder(true);
+    subindo = false;
+    indice.scrollIntoView({ block: 'start' });
+    var alvo = indice.querySelector('summary, a');
+    if (alvo && alvo.focus) alvo.focus({ preventScroll: true });
+  });
+})();

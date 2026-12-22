@@ -98,8 +98,11 @@ export default async function () {
   if (!r.cor.colorScheme) a.push(achado('baixo', T, 'sem color-scheme: dark (barras de rolagem e controles nativos aparecem claros num site escuro)'));
   if (!r.focoVisivel.some((f) => /^:focus-visible$/.test(f))) a.push(achado('medio', T, 'sem regra global de foco do teclado (:focus-visible): quem navega por Tab depende do contorno padrao do navegador'));
   // espacamento na grade de 8 px
-  const fora = [];
-  for (const regra of lerCss(ler('assets/css/style.css'))) {
+  // A grade vale para a base (secoes de antes do visual novo). As secoes "Visual novo" seguem as medidas do layout da live (6, 9, 14 px...), aprovadas pelo Bruno em 22/12/2026:
+  // ali o que foge da grade e so contado, como aviso baixo.
+  const fonte = ler('assets/css/style.css'), linhaVisualNovo = (fonte.split('\n').findIndex((l) => /^\/\* ===== \d+\. Visual novo/.test(l)) + 1) || Infinity;
+  const fora = [], foraNovo = [];
+  for (const regra of lerCss(fonte)) {
     if (regra.tipo !== 'regra') continue;
     const micro = MICRO.has(regra.seletor);
     if (SEM_GRADE.has(regra.seletor)) continue;
@@ -107,14 +110,15 @@ export default async function () {
       if (!PROPS_DE_ESPACO.test(prop)) continue;
       for (const px of valor.replace(/!important/, '').matchAll(/(-?\d*\.?\d+)px/g)) {
         const n = Math.abs(parseFloat(px[1])); if (n === 0 || n % 8 === 0 || (micro && n % 4 === 0)) continue;
-        fora.push(`${regra.seletor} { ${prop}: ${valor} }${micro ? ' (controle: so multiplo de 4)' : ''}`); break;
+        (regra.linha >= linhaVisualNovo ? foraNovo : fora).push(`${regra.seletor} { ${prop}: ${valor} }${micro ? ' (controle: so multiplo de 4)' : ''}`); break;
       }
     }
   }
   if (fora.length) a.push(achado('medio', T, `${fora.length} espacamento(s) fora da grade de 8 px (use var(--space-N); detalhe de controle pode usar multiplo de 4): ${lista(fora, (x) => x, 5)}`));
+  if (foraNovo.length) a.push(achado('baixo', T, `${foraNovo.length} espacamento(s) das secoes do visual novo fora da grade de 8 px (medidas do layout da live, aprovadas): ${lista(foraNovo, (x) => x, 3)}`));
   // o arquivo e organizado em secoes numeradas com indice no topo: regra nova entra na secao do componente, nao no fim
-  const css = ler('assets/css/style.css'), indice = [...(css.match(/INDICE([\s\S]*?)PONTOS DE MUDANCA/)?.[1] ?? '').matchAll(/^\s+(\d+)\.\s+(.+)$/gm)].map((m) => [Number(m[1]), m[2].trim()]);
-  const secoes = [...css.matchAll(/^\/\* ===== (\d+)\. (.+?) ===== \*\/$/gm)].map((m) => [Number(m[1]), m[2].trim()]);
+  const css = ler('assets/css/style.css'), indice = [...(fonte.match(/INDICE([\s\S]*?)PONTOS DE MUDANCA/)?.[1] ?? '').matchAll(/^\s+(\d+)\.\s+(.+)$/gm)].map((m) => [Number(m[1]), m[2].trim()]);
+  const secoes = [...fonte.matchAll(/^\/\* ===== (\d+)\. (.+?) ===== \*\/$/gm)].map((m) => [Number(m[1]), m[2].trim()]);
   if (!indice.length) a.push(achado('medio', T, 'style.css sem indice de secoes no topo (INDICE ... PONTOS DE MUDANCA)'));
   else if (JSON.stringify(indice) !== JSON.stringify(secoes)) a.push(achado('medio', T, `as secoes do style.css nao batem com o indice do topo (indice: ${indice.map((x) => x[0]).join(',')} | secoes: ${secoes.map((x) => x[0]).join(',')})`));
   if (!/\boverflow-wrap:\s*break-word\b/.test(css)) a.push(achado('medio', T, 'sem overflow-wrap: break-word no body: link ou palavra comprida estoura a tela em celular pequeno'));

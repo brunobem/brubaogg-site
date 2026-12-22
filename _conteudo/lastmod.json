@@ -1,2446 +1,3082 @@
 {
  "404.html": {
-  "m": "d850a256dfe6",
-  "d": "2026-10-24"
+  "m": "84b67ea2712a",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo.html": {
-  "m": "01992b538091",
-  "d": "2026-12-20"
+  "m": "a2a83705e0f8",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2024-12.html": {
-  "m": "e466686a9d72",
-  "d": "2026-10-24"
+  "m": "2969e203720e",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2025-01.html": {
-  "m": "9963a8f9dd0f",
-  "d": "2026-10-24"
+  "m": "643867d5ed73",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2025-02.html": {
-  "m": "4037d3ac9cbd",
-  "d": "2026-10-24"
+  "m": "778fc3c83b2f",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2025-03.html": {
-  "m": "75505102c2de",
-  "d": "2026-10-24"
+  "m": "be226ef2818e",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2025-05.html": {
-  "m": "c23dcd49aef9",
-  "d": "2026-10-24"
+  "m": "9bb9b1e11cf1",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2025-09.html": {
-  "m": "7e0b575dc7ca",
-  "d": "2026-10-24"
+  "m": "b1dd6fb2d3ae",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2025-12.html": {
-  "m": "b6f2bb3a4c4a",
-  "d": "2026-10-24"
+  "m": "f1ed0704ad6b",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2026-01.html": {
-  "m": "d528df02e9b8",
-  "d": "2026-10-24"
+  "m": "bd99f8f48d01",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2026-02.html": {
-  "m": "0c24be1363ae",
-  "d": "2026-10-24"
+  "m": "d3f555d493c8",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2026-03.html": {
-  "m": "c727ef32b534",
-  "d": "2026-10-24"
+  "m": "abb306a588fd",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2026-04.html": {
-  "m": "f95fac558726",
-  "d": "2026-10-24"
+  "m": "da3b322b3fb9",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2026-05.html": {
-  "m": "1d92f9ad9f63",
-  "d": "2026-10-24"
+  "m": "ac38a7641a97",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2026-06.html": {
-  "m": "99eca0624381",
-  "d": "2026-10-24"
+  "m": "82688a412fe1",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2026-07.html": {
-  "m": "c4671a3f74aa",
-  "d": "2026-10-24"
+  "m": "d9ec37386069",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2026-08.html": {
-  "m": "dfa44f76a0e1",
-  "d": "2026-10-24"
+  "m": "77251e481c47",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2026-09.html": {
-  "m": "45b384b5ca67",
-  "d": "2026-10-24"
+  "m": "3a220c9e6c64",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2026-10.html": {
-  "m": "b4891a634d0b",
-  "d": "2026-11-13"
+  "m": "7fed72611b48",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2026-11.html": {
-  "m": "ac4b01be4fc3",
-  "d": "2026-12-03"
+  "m": "bca2dedefbbf",
+  "d": "2026-12-22",
+  "v": 2
  },
  "arquivo/2026-12.html": {
-  "m": "988305ff13d0",
-  "d": "2026-12-20"
+  "m": "5b85f03c1265",
+  "d": "2026-12-22",
+  "v": 2
  },
  "busca.html": {
-  "m": "cd615834f409",
-  "d": "2026-12-20"
+  "m": "de5c0603c5c1",
+  "d": "2026-12-22",
+  "v": 2
  },
  "cortes.html": {
-  "m": "2dee98c5f749",
-  "d": "2026-11-18"
+  "m": "d116035330d3",
+  "d": "2026-12-22",
+  "v": 2
  },
  "gta6-novidades/burger-shot-do-gta-6-chega-a-arena-do-miami-heat.html": {
-  "m": "41535108a0df",
-  "d": "2026-12-07"
+  "m": "501e3e0f5156",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/cervejas-do-gta-6-podem-virar-realidade-nos-eua.html": {
-  "m": "561923b670f5",
-  "d": "2026-12-07"
+  "m": "6df2621bbb83",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/ex-rockstar-ia-pode-apressar-o-gta-6-no-pc.html": {
-  "m": "282d46577aaa",
-  "d": "2026-12-07"
+  "m": "8036425f417a",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/god-of-war-laufey-pode-fugir-do-gta-6-e-ir-para-2027.html": {
-  "m": "c007a407bdd3",
-  "d": "2026-12-07"
+  "m": "00797028ef8d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-4-era-o-gta-mais-bem-avaliado-ate-o-gta-6.html": {
-  "m": "3880d6d46a70",
-  "d": "2026-12-07"
+  "m": "149a8ca5b5d0",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-25-minutos-de-gameplay-vazam-rockstar-nao-comenta.html": {
-  "m": "aa07dc80b7bf",
-  "d": "2026-12-07"
+  "m": "be24eb537408",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-a-60-fps-no-console-o-metodo-que-usa-o-pc.html": {
-  "m": "27ff2420db76",
-  "d": "2026-12-07"
+  "m": "39a68a13e233",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-a-fama-da-mandy-virou-problema-para-a-atriz.html": {
-  "m": "c26d6ff4d57f",
-  "d": "2026-12-07"
+  "m": "ffb735967607",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-a-teoria-de-que-a-mandy-e-serial-killer.html": {
-  "m": "8b0c9f81c821",
-  "d": "2026-12-07"
+  "m": "53fb0557aec6",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-anitta-vira-a-dra-nita-na-radio-the-wipe.html": {
-  "m": "eaa360a8c842",
-  "d": "2026-12-07"
+  "m": "653d79f58fe1",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-ao-vivo-canais-quase-dobram-e-o-publico-cai-90.html": {
-  "m": "d0a863043f6a",
-  "d": "2026-12-11"
+  "m": "fe42d91f1488",
+  "d": "2026-12-11",
+  "v": 2
  },
  "gta6-novidades/gta-6-aparece-em-south-park-com-cena-de-gameplay.html": {
-  "m": "8d40e76c26c7",
-  "d": "2026-12-07"
+  "m": "cd7f1aa94b75",
+  "d": "2026-12-07",
+  "v": 2
+ },
+ "gta6-novidades/gta-6-app-transforma-tarefas-em-missoes-para-o-namorado.html": {
+  "m": "52b4b2c8853d",
+  "d": "2026-12-21",
+  "v": 2
  },
  "gta6-novidades/gta-6-as-6-primeiras-radios-e-a-volta-da-flash-fm.html": {
-  "m": "c6abcdaaa8ac",
-  "d": "2026-12-07"
+  "m": "466836d93aa5",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-as-empresas-que-deram-folga-para-jogar-no-lancamento.html": {
-  "m": "1b3ff76bf33c",
-  "d": "2026-12-07"
+  "m": "f6dbe5182f8b",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-atrasou-em-parte-por-causa-dos-npcs-e-ainda-bem.html": {
-  "m": "af8abcb6672e",
-  "d": "2026-12-07"
+  "m": "b2db21d259a3",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-bate-recorde-na-twitch-e-eu-nao-esperava-menos.html": {
-  "m": "875c8e8821c4",
-  "d": "2026-12-07"
+  "m": "59d718bd06b5",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-carros-reais-com-visual-do-jogo-rodam-em-miami.html": {
-  "m": "c4d054767da5",
-  "d": "2026-12-07"
+  "m": "29e2e87c104f",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-casal-assina-contrato-para-jogar-sem-ser-interrompido.html": {
-  "m": "0d96d2742583",
-  "d": "2026-12-07"
+  "m": "9995d15f51bb",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-colecionador-custa-cerca-de-r-2-mil-sem-o-jogo.html": {
-  "m": "eecff5c8de3a",
-  "d": "2026-12-07"
+  "m": "3ea45e385542",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-custa-r-449-90-no-brasil-na-pre-venda.html": {
-  "m": "d77e1f871dd8",
-  "d": "2026-12-07"
+  "m": "18a740e93257",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-cyberleek-ameaca-a-take-two-com-botao-de-emergencia.html": {
-  "m": "c71754726e53",
-  "d": "2026-12-07"
+  "m": "7d81662d9803",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-da-para-ouvir-podcasts-ate-fora-do-carro.html": {
-  "m": "1d81b8484f99",
-  "d": "2026-12-07"
+  "m": "9b13e1139f1d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-deve-ficar-sem-loot-box-mas-tera-compras-no-jogo.html": {
-  "m": "2d250fcfb2c2",
-  "d": "2026-12-07"
+  "m": "3b6154120d8e",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-do-celular-de-gta-5-aos-apps-waink-e-rydeme.html": {
-  "m": "76641538b455",
-  "d": "2026-12-07"
+  "m": "24789a3413fc",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-e-jogo-do-ano-e-a-rockstar-defende-o-single-player.html": {
-  "m": "56d335b737a8",
-  "d": "2026-12-18"
+  "m": "8c11ff7ac8aa",
+  "d": "2026-12-18",
+  "v": 2
  },
  "gta6-novidades/gta-6-e-oficial-nao-da-para-trair-a-lucia.html": {
-  "m": "43d9ee8a48c9",
-  "d": "2026-12-07"
+  "m": "ef37ccc9277c",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-entra-no-the-game-awards-2026-por-um-dia.html": {
-  "m": "4e70909bc652",
-  "d": "2026-12-07"
+  "m": "d6074de75f3d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-funcionarios-da-rockstar-na-india-relatam-crunch.html": {
-  "m": "95cda7b3e34e",
-  "d": "2026-12-07"
+  "m": "3c6ab1108f4d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-furou-a-bolha-recorde-de-jogadores-no-ps5.html": {
-  "m": "bfa6693f34f4",
-  "d": "2026-12-07"
+  "m": "ce312b37c7bb",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-game-informer-descreve-furacoes-e-tempestades.html": {
-  "m": "427a906141b7",
-  "d": "2026-12-07"
+  "m": "0f8d6043d688",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-jogador-faz-100-em-9-dias-no-xbox.html": {
-  "m": "0ed60912eb0a",
-  "d": "2026-12-07"
+  "m": "c5d697cb7898",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-lista-de-atividades-ja-supera-a-de-gta-5.html": {
-  "m": "79ba43d59fe4",
-  "d": "2026-12-07"
+  "m": "61a56d32e12f",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-lucia-e-jason-estampam-a-revista-love.html": {
-  "m": "1f86d5ad9fb4",
-  "d": "2026-12-07"
+  "m": "fe70c880d61d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-lucia-e-mandy-lideram-buscas-em-site-adulto.html": {
-  "m": "4ad8a85905c4",
-  "d": "2026-12-07"
+  "m": "35dfd84c5761",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-miami-beach-aprova-anuncios-em-cadeiras-de-praia.html": {
-  "m": "779a1ee7ed53",
-  "d": "2026-12-07"
+  "m": "649b1ad9a4a9",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-miami-heat-lanca-roupas-e-uniforme-de-vice-city.html": {
-  "m": "a888e4d9c508",
-  "d": "2026-12-07"
+  "m": "3ebf010c34e7",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-nao-tem-internet-por-que-a-rockstar-tirou-os-sites.html": {
-  "m": "1ad776eb83ac",
-  "d": "2026-12-07"
+  "m": "94174941b1e2",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-nao-tem-replay-de-missao-a-unica-saida-e-o-save.html": {
-  "m": "6e253ac59f34",
-  "d": "2026-12-07"
+  "m": "0725fd2f6407",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-no-pc-build-vazada-ja-tem-ate-multiplayer.html": {
-  "m": "0e48fa6e4dff",
-  "d": "2026-12-07"
+  "m": "c7ab08671755",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-no-pc-em-uma-semana-a-promessa-veio-de-hackers.html": {
-  "m": "0b853847a4ae",
-  "d": "2026-12-07"
+  "m": "cf3b941515cb",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-no-pc-projeto-pirata-leonida-sai-do-ar.html": {
-  "m": "9c810e36e5a5",
-  "d": "2026-12-07"
+  "m": "9f8a44f6482d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-no-xbox-one-jogo-chega-pela-nuvem-no-lancamento.html": {
-  "m": "88fa2c20d83a",
-  "d": "2026-12-07"
+  "m": "57f41dbb1d62",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-o-assalto-a-banco-do-trailer-e-a-lucia.html": {
-  "m": "514b3c9400eb",
-  "d": "2026-12-07"
+  "m": "382b72907e99",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-o-clima-estava-quebrado-e-a-rockstar-corrigiu.html": {
-  "m": "f3a315ed6cff",
-  "d": "2026-12-07"
+  "m": "26291dd45b48",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-o-joysystem-tem-jogos-que-parecem-completos.html": {
-  "m": "1e27679ceff1",
-  "d": "2026-12-07"
+  "m": "bbafb0cfe0ed",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-o-passado-do-jason-no-exercito-no-trailer.html": {
-  "m": "13fe07d975e6",
-  "d": "2026-12-07"
+  "m": "bf682d0e7a98",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-o-relacionamento-de-jason-e-lucia-muda-o-final.html": {
-  "m": "c4989b763600",
-  "d": "2026-12-07"
+  "m": "4f0e68d12ab4",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-perfil-criminal-vai-do-profissional-ao-irredimivel.html": {
-  "m": "834898cd1e36",
-  "d": "2026-12-07"
+  "m": "917559897ac9",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-pode-passar-de-100-horas-com-tudo-o-que-tem.html": {
-  "m": "4a119d752d0f",
-  "d": "2026-12-07"
+  "m": "cc4397f4a409",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-por-que-nao-da-para-apostar-nos-cassinos.html": {
-  "m": "28829fca45a0",
-  "d": "2026-12-07"
+  "m": "aecc2d0dc51e",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-pre-venda-no-ps5-supera-o-xbox-diz-levantamento.html": {
-  "m": "fb7f8beb27d5",
-  "d": "2026-12-07"
+  "m": "3539fe4f6610",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-quanto-tempo-leva-para-zerar-de-40-a-200-horas.html": {
-  "m": "bb5233e3010f",
-  "d": "2026-12-07"
+  "m": "b1eb8ed80ad0",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-rockstar-andou-com-policiais-e-gangues-na-florida.html": {
-  "m": "c1456d193b0e",
-  "d": "2026-12-07"
+  "m": "29d86d83630b",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-rockstar-confirma-atividades-de-sinuca-a-jet-ski.html": {
-  "m": "2396b16fe7e5",
-  "d": "2026-12-07"
+  "m": "57cf3acf6c2f",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-rockstar-lanca-colecao-oficial-de-produtos.html": {
-  "m": "47cb3593c53f",
-  "d": "2026-12-07"
+  "m": "1dcd355c5367",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-rockstar-montou-um-time-so-para-falas-de-npcs.html": {
-  "m": "6a930ead1609",
-  "d": "2026-12-07"
+  "m": "7d2862b81e35",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-roubo-de-carros-ganha-app-de-celular-e-rastreadores.html": {
-  "m": "5236f8b606e7",
-  "d": "2026-12-07"
+  "m": "73c653c62919",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-sera-liberado-a-meia-noite-de-19-de-novembro-no-brasil.html": {
-  "m": "4fe02fb65925",
-  "d": "2026-12-07"
+  "m": "ceb98a98260b",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-sony-veste-o-ps5-de-vice-city-na-pre-venda.html": {
-  "m": "25f3b9905b55",
-  "d": "2026-12-07"
+  "m": "c96452e8c134",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-tem-menos-missoes-que-san-andreas-mas-e-mais-denso.html": {
-  "m": "97328aeda3c0",
-  "d": "2026-12-07"
+  "m": "69acacc12ee0",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-tera-170-especies-de-animais-rdr2-tem-cerca-de-200.html": {
-  "m": "bf66f9634acf",
-  "d": "2026-12-07"
+  "m": "b76d6366efaf",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-tera-app-de-carona-e-satira-do-instagram.html": {
-  "m": "6867d3fd2473",
-  "d": "2026-12-07"
+  "m": "57042d6d968f",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-tera-mais-de-170-animais-mas-e-o-fundo-do-mar.html": {
-  "m": "b2256e36996f",
-  "d": "2026-12-07"
+  "m": "372eda79ab85",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-tera-mapa-com-o-dobro-do-tamanho-do-gta-5.html": {
-  "m": "d8dc4e4ac73e",
-  "d": "2026-12-07"
+  "m": "0195e1a20e1b",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-tera-pets-o-que-se-sabe-sobre-os-170-animais-do-jogo.html": {
-  "m": "6c379a376bf7",
-  "d": "2026-12-07"
+  "m": "3277b09b6454",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-teria-210-gb-no-ps5-segundo-vazamento.html": {
-  "m": "e725b4421f23",
-  "d": "2026-12-07"
+  "m": "065527644898",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-tira-99-no-metacritic-e-a-campanha-volta-ao-centro.html": {
-  "m": "e5bd4b71ebd2",
-  "d": "2026-12-07"
+  "m": "134defd913f3",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-trailer-reforca-a-campanha-da-sony-pelo-ps5.html": {
-  "m": "e4870e28ffc2",
-  "d": "2026-12-07"
+  "m": "4d45185e38d9",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-ultimate-edition-o-que-vem-na-versao-mais-cara.html": {
-  "m": "808cb00d6a06",
-  "d": "2026-12-07"
+  "m": "c7953580ca2c",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-ultimate-os-bonus-de-cada-capitulo-da-campanha.html": {
-  "m": "4006f3af842d",
-  "d": "2026-12-07"
+  "m": "307e693e3a2d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-um-playtest-saiu-dos-trilhos-por-duas-horas.html": {
-  "m": "fa2d6d78f6da",
-  "d": "2026-12-07"
+  "m": "e2d552a9c439",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-vazamento-da-best-buy-citava-18-a-21-de-maio.html": {
-  "m": "45e8feeab4f1",
-  "d": "2026-12-07"
+  "m": "1f5c45c88809",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta-6-warren-spector-quer-que-seja-o-ultimo-do-tipo.html": {
-  "m": "46a71938bcde",
-  "d": "2026-12-19"
+  "m": "22f30a8f54b0",
+  "d": "2026-12-19",
+  "v": 2
  },
  "gta6-novidades/gta-6-x-wolverine-8-duelos-no-jogo-do-ano-do-ps-blog.html": {
-  "m": "c272de522ffc",
-  "d": "2026-12-11"
+  "m": "efa95b774716",
+  "d": "2026-12-11",
+  "v": 2
  },
  "gta6-novidades/gta-6-xbox-nega-streaming-exclusivo-e-acesso-no-pc.html": {
-  "m": "9b6d33a0b5be",
-  "d": "2026-12-07"
+  "m": "f694f3031d7d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta6-animais.html": {
   "m": "a0c53ab4b4f6",
-  "d": "2026-11-18"
+  "d": "2026-11-18",
+  "v": 2
  },
  "gta6-novidades/gta6-atividades-secundarias.html": {
   "m": "2ad40efb3511",
-  "d": "2026-11-30"
+  "d": "2026-11-30",
+  "v": 2
  },
  "gta6-novidades/gta6-celular.html": {
   "m": "517da75cee4d",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "v": 2
  },
  "gta6-novidades/gta6-custo-e-vendas.html": {
   "m": "d14a3049d240",
-  "d": "2026-12-19"
+  "d": "2026-12-19",
+  "v": 2
  },
  "gta6-novidades/gta6-mandy.html": {
   "m": "fe10edeea239",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta6-marcas-na-vida-real.html": {
   "m": "5bf64d8b6b6c",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta6-moralidade-e-relacionamento.html": {
   "m": "27178547e96c",
-  "d": "2026-11-28"
+  "d": "2026-11-28",
+  "v": 2
  },
  "gta6-novidades/gta6-mundo-vivo.html": {
   "m": "cd3a0b77a2fc",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta6-no-pc.html": {
   "m": "ee693b391b6b",
-  "d": "2026-12-06"
+  "d": "2026-12-06",
+  "v": 2
  },
  "gta6-novidades/gta6-nota-99-metacritic.html": {
   "m": "862522b8bcf9",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "v": 2
  },
  "gta6-novidades/gta6-preco-e-pre-venda.html": {
   "m": "2c3c0c7c9216",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "v": 2
  },
  "gta6-novidades/gta6-radios-e-podcasts.html": {
   "m": "d29121503c0a",
-  "d": "2026-11-27"
+  "d": "2026-11-27",
+  "v": 2
  },
  "gta6-novidades/gta6-recordes-de-lancamento.html": {
   "m": "b10cc808ef7d",
-  "d": "2026-12-11"
+  "d": "2026-12-11",
+  "v": 2
  },
  "gta6-novidades/gta6-revista-love.html": {
   "m": "c5e25a6803c3",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/gta6-trailer-de-lancamento.html": {
   "m": "2d1c4ee0125f",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/jacare-flamingo-e-peixe-boi-os-animais-de-gta-6.html": {
-  "m": "f9697c99dc27",
-  "d": "2026-12-07"
+  "m": "5325731e9a32",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/miami-heat-revela-uniforme-de-vice-city-do-gta-6.html": {
-  "m": "e9a651cf06fe",
-  "d": "2026-12-07"
+  "m": "393d7f935476",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/nem-a-rockstar-sabe-tudo-o-que-tem-no-gta-6.html": {
-  "m": "9e5f86bf7013",
-  "d": "2026-12-07"
+  "m": "93598f70aab5",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/pedidos-de-folga-no-lancamento-do-gta-6-sobem-ate-17.html": {
-  "m": "16c771e790eb",
-  "d": "2026-12-07"
+  "m": "af053cd79d2f",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/rockstar-endurece-regras-de-mods-e-veta-crossovers-em-gta-6.html": {
-  "m": "d257b1c2d35c",
-  "d": "2026-12-07"
+  "m": "92c992ca6383",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/rockstar-faz-promocao-de-gta-antigos-so-no-pc.html": {
-  "m": "c0491506bc9c",
-  "d": "2026-12-07"
+  "m": "ed713e27eb42",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/take-two-diz-que-gta-6-e-feito-a-mao-mas-usa-ia.html": {
-  "m": "5ab0c8ff5396",
-  "d": "2026-12-07"
+  "m": "b016d66aabc1",
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6-novidades/voce-zerou-gta-5-a-maioria-nao.html": {
   "m": "99c246bcf3ad",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "gta6.html": {
-  "m": "293e5c1eabaf",
-  "d": "2026-12-19"
+  "m": "bd842dc6d653",
+  "d": "2026-12-22",
+  "v": 2
  },
  "index.html": {
-  "m": "6941511fcbee",
-  "d": "2026-12-20"
+  "m": "a55860fe155f",
+  "d": "2026-12-22",
+  "v": 2
  },
  "lancamentos.html": {
-  "m": "020d840e5803",
-  "d": "2026-12-07"
+  "m": "7d454cdfb144",
+  "d": "2026-12-22",
+  "v": 2
  },
  "lancamentos/9-jogos-indie-que-chegam-em-outubro-de-2026.html": {
-  "m": "adcf7ab06b84",
-  "d": "2026-12-07"
+  "m": "b0e8b30a4f85",
+  "d": "2026-12-07",
+  "v": 2
  },
  "lancamentos/agosto-2026-tem-tudo-hell-let-loose-vietnam-elden-ring-no-switch-2-e-m.html": {
   "m": "078a412f548d",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "lancamentos/call-of-duty-final-fantasy-e-mais-6-bombas-em-outubro.html": {
   "m": "8c7b2299a812",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "lancamentos/lancamentos-de-agosto-de-2026-hell-let-loose-vietnam-e-mais.html": {
-  "m": "cd590d797c23",
-  "d": "2026-12-07"
+  "m": "5267840c8ba1",
+  "d": "2026-12-07",
+  "v": 2
  },
  "lancamentos/lancamentos-de-dezembro-de-2026-rayman-e-monster-hunter.html": {
-  "m": "36960e69c0a0",
-  "d": "2026-11-30"
+  "m": "baa8a3e9b768",
+  "d": "2026-11-30",
+  "v": 2
  },
  "lancamentos/lancamentos-de-julho-de-2026-black-flag-resynced-e-mais.html": {
-  "m": "990c4bddfb7a",
-  "d": "2026-12-07"
+  "m": "a60ec58af9a5",
+  "d": "2026-12-07",
+  "v": 2
  },
  "lancamentos/lancamentos-de-junho-de-2026-gothic-remake-star-fox-e-mais.html": {
-  "m": "f09be7bf95a9",
-  "d": "2026-12-07"
+  "m": "c0f44eacd552",
+  "d": "2026-12-07",
+  "v": 2
  },
  "lancamentos/lancamentos-de-maio-de-2026-forza-horizon-6-e-mais.html": {
-  "m": "a1cbac8282d3",
-  "d": "2026-12-07"
+  "m": "eb7725d7ba47",
+  "d": "2026-12-07",
+  "v": 2
  },
  "lancamentos/lancamentos-de-outubro-de-2026-modern-warfare-4-e-mais.html": {
-  "m": "2160207e672d",
-  "d": "2026-12-07"
+  "m": "50b528a8d728",
+  "d": "2026-12-07",
+  "v": 2
  },
  "lancamentos/lancamentos-de-setembro-de-2026-wolverine-e-dawnwalker.html": {
-  "m": "fd2e6996a76b",
-  "d": "2026-12-07"
+  "m": "dbbee3ca5f1b",
+  "d": "2026-12-07",
+  "v": 2
  },
  "lancamentos/lancamentos-indie-de-dezembro-de-2026-15-jogos.html": {
-  "m": "5e921877e8b2",
-  "d": "2026-11-28"
+  "m": "6bd01cb64b6b",
+  "d": "2026-11-28",
+  "v": 2
  },
  "lancamentos/lancamentos-indie-de-novembro-de-2026-21-jogos.html": {
-  "m": "e89d82a4c32e",
-  "d": "2026-11-18"
+  "m": "1cf4cfba1e2c",
+  "d": "2026-11-18",
+  "v": 2
  },
  "lancamentos/maio-vai-ser-insano-10-jogos-que-nao-pode-perder.html": {
   "m": "9b7df7064d99",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "lancamentos/os-games-mais-esperados-de-julho-chegaram.html": {
   "m": "5c335e65b129",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "lancamentos/os-melhores-jogos-de-junho.html": {
   "m": "29fb45fca8d7",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "lancamentos/setembro-vai-ser-insano-os-9-melhores-jogos-do-mes.html": {
   "m": "6c7f8cc69a6f",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "lives.html": {
-  "m": "1b697445c02a",
-  "d": "2026-11-18"
+  "m": "438f6a5695d4",
+  "d": "2026-12-22",
+  "v": 2
  },
  "mcp-tiktok.html": {
   "m": "7380e2e98d78",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "mcp-youtube.html": {
   "m": "d2726f1ba741",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "noticias.html": {
-  "m": "6032b0b7b7e8",
-  "d": "2026-12-20"
+  "m": "b80f41276883",
+  "d": "2026-12-22",
+  "v": 2
  },
  "noticias/1666-amsterdam-chegou-ao-acesso-antecipado-em-25-de-agosto.html": {
-  "m": "dc0c50b5afb3",
-  "d": "2026-12-07"
+  "m": "85737c32d919",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/171-o-gta-brasileiro-e-adiado-para-2027.html": {
-  "m": "c094fbc7055e",
-  "d": "2026-12-07"
+  "m": "e62e75658814",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/a-bioware-fechou-as-portas-depois-de-mais-de-30-anos.html": {
-  "m": "ed2d49bfc6b7",
-  "d": "2026-12-07"
+  "m": "183a4327083a",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/a-faye-vai-ser-mesmo-a-protagonista-de-god-of-war.html": {
   "m": "f97b7f5ca09d",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/a-rockstar-odeia-criadores-de-mods.html": {
   "m": "def66e3993de",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/a-rockstar-perdeu-a-nocao-com-esse-preco-do-gta-6.html": {
   "m": "0f9250a33d80",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/a-steam-provou-que-jogo-acessivel-vence-a-pirataria.html": {
   "m": "0d5dc28ff442",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/amazon-cancela-o-mmorpg-de-o-senhor-dos-aneis.html": {
-  "m": "854f27dc4f20",
-  "d": "2026-12-07"
+  "m": "3a2986587729",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/amd-fsr-4-1-vai-chegar-ao-xbox-series-x-e-s.html": {
-  "m": "037d5d87060a",
-  "d": "2026-12-07"
+  "m": "32627834e09d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/ananta-gta-de-anime-sai-de-graca-em-15-de-janeiro.html": {
-  "m": "5c8f8525170e",
-  "d": "2026-12-11"
+  "m": "12d9dd2cd42b",
+  "d": "2026-12-11",
+  "v": 2
  },
  "noticias/anbernic-rg-dds-o-portatil-que-cria-jogos-com-ia.html": {
-  "m": "d06db3c30917",
-  "d": "2026-12-07"
+  "m": "6505279693af",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/anthropic-faz-o-claude-code-evitar-recriar-jogos.html": {
-  "m": "c84c9fe981d7",
-  "d": "2026-12-07"
+  "m": "f27cd4194bb6",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/app-do-xbox-no-pc-fica-ate-60-mais-rapido.html": {
-  "m": "29819676cb0b",
-  "d": "2026-12-07"
+  "m": "7c28bfce9292",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/arc-raiders-2-0-a-maior-atualizacao-desde-o-lancamento.html": {
-  "m": "b06488eb35b0",
-  "d": "2026-12-07"
+  "m": "64c050e6b720",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/arc-raiders-avalia-modo-pve-depois-de-teste.html": {
-  "m": "97f5587214bc",
-  "d": "2026-12-07"
+  "m": "d40708d582d3",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/arc-raiders-pve-volta-de-vez-em-8-de-dezembro.html": {
-  "m": "dea2cf6c5107",
-  "d": "2026-12-07"
+  "m": "68025d3a3fde",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/arc-raiders-troca-vozes-de-ia-por-atores-de-verdade.html": {
-  "m": "66a31c26830b",
-  "d": "2026-12-07"
+  "m": "4253acb2d568",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/arkane-lyon-corre-risco-de-fechar.html": {
-  "m": "94884412ac62",
-  "d": "2026-12-07"
+  "m": "1f3e94c759b2",
+  "d": "2026-12-07",
+  "v": 2
+ },
+ "noticias/armored-core-prisoner-s-vigil-o-co-op-me-preocupa.html": {
+  "m": "ee527dba0e35",
+  "d": "2026-12-21",
+  "v": 2
  },
  "noticias/asha-sharma-diz-que-o-xbox-saiu-da-queda-livre.html": {
-  "m": "d89c2256a14c",
-  "d": "2026-12-07"
+  "m": "bfcf43084331",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/assassin-s-creed-black-flag-resynced-data-e-preco-no-brasil.html": {
-  "m": "b23c5ddbb9e0",
-  "d": "2026-12-07"
+  "m": "8d02c5f6371b",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/assassin-s-creed-destiny-vazou-mas-ja-estava-cancelado.html": {
-  "m": "12f2e521bfab",
-  "d": "2026-12-07"
+  "m": "cf58f797b7df",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/assassin-s-creed-hexe-rumor-traz-ezio-como-mentor.html": {
-  "m": "a0d203542a79",
-  "d": "2026-12-07"
+  "m": "37aa12dbe85c",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/assassins-creed-black-flag-resynced.html": {
   "m": "daeabe022175",
-  "d": "2026-11-18"
+  "d": "2026-11-18",
+  "v": 2
  },
  "noticias/astro-bot-no-pc-emulador-port-ou-ia.html": {
-  "m": "df1c0cc49651",
-  "d": "2026-12-07"
+  "m": "a3662ac6954e",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/atomic-heart-the-cube-o-mmo-que-gira-como-cubo-magico.html": {
-  "m": "fb8e08f13d43",
-  "d": "2026-12-14"
+  "m": "a06119b702da",
+  "d": "2026-12-14",
+  "v": 2
+ },
+ "noticias/big-walk-por-que-o-criador-pediu-para-cancelar-o-game-pass.html": {
+  "m": "2b38766924bc",
+  "d": "2026-12-22",
+  "v": 2
  },
  "noticias/bioshock-memento-mori-o-que-o-nome-em-latim-quer-dizer.html": {
-  "m": "2318f23db400",
-  "d": "2026-12-14"
+  "m": "e57b9fec6f2a",
+  "d": "2026-12-14",
+  "v": 2
  },
  "noticias/black-extraction-raiders-chega-ao-android-no-brasil.html": {
-  "m": "8f3ec4741fce",
-  "d": "2026-12-07"
+  "m": "5602a6cb186f",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/black-flag-resynced-ganha-new-game-plus.html": {
-  "m": "46527618ff03",
-  "d": "2026-12-07"
+  "m": "e0e563477f04",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/black-flag-resynced-no-switch-2-o-que-o-vazamento-mostra.html": {
-  "m": "dabf6bfde0f8",
-  "d": "2026-12-07"
+  "m": "edc0addea170",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/black-flag-resynced-nota-84-bugs-e-microtransacoes.html": {
-  "m": "6593b778f934",
-  "d": "2026-12-07"
+  "m": "a827c7aec70c",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/blizzard-ajuda-nas-cinematicas-de-fable-diz-matt-booty.html": {
-  "m": "65801c9840be",
-  "d": "2026-12-07"
+  "m": "37f27e3b6038",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/bloodborne-vai-virar-animacao-para-maiores-da-sony.html": {
-  "m": "126a9cd79212",
-  "d": "2026-12-07"
+  "m": "e25c1b47835c",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/bug-faz-nier-automata-pular-de-50-gb-para-366-gb.html": {
-  "m": "52aee7289cd2",
-  "d": "2026-12-07"
+  "m": "c218fa3acb66",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/call-of-duty-filme-ganha-teaser-no-cinemacon.html": {
-  "m": "5d38ee04893e",
-  "d": "2026-12-07"
+  "m": "92cdc13356e2",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/call-of-duty-filme.html": {
   "m": "b04db7aa563f",
-  "d": "2026-11-18"
+  "d": "2026-11-18",
+  "v": 2
  },
  "noticias/call-of-duty-fim-do-ps4.html": {
   "m": "53db6c1ad847",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "noticias/call-of-duty-modern-warfare-4-nao-sai-para-ps4.html": {
-  "m": "b5a6232ab196",
-  "d": "2026-12-07"
+  "m": "3191c9defe56",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/capcom-confirma-vazamento-de-dados-de-11-milhoes.html": {
-  "m": "cbc8085f8dc7",
-  "d": "2026-12-07"
+  "m": "336b81378fc7",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/capcom-diz-que-acertou-a-dificuldade-de-onimusha.html": {
-  "m": "f3c3cced4b85",
-  "d": "2026-12-07"
+  "m": "e0e234ead779",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/caravan-sandwitch-chega-ao-celular-em-agosto.html": {
-  "m": "8303617cad2d",
-  "d": "2026-12-07"
+  "m": "4c8553b9bf5f",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/cd-projekt-aberta-a-comprar-franquias-e-a-lista-dos-fas.html": {
-  "m": "a06f0800f9ca",
-  "d": "2026-12-20"
+  "m": "6628d73dac84",
+  "d": "2026-12-20",
+  "v": 2
  },
  "noticias/ceo-do-xbox-diz-que-o-corte-de-preco-do-game-pass-funcionou.html": {
-  "m": "b3b68cb73eff",
-  "d": "2026-12-07"
+  "m": "a7c83bddb987",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/charlie-cox-jogou-clair-obscur-e-admite-que-nao-e-bom.html": {
-  "m": "7ce48f13ca43",
-  "d": "2026-12-07"
+  "m": "09e0188bc511",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/control-resonant-chegou-em-24-de-setembro-com-dylan-faden.html": {
-  "m": "e92ab0c0c47a",
-  "d": "2026-12-07"
+  "m": "946691149393",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/control-resonant-ps-store-brasileira-corrige-o-preco.html": {
-  "m": "f292fb75ab97",
-  "d": "2026-12-07"
+  "m": "8cfd26711519",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/control-resonant-tera-dublagem-e-legendas-em-portugues.html": {
-  "m": "ab34bcf977ee",
-  "d": "2026-12-07"
+  "m": "f4fc1699194c",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/control-resonant.html": {
   "m": "0d8efdb3bb1f",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "noticias/crimson-desert-chegou-em-19-de-marco-e-vendeu-6-milhoes.html": {
-  "m": "19d58d55ee9b",
-  "d": "2026-12-07"
+  "m": "ec04ce6c3ba9",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/crossfire-volta-em-2027-so-com-campanha-e-em-3-pessoa.html": {
-  "m": "da91d134d546",
-  "d": "2026-12-14"
+  "m": "9db2d8d4ddf9",
+  "d": "2026-12-14",
+  "v": 2
  },
  "noticias/cs2-como-conseguir-a-galinha-de-estimacao-de-graca.html": {
-  "m": "956260d2bb0f",
-  "d": "2026-12-07"
+  "m": "33b5ee0e5c76",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/cs2-ia-syte-80m-vence-bots-elite-e-preocupa.html": {
-  "m": "b37798c54c88",
-  "d": "2026-12-20"
+  "m": "a0968aee9f3f",
+  "d": "2026-12-20",
+  "v": 2
  },
  "noticias/cs2-tese-de-mestrado-usa-mouse-e-teclado-contra-smurfs.html": {
-  "m": "2ded54a53820",
-  "d": "2026-12-07"
+  "m": "766ad99c6b62",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/cyberpunk-2077-chega-a-40-milhoes-de-copias-vendidas.html": {
-  "m": "4606b0e1d4f9",
-  "d": "2026-12-07"
+  "m": "778f65732d71",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/cyberpunk-2077-ganha-filme-live-action-da-paramount.html": {
-  "m": "410bff9f0c53",
-  "d": "2026-12-07"
+  "m": "889ee5764a56",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/cyberpunk-2077-ganha-mod-de-npcs-estilo-red-dead-2.html": {
-  "m": "f44b62e193c0",
-  "d": "2026-12-07"
+  "m": "e72d6ac476d6",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/cyberpunk-2077-ganha-update-2-5-de-edgerunners-2.html": {
-  "m": "c89e1d4e9332",
-  "d": "2026-12-07"
+  "m": "eb7749623e8c",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/cyberpunk-edgerunners-2-estreia-em-20-de-outubro.html": {
-  "m": "db20b9bcf2b8",
-  "d": "2026-12-07"
+  "m": "97df6db99996",
+  "d": "2026-12-07",
+  "v": 2
+ },
+ "noticias/cyberpunk-night-city-stories-tera-episodio-do-johnny.html": {
+  "m": "522c7b22e87f",
+  "d": "2026-12-22",
+  "v": 2
  },
  "noticias/darksiders-warmastered-gratis-no-xbox-us-10-no-ps5.html": {
-  "m": "3803fd2f9440",
-  "d": "2026-12-07"
+  "m": "9fcd92ebc66c",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/dave-the-diver-chega-ao-celular-em-17-de-setembro.html": {
-  "m": "71a54bc88f01",
-  "d": "2026-12-07"
+  "m": "c0274d6795a1",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/deadlock-evento-de-natal-da-carvao-a-quem-foi-malcriado.html": {
-  "m": "214b28b14ab3",
-  "d": "2026-12-15"
+  "m": "230dc40a98bd",
+  "d": "2026-12-15",
+  "v": 2
  },
  "noticias/death-stranding-isolations-anime-ganha-primeiro-teaser.html": {
-  "m": "11ef130af872",
-  "d": "2026-12-07"
+  "m": "fa45da5c346f",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/diablo-5-e-anunciado-para-a-primavera-de-2029.html": {
-  "m": "f0a89f14ebec",
-  "d": "2026-12-07"
+  "m": "61675adeb601",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/digimon-up-chegou-ao-celular-em-15-de-julho.html": {
-  "m": "8bcd558a806c",
-  "d": "2026-12-07"
+  "m": "975836c57979",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/discord-vai-mostrar-mensagens-de-canais-publicos-no-google.html": {
-  "m": "01d8d8bd4ad8",
-  "d": "2026-12-07"
+  "m": "bc6d4da00d44",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/divinity-faz-baldur-s-gate-3-parecer-linear-diz-larian.html": {
-  "m": "d79a2f75ae48",
-  "d": "2026-12-11"
+  "m": "05ea840d45a4",
+  "d": "2026-12-11",
+  "v": 2
  },
  "noticias/divinity-o-criador-de-personagem-vai-longe-nos-lagartos.html": {
-  "m": "b10195de074b",
-  "d": "2026-12-09"
+  "m": "5a1b60b1bd95",
+  "d": "2026-12-09",
+  "v": 2
  },
  "noticias/divinity-tera-historia-de-terror-folk-diz-a-larian.html": {
-  "m": "7ca25e023549",
-  "d": "2026-12-08"
+  "m": "a98e20c41c92",
+  "d": "2026-12-08",
+  "v": 2
  },
  "noticias/divinity.html": {
   "m": "efca52e21fff",
-  "d": "2026-12-11"
+  "d": "2026-12-11",
+  "v": 2
  },
  "noticias/dlss-5-causa-caos-e-memes-minha-opiniao.html": {
-  "m": "88241d832b2a",
-  "d": "2026-12-07"
+  "m": "116001d5001b",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/dlss-5-nao-oficial-em-mods-o-que-se-sabe-e-os-riscos.html": {
-  "m": "f594129d2a93",
-  "d": "2026-12-07"
+  "m": "568850dd03fe",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/dlss-5.html": {
   "m": "fac6f7e2c11b",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "noticias/dying-light-the-beast-nao-tera-mais-conteudo-novo.html": {
-  "m": "9f5abe6f2fac",
-  "d": "2026-12-07"
+  "m": "f4a7002b1461",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/echoes-of-aincrad-o-trailer-que-parecia-um-anime-novo.html": {
-  "m": "882ce4c4a0ac",
-  "d": "2026-12-07"
+  "m": "70cfff98714c",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/emulador-de-xbox-360-para-android-chega-via-github.html": {
-  "m": "3ac4b7a92a57",
-  "d": "2026-12-07"
+  "m": "cf005afcd827",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/epic-games-demite-mais-de-1-000-funcionarios.html": {
-  "m": "6c47937b4c0d",
-  "d": "2026-12-07"
+  "m": "c31ee9d0ebaf",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/epic-ofereceu-broken-sword-reforged-de-graca-no-android.html": {
-  "m": "95b9deee121e",
-  "d": "2026-12-07"
+  "m": "1075695792b0",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/eu-nao-gosto-nada-do-fim-da-midia-fisica.html": {
   "m": "b24adb685c85",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/fable-adiamento.html": {
   "m": "892be623d8da",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "noticias/fable-ainda-dizia-que-enfrentaria-o-gta-6-em-2026.html": {
-  "m": "ecbb4042009d",
-  "d": "2026-12-07"
+  "m": "bfd151476a3d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/fable-e-adiado-para-23-de-fevereiro-de-2027.html": {
-  "m": "95b236c14d7d",
-  "d": "2026-12-07"
+  "m": "871326e868df",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/fable-ganha-30-minutos-de-gameplay-focados-em-npcs.html": {
-  "m": "d5895fb55886",
-  "d": "2026-12-07"
+  "m": "17a88262eb46",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/fable-o-combate-sera-acessivel-mas-nao-facil.html": {
-  "m": "514c96bcef15",
-  "d": "2026-12-07"
+  "m": "190cab1d7fda",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/fairgames-e-cancelado-pela-sony-antes-do-lancamento.html": {
-  "m": "e991f1fca3bd",
-  "d": "2026-12-07"
+  "m": "ed50bbb311e5",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/fallen-anuncia-aposentadoria-no-fim-de-2026.html": {
-  "m": "2dc53bcb765d",
-  "d": "2026-12-07"
+  "m": "c46d253c4ecf",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/fallout-shelter-the-experiment-e-reality-do-prime-video.html": {
-  "m": "faf01abf91ad",
-  "d": "2026-12-07"
+  "m": "4fee042aec46",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/fas-de-mass-effect-poem-outdoor-na-times-square.html": {
-  "m": "e422b475fa42",
-  "d": "2026-12-07"
+  "m": "de473a9e1b5d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/faye-em-god-of-war-laufey-ela-tera-espaco-para-brilhar.html": {
-  "m": "89ac0137177b",
-  "d": "2026-12-07"
+  "m": "7c67ae13e439",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/fechamento-da-bioware.html": {
   "m": "a08cbcfe33c2",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/filme-de-call-of-duty-nao-sera-so-tiro-diz-diretor.html": {
-  "m": "1f6784dc3731",
-  "d": "2026-12-07"
+  "m": "bf66a480bbdb",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/filme-de-call-of-duty-tem-data-30-de-junho-de-2028.html": {
-  "m": "132469e5de8c",
-  "d": "2026-12-07"
+  "m": "7e90af6bfec0",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/filme-de-elden-ring-tem-elenco-e-data-3-de-marco-de-2028.html": {
-  "m": "f852be2749c5",
-  "d": "2026-12-07"
+  "m": "44756e6f1a08",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/fim-da-midia-fisica.html": {
   "m": "7d1be11c282d",
-  "d": "2026-12-14"
+  "d": "2026-12-14",
+  "v": 2
  },
  "noticias/fim-do-disco-o-que-muda-no-preco-e-no-ps6-para-mim.html": {
-  "m": "1b7e39752a71",
-  "d": "2026-12-07"
+  "m": "532a6bf22f5d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/final-fantasy-vii-revelation-e-anunciado-para-2027.html": {
-  "m": "3f79a23db0ea",
-  "d": "2026-12-07"
+  "m": "8e2cdf0c6107",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/final-fantasy-vii-revelation-permite-pilotar-a-highwind.html": {
-  "m": "726019315ae2",
-  "d": "2026-12-07"
+  "m": "ea33f90113a5",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/fortnite-da-skin-dourada-gratis-no-fim-dos-capitulos.html": {
-  "m": "d67332d5d81d",
-  "d": "2026-12-07"
+  "m": "619b250ebb11",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/fortnite-no-linux-beta-pelo-proton-sem-steam-deck.html": {
-  "m": "dc1923f6a8e2",
-  "d": "2026-12-07"
+  "m": "1149bdbb1205",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/fortnite-salve-o-mundo-vira-gratuito-em-16-de-abril.html": {
-  "m": "4fa91f289638",
-  "d": "2026-12-07"
+  "m": "1e991ebbf112",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/fortnite-volta-a-app-store-do-iphone-no-mundo-todo.html": {
-  "m": "a0a1e2210523",
-  "d": "2026-12-07"
+  "m": "d1b064a37dcb",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/game-awards-2026-gta-6-mira-o-recorde-do-clair-obscur.html": {
-  "m": "38001c1b046d",
-  "d": "2026-12-08"
+  "m": "71b02c9d3d0b",
+  "d": "2026-12-08",
+  "v": 2
  },
  "noticias/game-pass-deve-passar-por-uma-grande-reformulacao.html": {
-  "m": "d067a0a8f9b5",
-  "d": "2026-12-07"
+  "m": "ca394a188bb6",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/game-pass-fica-mais-barato-no-brasil-ultimate-a-r-76-90.html": {
-  "m": "49825e89be14",
-  "d": "2026-12-07"
+  "m": "f82d53501d96",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/game-pass-mais-barato-e-parceria-com-a-netflix-o-rumor.html": {
-  "m": "168ff6d4d154",
-  "d": "2026-12-07"
+  "m": "dc48963301e3",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/game-pass-perdeu-cyberpunk-2077-e-mais-nove-jogos.html": {
-  "m": "ff2cdd2fc2ae",
-  "d": "2026-12-07"
+  "m": "8a9e77985b6b",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/game-pass-preco.html": {
   "m": "3900aecbe858",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "noticias/game-pass-reformulacao.html": {
   "m": "1c14ec91707c",
-  "d": "2026-11-18"
+  "d": "2026-11-18",
+  "v": 2
  },
  "noticias/gamer-leva-o-radiador-do-pc-para-fora-de-casa-no-frio.html": {
-  "m": "dc21597903ed",
-  "d": "2026-12-07"
+  "m": "7ee6d03ee9c3",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/gamesir-lanca-controles-inspirados-em-gta-6.html": {
-  "m": "788d4b46f9cf",
-  "d": "2026-12-07"
+  "m": "bddcffce450e",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/gen-atlas-novo-jogo-do-criador-de-shadow-of-the-colossus.html": {
-  "m": "61e4321112da",
-  "d": "2026-12-07"
+  "m": "3b269942d437",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/gerente-do-xbox-desativa-conta-no-x-apos-falar-de-ia.html": {
-  "m": "249486fa8e9b",
-  "d": "2026-12-07"
+  "m": "f372e94875a5",
+  "d": "2026-12-07",
+  "v": 2
+ },
+ "noticias/ghost-of-tsushima-anime-tem-trailer-e-estreia-em-2028.html": {
+  "m": "b611d4e74c89",
+  "d": "2026-12-21",
+  "v": 2
  },
  "noticias/ghostlights-rumor-de-souls-com-mecha-da-fromsoftware.html": {
-  "m": "ececacc9a037",
-  "d": "2026-12-09"
+  "m": "eac2773bf571",
+  "d": "2026-12-09",
+  "v": 2
  },
  "noticias/god-of-war-deborah-ann-woll-sera-a-faye-na-serie-do-prime.html": {
-  "m": "49dfda5fd6ef",
-  "d": "2026-12-07"
+  "m": "4171b180ec5c",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/god-of-war-laufey-e-adiado-para-20-de-maio-de-2027.html": {
-  "m": "8ad864228676",
-  "d": "2026-12-07"
+  "m": "6113079a493f",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/god-of-war-laufey-e-revelado-no-state-of-play-de-2-de-junho.html": {
-  "m": "4defeb7025d9",
-  "d": "2026-12-07"
+  "m": "df9e513d9813",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/god-of-war-laufey-estava-nos-planos-desde-2018-diz-atriz.html": {
-  "m": "7ebb9b35afbd",
-  "d": "2026-12-07"
+  "m": "4e0202631e45",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/god-of-war-laufey-fas-especulam-volta-de-deuses-mortos.html": {
-  "m": "2bef2c2f570b",
-  "d": "2026-12-07"
+  "m": "6d7ab3d4587c",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/god-of-war-laufey-pre-venda-abre-veja-edicoes-e-precos.html": {
-  "m": "ba4d969bcb27",
-  "d": "2026-12-07"
+  "m": "d125df9196ed",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/god-of-war-laufey-quem-fara-o-papel-de-mimir-para-a-faye.html": {
-  "m": "2ff530f9d89b",
-  "d": "2026-12-07"
+  "m": "5f25de158d84",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/god-of-war-laufey.html": {
   "m": "db1543a263de",
-  "d": "2026-11-18"
+  "d": "2026-11-18",
+  "v": 2
  },
  "noticias/golden-joystick-2026.html": {
   "m": "da28e4c816b0",
-  "d": "2026-11-20"
+  "d": "2026-11-20",
+  "v": 2
  },
  "noticias/gta-6-colecionador-custa-cerca-de-r-2-mil-sem-o-jogo.html": {
   "m": "0f9250a33d80",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/gta-6-fica-fora-do-topo-da-lista-da-famitsu.html": {
-  "m": "323b6316c4d6",
-  "d": "2026-12-07"
+  "m": "aa9edc47c7f2",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/gta-6-tera-mais-de-170-animais-mas-e-o-fundo-do-mar.html": {
   "m": "03a92e309424",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/gta-6-tera-pets-o-que-se-sabe-sobre-os-170-animais-do-jogo.html": {
   "m": "d1ab9b67c967",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/gta6-carona-no-hype.html": {
   "m": "33482811b24a",
-  "d": "2026-11-18"
+  "d": "2026-11-18",
+  "v": 2
  },
  "noticias/guild-wars-3-e-anunciado-para-pc-e-ps5-com-beta-em-2027.html": {
-  "m": "2b08b7181f6a",
-  "d": "2026-12-07"
+  "m": "d2aa9e83f2a5",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/guns-of-eschaton-o-ultimo-jogo-de-viktor-antonov.html": {
-  "m": "b70ca6b170d1",
-  "d": "2026-12-07"
+  "m": "c88af7a6040d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/helldivers-2-troca-anti-cheat-e-quebra-mods.html": {
-  "m": "3620a87633c7",
-  "d": "2026-12-07"
+  "m": "fc979b387f81",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/helldivers-2-vai-liberar-mods-cosmeticos-apos-criticas.html": {
-  "m": "1737416be2bb",
-  "d": "2026-12-07"
+  "m": "3a5ee5b1c6bc",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/ia-acaba-com-campeonato-de-jogos-de-estudantes-na-australia.html": {
-  "m": "b924dd5a18f7",
-  "d": "2026-12-07"
+  "m": "57e242ab6a2d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/injustice-3-sai-em-abril-de-2027-com-super-choque-no-elenco.html": {
-  "m": "db12b3e4d65c",
-  "d": "2026-12-15"
+  "m": "f3a3f803a79d",
+  "d": "2026-12-15",
+  "v": 2
  },
  "noticias/inside-jogo-curtinho-com-o-final-mais-bizarro-que-ja-vi.html": {
   "m": "56e29579472f",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "noticias/inside-jogo-curto-final-impactante-e-arte-premiada.html": {
   "m": "56e29579472f",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "noticias/inzoi-no-ps5-lancamento-seria-so-no-1-semestre-de-2027.html": {
-  "m": "de86b46caa3c",
-  "d": "2026-12-07"
+  "m": "d9f636770ad3",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/it-takes-another-two-troca-a-dupla-cody-joga-com-a-filha.html": {
-  "m": "28f33cec9c4c",
-  "d": "2026-12-16"
+  "m": "ca42f39c885d",
+  "d": "2026-12-16",
+  "v": 2
  },
  "noticias/jailbreak-de-consoles.html": {
   "m": "5a74741e1e44",
-  "d": "2026-12-04"
+  "d": "2026-12-04",
+  "v": 2
  },
  "noticias/jensen-huang-defende-o-dlss-5-nao-e-um-filtro.html": {
-  "m": "6a02af95a92a",
-  "d": "2026-12-07"
+  "m": "285635ba4a52",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/judas-o-soul-do-the-game-awards-era-marketing-do-jogo.html": {
-  "m": "1629db9414af",
-  "d": "2026-12-16"
+  "m": "7cc6bde4f40e",
+  "d": "2026-12-16",
+  "v": 2
  },
  "noticias/kingdom-hearts-4-ganha-trailer-e-mira-o-fim-de-2027.html": {
-  "m": "3ba42134a14e",
-  "d": "2026-12-07"
+  "m": "6d0f23191cc4",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/league-of-legends-classic-acaba-em-6-de-janeiro-de-2027.html": {
-  "m": "1a13ebe51fc6",
-  "d": "2026-12-07"
+  "m": "6800767576c9",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/league-of-legends-libera-chat-de-voz-com-o-time-no-brasil.html": {
-  "m": "b1b80e7713fe",
-  "d": "2026-12-11"
+  "m": "eb3bc920ce61",
+  "d": "2026-12-11",
+  "v": 2
  },
  "noticias/league-of-legends-new-dawn-o-lol-vai-mudar-em-2027.html": {
-  "m": "eb68bdc4fa33",
-  "d": "2026-12-07"
+  "m": "fe5d8df99352",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/lies-of-p-2-sai-da-prototipagem-e-entra-em-producao.html": {
-  "m": "4c5eacb19004",
-  "d": "2026-12-07"
+  "m": "b03b0628ae10",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/loja-pirata-do-ps5-sai-do-ar-mas-clones-ja-voltaram.html": {
-  "m": "f447f9c34850",
-  "d": "2026-12-07"
+  "m": "e5ec64ca07b8",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/marvel-s-iron-man-ganha-trailer-e-chega-em-2027.html": {
-  "m": "c8e3a357d5a8",
-  "d": "2026-12-08"
+  "m": "ee3108d9315b",
+  "d": "2026-12-08",
+  "v": 2
  },
  "noticias/marvel-s-wolverine-estreia-com-78-no-metacritic.html": {
-  "m": "ad7a6b2ae590",
-  "d": "2026-12-07"
+  "m": "b6065858efb2",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/meccha-chameleon-indie-barato-passa-de-15-milhoes.html": {
-  "m": "6ccbd2dee8a7",
-  "d": "2026-12-07"
+  "m": "183c559b4ab4",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/memoria-ram-deve-ficar-mais-cara-por-causa-da-ia.html": {
-  "m": "439c4481db83",
-  "d": "2026-12-07"
+  "m": "6c065e10706c",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/mindseye-corta-o-preco-e-ganha-a-missao-blacklisted.html": {
-  "m": "36af07afeb04",
-  "d": "2026-12-07"
+  "m": "3a2f4e1a3683",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/minecraft-almofadas-para-sentar-dividem-a-comunidade.html": {
-  "m": "db5b94b1a4a5",
-  "d": "2026-12-07"
+  "m": "23f912a093f9",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/minecraft-ganha-the-sift-primeira-dimensao-nova-em-14-anos.html": {
-  "m": "f0ec3ca9ba69",
-  "d": "2026-12-07"
+  "m": "881a63e81c35",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/minecraft-ganhou-a-primeira-dimensao-nova-em-14-anos.html": {
   "m": "939d7b596ac8",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/modern-warfare-4-volta-a-boa-forma-segundo-a-critica.html": {
-  "m": "e077c1e63ebe",
-  "d": "2026-12-07"
+  "m": "a8f11d105d43",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/nakwon-last-paradise-tera-beta-na-steam-em-marco-de-2027.html": {
-  "m": "839a1f6d5ef5",
-  "d": "2026-12-16"
+  "m": "e528cbc26279",
+  "d": "2026-12-16",
+  "v": 2
  },
  "noticias/nexus-mods-nao-proibe-ia-mas-exige-aviso-nos-mods.html": {
-  "m": "11ea67150075",
-  "d": "2026-12-07"
+  "m": "90ea0c18a2eb",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/nicolas-cage-chega-ao-call-of-duty-como-operador-jogavel.html": {
-  "m": "d90dd0bef69f",
-  "d": "2026-12-07"
+  "m": "388ec5dfd0b5",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/nintendo-diz-que-nao-tem-planos-de-abandonar-o-fisico.html": {
-  "m": "d8502f76288e",
-  "d": "2026-12-07"
+  "m": "243c874f7f65",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/nintendo-tera-jogos-digitais-mais-baratos-no-brasil.html": {
-  "m": "bd173413b214",
-  "d": "2026-12-07"
+  "m": "162fa0667bda",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/no-man-s-sky-ganha-forsaken-update-gratuito-de-terror.html": {
-  "m": "4438b80e8ccf",
-  "d": "2026-12-07"
+  "m": "00912cfca112",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/nvidia-ntc-textura-neural-reduz-o-uso-de-vram.html": {
-  "m": "a9b6d4507c0b",
-  "d": "2026-12-07"
+  "m": "16886c63e35e",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/o-fim-da-midia-fisica-sony-gta-6-e-o-futuro-dos-discos.html": {
-  "m": "4ee748a44341",
-  "d": "2026-12-07"
+  "m": "90e4b2f3311a",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/o-que-vai-ter-debaixo-do-mar-em-gta-6.html": {
   "m": "03a92e309424",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/o-senhor-dos-aneis-jogo-do-legolas-me-deixa-preocupado.html": {
-  "m": "d48787bff247",
-  "d": "2026-12-17"
+  "m": "203fb2a0af56",
+  "d": "2026-12-17",
+  "v": 2
  },
  "noticias/o-switch-2-ganha-seu-primeiro-jailbreak.html": {
-  "m": "b4af21b3ee9c",
-  "d": "2026-12-07"
+  "m": "65f111e06511",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/ocarina-of-time-remake-custa-r-120-a-menos-que-gta-6.html": {
-  "m": "64b6eab818b7",
-  "d": "2026-12-07"
+  "m": "e82c91a819fe",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/od-de-kojima-tera-sistema-para-quem-tem-medo-de-continuar.html": {
-  "m": "b878d9a766f6",
-  "d": "2026-12-07"
+  "m": "03c47c1e4f1d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/od-kojima-brinca-com-fralda-na-edicao-especial-do-jogo.html": {
-  "m": "d59e441fb8ad",
-  "d": "2026-12-07"
+  "m": "271690b3075d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/onimusha-way-of-the-sword-e-antecipado-para-4-de-setembro.html": {
-  "m": "dbe9a188899c",
-  "d": "2026-12-07"
+  "m": "5b10e060e6a4",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/os-produtores-de-resident-evil-querem-silent-hill.html": {
   "m": "8e156cfa2f07",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/overwatch-widowmaker-vira-eve-de-stellar-blade.html": {
-  "m": "c29a0697b9fa",
-  "d": "2026-12-07"
+  "m": "2243529e0aec",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/palworld-1-0-sai-do-acesso-antecipado-com-72-novos-pals.html": {
-  "m": "bfb1beab6ddd",
-  "d": "2026-12-07"
+  "m": "f259eb7511eb",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/paralives-chega-ao-acesso-antecipado-e-desafia-o-the-sims.html": {
-  "m": "83717f001955",
-  "d": "2026-12-07"
+  "m": "b7c10d18dfbf",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/parasite-z-terror-gratuito-no-estilo-resident-evil-classico.html": {
-  "m": "c5615d15557b",
-  "d": "2026-12-07"
+  "m": "ad9d6cdb5c36",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/peak-chega-aos-consoles-com-crossplay.html": {
-  "m": "ef6ac7f7fe0e",
-  "d": "2026-12-07"
+  "m": "c49e2b9ad7a7",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/pedido-de-patente-da-microsoft-quer-usar-sua-gpu-para-ia.html": {
-  "m": "7f2391038b6f",
-  "d": "2026-12-07"
+  "m": "acff1fe80833",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/phantom-blade-zero-deve-ficar-sem-midia-fisica-no-ps5.html": {
-  "m": "17cfde9b6e91",
-  "d": "2026-12-07"
+  "m": "c0d04d2b78d9",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/phantom-blade-zero-e-adiado-para-29-de-outubro.html": {
-  "m": "3d525be6cdae",
-  "d": "2026-12-07"
+  "m": "cbba3372cfcd",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/phantom-blade-zero-no-gamescom-latam-demo-e-muito-dificil.html": {
-  "m": "94ee659d1c01",
-  "d": "2026-12-07"
+  "m": "24da9d33396b",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/phantom-blade-zero-tera-midia-fisica-mas-so-em-2027.html": {
-  "m": "e75b0fefeaf4",
-  "d": "2026-12-07"
+  "m": "49ac2c137678",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/phantom-blade-zero.html": {
   "m": "513ac384b901",
-  "d": "2026-11-18"
+  "d": "2026-11-18",
+  "v": 2
  },
  "noticias/phasmophobia-by-alan-wake-o-evento-que-chegou-em-maio.html": {
-  "m": "3022ecd22351",
-  "d": "2026-12-07"
+  "m": "70f475ba47e9",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/pirataria-e-problema-de-servico-nao-so-de-preco.html": {
-  "m": "0aeb13d1eee5",
-  "d": "2026-12-07"
+  "m": "fa624fb4cb33",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/playden-roda-jogos-da-steam-em-ps5-com-jailbreak.html": {
-  "m": "bed84b2a4a6d",
-  "d": "2026-12-07"
+  "m": "7248c7ed9941",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/playstation-6-pode-passar-de-us-1-000-dizem-rumores.html": {
-  "m": "f26de1aa394c",
-  "d": "2026-12-07"
+  "m": "1f2617f64c08",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/playstation-blackout-nao-teve-impacto-medido-diz-circana.html": {
-  "m": "21997d927576",
-  "d": "2026-12-07"
+  "m": "51913daf00e4",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/playstation-documento-marca-prazo-final-para-jogos-em-disco.html": {
-  "m": "8c21a4dce1ba",
-  "d": "2026-12-14"
+  "m": "e317781dda94",
+  "d": "2026-12-14",
+  "v": 2
  },
  "noticias/playstation-plus-sony-desliga-o-app-do-pc-em-dezembro.html": {
-  "m": "0a7289cfca2a",
-  "d": "2026-12-07"
+  "m": "7f82e1e95d16",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/playstation-portal-player-novo-portal-sai-so-no-japao.html": {
-  "m": "0d7e631b03ab",
-  "d": "2026-12-11"
+  "m": "ff054fc8b9e3",
+  "d": "2026-12-11",
+  "v": 2
  },
  "noticias/playstation-vai-exigir-verificacao-de-idade-no-brasil.html": {
-  "m": "cee11a17ed93",
-  "d": "2026-12-07"
+  "m": "5ad535d2c9b5",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/pragmata-o-efeito-diana-e-as-vendas-de-2-milhoes.html": {
-  "m": "ecb9aaaba484",
-  "d": "2026-12-07"
+  "m": "8df75191bc5d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/pragmata-tera-dublagem-em-portugues-brasileiro.html": {
-  "m": "1289f1e4788c",
-  "d": "2026-12-07"
+  "m": "b68124720f28",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/pragmata.html": {
   "m": "cca87c344a9e",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "noticias/pre-venda-de-god-of-war-laufey-abriu-veja-as-edicoes.html": {
   "m": "6c367104f3f9",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/produtor-de-resident-evil-prepara-projeto-de-silent-hill.html": {
-  "m": "8883df9d6a33",
-  "d": "2026-12-07"
+  "m": "6566e0942260",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/projeto-roda-game-pass-no-linux-e-no-steam-deck.html": {
-  "m": "515b61cb2694",
-  "d": "2026-12-07"
+  "m": "93d64eb4ce6c",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/ps5-fica-mais-caro-no-brasil-a-partir-de-2-de-abril.html": {
-  "m": "de4728ce6cb9",
-  "d": "2026-12-07"
+  "m": "b14628e9bffc",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/ps5-ganha-firmware-14-20-antes-do-gta-6.html": {
-  "m": "6ac3005836e1",
-  "d": "2026-12-07"
+  "m": "7839892a80bd",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/ps5-ganha-firmware-14-22-de-seguranca-antes-do-gta-6.html": {
-  "m": "4e19be0ce3ab",
-  "d": "2026-12-07"
+  "m": "ceafc3865b38",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/ps5-passa-de-100-milhoes-vende-muito-marca-pouco.html": {
-  "m": "0c62e379e7d9",
-  "d": "2026-12-07"
+  "m": "72437f41bee0",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/ps5-tera-hub-de-anime-ligado-a-crunchyroll-em-2027.html": {
-  "m": "a9a0b402dc7c",
-  "d": "2026-12-07"
+  "m": "2e6ab4d9bad0",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/quem-vai-ser-o-mimir-da-faye-em-god-of-war.html": {
   "m": "15aa446bb4f4",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/ragnarok-online-brasil-tem-fim-marcado-para-29-de-julho.html": {
-  "m": "2022713719fe",
-  "d": "2026-12-07"
+  "m": "99167d7f57fe",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/ragnarok-por-que-existem-tantas-versoes-do-jogo.html": {
-  "m": "8cae69199156",
-  "d": "2026-12-07"
+  "m": "8d42ffd20678",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/ragnarok-yggdrasil-chega-ao-brasil-em-3-de-dezembro.html": {
-  "m": "242c3c0c685a",
-  "d": "2026-12-07"
+  "m": "9557a77c18e8",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/ragnarok-yggdrasil.html": {
   "m": "1bef83ac2068",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/re-requiem-ecos-de-spencer.html": {
   "m": "8a0395f65840",
-  "d": "2026-12-19"
+  "d": "2026-12-19",
+  "v": 2
  },
  "noticias/red-dead-redemption-2-bate-recorde-de-jogadores-na-steam.html": {
-  "m": "c7fdc32e62bb",
-  "d": "2026-12-07"
+  "m": "9e4fad8c1b42",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/red-dead-redemption-2-ganha-mod-com-sistema-nemesis.html": {
-  "m": "c15a09c608f2",
-  "d": "2026-12-07"
+  "m": "5ad8f2f0ae04",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/remake-de-ocarina-of-time-ja-roda-fora-do-switch-2.html": {
-  "m": "b13768bcb817",
-  "d": "2026-12-07"
+  "m": "d05cdbbb9085",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/resident-evil-classicos-chegam-a-steam-com-drm-da-capcom.html": {
-  "m": "700c243768cf",
-  "d": "2026-12-07"
+  "m": "691b7f0bdbd8",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/resident-evil-de-cregger-agrada-em-exibicoes-teste.html": {
-  "m": "8474f7d31f51",
-  "d": "2026-12-07"
+  "m": "fe6a9103c748",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/resident-evil-de-zach-cregger-chega-ao-digital.html": {
-  "m": "8976331f1da2",
-  "d": "2026-12-07"
+  "m": "ef03f01986a3",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/resident-evil-fa-faz-o-filme-novo-virar-jogo-de-ps1.html": {
-  "m": "99c7633f615a",
-  "d": "2026-12-11"
+  "m": "d8d9a1dcb7b0",
+  "d": "2026-12-11",
+  "v": 2
  },
  "noticias/resident-evil-filme-de-zach-cregger-e-elogiado-pela-critica.html": {
-  "m": "97e47e4cbc53",
-  "d": "2026-12-07"
+  "m": "f9be02173632",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/resident-evil-filme.html": {
   "m": "d7224a9f10aa",
-  "d": "2026-12-11"
+  "d": "2026-12-11",
+  "v": 2
  },
  "noticias/resident-evil-fragments-9-episodios-e-9-estudios-em-2027.html": {
-  "m": "0dec68b1abe2",
-  "d": "2026-12-17"
+  "m": "08f9b2b9f59e",
+  "d": "2026-12-17",
+  "v": 2
  },
  "noticias/resident-evil-requiem-aguenta-o-gta-6-no-the-game-awards.html": {
-  "m": "45e1fc665082",
-  "d": "2026-12-07"
+  "m": "2cd7389dd95e",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/resident-evil-requiem-dlc-ecos-de-spencer-sai-em-marco.html": {
-  "m": "3068c07b27ea",
-  "d": "2026-12-17"
+  "m": "b042a6398f57",
+  "d": "2026-12-17",
+  "v": 2
  },
  "noticias/resident-evil-requiem-e-o-jogo-do-ano-no-golden-joystick.html": {
-  "m": "41a827e8e28d",
-  "d": "2026-12-07"
+  "m": "33798791a430",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/resident-evil-requiem-ganha-o-modo-leon-must-die-forever.html": {
-  "m": "f7c01d5b347f",
-  "d": "2026-12-07"
+  "m": "97a60775ef52",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/resident-evil-requiem-quase-foi-um-jogo-online.html": {
-  "m": "e21acbb6629e",
-  "d": "2026-12-07"
+  "m": "b4b2431ff3bc",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/resident-evil-requiem-quem-e-canino-o-sosia-do-leon.html": {
-  "m": "b737238abbcf",
-  "d": "2026-12-19"
+  "m": "ca1680d0f224",
+  "d": "2026-12-19",
+  "v": 2
  },
  "noticias/resident-evil-veronica-o-remake-e-a-ligacao-com-requiem.html": {
-  "m": "01da87011c3e",
-  "d": "2026-12-07"
+  "m": "d350c023b132",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/resident-evil-veronica-sera-em-terceira-pessoa.html": {
-  "m": "a4db63ae5da9",
-  "d": "2026-12-07"
+  "m": "746cc37fbd35",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/retrospectiva-playstation-2026-como-ver-e-quem-pode.html": {
-  "m": "c2cea37f242c",
-  "d": "2026-12-14"
+  "m": "bc88566bfb1b",
+  "d": "2026-12-14",
+  "v": 2
  },
  "noticias/riot-passa-a-exigir-verificacao-de-idade-no-brasil.html": {
-  "m": "5a04392d3dcf",
-  "d": "2026-12-07"
+  "m": "7e243bc63feb",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/roblox-ganha-versao-nativa-para-o-ps5.html": {
-  "m": "f7c3c0bfc9e4",
-  "d": "2026-12-07"
+  "m": "85b3f7634457",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/rockstar-abre-a-beta-do-nopixel-v-servidor-oficial-de-rp.html": {
-  "m": "638543a8b643",
-  "d": "2026-12-07"
+  "m": "e51d50a60a6a",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/rockstar-endurece-regras-de-mods-e-veta-crossovers-em-gta-6.html": {
   "m": "def66e3993de",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/rockstar-equipe-de-gta-6-vota-sindicato-no-reino-unido.html": {
-  "m": "345be0bf575b",
-  "d": "2026-12-07"
+  "m": "6487f6c0ee8f",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/samson-estreia-com-notas-baixas-no-metacritic.html": {
-  "m": "219df198a474",
-  "d": "2026-12-07"
+  "m": "2fb22ec2a597",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/samson-tera-atualizacoes-e-versao-para-consoles.html": {
-  "m": "32ad4dea5b4d",
-  "d": "2026-12-07"
+  "m": "85382140994a",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/samson.html": {
   "m": "8f8b979bf851",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "noticias/senua-ninja-theory-revela-novo-jogo-para-2027.html": {
-  "m": "d3d4ca7def08",
-  "d": "2026-12-07"
+  "m": "cde0cbd571e5",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/sin-reloaded-da-nightdive-tem-data-em-24-de-setembro.html": {
-  "m": "37a4270c4316",
-  "d": "2026-12-07"
+  "m": "364605daf519",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/slime-rancher-chegou-ao-celular-em-26-de-maio.html": {
-  "m": "2f0afcae13ae",
-  "d": "2026-12-07"
+  "m": "ac142167346e",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/sony-desiste-do-physint-de-kojima-e-a-xbox-assume.html": {
-  "m": "a1280566bc8b",
-  "d": "2026-12-07"
+  "m": "55f5db3d0daf",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/sony-diz-que-vai-insistir-em-jogos-live-service.html": {
-  "m": "55d36b4b96c5",
-  "d": "2026-12-07"
+  "m": "179899ef0778",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/sony-explica-a-verificacao-de-30-dias-dos-jogos-digitais.html": {
-  "m": "2c576e123d59",
-  "d": "2026-12-07"
+  "m": "aeada83e7039",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/sony-vai-acabar-com-discos-de-jogos-novos-em-janeiro-de-2028.html": {
-  "m": "1ad7abfa5276",
-  "d": "2026-12-07"
+  "m": "32a0472b3bb0",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/sony-vai-fechar-as-lojas-digitais-do-ps3-e-do-ps-vita.html": {
-  "m": "39f9358a995e",
-  "d": "2026-12-07"
+  "m": "56725083df9f",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/south-of-midnight-chega-ao-ps5-e-ao-switch-2-em-31-de-marco.html": {
-  "m": "1b76426f9e54",
-  "d": "2026-12-07"
+  "m": "2e6fbb176b45",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/star-wars-zero-company-chegou-em-27-de-agosto.html": {
-  "m": "96acee9370dd",
-  "d": "2026-12-07"
+  "m": "5b767b26d363",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/starcraft-vira-shooter-em-mundo-aberto-e-divide-fas.html": {
-  "m": "d0c1e971b364",
-  "d": "2026-12-07"
+  "m": "acfd288ca8cb",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/state-of-decay-3-mostra-gameplay-e-mira-2027.html": {
-  "m": "ef14df2b26d7",
-  "d": "2026-12-07"
+  "m": "a4337c90ffd9",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/state-of-decay-3-o-trailer-de-2020-era-so-um-conceito.html": {
-  "m": "04ba1e88370b",
-  "d": "2026-12-07"
+  "m": "f4f9a6d8879f",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/state-of-play-e-o-fim-dos-portes-da-sony-para-pc.html": {
-  "m": "b0d516ee9905",
-  "d": "2026-12-07"
+  "m": "0e7c8d877920",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/steam-awards-2026-gta-5-ou-red-dead-2-no-hall-da-fama.html": {
-  "m": "de1b54ca3bf2",
-  "d": "2026-12-07"
+  "m": "00ab66ff208c",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/steam-clones-e-ia.html": {
   "m": "ff090dbe14b6",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/steam-libera-conjuntos-de-conquistas-no-cliente-beta.html": {
-  "m": "aef68a1b105b",
-  "d": "2026-12-07"
+  "m": "3bace9e65c6d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/steam-mercado-da-comunidade-ganha-novo-layout.html": {
-  "m": "5ac851e1fab5",
-  "d": "2026-12-07"
+  "m": "a0a0f7580d72",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/steam-verifica-idade-sem-documento-e-no-brasil.html": {
-  "m": "b170dfbb5858",
-  "d": "2026-12-07"
+  "m": "a75f97fa08a2",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/steamos-roda-no-mac-com-o-projeto-fx-steam-launcher.html": {
-  "m": "f62559d15da3",
-  "d": "2026-12-07"
+  "m": "2aeee77000f0",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/stellar-blade-blood-rain-e-anunciado-com-a-heroina-evie.html": {
-  "m": "6129b771145a",
-  "d": "2026-12-07"
+  "m": "c4f400c3d289",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/storebound-terror-no-shopping-funciona-melhor-com-amigos.html": {
   "m": "3a5b7e0ca61f",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "noticias/subnautica-2-estreia-em-acesso-antecipado-com-co-op.html": {
-  "m": "3e2af4dd4e0d",
-  "d": "2026-12-07"
+  "m": "bd27d649a920",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/tcg-card-shop-simulator-ganha-mod-de-yu-gi-oh.html": {
-  "m": "ca30591e1a51",
-  "d": "2026-12-07"
+  "m": "e4975cc58e18",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/tft-draven-ivern-e-lux-voltam-no-set-enchanted-wilds.html": {
-  "m": "9caaa3f7b525",
-  "d": "2026-12-07"
+  "m": "fdba2dbaf762",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/tft-set-17-space-gods-acaba-com-o-carrossel.html": {
-  "m": "8e32f602fa45",
-  "d": "2026-12-07"
+  "m": "8a6c290bf1c5",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/the-blood-of-dawnwalker-pre-venda-de-r-400-no-ps5.html": {
-  "m": "1adfcfb2a62e",
-  "d": "2026-12-07"
+  "m": "06d4446d593f",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/the-division-resurgence-chegou-ao-mundo-todo-em-31-03.html": {
-  "m": "6c25a2374546",
-  "d": "2026-12-07"
+  "m": "46b8b086155a",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/the-duskbloods-e-adiado-para-2027.html": {
-  "m": "8f049c23a0a4",
-  "d": "2026-12-07"
+  "m": "6d4d1133b9a1",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/the-duskbloods-mantem-2026-e-continua-sem-data.html": {
-  "m": "aaac258acb6f",
-  "d": "2026-12-07"
+  "m": "9089607456a2",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/the-game-awards-2026-na-disney-nao-sai-do-youtube.html": {
-  "m": "e3d50436c92f",
-  "d": "2026-12-07"
+  "m": "fa4ca409b91a",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/the-game-awards-2026-sony-fica-fora-do-goty-apos-11-anos.html": {
-  "m": "766edba1b6b8",
-  "d": "2026-12-07"
+  "m": "20a90f465cf1",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/the-game-awards-2026.html": {
   "m": "fac25a3755ba",
-  "d": "2026-12-19"
+  "d": "2026-12-19",
+  "v": 2
  },
  "noticias/the-game-awards-o-que-e-o-soul-que-vai-mudar-seu-futuro.html": {
-  "m": "97871586ab62",
-  "d": "2026-12-09"
+  "m": "186f1edc8ac3",
+  "d": "2026-12-09",
+  "v": 2
  },
  "noticias/the-last-of-us-online-estava-80-pronto-diz-ex-diretor.html": {
-  "m": "fb260dfb4734",
-  "d": "2026-12-07"
+  "m": "6ab05cfc39bf",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/the-playerbase-fas-da-playstation-entram-em-gran-turismo-7.html": {
-  "m": "c38d874c48bc",
-  "d": "2026-12-07"
+  "m": "1f95a9d13e99",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/the-witcher-3-ia-devolve-a-voz-do-geralt-polones-apos-avc.html": {
-  "m": "054e77193bbb",
-  "d": "2026-12-07"
+  "m": "c45a48d81ee9",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/the-witcher-3-remastered-maior-nota-de-2026-no-metacritic.html": {
-  "m": "1f4d3a50207c",
-  "d": "2026-12-07"
+  "m": "5f917042d46d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/the-witcher-3-remastered-tem-a-maior-nota-de-2026.html": {
   "m": "8ca12049ed7b",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/the-witcher-4-elenco.html": {
   "m": "8a3278272f5a",
-  "d": "2026-12-19"
+  "d": "2026-12-19",
+  "v": 2
  },
  "noticias/the-witcher-4-promete-salto-como-o-do-gta-6.html": {
-  "m": "48c7292d3ca2",
-  "d": "2026-12-07"
+  "m": "ef5b8b4d7a81",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/the-witcher-4-quem-e-aurelia-a-personagem-de-lady-gaga.html": {
-  "m": "d1e83d5f7a88",
-  "d": "2026-12-18"
+  "m": "3b58263baa7b",
+  "d": "2026-12-18",
+  "v": 2
  },
  "noticias/the-witcher-4-ragnar-de-vikings-sera-um-bruxo-do-grifo.html": {
-  "m": "2a8b04b5ca0b",
-  "d": "2026-12-18"
+  "m": "5be809612c1a",
+  "d": "2026-12-18",
+  "v": 2
  },
  "noticias/the-wolf-among-us-2-e-para-2027-com-remaster-em-outubro.html": {
-  "m": "a59f9608bba8",
-  "d": "2026-12-07"
+  "m": "375a095001b4",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/tim-sweeney-diz-que-a-valve-atrasou-os-games.html": {
-  "m": "e19564581c34",
-  "d": "2026-12-07"
+  "m": "75162d7b5b26",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/tmnt-the-last-ronin-ganha-teaser-com-a-platinumgames.html": {
-  "m": "cf9b26cbd5a5",
-  "d": "2026-12-07"
+  "m": "fd16c9c0a039",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/toei-games-divisao-de-jogos-da-dona-de-dragon-ball.html": {
-  "m": "5d33c8004cce",
-  "d": "2026-12-07"
+  "m": "a6df3ebd778a",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/trailer-do-mass-effect-cancelado-vaza-na-internet.html": {
-  "m": "cbcece92c246",
-  "d": "2026-12-07"
+  "m": "94293feb459e",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/ubisoft-quer-comprar-a-arkane-estudio-de-dishonored.html": {
-  "m": "896152a950f0",
-  "d": "2026-12-07"
+  "m": "08818293619e",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/vai-dar-pra-ter-pet-em-gta-6.html": {
   "m": "d1ab9b67c967",
-  "d": "2026-12-07"
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/valve-admite-atraso-de-ate-12-dias-uteis-na-steam.html": {
-  "m": "65d4e6a83023",
-  "d": "2026-12-07"
+  "m": "a41a43a49066",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/valve-admite-problema-de-clones-e-ia-na-steam.html": {
-  "m": "bae1f0f0d0ef",
-  "d": "2026-12-07"
+  "m": "c629f86901ac",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/warzone-deixa-de-funcionar-no-ps4-e-no-xbox-one-em-2026.html": {
-  "m": "c670226aef41",
-  "d": "2026-12-07"
+  "m": "5f864b5a937d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/wolverine-teve-35-das-vendas-em-disco-no-ps5.html": {
-  "m": "bd1993b0c7c7",
-  "d": "2026-12-07"
+  "m": "0f4d0b0d8fc6",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/world-of-warcraft-esposa-poe-o-marido-a-premio.html": {
-  "m": "5f6efd906d6f",
-  "d": "2026-12-07"
+  "m": "0f1d75be81ed",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/world-war-z-atualizacao-viral-state-chega-em-12-de-novembro.html": {
-  "m": "94ada3cf6787",
-  "d": "2026-12-07"
+  "m": "9e188dcefaa8",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/wow-forever-blizzard-recria-2004-sem-servidores-separados.html": {
-  "m": "5b6df16fba6a",
-  "d": "2026-12-07"
+  "m": "521adde52024",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/xbox-conquistas-miticas-sao-a-resposta-a-platina.html": {
-  "m": "3a5947d1c707",
-  "d": "2026-12-07"
+  "m": "46fe9a44e848",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/xbox-pergunta-se-fallout-e-minecraft-devem-ser-exclusivos.html": {
-  "m": "68040dabb3c8",
-  "d": "2026-12-07"
+  "m": "aef383ce198e",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/xbox-project-helix-sem-online-pago-o-que-diz-o-rumor.html": {
-  "m": "2c24225bade4",
-  "d": "2026-12-07"
+  "m": "967e5648fe12",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/xbox-testa-cobranca-por-hora-na-nuvem.html": {
-  "m": "d990391129de",
-  "d": "2026-12-07"
+  "m": "dad0af8d8a79",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/xbox-xp-nova-divisao-leva-franquias-a-filmes-e-tv.html": {
-  "m": "abc9bea1ffdf",
-  "d": "2026-12-07"
+  "m": "25011fc315f6",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/zelda-link-s-awakening-roda-nativo-no-pc-feito-com-ia.html": {
-  "m": "6940f439d42b",
-  "d": "2026-12-07"
+  "m": "c4c69f31156b",
+  "d": "2026-12-07",
+  "v": 2
  },
  "noticias/zeramos-storebound-com-os-amigos-e-a-verdade-doi.html": {
   "m": "3a5b7e0ca61f",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "opiniao.html": {
-  "m": "da9a7843efad",
-  "d": "2026-12-14"
+  "m": "18f3c7870345",
+  "d": "2026-12-22",
+  "v": 2
  },
  "opiniao/the-witcher-4-nao-e-gta-6-e-isso-nao-o-torna-ruim.html": {
-  "m": "2f327aa8003d",
-  "d": "2026-12-14"
+  "m": "9b5f3d9e9b7c",
+  "d": "2026-12-14",
+  "v": 2
  },
  "privacidade-tiktok.html": {
   "m": "d164b803a3d1",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "privacidade-youtube.html": {
   "m": "0c9a0ad437af",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "privacidade.html": {
   "m": "cebf54c5f458",
-  "d": "2026-11-18"
+  "d": "2026-11-18",
+  "v": 2
  },
  "reviews.html": {
-  "m": "a2f930d5e08a",
-  "d": "2026-12-19"
+  "m": "a48c4e999aa9",
+  "d": "2026-12-22",
+  "v": 2
  },
  "reviews/a-i-l-a-vale-a-pena-o-terror-brasileiro-com-ia.html": {
-  "m": "4b5286aa1123",
-  "d": "2026-12-07"
+  "m": "4e835095688a",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/ai-limit-a-demo-do-soulslike-de-anime-vale-a-pena.html": {
-  "m": "4f896116c46d",
-  "d": "2026-12-07"
+  "m": "063772fc73a3",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/ai-limit-o-soulslike-de-anime-barato-vale-a-pena.html": {
-  "m": "2e0363c09e4c",
-  "d": "2026-12-07"
+  "m": "657ebd102e41",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/alan-wake-2-nao-e-para-todo-mundo-vale-a-pena.html": {
-  "m": "a75ad98df2a9",
-  "d": "2026-12-07"
+  "m": "905e6a2a4404",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/alan-wake-remastered-ainda-vale-jogar-em-2026.html": {
-  "m": "dd92ce6b816c",
-  "d": "2026-12-07"
+  "m": "41cf7ef341c7",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/arc-raiders-vale-a-pena-pagar-a-entrada-agora.html": {
-  "m": "56fd00da035c",
-  "d": "2026-12-07"
+  "m": "d8eb4e545b3e",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/assassin-s-creed-black-flag-resynced-vale-a-pena-o-remake.html": {
-  "m": "ec251168ed5a",
-  "d": "2026-12-07"
+  "m": "38e3be0d811b",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/assassin-s-creed-shadows-vale-a-pena-depois-de-zerar.html": {
-  "m": "19efa0ee22e3",
-  "d": "2026-12-07"
+  "m": "7bc60c445230",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/astro-bot-vale-a-pena-pelo-preco-nota-6-5-do-brubao.html": {
-  "m": "cd2cc8a1bf07",
-  "d": "2026-12-07"
+  "m": "5908e566f3a6",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/astro-s-playroom-vale-a-pena-minha-nota-e-5.html": {
-  "m": "39750a246d71",
-  "d": "2026-12-07"
+  "m": "67e494fdeb85",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/battlefield-6-vale-comprar-so-pela-campanha.html": {
-  "m": "25e4152667f0",
-  "d": "2026-12-07"
+  "m": "8945642c5e0d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/black-myth-wukong-vale-a-pena-minha-nota-e-9.html": {
-  "m": "60200089a64c",
-  "d": "2026-12-07"
+  "m": "03b90147a90b",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/clair-obscur-expedition-33-vale-a-pena-jogar.html": {
-  "m": "7d812b35d879",
-  "d": "2026-12-07"
+  "m": "926044a52812",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/control-vale-jogar-antes-do-resonant.html": {
   "m": "ad0a27a3eca4",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/control-vale-jogar-o-original-antes-de-control-resonant.html": {
-  "m": "310967dd5ccb",
-  "d": "2026-12-07"
+  "m": "4fcf4317d173",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/cyberpunk-2077-em-2026-vale-a-pena-jogar-agora.html": {
-  "m": "c06cec54ea2f",
-  "d": "2026-12-07"
+  "m": "4be6370274b8",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/dead-island-2-15-horas-de-caos-em-coop-valeu.html": {
-  "m": "a3044910b175",
-  "d": "2026-12-07"
+  "m": "101fc8c361a3",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/death-stranding-2-on-the-beach-vale-a-pena.html": {
-  "m": "c7f49fc30617",
-  "d": "2026-12-07"
+  "m": "0be42a9c49dd",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/dishonored-death-of-the-outsider-vale-a-pena-em-2025.html": {
-  "m": "db4a414883fd",
-  "d": "2026-12-07"
+  "m": "00cca9e208b3",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/dying-light-2-joguei-ate-o-final-e-dou-nota-8.html": {
-  "m": "21f19a64296a",
-  "d": "2026-12-07"
+  "m": "e768250fcf5d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/dying-light-nota-7-e-ainda-vale-pelo-parkour.html": {
-  "m": "1e1df8f21421",
-  "d": "2026-12-07"
+  "m": "7edc86643db3",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/dying-light-the-beast-vale-a-pena-so-o-carro-nao-basta.html": {
-  "m": "ade852a91a2e",
-  "d": "2026-12-19"
+  "m": "ab4663d40c62",
+  "d": "2026-12-19",
+  "v": 2
  },
  "reviews/garten-of-banban-o-pior-jogo-que-ja-joguei.html": {
   "m": "89408be60d28",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/garten-of-banban-por-que-o-brubao-deu-nota-2-a-serie.html": {
-  "m": "3c7ce4d17361",
-  "d": "2026-12-07"
+  "m": "8437c09d40c2",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/ghostrunner-2-perdeu-o-frenesi-do-primeiro.html": {
-  "m": "1561cca8b95a",
-  "d": "2026-12-07"
+  "m": "6aff511a52c0",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/ghostrunner-joguei-sem-saber-nada-e-virei-fa.html": {
-  "m": "349175b322a7",
-  "d": "2026-12-07"
+  "m": "c2ac503e2f54",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/grim-trials-o-hades-com-heavy-metal-vale-a-pena.html": {
-  "m": "4c5248549a93",
-  "d": "2026-12-07"
+  "m": "b7f4f5426125",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/helldivers-2-vale-a-pena-jogar-mesmo-sem-campanha.html": {
-  "m": "22ce9915cbdd",
-  "d": "2026-12-07"
+  "m": "4f471f5ee3b9",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/humanitz-vale-a-pena-joguei-40-horas-no-modo-errado.html": {
-  "m": "f23679b00c59",
-  "d": "2026-12-14"
+  "m": "fe78e321602a",
+  "d": "2026-12-14",
+  "v": 2
  },
  "reviews/hytale-o-rival-de-minecraft-chegou-ou-foi-so-hype.html": {
-  "m": "f8d2357a881f",
-  "d": "2026-12-07"
+  "m": "22221732cedd",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/inside-o-jogo-curtinho-com-o-final-mais-bizarro-que-ja-vi.html": {
   "m": "56e29579472f",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/inside-vale-a-pena-jogar-o-classico-da-playdead-hoje.html": {
-  "m": "a84171f1952d",
-  "d": "2026-12-07"
+  "m": "1fbbf878b533",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/kena-bridge-of-spirits-vale-a-pena-minha-nota-e-7.html": {
-  "m": "d4a2c61747f6",
-  "d": "2026-12-07"
+  "m": "8f072e1b001e",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/khazan-vale-a-pena-jogar-a-demo-do-soulslike.html": {
-  "m": "c52bb5a02f0b",
-  "d": "2026-12-07"
+  "m": "3c22f8c2024d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/mafia-definitive-edition-vale-a-pena-minha-nota-e-5.html": {
-  "m": "4d4f5f6b59a0",
-  "d": "2026-12-07"
+  "m": "f03b7aa70efb",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/o-bebe-de-amarelo-bom-ou-ruim.html": {
   "m": "9d7f1e856cb3",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/o-terror-que-virou-comedia-com-os-amigos-shift-at-midnight.html": {
   "m": "c84e803508d4",
-  "d": "2026-11-18"
+  "d": "2026-11-18",
+  "v": 2
  },
  "reviews/poppy-playtime-nao-e-de-crianca-review-dos-capitulos-1-a-5.html": {
-  "m": "e51b5f0a16ac",
-  "d": "2026-12-07"
+  "m": "78dc67f027ae",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/poppy-playtime-nao-e-jogo-de-crianca.html": {
   "m": "939cdbd525d4",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/por-que-alan-wake-2-nao-e-pra-todo-mundo.html": {
   "m": "0a22f5097843",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/pragmata-a-diana-me-pegou-de-surpresa-review-do-brubao.html": {
-  "m": "55094cdc3428",
-  "d": "2026-12-07"
+  "m": "7483ac2f9bfd",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/pragmata-a-diana-me-pegou-de-surpresa.html": {
   "m": "7db7f71f4dfd",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/resident-evil-0-a-historia-e-a-defesa-do-preludio.html": {
   "m": "f2844d65843a",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/resident-evil-1-remake-a-historia-completa-da-mansao.html": {
   "m": "6236c0aefc46",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/resident-evil-2-classico-a-historia-completa-de-leon.html": {
   "m": "33887685890d",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/resident-evil-2-remake-a-campanha-de-claire-redfield.html": {
   "m": "14ed3dc3a307",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/resident-evil-3-nemesis-o-labirinto-de-survival-horror.html": {
   "m": "782949c8f5db",
-  "d": "2026-11-18"
+  "d": "2026-11-18",
+  "v": 2
  },
  "reviews/resident-evil-3-remake-e-melhor-que-o-original.html": {
   "m": "ea97f437bcdd",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/resident-evil-4-a-historia-e-o-misterio-dos-las-plagas.html": {
   "m": "f2439758467b",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/resident-evil-4-remake-vs-classico-o-que-mudou.html": {
   "m": "27ebe864365b",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/resident-evil-5-a-lore-o-progenitor-e-a-ia-da-sheva.html": {
   "m": "11fe1d9182da",
-  "d": "2026-11-18"
+  "d": "2026-11-18",
+  "v": 2
  },
  "reviews/resident-evil-6-a-ada-wong-clonada-faz-sentido.html": {
   "m": "33d2895a47a5",
-  "d": "2026-11-18"
+  "d": "2026-11-18",
+  "v": 2
  },
  "reviews/resident-evil-6-a-campanha-da-ada-wong-e-carla-radames.html": {
   "m": "33d2895a47a5",
-  "d": "2026-11-18"
+  "d": "2026-11-18",
+  "v": 2
  },
  "reviews/resident-evil-6-a-campanha-de-leon-e-helena-harper.html": {
   "m": "3f6ea3304e01",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/resident-evil-6-chris-redfield-o-soldado-que-perdeu-tudo.html": {
   "m": "a2eb9b3b41fc",
-  "d": "2026-11-18"
+  "d": "2026-11-18",
+  "v": 2
  },
  "reviews/resident-evil-6-jake-e-sherry-contra-o-ustanak-vale-a-pena.html": {
   "m": "4c8ad51389a7",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/resident-evil-6-jake-e-sherry-e-o-ustanak-vale-a-pena.html": {
   "m": "4c8ad51389a7",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/resident-evil-7-a-volta-do-terror-em-primeira-pessoa.html": {
   "m": "52e236e2f2e0",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/resident-evil-7-vale-a-pena-o-maior-acerto-da-capcom.html": {
   "m": "52e236e2f2e0",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/resident-evil-village-ethan-e-a-opiniao-do-brubao.html": {
   "m": "264c23e88dc5",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/resident-evil-village-re8-tudo-que-voce-precisa-saber.html": {
   "m": "264c23e88dc5",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/serve-or-die-vale-a-pena-joguei-o-terror-de-lanchonete.html": {
-  "m": "55a9ad1905f1",
-  "d": "2026-12-07"
+  "m": "bea50592cb1d",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/shift-at-midnight-o-terror-que-vira-comedia-com-amigos.html": {
-  "m": "62a2b0e2903f",
-  "d": "2026-12-07"
+  "m": "ab2868204699",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/split-fiction-10-horas-de-co-op-e-nota-9-do-brubao.html": {
-  "m": "17a4b2699aac",
-  "d": "2026-12-07"
+  "m": "8c9ecaddaa14",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/star-wars-outlaws-so-vale-a-pena-para-fa-de-star-wars.html": {
-  "m": "961f0b4a0e08",
-  "d": "2026-12-07"
+  "m": "d1432ddc4b1e",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/stellar-blade-acao-de-ps5-que-merece-nota-8-do-brubao.html": {
-  "m": "d864b63191fd",
-  "d": "2026-12-07"
+  "m": "77345e6fc9b6",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/storebound-vale-a-pena-jogar-o-terror-cooperativo.html": {
-  "m": "37b2e1025135",
-  "d": "2026-12-07"
+  "m": "95faa7ca1de2",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/streamer-life-simulator-2-vale-a-pena-o-simulador.html": {
-  "m": "6a2fa1296cf0",
-  "d": "2026-12-07"
+  "m": "2e5afc3f553c",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/tcg-card-shop-simulator-vale-a-pena-dou-nota-9.html": {
-  "m": "5bec70801201",
-  "d": "2026-12-07"
+  "m": "3c40cebb200e",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/the-alighieri-circle-puzzles-bons-sustos-zero-e-nota-6.html": {
-  "m": "18eb3a65f045",
-  "d": "2026-12-07"
+  "m": "efb51469fa84",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/the-baby-in-yellow-200-milhoes-de-downloads-mas-e-bom.html": {
-  "m": "95e7e0fed25e",
-  "d": "2026-12-07"
+  "m": "84c67a18bf78",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/the-blood-of-dawnwalker-nota-7-e-melhor-esperar.html": {
-  "m": "da136283dd13",
-  "d": "2026-12-07"
+  "m": "6273b22eebf9",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/the-first-berserker-khazan-e-mesmo-tao-bom-assim.html": {
-  "m": "efa84327e6bb",
-  "d": "2026-12-07"
+  "m": "7fbcdcbf845f",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/the-plucky-squire-o-escudeiro-valente-minha-nota-e-4.html": {
-  "m": "0108effdc4ed",
-  "d": "2026-12-07"
+  "m": "b3aac691a55f",
+  "d": "2026-12-07",
+  "v": 2
  },
  "reviews/vale-a-pena-jogar-storebound-antes-dele-chegar-no-console.html": {
   "m": "3a5b7e0ca61f",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "reviews/voltei-pro-black-flag-depois-de-13-anos-resynced-vale-a-pena.html": {
   "m": "402058d6fda2",
-  "d": "2026-11-18"
+  "d": "2026-11-18",
+  "v": 2
  },
  "series.html": {
-  "m": "3161bd152dc9",
-  "d": "2026-11-18"
+  "m": "c8d93c95a933",
+  "d": "2026-12-22",
+  "v": 2
  },
  "series/resident-evil-0-a-historia-e-a-defesa-do-preludio.html": {
-  "m": "c64a3eefe3ff",
-  "d": "2026-11-18"
+  "m": "d4421140603f",
+  "d": "2026-11-18",
+  "v": 2
  },
  "series/resident-evil-1-remake-a-historia-completa-da-mansao.html": {
-  "m": "d0c2689e7c5f",
-  "d": "2026-11-18"
+  "m": "1e7a86b863ae",
+  "d": "2026-11-18",
+  "v": 2
  },
  "series/resident-evil-2-classico-a-historia-completa-de-leon.html": {
-  "m": "dc857b5ad243",
-  "d": "2026-11-18"
+  "m": "829b1d00046c",
+  "d": "2026-11-18",
+  "v": 2
  },
  "series/resident-evil-2-remake-a-campanha-de-claire-redfield.html": {
-  "m": "970312029160",
-  "d": "2026-11-18"
+  "m": "35bac6c79015",
+  "d": "2026-11-18",
+  "v": 2
  },
  "series/resident-evil-3-nemesis-o-labirinto-de-survival-horror.html": {
-  "m": "9399de04c268",
-  "d": "2026-11-18"
+  "m": "c2af30384c38",
+  "d": "2026-11-18",
+  "v": 2
  },
  "series/resident-evil-3-remake-e-melhor-que-o-original.html": {
-  "m": "86a921e5c481",
-  "d": "2026-11-18"
+  "m": "1e2eb311e652",
+  "d": "2026-11-18",
+  "v": 2
  },
  "series/resident-evil-4-a-historia-e-o-misterio-dos-las-plagas.html": {
-  "m": "692f98157872",
-  "d": "2026-11-18"
+  "m": "6ed2d2df2f22",
+  "d": "2026-11-18",
+  "v": 2
  },
  "series/resident-evil-4-remake-vs-classico-o-que-mudou.html": {
-  "m": "69141da5dee0",
-  "d": "2026-11-18"
+  "m": "43cbf26cbd1a",
+  "d": "2026-11-18",
+  "v": 2
  },
  "series/resident-evil-5-a-lore-o-progenitor-e-a-ia-da-sheva.html": {
-  "m": "b8059ab81750",
-  "d": "2026-11-18"
+  "m": "cf96c003f091",
+  "d": "2026-11-18",
+  "v": 2
  },
  "series/resident-evil-6-a-campanha-da-ada-wong-e-carla-radames.html": {
-  "m": "6c170b935d60",
-  "d": "2026-11-18"
+  "m": "33c850bfabe3",
+  "d": "2026-11-18",
+  "v": 2
  },
  "series/resident-evil-6-a-campanha-de-leon-e-helena-harper.html": {
-  "m": "d6a405671ce3",
-  "d": "2026-11-18"
+  "m": "804a3d86c448",
+  "d": "2026-11-18",
+  "v": 2
  },
  "series/resident-evil-6-chris-redfield-o-soldado-que-perdeu-tudo.html": {
-  "m": "fc359688420c",
-  "d": "2026-11-18"
+  "m": "a9c6ee03245d",
+  "d": "2026-11-18",
+  "v": 2
  },
  "series/resident-evil-6-jake-e-sherry-e-o-ustanak-vale-a-pena.html": {
-  "m": "5d1866d4957e",
-  "d": "2026-11-18"
+  "m": "30016e9be674",
+  "d": "2026-11-18",
+  "v": 2
  },
  "series/resident-evil-7-a-volta-do-terror-em-primeira-pessoa.html": {
-  "m": "9e086a6d8c3b",
-  "d": "2026-11-18"
+  "m": "b4445139fd0f",
+  "d": "2026-11-18",
+  "v": 2
  },
  "series/resident-evil-village-ethan-e-a-opiniao-do-brubao.html": {
-  "m": "d1fb2be68de7",
-  "d": "2026-11-18"
+  "m": "cf5b2c171cff",
+  "d": "2026-11-18",
+  "v": 2
  },
  "sobre.html": {
-  "m": "60b979a604b1",
-  "d": "2026-12-07"
+  "m": "0b9163570815",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/ai-limit.html": {
-  "m": "c5f286a88e20",
-  "d": "2026-10-24"
+  "m": "1645f83ea4a1",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/arc-raiders.html": {
-  "m": "6c0bc19f6f6d",
-  "d": "2026-12-19"
+  "m": "50670a5c403e",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/arkane.html": {
-  "m": "787baffee0fd",
-  "d": "2026-12-07"
+  "m": "0b461f530c13",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/assassin-s-creed-black-flag-resynced.html": {
-  "m": "aeb426f28233",
-  "d": "2026-12-07"
+  "m": "35882d6673a4",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/assassin-s-creed-black-flag.html": {
-  "m": "eddf08ff3962",
-  "d": "2026-12-07"
+  "m": "bb3d795434d6",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/astro-bot.html": {
-  "m": "76ce8ea058fc",
-  "d": "2026-12-04"
+  "m": "d2422aafbb50",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/call-of-duty-modern-warfare-4.html": {
-  "m": "ee76e6317bf4",
-  "d": "2026-12-07"
+  "m": "4c3ee4cc677b",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/call-of-duty.html": {
-  "m": "64e229252d25",
-  "d": "2026-12-07"
+  "m": "b8eca79355cf",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/clair-obscur-expedition-33.html": {
-  "m": "006d8031e9ef",
-  "d": "2026-12-07"
+  "m": "72e3ffde7ad7",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/control-resonant.html": {
-  "m": "5934dc14fb33",
-  "d": "2026-12-07"
+  "m": "6cbc83a174c8",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/control.html": {
-  "m": "ae8f8262a0ee",
-  "d": "2026-12-07"
+  "m": "18e4d49b4cdc",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/counter-strike-2.html": {
-  "m": "5bd6b09280aa",
-  "d": "2026-12-20"
+  "m": "cdc34c8d1e18",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/cyberpunk-2077.html": {
-  "m": "cce8688ec964",
-  "d": "2026-12-07"
+  "m": "233284d60e96",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/divinity.html": {
-  "m": "07fc63d74315",
-  "d": "2026-12-11"
+  "m": "e49bc9a3dc61",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/dlss-5.html": {
-  "m": "ecf0040c5424",
-  "d": "2026-12-07"
+  "m": "44dbc92c4153",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/dying-light-the-beast.html": {
-  "m": "408a2610a007",
-  "d": "2026-12-19"
+  "m": "a7c6a5dca747",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/elden-ring.html": {
-  "m": "e370825ec5f4",
-  "d": "2026-12-07"
+  "m": "ae7c0f6d4116",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/epic-games.html": {
-  "m": "5ae6f190de84",
-  "d": "2026-12-07"
+  "m": "e1652401826f",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/fable.html": {
-  "m": "579d7287f638",
-  "d": "2026-12-07"
+  "m": "05c6c1035e91",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/final-fantasy-vii-revelation.html": {
-  "m": "40fa8818ab73",
-  "d": "2026-12-07"
+  "m": "0e32e521057a",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/fortnite.html": {
-  "m": "3dd729f51bfe",
-  "d": "2026-12-07"
+  "m": "eb1b80ad18f2",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/game-pass.html": {
-  "m": "90aa9d65a345",
-  "d": "2026-12-07"
+  "m": "7087032f2363",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/god-of-war-laufey.html": {
-  "m": "b97ef55546a8",
-  "d": "2026-12-07"
+  "m": "89ca40a0c0eb",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/god-of-war.html": {
-  "m": "12e54fdfc0b2",
-  "d": "2026-12-07"
+  "m": "65e04089985d",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/helldivers-2.html": {
-  "m": "578e51e24a6c",
-  "d": "2026-11-20"
+  "m": "82647ad662a5",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/ia.html": {
-  "m": "1db4a48b5fc7",
-  "d": "2026-12-07"
+  "m": "fef34524919d",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/league-of-legends.html": {
-  "m": "2e135c8c898f",
-  "d": "2026-12-11"
+  "m": "33936f028e7b",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/marvel-s-wolverine.html": {
-  "m": "1250c91a3525",
-  "d": "2026-12-11"
+  "m": "68540d0595f6",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/mass-effect.html": {
-  "m": "a30cbb7f3c2f",
-  "d": "2026-12-07"
+  "m": "1aed5baff623",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/miami-heat.html": {
-  "m": "c78a3e38b42b",
-  "d": "2026-12-07"
+  "m": "c8f7ea73f9de",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/minecraft.html": {
-  "m": "bbe2441ebd19",
-  "d": "2026-12-07"
+  "m": "37d500b76264",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/nintendo.html": {
-  "m": "9ae21cf673fd",
-  "d": "2026-12-07"
+  "m": "816b17f76bf7",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/o-senhor-dos-aneis.html": {
-  "m": "14b9045214bc",
-  "d": "2026-12-20"
+  "m": "75cc0d7b50ae",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/od.html": {
-  "m": "6ccc24f3d21e",
-  "d": "2026-12-07"
+  "m": "a0d407e02ab8",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/onimusha-way-of-the-sword.html": {
-  "m": "6f08f573c5a9",
-  "d": "2026-12-07"
+  "m": "25bc052d9e6e",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/phantom-blade-zero.html": {
-  "m": "74379ed3ae1b",
-  "d": "2026-12-07"
+  "m": "066cb3f37786",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/playstation-5.html": {
-  "m": "e5de005e605a",
-  "d": "2026-12-07"
+  "m": "df86abcad3f6",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/playstation.html": {
-  "m": "1afe3c4fa91a",
-  "d": "2026-12-14"
+  "m": "c013d1f51af3",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/pragmata.html": {
-  "m": "869b493b7038",
-  "d": "2026-12-07"
+  "m": "0c2e8723d580",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/ragnarok-online.html": {
-  "m": "05b83738c5b7",
-  "d": "2026-12-07"
+  "m": "f34c092cea79",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/ragnarok-yggdrasil.html": {
-  "m": "4c2423abf5d4",
-  "d": "2026-12-07"
+  "m": "280b5c8f8493",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/red-dead-redemption-2.html": {
-  "m": "722c4e2976b8",
-  "d": "2026-12-07"
+  "m": "2e0c9b9454b8",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/resident-evil-6.html": {
-  "m": "3bd51e845123",
-  "d": "2026-11-18"
+  "m": "318efd6c88a1",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/resident-evil-requiem.html": {
-  "m": "f4adaff67a5a",
-  "d": "2026-12-19"
+  "m": "857f45ccbaa0",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/resident-evil-veronica.html": {
-  "m": "14413fdc08cd",
-  "d": "2026-12-07"
+  "m": "41f650eee541",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/resident-evil.html": {
-  "m": "b4da59dfef95",
-  "d": "2026-12-19"
+  "m": "9edc935b3c2e",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/samson.html": {
-  "m": "cc620ce4e6ea",
-  "d": "2026-12-07"
+  "m": "90e8e7fc4734",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/silent-hill.html": {
-  "m": "a9dc809a055d",
-  "d": "2026-12-07"
+  "m": "a30c07b47b66",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/state-of-decay-3.html": {
-  "m": "18415fbdb727",
-  "d": "2026-12-07"
+  "m": "fcaf065f6e12",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/steam-deck.html": {
-  "m": "6d8eae4506d1",
-  "d": "2026-12-07"
+  "m": "01e45885247e",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/steam.html": {
-  "m": "6d08fc6dd674",
-  "d": "2026-12-07"
+  "m": "58cfcac3088a",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/stellar-blade.html": {
-  "m": "8f25a9396b67",
-  "d": "2026-12-07"
+  "m": "c27b61a0314c",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/subnautica-2.html": {
-  "m": "ab2c3ad1e765",
-  "d": "2026-12-07"
+  "m": "38b861adcb2c",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/tcg-card-shop-simulator.html": {
-  "m": "e1d3dd229847",
-  "d": "2026-12-07"
+  "m": "1127c84e5ac1",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/teamfight-tactics.html": {
-  "m": "d9b5198932ae",
-  "d": "2026-12-07"
+  "m": "8a3dd8dbcff2",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/the-blood-of-dawnwalker.html": {
-  "m": "6ee94120a8eb",
-  "d": "2026-12-07"
+  "m": "14f5e2e40366",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/the-duskbloods.html": {
-  "m": "52716fbe3974",
-  "d": "2026-12-11"
+  "m": "a91e77bc5141",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/the-first-berserker-khazan.html": {
-  "m": "b0164a9adc2b",
-  "d": "2026-10-24"
+  "m": "a2237d3c576d",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/the-game-awards.html": {
-  "m": "f97c25cd5003",
-  "d": "2026-12-19"
+  "m": "71e14e7d3c53",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/the-witcher-3.html": {
-  "m": "e62b970533a3",
-  "d": "2026-12-14"
+  "m": "4775421a8d47",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/the-witcher-4.html": {
-  "m": "a081f1008101",
-  "d": "2026-12-19"
+  "m": "1d6a299716ec",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/world-of-warcraft.html": {
-  "m": "97176238b8b2",
-  "d": "2026-12-07"
+  "m": "2784f4189e05",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/xbox-cloud-gaming.html": {
-  "m": "a828b35f4681",
-  "d": "2026-12-07"
+  "m": "69962d551575",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tag/xbox.html": {
-  "m": "f7bb9de36250",
-  "d": "2026-12-07"
+  "m": "16329b2bb0ae",
+  "d": "2026-12-22",
+  "v": 2
  },
  "tags.html": {
-  "m": "d3c8f2a39c0c",
-  "d": "2026-12-20"
+  "m": "8677e61c62e4",
+  "d": "2026-12-22",
+  "v": 2
  },
  "termos-tiktok.html": {
   "m": "c1a0d43dd9c1",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "termos-youtube.html": {
   "m": "a315b1e6747b",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "termos.html": {
   "m": "a6fc99ca1be7",
-  "d": "2026-10-24"
+  "d": "2026-10-24",
+  "v": 2
  },
  "wiki.html": {
-  "m": "6d0dfff95537",
-  "d": "2026-12-19"
+  "m": "28c8301f98c9",
+  "d": "2026-12-22",
+  "v": 2
  },
  "wiki/gta.html": {
-  "m": "cf1311f35415",
-  "d": "2026-12-19"
+  "m": "a23a8bda47f9",
+  "d": "2026-12-22",
+  "v": 2
  },
  "wiki/resident-evil.html": {
-  "m": "276075d895c7",
-  "d": "2026-12-19"
+  "m": "816ff2754f18",
+  "d": "2026-12-22",
+  "v": 2
  }
 }

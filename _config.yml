@@ -6,4 +6,3 @@ exclude:
   - package-lock.json
   - assets/icones/LEIA-ME.md
   - assets/fonts/LEIA-ME.md
-  - assets/img/rodape/LEIA-ME.md

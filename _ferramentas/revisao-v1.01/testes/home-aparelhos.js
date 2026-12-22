@@ -4,7 +4,6 @@
 //  - carrossel: sem rolagem vertical por dentro, nenhum item do texto cortado, imagem nao espremida, borda e sombra dentro da janela e, em janelas com 560 px de
 //    altura ou mais, carrossel com controles inteiro na tela sem rolar a pagina;
 //  - blocos (cobertura, noticias, reviews, lancamentos e wiki): nenhum texto de cartao cortado; informa quantos cartoes mostram resumo e 1o paragrafo e o maior espaco vazio;
-//  - contagem regressiva do GTA 6: dentro da janela e da faixa, numeros e rotulos centralizados em cada caixa, conjunto bem posto na faixa;
 //  - convite para o canal (abaixo do carrossel): dentro da janela, com icone, texto e botao dentro da caixa;
 //  - pagina: sem rolagem horizontal e sem caixa passando da largura (menos as faixas que rolam de proposito) e os espacos de ADS dentro da janela.
 // Uso: abra a home (servidor local), cole este arquivo no console e rode  varrerAparelhos().then(console.log)   (ou passe sua lista: [['nome', largura, altura], ...]).
@@ -81,26 +80,6 @@ window.varrerAparelhos = async function (lista, cssExtra) {
       });
     });
     if (corte) prob.push('blocos: ' + corte + ' texto(s) cortado(s)');
-
-    // contagem regressiva do GTA 6: faixa na janela, caixas dentro da faixa, numero e rotulo CENTRALIZADOS em cada caixa e o conjunto bem posto na faixa
-    var faixa = d.querySelector('.gta-faixa');
-    if (faixa) {
-      var fb = faixa.getBoundingClientRect(), tituloFaixa = faixa.querySelector('.gta-title').getBoundingClientRect(), cont = faixa.querySelector('.count').getBoundingClientRect();
-      if (fb.left < -0.5 || fb.right > vw + 0.5) prob.push('contagem: faixa fora da janela');
-      faixa.querySelectorAll('.unit').forEach(function (u, i) {
-        var ub = u.getBoundingClientRect();
-        if (ub.left < fb.left - 0.5 || ub.right > fb.right + 0.5) prob.push('contagem: caixa ' + (i + 1) + ' passa da faixa');
-        Array.prototype.forEach.call(u.children, function (t) {
-          var rg = d.createRange(); rg.selectNodeContents(t);
-          var tb = rg.getBoundingClientRect(), dx = Math.round((tb.left + tb.right) / 2 - (ub.left + ub.right) / 2);
-          if (Math.abs(dx) > 2) prob.push('contagem: "' + t.textContent.trim() + '" descentralizado (' + dx + ' px)');
-          if (tb.left < ub.left - 0.5 || tb.right > ub.right + 0.5) prob.push('contagem: "' + t.textContent.trim() + '" passa da caixa');
-        });
-      });
-      var empilhada = cont.top >= tituloFaixa.bottom - 1; // celular: titulo, numeros e data um embaixo do outro
-      if (empilhada) { if (Math.abs((cont.left + cont.right) / 2 - (fb.left + fb.right) / 2) > 2) prob.push('contagem: numeros fora do centro da faixa'); }
-      else if (Math.abs((fb.right - parseFloat(win.getComputedStyle(faixa).paddingRight) - 2) - (cont.right - 2)) > 2) prob.push('contagem: numeros nao encostam na margem direita da faixa');
-    }
 
     // convite para o canal (logo abaixo do carrossel): dentro da janela e cada pedaco (icone, texto, botao) dentro da caixa
     var conv = d.querySelector('.convite');

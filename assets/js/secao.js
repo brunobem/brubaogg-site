@@ -195,7 +195,10 @@
     }
     return baixando;
   }
-  const dizer = (t) => { status.textContent = t; };
+  const dizer = (t) => { if (status.textContent !== t) status.textContent = t; };
+  // quantos cartoes estao mesmo na tela: os da ultima fileira incompleta ficam guardados (fileira.js) ate o proximo "Ver mais"
+  const naTela = () => grade.querySelectorAll('.news-card:not([data-sobra])').length;
+  document.addEventListener('fileira', () => { if (!grade.hidden && atual.length) dizer(resumo()); });
   const contar = (n) => n + ' ' + (n === 1 ? um : varios);
   function mostrarLista(sim) {
     if (estatico) estatico.hidden = !sim;
@@ -204,7 +207,8 @@
   }
   function resumo() {
     if (!atual.length) return 'Nenhum resultado.';
-    return contar(atual.length) + (atual.length > mostrados ? ', mostrando os ' + mostrados + ' primeiros' : '');
+    const n = naTela(); // sem "os primeiros / as primeiras": a frase serve para noticias, reviews, listas e conteudos
+    return contar(atual.length) + (atual.length > n ? ' (mostrando ' + n + ')' : '');
   }
   function desenhar() {
     grade.textContent = '';

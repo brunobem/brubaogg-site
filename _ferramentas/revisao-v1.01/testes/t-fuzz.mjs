@@ -4,18 +4,14 @@ import fs from 'node:fs';
 import os from 'node:os';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
-import { achado, aprovada, materias, raiz } from './lib.mjs';
+import { AMBIENTE_DA_COPIA_LEVE, achado, aprovada, copiaLeve, materias, raiz } from './lib.mjs';
 
 const T = 'fuzz';
 const CATS = ['noticias', 'reviews', 'lancamentos', 'opiniao', 'gta6-novidades'];
 
-function copiar() {
-  const tmp = fs.mkdtempSync(path.join(os.tmpdir(), 'brubaogg-fuzz-'));
-  fs.cpSync(raiz, tmp, { recursive: true, preserveTimestamps: true, filter: (s) => !/node_modules|[\\/]\.git([\\/]|$)/.test(s) });
-  return tmp;
-}
+const copiar = () => copiaLeve('brubaogg-fuzz-'); // sem os originais das imagens nem a pasta de envio (lib.mjs)
 const gerar = (tmp, env = {}) => {
-  const r = spawnSync(process.execPath, ['_ferramentas/gerar-site.mjs'], { cwd: tmp, encoding: 'utf8', timeout: 60000, env: { ...process.env, ...env } });
+  const r = spawnSync(process.execPath, ['_ferramentas/gerar-site.mjs'], { cwd: tmp, encoding: 'utf8', timeout: 60000, env: { ...process.env, ...AMBIENTE_DA_COPIA_LEVE, ...env } });
   return { status: r.status, saida: `${r.stdout ?? ''}${r.stderr ?? ''}`.trim(), estourou: r.error?.code === 'ETIMEDOUT' };
 };
 function paginaDe(tmp, id) {
@@ -50,7 +46,7 @@ export default async function () {
     { n: 'formato ausente em materia aprovada', muda: (d) => { const { formato, ...resto } = d; return resto; }, quer: 'falha-clara', cita: id },
     { n: 'formato invalido ("vertical")', muda: (d) => ({ ...d, formato: 'vertical' }), quer: 'falha-clara', cita: id },
     { n: 'titulo longo (80) gera aviso, nao erro', muda: (d) => ({ ...d, titulo: 'Titulo comprido para testar o aviso editorial do gerador ' + 'x'.repeat(24) }), quer: 'aviso', cita: id },
-    { n: 'HTML/aspas/emoji no texto', muda: (d) => ({ ...d, titulo: 'A <script>alert(1)</script> "aspas" & 🔥', resumo: '<img src=x onerror=alert(1)> resumo', tags: ['<b>tag</b>'], corpo: ['para <i>x</i> & "y" \'z\' 🎮'] }), quer: 'pagina', ok: (h) => !/<script>alert|<img src=x|<b>tag|<i>x<\/i>/.test(h), msg: 'texto com HTML sai SEM escapar na pagina (injecao)', sev: 'critico' },
+    { n: 'HTML/aspas/emoji no texto', muda: (d) => ({ ...d, titulo: 'A <script>alert(1)</script> "aspas" & 🔥', resumo: '<img src=x onerror=alert(1)> resumo', tags: ['<b>tag</b>'], corpo: ['para <i>x</i> & "y" \'z\' 🎮'], subtitulos: [], embeds: [] }), /* o corpo vira 1 paragrafo: subtitulos e embeds da materia base apontariam para paragrafos que nao existem e o contrato recusaria, com razao */ quer: 'pagina', ok: (h) => !/<script>alert|<img src=x|<b>tag|<i>x<\/i>/.test(h), msg: 'texto com HTML sai SEM escapar na pagina (injecao)', sev: 'critico' },
     { n: 'status "Rascunho" (R maiusculo)', muda: (d) => ({ ...d, status: 'Rascunho' }), quer: 'nao-publica', msg: 'publicaria um rascunho escrito com maiuscula', sev: 'alto' },
     { n: 'status "draft"', muda: (d) => ({ ...d, status: 'draft' }), quer: 'nao-publica-ou-erro', msg: 'publica com status desconhecido em vez de recusar', sev: 'alto' },
     { n: 'status true', muda: (d) => ({ ...d, status: true }), quer: 'nao-publica-ou-erro', msg: 'publica com status desconhecido em vez de recusar', sev: 'alto' },

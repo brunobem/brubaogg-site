@@ -5,10 +5,10 @@
 // Marcadores das paginas escritas a mao (o gerador reescreve o que esta ENTRE eles; o resto da pagina e seu):
 //   <!--site:header--><!--/site:header-->      cabecalho (todas as paginas)            <!--site:footer--><!--/site:footer-->  rodape (todas)
 //   <!--site:social--><!--/site:social-->      <head>: previa de compartilhamento, a partir do <title> e da meta description da pagina
-//   <!--site:jsonld--><!--/site:jsonld-->      <head>: dados estruturados (opcional). Home: WebSite + Organization, a partir da lista de redes; Sobre, Termos, Privacidade, Cortes, Lives e GTA 6: a pagina + a trilha, a partir do <title> e da meta description
+//   <!--site:jsonld--><!--/site:jsonld-->      <head>: dados estruturados (opcional). Home: WebSite + Organization, a partir da lista de redes; Sobre, Termos, Privacidade, Cortes e Lives: a pagina + a trilha, a partir do <title> e da meta description
 //   <!--icone:nome--><!--/icone-->             icone inline de assets/icones/nome.svg
 //   <!--dado:nome-->...<!--/dado-->            dado que se repete no site (ex.: gta6-data), preenchido de config.mjs
-//   <!--feed:inicio-->...<!--feed:fim-->       so na home;  <!--gta6:inicio-->...<!--gta6:fim-->  so em gta6.html
+//   <!--feed:inicio-->...<!--feed:fim-->       so na home
 //   <!--carrossel:inicio-->...<!--carrossel:fim-->  e  <!--cobertura:inicio-->...<!--cobertura:fim-->   so na home (carrossel do topo e cobertura em andamento; config.mjs)
 //   <meta name="description" data-modelo="... {gta6-data} ...">   descricao montada a partir de dados do config.mjs
 import crypto from 'node:crypto';
@@ -17,7 +17,7 @@ import path, { posix } from 'node:path';
 import { ADS_ATIVOS, ADS_BLOCO, ADS_CLIENTE, DOMINIO, SOCIAIS, categorias } from './config.mjs';
 import { EH_ADS_TXT_GERADO, linhaDoAdsTxt, metaDeVerificacao, porAnuncios, scriptsDoAnuncio, situacaoDosAds, tirarAnuncios } from './anuncio.mjs';
 import { ENDERECO_DAS_IMAGENS, PASTA_NO_R2 } from './imagens.mjs';
-import { carrosselHtml, coberturaHtml, contagemHtml, feedHtml, gta6Html, playersHtml, wikiHtml } from './paginas.mjs';
+import { carrosselHtml, coberturaHtml, feedHtml, playersHtml, wikiHtml } from './paginas.mjs';
 import { ErroDeDados, desescapar, esc, hojeEmSaoPaulo, lerJson, urlDe } from './util.mjs';
 
 // pastas que nao sao paginas do site (nao entram na varredura de .html nem no sitemap)
@@ -31,10 +31,8 @@ const PARES = {
   feed: ['<!--feed:inicio-->', '<!--feed:fim-->'],
   carrossel: ['<!--carrossel:inicio-->', '<!--carrossel:fim-->'],
   cobertura: ['<!--cobertura:inicio-->', '<!--cobertura:fim-->'],
-  gta6: ['<!--gta6:inicio-->', '<!--gta6:fim-->'],
   wiki: ['<!--wiki:inicio-->', '<!--wiki:fim-->'],
   players: ['<!--players:inicio-->', '<!--players:fim-->'],
-  contagem: ['<!--contagem:inicio-->', '<!--contagem:fim-->'],
 };
 
 // previas: geram paginas que NAO devem ser publicadas (rascunhos, texto de exemplo, paginas so com o player)
@@ -101,9 +99,9 @@ function conferirPar(html, [abre, fecha]) {
   return null;
 }
 
-// Dados estruturados das paginas escritas a mao que levam o marcador <!--site:jsonld--> (a home tem os proprios: WebSite + Organization). BL-08: Sobre, Termos, Privacidade, Cortes, Lives e GTA 6.
+// Dados estruturados das paginas escritas a mao que levam o marcador <!--site:jsonld--> (a home tem os proprios: WebSite + Organization). BL-08: Sobre, Termos, Privacidade, Cortes e Lives.
 // O tipo vem desta lista (as que nao estao nela, como Termos e Privacidade, sao WebPage); nome e descricao vem do <title> e da meta description da propria pagina.
-const TIPO_DA_PAGINA = { 'sobre.html': 'AboutPage', 'cortes.html': 'CollectionPage', 'lives.html': 'CollectionPage', 'gta6.html': 'CollectionPage' };
+const TIPO_DA_PAGINA = { 'sobre.html': 'AboutPage', 'cortes.html': 'CollectionPage', 'lives.html': 'CollectionPage' };
 function jsonLdDaPagina(ctx, r, html) {
   const titulo = desescapar((html.match(/<title>([\s\S]*?)<\/title>/) ?? [])[1] ?? '').replace(/\s*\|\s*BRUBAOGG\s*$/, '').trim();
   const descricao = desescapar((html.match(/<meta\s+name="description"[^>]*\bcontent="([^"]*)"/) ?? html.match(/<meta[^>]*\bcontent="([^"]*)"[^>]*\bname="description"/) ?? [])[1] ?? '');
@@ -138,20 +136,17 @@ function montarPagina(ctx, r, original, problemas) {
   if (r === 'index.html') {
     for (const [nome, o] of [['feed', 'o feed de ultimas materias'], ['carrossel', 'o carrossel do topo'], ['cobertura', 'a cobertura em andamento']]) if (!html.includes(PARES[nome][0])) erro(`a home precisa dos marcadores ${PARES[nome][0]} e ${PARES[nome][1]} (${o}).`);
   }
-  if (['index.html', 'gta6.html'].includes(r) && !html.includes(PARES.contagem[0])) erro(`a pagina ${r} precisa dos marcadores ${PARES.contagem[0]} e ${PARES.contagem[1]} (a contagem regressiva do GTA 6 e, depois da data, o estado lancado: veja GTA6 em config.mjs).`);
-  if (r === 'gta6.html' && !html.includes(PARES.gta6[0])) erro(`a pagina do GTA 6 precisa dos marcadores ${PARES.gta6[0]} e ${PARES.gta6[1]} (as novidades).`);
   if (['cortes.html', 'lives.html'].includes(r) && !html.includes(PARES.players[0])) erro(`a pagina ${r} precisa dos marcadores ${PARES.players[0]} e ${PARES.players[1]} (os players e a lista de videos de cada playlist: veja PLAYERS em config.mjs).`);
   if (r === 'wiki.html' && !html.includes(PARES.wiki[0])) erro(`a pagina Wiki precisa dos marcadores ${PARES.wiki[0]} e ${PARES.wiki[1]} (os cartoes dos jogos).`);
 
 
-  // 3) dados que se repetem (config.mjs): meta com data-modelo, <!--dado:...-->, data-alvo da contagem regressiva
+  // 3) dados que se repetem (config.mjs): meta com data-modelo, <!--dado:...-->
   html = html.replace(/<meta\b[^>]*\bdata-modelo="([^"]*)"[^>]*>/g, (tag, mod) => tag.replace(/\bcontent="[^"]*"/, () => `content="${esc(modelo(desescapar(mod)))}"`));
   html = html.replace(/<!--dado:([\w-]+)-->(?:(?:(?!<!--)[\s\S])*?<!--\/dado-->)?/g, (todo, nome) => {
     const v = dado(nome);
     if (v === undefined) { erro(`marcador <!--dado:${nome}--> com nome desconhecido (veja gerador/modelos.mjs, DADOS).`); return todo; }
     return `<!--dado:${nome}-->${v}<!--/dado-->`;
   });
-  html = html.replace(/(\bid="gta-count"[^>]*\bdata-alvo=")[^"]*(")/g, (todo, a, b) => `${a}${dado('gta6-alvo')}${b}`);
 
   // 4) cabecalho, rodape, icones, novidades do GTA 6, feed da home
   const base = r === '404.html' ? '/' : '../'.repeat(r.split('/').length - 1);
@@ -162,8 +157,6 @@ function montarPagina(ctx, r, original, problemas) {
       try { return `<!--icone:${nome}-->${icone(nome)}<!--/icone-->`; }
       catch (e) { erro(`marcador <!--icone:${nome}-->: ${e.message}.`); return todo; }
     });
-  if (['index.html', 'gta6.html'].includes(r)) html = html.replace(/<!--contagem:inicio-->[\s\S]*?<!--contagem:fim-->/, () => `<!--contagem:inicio-->\n${contagemHtml(ctx, { faixa: r === 'index.html' })}\n      <!--contagem:fim-->`);
-  if (r === 'gta6.html') html = html.replace(/<!--gta6:inicio-->[\s\S]*?<!--gta6:fim-->/, () => `<!--gta6:inicio-->\n${gta6Html(ctx)}\n      <!--gta6:fim-->`);
   if (['cortes.html', 'lives.html'].includes(r)) html = html.replace(/<!--players:inicio-->[\s\S]*?<!--players:fim-->/, () => `<!--players:inicio-->\n${playersHtml(ctx, r)}\n      <!--players:fim-->`);
   if (r === 'wiki.html') html = html.replace(/<!--wiki:inicio-->[\s\S]*?<!--wiki:fim-->/, () => `<!--wiki:inicio-->\n${wikiHtml(ctx)}\n      <!--wiki:fim-->`);
   if (r === 'index.html') {
@@ -185,7 +178,7 @@ function montarPagina(ctx, r, original, problemas) {
   html = html.replace(/<!--site:menu-->[\s\S]*?<!--\/site:menu-->\n?/, '');
   // 6) recursos que o navegador deve buscar ANTES de precisar: a fonte dos titulos (sem isso o texto de abertura pinta com a fonte errada e "pula" quando
   //    ela chega) e as conexoes com o YouTube (miniaturas nos cartoes, player nas materias). Bloco gerenciado: refeito a cada geracao, em toda pagina.
-  html = html.replace(/<!--site:recursos-->[\s\S]*?<!--\/site:recursos-->\n?/, '');
+  html = html.replace(/\n?<!--site:recursos-->[\s\S]*?<!--\/site:recursos-->\n?/, (bloco) => (bloco.startsWith('\n') ? '\n' : '')); // o bloco fica DEPOIS do style.css (ate a v1.03 ficava antes)
   html = html.replace(/<link rel="stylesheet" href="((?:[^"]*\/)?)assets\/css\/style\.css">/, (link, base) => {
     const linhas = [`<link rel="preload" href="${base}assets/fonts/lilita-one-latin.woff2" as="font" type="font/woff2" crossorigin>`, `<link rel="preload" href="${base}assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>`];
     if (!/<meta name="robots" content="noindex[,"]/.test(html)) linhas.unshift('<meta name="robots" content="max-image-preview:large">'); // o Google pode mostrar a imagem grande (Discover, resultados com miniatura)
@@ -196,7 +189,10 @@ function montarPagina(ctx, r, original, problemas) {
     // (ele mostra o aviso de cookies, atende o link "Preferencias de cookies" do rodape e so depois do aceite busca o script do Google)
     if (ADS.verificacao && !/<meta name="robots" content="noindex[,"]/.test(html)) linhas.push(metaDeVerificacao(ADS_CLIENTE));
     if (ADS.anuncios) linhas.push(...scriptsDoAnuncio(ADS_CLIENTE, ADS_BLOCO, base));
-    return `<!--site:recursos-->\n${linhas.join('\n')}\n<!--/site:recursos-->\n${link}`;
+    // VISUAL NOVO (22/12/2026): ate 820 px o cabecalho e uma linha (marca, busca e o
+    // botao Menu), e o botao so abre com o nav.js: sem JavaScript, o <noscript> devolve a faixa de secoes que rola, para o menu nunca ficar sem caminho.
+    linhas.push('<noscript><style>@media (max-width: 820px) { .topbar { padding-right: 0; } .nav-site { position: static; margin: 0 0 12px; overflow: hidden; } .nav-site-links { display: flex; } .nav-menu, .nav-menu[hidden] { display: none; } }</style></noscript>');
+    return `${link}\n<!--site:recursos-->\n${linhas.join('\n')}\n<!--/site:recursos-->`;
   });
   // 7) espacos de ADS: ligados ou escondidos por ADS_ATIVOS (config.mjs), em toda pagina (os marcadores escritos a mao tambem). Escondido = atributo hidden; o codigo fica.
   //    Com a conta do AdSense preenchida e os anuncios ligados (ADS.anuncios), o marcador da lugar ao bloco de anuncio (anuncio.mjs); o caminho tem volta.
@@ -226,7 +222,7 @@ function semHtmlNosEnderecos(r, html) {
 // Na primeira vez (arquivo ainda nao existe) parte da data dos arquivos, para nao zerar o historico.
 //
 // O que conta como "conteudo da pagina" e o MIOLO dela (mioloDaPagina): o <main>, sem os blocos que mudam sozinhos sem ninguem
-// editar a pagina (materias relacionadas, que se reorganizam a cada materia nova, e a contagem do GTA 6). Antes a conta usava a
+// editar a pagina (materias relacionadas, que se reorganizam a cada materia nova). Antes a conta usava a
 // pagina inteira, e uma materia nova trocava a data de dezenas de materias antigas: o Google so usa o lastmod se ele for coerente.
 // Registro por pagina: { m: assinatura do miolo, d: data }. Registros antigos (com "h", da pagina inteira) mantem a data que tinham
 // e ganham o "m" na primeira geracao. Pagina sem registro: usa a data da propria materia (<time datetime>), para a data nao mudar
@@ -236,7 +232,7 @@ function mioloDaPagina(html) {
   return main
     .replace(/<section class="related"[^>]*>[\s\S]*?<\/section>/g, '')
     .replace(/\n[ \t]*<div class="ads-materia"[^>]*>[\s\S]*?<\/div><\/div>/g, '') // o espaco de anuncio da materia (paginas.mjs, adsDaMateria): anuncio nao e conteudo
-    .replace(/<!--contagem:inicio-->[\s\S]*?<!--contagem:fim-->/g, '');
+    ;
 }
 
 // DATA DE MODIFICACAO DA MATERIA (18/11/2026): o "dateModified" dos dados estruturados (Article) acompanha a data do sitemap (lastmod.json), que e a data da
@@ -255,6 +251,12 @@ export function comDataDeModificacao(html, dia) {
   });
 }
 
+// VERSAO DO MOLDE (22/12/2026): quando o DESENHO das paginas muda (visual novo), o miolo de todas muda junto, sem ninguem ter mexido no texto de nenhuma. Sem cuidado, o
+// sitemap diria ao Google que o site inteiro foi atualizado no mesmo dia, e ele so confia no lastmod que e coerente. Por isso cada registro guarda a versao do molde em que
+// a assinatura foi tirada (`v`; sem `v` = 1): numa pagina de MATERIA, se a versao do registro e outra, a assinatura e renovada e a DATA FICA. Ao trocar o desenho da materia
+// de novo, some 1 aqui. As outras paginas (inicial, listas, tags, Wiki) ganham a data do dia, como em toda mudanca: elas mudam mesmo a cada materia nova.
+// Limite conhecido: materia cujo texto mude na MESMA geracao em que o molde muda mantem a data antiga (o campo "atualizado" do JSON continua valendo).
+const MOLDE = 2;
 function atualizarLastmod(ctx, finais) {
   const { site } = ctx;
   const arq = path.join(site, '_conteudo', 'lastmod.json');
@@ -270,10 +272,10 @@ function atualizarLastmod(ctx, finais) {
     let d;
     const declarada = ctx.atualizadas?.get(r); // materia com "atualizado" no JSON: vale a data declarada (a mesma que a pagina mostra)
     if (declarada) d = declarada;
-    else if (ant?.m) d = ant.m === m ? ant.d : hoje; // mudou o miolo: a data e a de hoje
+    else if (ant?.m) d = ant.m === m || ((ant.v ?? 1) !== MOLDE && /<main class="article /.test(html)) ? ant.d : hoje; // mudou o miolo: a data e a de hoje (menos na MATERIA cujo molde mudou: acima)
     else if (ant) d = ant.d; // registro do formato antigo: mantem a data
     else d = antigo ? (dataDaMateria() ?? hoje) : dataDoArquivo();
-    novo[r] = { m, d };
+    novo[r] = MOLDE === 1 ? { m, d } : { m, d, v: MOLDE };
   }
   if (!modoDeTeste(ctx)) gravarSeMudou(arq, `${JSON.stringify(novo, null, 1)}\n`); // as previas de teste nao mexem nas datas reais
   return novo;
@@ -288,6 +290,7 @@ function imagensDaMateria(html, r) {
   const artigo = html.match(/<article>([\s\S]*?)<\/article>/)?.[1] ?? '';
   const vistas = new Set();
   for (const tag of artigo.match(/<img\b[^>]*>/g) ?? []) {
+    if (/\bclass="video-cartao-capa"/.test(tag)) continue; // a capa pequena do cartao "Ver o video" repete a do player, em tamanho menor
     const src = tag.match(/\bsrc="([^"]+)"/)?.[1] ?? '';
     if (!src.startsWith(`${ENDERECO_DAS_IMAGENS}/${PASTA_NO_R2}/`)) continue;
     const maior = (tag.match(/\bsrcset="([^"]+)"/)?.[1] ?? '').split(',').map((x) => x.trim().split(/\s+/)).filter(([u]) => u)

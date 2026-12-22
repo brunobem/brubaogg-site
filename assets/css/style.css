@@ -18,25 +18,39 @@
     5. Cabecalho: marca, redes sociais, faixa de secoes e painel do menu
     6. Busca: campo, lista de sugestoes e pagina de resultados
     7. Home: carrossel, abertura, faixa, titulos de secao, Discord e feed
-    8. Contagem regressiva do GTA 6
-    9. Cartoes de materia, paginas de categoria e mini-busca da secao
-   10. Pagina da materia: texto, player, Short ao lado do texto, assinatura
-   11. Pagina do GTA 6: novidades e perguntas frequentes
-   12. Paginas de playlist (cortes e lives)
-   13. Paginas legais (termos e privacidade)
-   14. Tags
-   15. Rodape: cena e palmeiras
-   16. Anuncios e aviso de cookies (todas as paginas)
-   17. Acessibilidade: foco do teclado, movimento reduzido e texto so para leitor de tela
+    8. Cartoes de materia, paginas de categoria e mini-busca da secao
+    9. Pagina da materia: texto, player, Short ao lado do texto, assinatura
+   10. Perguntas frequentes (Wiki de GTA)
+   11. Paginas de playlist (cortes e lives)
+   12. Paginas legais (termos e privacidade)
+   13. Tags
+   14. Rodape: colunas de links
+   15. Anuncios e aviso de cookies (todas as paginas)
+   16. Acessibilidade: foco do teclado, movimento reduzido e texto so para leitor de tela
+   17. Visual novo: fundo da pagina
+   18. Visual novo: botoes e etiquetas
+   19. Visual novo: icones novos: cheios, de canto redondo, um estilo so
+   20. Visual novo: cabecalho
+   21. Visual novo: carrossel e convite
+   22. Visual novo: titulos de secao: a moeda, o texto e um fio que corre ate o "Ver todas" (nao parece botao)
+   23. Visual novo: cartoes
+   24. Visual novo: faixa que corre, Sobre e Discord
+   25. Visual novo: rodape novo: a faixa de baixo das molduras da live (barba, nome e pecinhas), sem cena e sem palmeiras
+   26. Visual novo: paginas de secao, Wiki, busca, tags e arquivo
+   27. Visual novo: materia: um molde so
+   28. Visual novo: a pagina cresce com a tela
+   29. Visual novo: listas: a ultima fileira fecha e o "Ordenar por"
+   30. Visual novo: consertos dos dez testes de tela
+   31. Visual novo: o que o gerador de verdade pediu a mais
 
    PONTOS DE MUDANCA DE LAYOUT (largura da tela; mantidos de proposito, o publico e muito celular)
      400  celular pequeno: marca e redes menores
      480  celular: redes menores, miniaturas da busca menores
      520  abertura da home mais curta
-     700  abertura da home em 1 coluna, cartao em destaque em linha, palmeiras menores
+     700  abertura da home em 1 coluna, cartao em destaque em linha
      820  cabecalho em 2 linhas, busca em linha propria, rodape em 2 colunas, campo de busca 16px (a faixa de secoes passa a rolar para o lado)
      860/861  Short: texto em cima e video embaixo (ate 860) ou video ao lado do texto (a partir de 861)
-     1000  tela larga: abertura, contador e grades maiores
+     1000  tela larga: abertura e grades maiores
      1500  tela muito larga: container de 1280px
    Tambem: (max-height: 560px) = celular deitado ou janela baixa (o player cabe na janela);
    (pointer: coarse) = qualquer tela de toque; (prefers-reduced-motion) = menos movimento;
@@ -49,13 +63,10 @@
   --surface: #36352C;
   --surface-2: #43394F;
   --border: #5D437A;
-  --text: #f4f3ea;
-  --muted: #c3bfcc;
   --accent: #CFCD2D;
   --accent-2: #792DCF;
   --on-accent: #302D33;
   --radius: 16px;
-  --footer: #26232b;
   --black: #000;
   /* Redes: o apagado e o claro de apoio do canal; as outras sao as cores originais de cada marca */
   --rede-apagada: #a99bbd;
@@ -71,9 +82,6 @@
   --rede-insta-4: #962fbf;
   --rede-insta-5: #4f5bd5;
   --white: #fff;
-  --text-soft: #e0dde6;
-  --text-soft-2: #e6e3ee;
-  --text-soft-3: #ece6f7;
   --accent-soft: #DEDC45;
   --accent-rgb: 207, 205, 45;
   --accent-2-rgb: 121, 45, 207;
@@ -88,8 +96,40 @@
   --space-5: 40px;
   --space-6: 48px;
   --space-7: 56px;
-  --gutter: var(--space-2); /* margem lateral da pagina; a faixa de secoes e o letreiro usam o negativo dela para sangrar ate a borda */
+  --gutter: var(--space-2);
+  /* margem lateral da pagina; a faixa de secoes e o letreiro usam o negativo dela para sangrar ate a borda */
   color-scheme: dark;
+  --roxo-fundo: #5D437A;
+  --roxo-meio: #6E3FA4;
+  --amarelo-fundo: #9C9B41;
+  --amarelo-escuro: #696841;
+  --oliva-escuro: #333328;
+  --aresta-clara: rgba(255, 255, 255, .14);
+  --aresta-escura: rgba(0, 0, 0, .38);
+  --espessura: rgba(0, 0, 0, .46);
+  --sombra: rgba(0, 0, 0, .32);
+  /* BOTOES (aprovados pelo Bruno, ficam como estao): face lisa, aresta clara em cima, escura embaixo, espessura e sombra */
+  --relevo: inset 0 2px 0 var(--aresta-clara), inset 0 -3px 0 var(--aresta-escura), 0 4px 0 var(--espessura), 0 10px 14px var(--sombra);
+  --relevo-baixo: inset 0 2px 0 var(--aresta-clara), inset 0 -2px 0 var(--aresta-escura), 0 2px 0 var(--espessura), 0 5px 8px var(--sombra);
+  --relevo-amarelo: inset 0 2px 0 rgba(255, 255, 255, .45), inset 0 -3px 0 rgba(156, 155, 65, .65), 0 4px 0 var(--amarelo-fundo), 0 5px 0 var(--oliva-escuro), 0 10px 12px var(--sombra);
+  --relevo-amarelo-baixo: inset 0 2px 0 rgba(255, 255, 255, .45), inset 0 -2px 0 rgba(156, 155, 65, .65), 0 2px 0 var(--amarelo-fundo), 0 3px 0 var(--oliva-escuro), 0 5px 8px var(--sombra);
+  /* CARTOES: aresta de cima roxa, escura embaixo, e so a espessura dura (sem sombra borrada: a peca fica apoiada) */
+  --cartao: inset 0 2px 0 var(--roxo-fundo), inset 0 -3px 0 var(--aresta-escura), 0 5px 0 var(--espessura);
+  --cartao-baixo: inset 0 2px 0 var(--roxo-fundo), inset 0 -2px 0 var(--aresta-escura), 0 2px 0 var(--espessura);
+  /* afundado (campo de busca): sombra por dentro em cima, fio claro embaixo */
+  --afundado: inset 0 3px 0 rgba(0, 0, 0, .35), 0 2px 0 rgba(255, 255, 255, .08);
+  /* degrade so dentro de painel, e nunca termina na cor do fundo */
+  --painel: linear-gradient(180deg, var(--roxo-fundo), var(--surface-2));
+  --painel-vivo: linear-gradient(180deg, var(--roxo-meio), var(--roxo-fundo));
+  --footer: #302D33;
+  /* letra: os tres claros de apoio do canal no lugar dos tons de fora da paleta (#f4f3ea, #e6e3ee, #c3bfcc) */
+  --text: #eeede6;
+  --text-soft: #d9d5dc;
+  --text-soft-2: #d9d5dc;
+  --text-soft-3: #eeede6;
+  --muted: #a99bbd;
+  --linha: 42rem;
+  --vh: 100vh;
 }
 @media (min-width: 700px) {
   :root { --gutter: var(--space-3); }
@@ -98,16 +138,6 @@
 /* ===== 2. Base: reinicio, pagina, links, titulos, texto de abertura ===== */
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
-body {
-  margin: 0;
-  font-family: var(--font-body);
-  line-height: 1.7;
-  overflow-wrap: break-word;
-  color: var(--text);
-  min-height: 100vh;
-  background: radial-gradient(circle at 1px 1px, rgba(var(--accent-rgb), .09) 1.5px, transparent 1.6px) 0 0 / 22px 22px, radial-gradient(900px 500px at 85% -10%, rgba(var(--accent-2-rgb), .4), transparent 60%), radial-gradient(700px 450px at 0% 0%, rgba(var(--accent-rgb), .12), transparent 60%), var(--bg);
-  background-attachment: fixed;
-}
 a { color: var(--accent); text-decoration: none; }
 a:hover { text-decoration: underline; }
 .wrap { max-width: 1180px; margin: 0 auto; padding: 0 var(--gutter); position: relative; z-index: 1; }
@@ -128,8 +158,7 @@ h1 {
   line-height: 1.5;
   color: var(--text);
 }
-.lead strong { color: var(--accent); font-weight: 700; }
-.lead.lead-cheio { max-width: none; } /* GTA 6: o texto de abertura acompanha a largura da contagem logo abaixo */
+.lead strong { color: var(--accent); font-weight: 700; } /* GTA 6: o texto de abertura acompanha a largura da contagem logo abaixo */
 h1 .ico { width: .85em; height: .85em; margin-right: .08em; vertical-align: -0.06em; color: var(--accent); }
 /* titulos de qualquer nivel em Lilita One (so tem o peso 400: nada de negrito falso); campos e botoes herdam a fonte do texto ao redor */
 h2, h3, h4, h5, h6 { font-family: var(--font-display); font-weight: 400; }
@@ -139,35 +168,9 @@ input, button, select, textarea { font-family: inherit; }
 }
 
 /* ===== 3. Botoes e etiquetas ===== */
-.links { display: flex; flex-wrap: wrap; gap: var(--space-2); margin: var(--space-4) 0; }
-.btn {
-  display: inline-block;
-  padding: 12px 24px;
-  border-radius: 12px;
-  font-size: .95rem;
-  color: var(--text);
-  background: var(--surface-2);
-  border: 1px solid var(--border);
-  transition: transform .15s ease, border-color .15s ease;
-  font-family: var(--font-display);
-  font-weight: 400;
-  letter-spacing: .5px;
-  border-width: 2px;
-}
 .btn[hidden] { display: none; }
-.btn:hover { text-decoration: none; transform: translateY(-2px); border-color: var(--accent); }
-.btn.primary { border: 0; color: var(--on-accent); background: var(--accent); box-shadow: 4px 4px 0 var(--accent-2); }
-.btn.primary:hover { box-shadow: 6px 6px 0 var(--accent-2); }
-.tag {
-  display: inline-block;
-  padding: 4px 12px;
-  border-radius: 999px;
-  font-family: var(--font-display);
-  font-size: .8rem;
-  letter-spacing: .5px;
-  background: var(--accent);
-  color: var(--on-accent);
-}
+.btn:hover { text-decoration: none; border-color: var(--accent); transform: translateY(2px); box-shadow: var(--relevo-baixo); }
+.btn.primary { border: 0; color: var(--on-accent); background: var(--accent); box-shadow: var(--relevo-amarelo); }
 .tag .ico { width: 1em; height: 1em; vertical-align: -0.15em; }
 
 /* ===== 4. Icones ===== */
@@ -197,22 +200,14 @@ input, button, select, textarea { font-family: inherit; }
   display: grid;
   place-items: center;
   position: relative;
-  color: var(--rede-apagada); /* apagado: claro de apoio do canal, junto da borda e do fundo da paleta */
-  background: var(--surface);
-  border: 2px solid var(--border);
+  color: var(--rede-apagada);
   transition: transform .15s, background .15s, color .15s, border-color .15s;
+  border: 0;
+  background: var(--surface-2);
+  box-shadow: var(--relevo-baixo);
 }
 .social-bar .ico { width: 18px; height: 18px; }
-/* Etiqueta que separa os dois canais do YouTube: pendurada na borda de baixo, fora do fluxo (nao empurra nada) */
-.social-tag { position: absolute; bottom: -8px; left: 50%; transform: translateX(-50%); min-width: 22px; text-align: center; border: 1px solid var(--border); border-radius: 6px; background: var(--bg); font-size: .56rem; font-weight: 700; line-height: 1.4; letter-spacing: .3px; transition: border-color .15s; }
 /* Acende no mouse, no teclado e no toque, na cor original de cada marca (logo de empresa nao usa a paleta). Fundo preto para a cor ler */
-.social-bar a:hover, .social-bar a:focus-visible, .social-bar a:active {
-  text-decoration: none;
-  color: var(--cor-rede);
-  background: var(--black);
-  border-color: var(--cor-rede);
-  transform: translateY(-2px);
-}
 .social-bar a:hover .social-tag, .social-bar a:focus-visible .social-tag, .social-bar a:active .social-tag { border-color: var(--cor-rede); background: var(--black); }
 .social-bar a[data-rede="youtube"] { --cor-rede: var(--rede-youtube); }
 .social-bar a[data-rede="twitch"] { --cor-rede: var(--rede-twitch); }
@@ -228,7 +223,6 @@ input, button, select, textarea { font-family: inherit; }
   .social-bar a::before { content: ""; position: absolute; inset: calc((44px - 100%) / -2); }
 }
 @media (max-width: 820px) {
-  .topbar { flex-wrap: wrap; }
   .brand { order: 1; }
   .social-bar { order: 2; }
 }
@@ -245,7 +239,7 @@ input, button, select, textarea { font-family: inherit; }
   .brand { font-size: 1rem; gap: 8px; }
   .brand img { width: 34px; height: 34px; }
   .social-bar { gap: 12px; }
-  .social-bar a { width: 30px; height: 30px; border-width: 1.5px; }
+  .social-bar a { width: 30px; height: 30px; }
   .social-bar .ico { width: 14px; height: 14px; }
 }
 @media (max-width: 380px) { .social-bar { gap: 8px; } } /* a 360 px, com 12px as redes caem para a 2a linha e o cabecalho cresce 37px; aqui as areas de toque de 44px se encostam (6px) */
@@ -253,53 +247,15 @@ input, button, select, textarea { font-family: inherit; }
 /* Faixa de secoes (todas as paginas), logo abaixo da marca, da busca e das redes: uma linha em cima (separa do topo) e outra embaixo, e a barra amarela sob o link
    quando o mouse passa ou quando e a secao da pagina (class "ativo"). A faixa rola para o lado quando as secoes nao cabem. O nav.js mede o conteudo: se nao cabem,
    poe data-rola na faixa, que mostra o botao "Menu" (abre o painel com tudo) e um degrade na borda direita avisando que rola; ele tambem leva a secao atual para o meio. */
-.nav-site { display: flex; align-items: stretch; margin: 0 0 var(--space-2); border-top: 2px solid var(--border); border-bottom: 2px solid var(--border); }
-.nav-site-links { display: flex; flex: 1; min-width: 0; gap: 0 clamp(var(--space-2), 2.2vw, var(--space-4)); margin: 0; padding: 0; overflow-x: auto; list-style: none; scrollbar-width: none; }
 .nav-site-links::-webkit-scrollbar { display: none; }
 .nav-site-links li { flex: none; }
-.nav-site-links a {
-  display: block;
-  padding: 12px 0 8px;
-  border-bottom: 3px solid transparent;
-  color: var(--text);
-  font-family: var(--font-display);
-  font-size: 1.05rem;
-  line-height: 1.3;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  white-space: nowrap;
-  transition: color .15s, border-color .15s;
-}
-.nav-site-links a:hover, .nav-site-links a.ativo { text-decoration: none; color: var(--accent); border-bottom-color: var(--accent); }
+.nav-site-links a:hover, .nav-site-links a.ativo { text-decoration: none; border-bottom-color: var(--accent); }
 .nav-site-links a:focus-visible { outline-offset: -3px; }
-.nav-site-links a.nav-casa { display: grid; place-items: center; min-width: 44px; padding: 12px 8px 8px; }
 .nav-casa .ico { width: 22px; height: 22px; }
-.nav-menu {
-  display: inline-flex;
-  align-items: center;
-  flex: none;
-  gap: 8px;
-  min-height: 48px;
-  margin-right: var(--space-2);
-  padding: 0 4px;
-  color: var(--accent);
-  font-family: var(--font-display);
-  font-size: 1.05rem;
-  letter-spacing: .06em;
-  text-transform: uppercase;
-  background: none;
-  border: 0;
-  cursor: pointer;
-}
 .nav-menu[hidden] { display: none; }
 .nav-menu:hover { color: var(--accent-soft); }
 .nav-menu .ico { width: 1.2em; height: 1.2em; }
 .nav-site[data-rola] .nav-site-links { padding-right: var(--space-4); -webkit-mask-image: linear-gradient(to right, var(--black) calc(100% - 34px), transparent); mask-image: linear-gradient(to right, var(--black) calc(100% - 34px), transparent); }
-@media (max-width: 820px) {
-  .nav-site { margin: 0 calc(-1 * var(--gutter)) var(--space-2); padding: 0 16px; }
-  .nav-site-links { gap: 0 var(--space-2); }
-  .nav-site-links a { padding: 12px 4px 8px; }
-}
 
 /* Painel do menu (<dialog>: o navegador cuida do foco, da tecla Esc e de deixar o resto da pagina inerte). Abre na lateral esquerda; a cortina escura e o ::backdrop. */
 .menu-painel {
@@ -311,28 +267,15 @@ input, button, select, textarea { font-family: inherit; }
   margin: 0;
   padding: 0;
   color: var(--text);
-  background: var(--surface);
   border: 0;
-  border-right: 2px solid var(--border);
+  border-right: 3px solid var(--accent-2);
+  background: var(--painel);
 }
 .menu-painel::backdrop { background: color-mix(in srgb, var(--black) 60%, transparent); }
 body:has(.menu-painel[open]) { overflow: hidden; }
 .menu-caixa { display: flex; flex-direction: column; gap: var(--space-2); height: 100%; padding: var(--space-2) var(--space-2) var(--space-3); overflow-y: auto; overscroll-behavior: contain; }
 .menu-topo { display: flex; align-items: center; justify-content: space-between; padding-bottom: var(--space-2); border-bottom: 2px solid var(--border); }
 .menu-marca img { display: block; width: 56px; height: 56px; border-radius: 50%; }
-.menu-fechar {
-  display: grid;
-  place-items: center;
-  width: 44px;
-  height: 44px;
-  padding: 0;
-  color: var(--text);
-  background: var(--bg);
-  border: 2px solid var(--border);
-  border-radius: 50%;
-  cursor: pointer;
-  transition: background .15s, border-color .15s;
-}
 .menu-fechar:hover { background: var(--accent-2); border-color: var(--accent-2); }
 .menu-fechar .ico { width: 22px; height: 22px; }
 .menu-lista { display: grid; gap: var(--space-1); margin: 0; padding: 0; list-style: none; }
@@ -340,7 +283,7 @@ body:has(.menu-painel[open]) { overflow: hidden; }
 .menu-lista a { display: flex; align-items: center; min-height: 48px; padding: 8px 16px; color: var(--text); font-family: var(--font-display); font-size: 1.1rem; letter-spacing: .5px; text-transform: uppercase; border: 2px solid transparent; border-radius: 14px; transition: background .15s; }
 .menu-extras a { font-size: 1rem; text-transform: none; color: var(--text-soft); }
 .menu-lista a:hover { text-decoration: none; background: var(--accent-2); }
-.menu-lista a.ativo { color: var(--on-accent); background: var(--accent); }
+.menu-lista a.ativo { color: var(--on-accent); background: var(--accent); box-shadow: inset 0 2px 0 rgba(255, 255, 255, .45), inset 0 -3px 0 rgba(156, 155, 65, .7); }
 
 /* ===== 6. Busca: campo, lista de sugestoes e pagina de resultados ===== */
 .search { position: relative; flex: 1 1 200px; margin: 0 0 0 8px; max-width: 360px; }
@@ -361,13 +304,12 @@ body:has(.menu-painel[open]) { overflow: hidden; }
   font: inherit;
   font-size: .92rem;
   color: var(--text);
-  background: var(--surface);
   border: 2px solid var(--border);
   outline: none;
   transition: border-color .15s, box-shadow .15s;
 }
 .search input::placeholder { color: var(--muted); }
-.search input:focus { border-color: var(--accent); box-shadow: 3px 3px 0 var(--accent-2); }
+.search input:focus { border-color: var(--accent); }
 .search input::-webkit-search-cancel-button { cursor: pointer; }
 .search-results {
   position: absolute;
@@ -383,7 +325,9 @@ body:has(.menu-painel[open]) { overflow: hidden; }
   background: var(--surface);
   border: 2px solid var(--border);
   border-radius: 14px;
-  box-shadow: 6px 6px 0 var(--accent-2);
+  border-color: var(--accent-2);
+  border-width: 3px;
+  box-shadow: 0 5px 0 var(--roxo-fundo), 0 14px 18px rgba(0, 0, 0, .38);
 }
 .search-results[hidden] { display: none; }
 .search-results a { display: flex; gap: 12px; align-items: center; padding: 8px; border-radius: 10px; color: var(--text); }
@@ -407,24 +351,13 @@ body:has(.menu-painel[open]) { overflow: hidden; }
 .sr-retry { font: inherit; font-size: .9rem; color: var(--accent); background: none; border: 0; padding: 0; text-decoration: underline; cursor: pointer; }
 .busca-filtros { display: flex; flex-wrap: wrap; gap: 8px; margin: var(--space-2) 0 var(--space-1); }
 .busca-filtros[hidden], .busca-atalhos[hidden] { display: none; }
-.busca-chip {
-  min-height: 44px;
-  padding: 8px 16px;
-  border-radius: 999px;
-  font-family: var(--font-display);
-  font-size: .95rem;
-  color: var(--text);
-  background: var(--surface-2);
-  border: 2px solid var(--border);
-  cursor: pointer;
-}
+.busca-chip { min-height: 44px; padding: 8px 16px; border-radius: 999px; font-family: var(--font-display); font-size: .95rem; color: var(--text); cursor: pointer; }
 .busca-chip:hover { border-color: var(--accent); }
-.busca-chip[aria-pressed="true"] { color: var(--on-accent); background: var(--accent); border-color: var(--accent); }
+.busca-chip[aria-pressed="true"] { border-color: var(--accent); }
 .busca-status { min-height: 1.7em; margin: var(--space-1) 0 0; font-size: .95rem; color: var(--muted); }
 .busca-atalhos { margin: var(--space-1) 0 0; font-size: .95rem; color: var(--muted); }
-.busca-atalho { display: inline-block; margin: 4px 8px 4px 0; padding: 4px 12px; border-radius: 999px; color: var(--text); background: var(--surface-2); border: 2px solid var(--border); }
-.busca-atalho:hover { text-decoration: none; color: var(--accent); border-color: var(--accent); }
-.busca-mais { margin: var(--space-4) 0 var(--space-1); text-align: center; }
+.busca-atalho { display: inline-block; margin: 4px 8px 4px 0; padding: 4px 12px; border-radius: 999px; color: var(--text); }
+.busca-atalho:hover { text-decoration: none; border-color: var(--accent); }
 .busca-aviso { margin: var(--space-3) 0 0; color: var(--muted); }
 .com-busca #busca-lista { display: none; }
 @media (max-width: 820px) {
@@ -441,68 +374,17 @@ body:has(.menu-painel[open]) { overflow: hidden; }
 .sobre { padding-top: var(--space-3); }
 .sobre .section-title { margin-top: 0; }
 .hero-art { position: relative; display: grid; place-items: center; }
-.hero-art::before {
-  content: "";
-  position: absolute;
-  inset: 8%;
-  border-radius: 50%;
-  background: conic-gradient(from 0deg, var(--accent-2), var(--accent), var(--accent-2));
-  filter: blur(34px);
-  opacity: .55;
-  animation: spin 10s linear infinite;
-}
-.hero-art img { position: relative; width: 100%; height: auto; max-width: 300px; border-radius: 50%; animation: float 5s ease-in-out infinite; }
-.ticker {
-  margin: var(--space-1) calc(-1 * var(--gutter)) var(--space-5);
-  padding: 12px 0;
-  overflow: hidden;
-  white-space: nowrap;
-  background: var(--accent);
-  color: var(--on-accent);
-  transform: rotate(-1.2deg);
-  box-shadow: 0 6px 0 var(--accent-2);
-  font-family: var(--font-display);
-  letter-spacing: 2px;
-  text-transform: uppercase;
-}
+.hero-art img { position: relative; width: 100%; height: auto; max-width: 300px; border-radius: 50%; animation: float 5s ease-in-out infinite; box-shadow: 0 8px 0 var(--roxo-fundo), 0 11px 0 var(--espessura); }
 .ticker span { display: inline-block; padding-left: 100%; animation: tick 22s linear infinite; }
-.section-title { font-family: var(--font-display); font-size: 1.6rem; letter-spacing: 1px; margin: var(--space-5) 0 var(--space-2); text-transform: uppercase; }
-.section-title::after {
-  content: "";
-  display: block;
-  width: 56px;
-  height: 5px;
-  margin-top: var(--space-1);
-  border-radius: 4px;
-  background: var(--accent);
-  box-shadow: 8px 0 0 var(--accent-2);
-}
-.discord {
-  display: flex;
-  align-items: center;
-  gap: var(--space-3);
-  flex-wrap: wrap;
-  margin: var(--space-4) 0;
-  padding: var(--space-3) var(--space-4);
-  border-radius: var(--radius);
-  position: relative;
-  overflow: hidden;
-  background: linear-gradient(135deg, var(--accent-2), var(--border));
-  border: 2px solid var(--accent);
-  box-shadow: 6px 6px 0 var(--accent);
-}
 .discord svg { width: 60px; height: 60px; fill: var(--white); flex: none; }
 .discord h3 { margin: 0; font-family: var(--font-display); font-weight: 400; font-size: 1.6rem; letter-spacing: 1px; }
+@media (max-width: 400px) { .discord h3 { line-height: 1.2; } } /* celular estreito: o titulo quebra em duas linhas e, com a altura de linha do texto (1.7), elas ficavam longe uma da outra */
 .discord > div { min-width: 0; }
 .discord p { margin: 4px 0 0; color: var(--text-soft-3); }
 .discord .btn { margin-left: auto; }
 .section-title .ico { width: 1em; height: 1em; margin-right: var(--space-1); vertical-align: -0.12em; color: var(--accent); }
 .feed-sec { margin: var(--space-1) 0 var(--space-3); container: bloco / inline-size; } /* o nome "bloco" e usado na regra de empilhar o .bloco-grade (mais abaixo, nesta secao 7) */
-.feed-head { display: flex; align-items: baseline; justify-content: space-between; gap: var(--space-2); flex-wrap: wrap; }
-.feed-head .section-title { margin: var(--space-3) 0 var(--space-1); min-width: 0; }
-.feed-all { font-family: var(--font-display); font-size: .95rem; color: var(--accent); }
 @media (max-width: 700px), (pointer: coarse) { .feed-all { display: inline-flex; align-items: center; min-height: 44px; } } /* alvo de toque de 44px (UX-26) */
-@keyframes spin { to { transform: rotate(360deg); } }
 @keyframes float { 50% { transform: translateY(-10px) rotate(-2deg); } }
 @keyframes tick { to { transform: translateX(-100%); } }
 @media (max-width: 520px) {
@@ -521,17 +403,6 @@ body:has(.menu-painel[open]) { overflow: hidden; }
 /* Home: carrossel do topo (as ultimas publicacoes). Os slides rolam para o lado com encaixe (scroll-snap), com ou sem JavaScript; o carrossel.js acrescenta
    a linha de controles (reservada no HTML, sem salto de layout). A borda e a sombra ficam na pista: se ficassem no slide, a rolagem cortaria a sombra. */
 .carrossel { margin: 0 0 var(--space-3); container-type: inline-size; } /* container: a largura da imagem do slide e calculada em cqw (abaixo), para ela ficar SEMPRE em 16:9 e a imagem horizontal nunca ser cortada */
-.car-pista {
-  display: flex;
-  overflow-x: auto;
-  overflow-y: hidden;
-  scroll-snap-type: x mandatory;
-  scrollbar-width: none;
-  border: 2px solid var(--accent);
-  border-radius: var(--radius);
-  background: linear-gradient(135deg, var(--accent-2), var(--border) 70%, var(--surface-2));
-  box-shadow: 6px 6px 0 var(--accent);
-}
 .car-pista::-webkit-scrollbar { display: none; }
 .car-slide { display: flex; flex: none; width: 100%; scroll-snap-align: start; }
 /* A imagem ocupa uma caixa 16:9 exata: a coluna dela tem largura --col (no maximo 62% do carrossel, o resto e do texto) e a altura do slide e --col x 9/16. Assim a imagem
@@ -546,35 +417,17 @@ body:has(.menu-painel[open]) { overflow: hidden; }
 .car-titulo { display: -webkit-box; max-width: 100%; overflow: hidden; -webkit-line-clamp: 3; -webkit-box-orient: vertical; font-family: var(--font-display); font-weight: 400; font-size: clamp(1.35rem, 2.4vw, 2rem); line-height: 1.15; overflow-wrap: anywhere; }
 .car-resumo { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 3; -webkit-box-orient: vertical; color: var(--text-soft-3); font-size: .98rem; line-height: 1.5; }
 .car-data { color: var(--text-soft-3); font-size: .8rem; }
-.car-cta { margin-top: 4px; padding: 8px 16px; border-radius: 12px; color: var(--on-accent); font-family: var(--font-display); letter-spacing: .5px; background: var(--accent); box-shadow: 3px 3px 0 var(--accent-2); transition: box-shadow .15s; }
-.car-link:hover .car-cta { box-shadow: 5px 5px 0 var(--accent-2); }
 @container (max-height: 360px) { .car-resumo { -webkit-line-clamp: 2; } }
 /* limites medidos na area util do texto (sem o padding): com o slide 16:9 mais baixo, titulo + 2 linhas de resumo + data + botao cabem em ~250 px */
 @container (max-height: 280px) { .car-data { display: none; } }
 @container (max-height: 245px) { .car-resumo { display: none; } }
 @container (max-height: 200px) { .car-cta { display: none; } }
 .car-controles { display: flex; align-items: center; justify-content: center; gap: var(--space-1); min-height: 40px; margin-top: var(--space-2); }
-.car-seta {
-  display: grid;
-  place-items: center;
-  width: 40px;
-  height: 40px;
-  padding: 0;
-  border-radius: 50%;
-  color: var(--text);
-  background: var(--surface);
-  border: 2px solid var(--border);
-  cursor: pointer;
-  transition: background .15s, border-color .15s;
-}
-.car-seta:hover { background: var(--accent-2); border-color: var(--accent-2); }
 .car-seta::before { content: ""; width: 9px; height: 9px; margin-left: 3px; border: solid currentColor; border-width: 0 0 3px 3px; transform: rotate(45deg); }
 .car-proximo::before { margin-left: -3px; transform: rotate(-135deg); }
 .car-pontos { display: flex; align-items: center; }
 .car-ponto { position: relative; width: 28px; height: 28px; padding: 0; background: none; border: 0; cursor: pointer; }
-.car-ponto::before { content: ""; position: absolute; inset: 8px; border-radius: 50%; background: var(--border); transition: background .15s, transform .15s; }
 .car-ponto:hover::before { background: var(--accent-2); }
-.car-ponto[aria-current="true"]::before { background: var(--accent); transform: scale(1.25); }
 @media (max-width: 700px) {
   .car-link { --h: clamp(400px, calc(100svh - 280px), 520px); grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); height: var(--h); }
   .car-thumb { aspect-ratio: 16 / 9; } /* empilhado: a imagem ocupa a largura toda em 16:9 e o texto fica com o resto da altura */
@@ -596,12 +449,9 @@ body:has(.menu-painel[open]) { overflow: hidden; }
 }
 
 /* Home: convite para o canal, logo abaixo do carrossel (o botao abre a inscricao direta no YouTube) */
-.convite { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-2); margin: 0; padding: var(--space-2) var(--space-3); border: 2px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: 4px 4px 0 var(--accent-2); }
-.convite-ico { display: grid; place-items: center; flex: none; width: 44px; height: 44px; border-radius: 50%; color: var(--on-accent); background: var(--accent); }
 .convite-ico .ico { width: 22px; height: 22px; }
 .convite-texto { display: grid; flex: 1 1 170px; margin: 0; line-height: 1.35; }
 .convite-texto b { font-family: var(--font-display); font-weight: 400; font-size: 1.15rem; letter-spacing: .5px; }
-.convite-texto span { color: var(--muted); font-size: .92rem; }
 .convite .btn { margin-left: auto; white-space: nowrap; }
 @media (max-width: 700px) {
   .convite .btn { width: 100%; margin-left: 0; text-align: center; }
@@ -619,22 +469,17 @@ body:has(.menu-painel[open]) { overflow: hidden; }
    visual: no HTML ele vem sempre primeiro). Ate 700px: uma coluna, o grande em cima e os pequenos em lista, com a miniatura ao lado do titulo. */
 .bloco-grade { display: grid; grid-template-columns: minmax(0, 1.45fr) minmax(0, 1fr); gap: var(--space-3); margin: var(--space-2) 0 0; }
 .bloco-invertido { grid-template-columns: minmax(0, 1fr) minmax(0, 1.45fr); }
-.bloco-grade > .news-card.grande:only-child { grid-column: 1 / -1; max-width: 720px; }
 .bloco-invertido .news-card.grande { order: 2; }
-.bloco-vazio { display: grid; align-content: center; justify-items: center; gap: var(--space-1); min-height: 140px; padding: var(--space-3); border: 2px dashed var(--border); border-radius: var(--radius); text-align: center; color: var(--muted); background: rgba(var(--accent-2-rgb), .08); }
-.bloco-vazio b { color: var(--text); font-family: var(--font-display); font-size: 1.25rem; font-weight: 400; letter-spacing: 3px; text-transform: uppercase; }
-.bloco-vazio .ico { width: 32px; height: 32px; color: var(--accent); }
+.bloco-vazio { align-content: center; justify-items: center; border-radius: var(--radius); color: var(--muted); }
 .secao-busca ~ .bloco-vazio, .secao-busca + script ~ .bloco-vazio { margin: var(--space-4) 0 0; }
 .bloco-lista { display: flex; flex-direction: column; gap: var(--space-3); min-width: 0; }
-.bloco-lista .news-card { flex: 1; flex-direction: row; min-height: min-content; box-shadow: 4px 4px 0 var(--accent-2); }
-.bloco-lista .news-card .thumb { position: relative; flex: none; width: 150px; min-height: 150px; aspect-ratio: auto; }
+.bloco-lista .news-card { flex: 1; flex-direction: row; min-height: min-content; box-shadow: var(--cartao); align-items: center; }
+.bloco-lista .news-card .thumb { position: relative; }
 .bloco-lista .news-card .thumb img { position: absolute; inset: 0; } /* a imagem nao define a altura do cartao: quem define e o texto (e os 3 cartoes dividem a altura do grande) */
 /* imagem VERTICAL (a thumb de um Short): caixa estreita e alta (100 x 150 a 190 px, perto de 9:16), entao a arte aparece quase inteira em vez de cortada nas laterais */
-.bloco-lista .news-card .thumb.vert { width: 100px; }
 .bloco-lista .news-body { justify-content: center; gap: var(--space-1); min-width: 0; padding: var(--space-1) var(--space-2); }
 .bloco-lista .news-title { font-size: 1rem; }
 .bloco-lista .tag { display: none; }
-.bloco-lista .bloco-vazio { flex: 1; }
 /* O texto do cartao so aparece INTEIRO (nunca cortado com reticencias): cada cartao mede a propria largura e, sem espaco para o texto, fica so o titulo. Nos pequenos
    entra o resumo; no grande entram o resumo e, bem mais largo, o primeiro paragrafo da materia (em frases inteiras, montado pelo gerador). */
 .bloco-grade .news-card { container-type: inline-size; }
@@ -659,105 +504,14 @@ body:has(.menu-painel[open]) { overflow: hidden; }
   .bloco-lista .news-card { flex: none; }
 }
 
-/* ===== 8. Contagem regressiva do GTA 6 ===== */
-.gta {
-  position: relative;
-  margin: 8px 0 32px;
-  padding: var(--space-4) var(--space-3);
-  text-align: center;
-  border-radius: var(--radius);
-  border: 2px solid var(--accent);
-  background: linear-gradient(160deg, var(--accent-2) 0%, var(--border) 55%, var(--surface-2) 100%);
-  box-shadow: 6px 6px 0 var(--accent);
-}
-.gta-kicker { margin: 0; font-family: var(--font-display); letter-spacing: 4px; text-transform: uppercase; font-size: .85rem; color: var(--accent-soft); }
-.gta-title {
-  margin: 4px 0 var(--space-2);
-  font-family: var(--font-display);
-  font-weight: 400;
-  line-height: 1.2;
-  font-size: clamp(1.8rem, 6vw, 2.8rem);
-  text-transform: uppercase;
-  letter-spacing: 1px;
-}
-.gta-title span { color: var(--accent); }
-.count { display: flex; justify-content: center; gap: clamp(var(--space-1), 2.5vw, var(--space-2)); overflow-wrap: normal; }
-.unit {
-  min-width: 0;
-  flex: 1;
-  max-width: 120px;
-  padding: var(--space-2) var(--space-1);
-  border-radius: 14px;
-  background: var(--bg);
-  border: 2px solid var(--accent-2);
-  box-shadow: 3px 3px 0 var(--accent);
-}
-.unit b {
-  display: block;
-  font-family: var(--font-display);
-  font-weight: 400;
-  font-size: clamp(1.8rem, 7vw, 3rem);
-  line-height: 1;
-  color: var(--accent);
-  font-variant-numeric: tabular-nums;
-}
-.unit span { display: block; margin-top: var(--space-1); font-size: .75rem; letter-spacing: 2px; text-transform: uppercase; color: var(--muted); }
-.gta-date { margin: var(--space-2) 0 0; font-size: .9rem; color: var(--text-soft-3); }
-@media (min-width: 1000px) {
-  .unit { max-width: 150px; padding: var(--space-3) var(--space-1); }
-  .gta { padding: 40px 24px; }
-}
-/* Home: a contagem fica logo abaixo da cobertura, numa faixa baixa (titulo e data a esquerda, os numeros a direita) para ocupar pouco espaco */
-.gta-faixa {
-  display: grid;
-  grid-template-columns: minmax(0, 1fr) auto;
-  grid-template-areas: "kicker numeros" "titulo numeros" "data numeros";
-  align-items: center;
-  gap: 0 24px;
-  margin: var(--space-3) 0 var(--space-4);
-  padding: 16px 24px;
-  text-align: left;
-}
-.gta-faixa .gta-kicker { grid-area: kicker; }
-.gta-faixa .gta-title { grid-area: titulo; margin: 4px 0; font-size: clamp(1.4rem, 3vw, 2rem); }
-.gta-faixa .count { grid-area: numeros; }
-.gta-faixa .unit { min-width: 70px; padding: 8px 4px; text-align: center; }
-.gta-faixa .unit b { font-size: clamp(1.4rem, 3vw, 2.1rem); }
-.gta-faixa .gta-date { grid-area: data; margin: 0; font-size: .82rem; }
-/* estado LANCADO (a partir da data de GTA6.alvo; antes disso nao aparece): sem numeros, so o texto e, na home, o botao para as novidades */
-.gta-faixa.gta-lancado { grid-template-areas: "kicker botao" "titulo botao" "data botao"; }
-.gta-faixa .gta-botao { grid-area: botao; white-space: nowrap; }
-@media (max-width: 700px) {
-  .gta-faixa { grid-template-columns: minmax(0, 1fr); grid-template-areas: "kicker" "titulo" "numeros" "data"; margin-bottom: var(--space-3); padding: var(--space-2); text-align: center; }
-  .gta-faixa .count { margin: 8px 0; }
-  .gta-faixa .unit { min-width: 0; }
-  .gta-faixa.gta-lancado { grid-template-areas: "kicker" "titulo" "data" "botao"; }
-  .gta-faixa .gta-botao { margin-top: var(--space-2); }
-}
-
-/* ===== 9. Cartoes de materia, paginas de categoria e mini-busca da secao ===== */
+/* ===== 8. Cartoes de materia, paginas de categoria e mini-busca da secao ===== */
 .cat-hero { padding: 24px 0 8px; }
-.cat-hero h1 { margin-top: 0; }
 .news-grid { display: grid; gap: var(--space-3); grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); margin: var(--space-3) 0; }
-.news-card {
-  display: flex;
-  flex-direction: column;
-  border-radius: var(--radius);
-  overflow: hidden;
-  color: var(--text);
-  background: var(--surface);
-  border: 2px solid var(--border);
-  box-shadow: 5px 5px 0 var(--accent-2);
-  transition: transform .15s, box-shadow .15s, border-color .15s;
-}
-.news-card:hover { text-decoration: none; transform: translate(-3px, -3px); box-shadow: 8px 8px 0 var(--accent-2); border-color: var(--accent); }
-.news-card .thumb { display: block; aspect-ratio: 16 / 9; background: var(--black); overflow: hidden; }
 .news-card .thumb img { width: 100%; height: 100%; object-fit: cover; display: block; }
 .news-body { display: flex; flex-direction: column; gap: 8px; padding: var(--space-2); align-items: flex-start; flex: 1; }
 .news-title { max-width: 100%; font-family: var(--font-display); font-weight: 400; font-size: 1.15rem; line-height: 1.25; overflow-wrap: anywhere; }
 .news-excerpt { max-width: 100%; color: var(--muted); font-size: .92rem; line-height: 1.5; overflow-wrap: anywhere; }
 .news-date { margin-top: auto; color: var(--muted); font-size: .8rem; }
-.news-card.featured { grid-column: 1 / -1; }
 .news-excerpt mark { padding: 0 4px; border-radius: 3px; color: var(--on-accent); background: var(--accent); }
 .arquivo-lista { list-style: none; margin: var(--space-1) 0 var(--space-4); padding: 0; display: grid; grid-template-columns: minmax(0, 1fr); gap: 4px; }
 .arquivo-lista li { display: flex; gap: var(--space-2); align-items: baseline; min-width: 0; }
@@ -771,29 +525,25 @@ body:has(.menu-painel[open]) { overflow: hidden; }
 @media (min-width: 700px) {
   .news-card.featured { flex-direction: row; }
   .news-card.featured .thumb { flex: 1.3; aspect-ratio: auto; min-height: 280px; }
-  .news-card.featured .news-body { flex: 1; justify-content: center; padding: var(--space-4); }
+  .news-card.featured .news-body { flex: 1; padding: var(--space-4); }
   .news-card.featured .news-title { font-size: 1.7rem; }
 }
 /* cartao grande dos blocos da home: de outra cor (roxo mais claro, sombra amarela) para se destacar dos pequenos; a imagem fica em cima do texto */
-.news-card.grande { background: var(--surface-2); border-color: var(--accent-2); box-shadow: 6px 6px 0 var(--accent); }
-.news-card.grande:hover { border-color: var(--accent); box-shadow: 9px 9px 0 var(--accent); }
 .news-card.grande .news-body { gap: var(--space-1); padding: var(--space-3); }
 .news-card.grande .news-title { font-size: 1.55rem; }
 .wiki-aviso { margin: var(--space-1) 0 var(--space-4); color: var(--muted); }
 /* Pagina de um jogo da Wiki: indice jogo a jogo da serie (cada jogo com a historia, o review e as noticias dele) */
 .wiki-lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 300px), 1fr)); gap: var(--space-2); margin: 0 0 8px; padding: 0; list-style: none; }
-.wiki-jogo { padding: var(--space-2); background: var(--surface); border: 2px solid var(--border); border-radius: var(--radius); }
+.wiki-jogo { padding: var(--space-2); border-radius: var(--radius); }
 .wiki-jogo-nome { margin: 0 0 8px; font-size: 1.15rem; }
 .wiki-jogo-nome a { color: var(--text); }
 .wiki-jogo-nome a:hover { color: var(--accent); text-decoration: none; }
 @media (max-width: 700px), (pointer: coarse) { .wiki-jogo-nome a, .wiki-jogo-itens a { display: inline-flex; align-items: center; min-height: 44px; } } /* alvo de toque de 44px (UX-08): links da Wiki de cada jogo */
 .wiki-jogo-itens { display: grid; gap: var(--space-1); margin: 0; padding: 0; list-style: none; font-size: .95rem; line-height: 1.4; }
-.wiki-jogo-itens li { display: flex; gap: var(--space-1); }
 .wiki-rot { flex: none; width: 4.8rem; color: var(--accent); font-family: var(--font-display); font-size: .85rem; letter-spacing: .5px; text-transform: uppercase; }
 .news-mais { max-width: 100%; margin: 0; color: var(--muted); font-size: .9rem; line-height: 1.55; overflow-wrap: anywhere; }
 @media (max-width: 700px) {
   .news-grid { gap: var(--space-2); }
-  .news-card.grande { box-shadow: 5px 5px 0 var(--accent); }
   .news-card.grande .news-body { padding: var(--space-2); }
   .news-card.grande .news-title { font-size: 1.3rem; }
 }
@@ -816,15 +566,13 @@ body:has(.menu-painel[open]) { overflow: hidden; }
   font: inherit;
   font-size: 1rem;
   color: var(--text);
-  background: var(--surface);
   border: 2px solid var(--border);
   outline: none;
   transition: border-color .15s, box-shadow .15s;
 }
 .secao-campo input::placeholder { color: var(--muted); }
-.secao-campo input:focus { border-color: var(--accent); box-shadow: 3px 3px 0 var(--accent-2); }
+.secao-campo input:focus { border-color: var(--accent); }
 .secao-ordem { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); font-size: .95rem; }
-.secao-ordem select { min-height: 44px; padding: 8px 16px; font: inherit; color: var(--text); background: var(--surface-2); border: 2px solid var(--border); border-radius: 999px; }
 .secao-layout.com-menu { display: grid; grid-template-columns: 220px minmax(0, 1fr); gap: var(--space-4); align-items: start; margin-top: var(--space-3); }
 .secao-menu:not([hidden]) { display: grid; gap: 8px; align-content: start; }
 .secao-rot { margin: 0 0 4px; color: var(--accent); font-family: var(--font-display); font-size: .85rem; letter-spacing: .5px; text-transform: uppercase; }
@@ -840,15 +588,12 @@ body:has(.menu-painel[open]) { overflow: hidden; }
   font-size: .95rem;
   text-align: left;
   color: var(--text);
-  background: var(--surface-2);
-  border: 2px solid var(--border);
   cursor: pointer;
 }
 .secao-subitem { min-height: 40px; padding: 4px 12px; border-radius: 10px; font-size: .9rem; }
 .secao-subitem.vazio { color: var(--muted); }
 .secao-item:hover, .secao-subitem:hover { border-color: var(--accent); }
-.secao-item[aria-pressed="true"], .secao-subitem[aria-pressed="true"] { color: var(--on-accent); background: var(--accent); border-color: var(--accent); }
-.secao-item.secao-pai[aria-pressed="true"] { color: var(--accent); background: var(--surface-2); }
+.secao-item[aria-pressed="true"], .secao-subitem[aria-pressed="true"] { border-color: var(--accent); }
 .secao-item small, .secao-subitem small { font-size: .8em; }
 .secao-sub:not([hidden]) { display: grid; gap: var(--space-1); margin: 0 0 4px var(--space-2); padding-left: var(--space-1); border-left: 2px solid var(--border); }
 .secao-conteudo { min-width: 0; }
@@ -874,26 +619,11 @@ body:has(.menu-painel[open]) { overflow: hidden; }
   .secao-layout:has(> .secao-menu[hidden]) { grid-template-columns: minmax(0, 1fr); gap: var(--space-2); margin-top: var(--space-2); }
 }
 
-/* ===== 10. Pagina da materia: texto, player, Short ao lado do texto, assinatura ===== */
-.back { display: inline-block; margin: 8px 0 0; font-size: .95rem; color: var(--muted); }
+/* ===== 9. Pagina da materia: texto, player, Short ao lado do texto, assinatura ===== */
+.back { display: inline-block; margin: 8px 0 0; font-size: .95rem; color: var(--muted); position: relative; z-index: 1; }
 @media (max-width: 700px), (pointer: coarse) { .back { display: inline-flex; align-items: center; min-height: 44px; margin-top: 0; } } /* alvo de toque de 44px (UX-26) */
 /* a pagina da materia tem a MESMA largura em toda materia (1000 px = 125 x 8): texto, video, imagens e fecho ocupam a largura toda e ficam alinhados; na noticia (Short) o texto divide a linha com o video vertical (.art-split) */
-.article { max-width: 1000px; margin: 0 auto; }
-.art-meta { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; margin: var(--space-2) 0 var(--space-1); color: var(--muted); font-size: .9rem; }
-.art-title { margin: 0 0 var(--space-2); font-size: clamp(1.8rem, 5.5vw, 2.8rem); line-height: 1.1; text-transform: none; }
-.art-lead { margin: 0 0 var(--space-3); font-size: 1.15rem; color: var(--muted); }
-.art-video {
-  position: relative;
-  aspect-ratio: 16 / 9;
-  width: 100%;
-  border-radius: var(--radius);
-  overflow: hidden;
-  background: var(--black);
-  border: 2px solid var(--border);
-  box-shadow: 5px 5px 0 var(--accent-2);
-  margin-bottom: var(--space-3);
-}
-.art-video.is-short { aspect-ratio: 9 / 16; max-width: 340px; margin-left: auto; margin-right: auto; }
+.art-video.is-short { aspect-ratio: 9 / 16; max-width: 340px; margin-left: auto; margin-right: auto; order: 6; }
 .art-video iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 /* fachada do player (matéria, GTA 6, Cortes e Lives): miniatura com o botao de play no lugar do iframe; o clique (assets/js/fachada.js) a troca pelo player do YouTube */
 .fachada { position: absolute; inset: 0; display: grid; place-items: center; background: var(--black); cursor: pointer; }
@@ -901,19 +631,13 @@ body:has(.menu-painel[open]) { overflow: hidden; }
 .fachada:focus-visible { outline-offset: -8px; }
 .fachada img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; transition: transform .3s; }
 .fachada:hover img { transform: scale(1.03); }
-.fachada-play { position: relative; display: grid; place-items: center; width: 72px; height: 72px; border-radius: 50%; color: var(--on-accent); background: var(--accent); box-shadow: 4px 4px 0 var(--accent-2); transition: transform .15s; }
 .fachada:hover .fachada-play { transform: scale(1.08); }
 .fachada-play .ico { width: 32px; height: 32px; margin-left: 4px; fill: currentColor; }
-.art-body p { margin: 0 0 var(--space-3); font-size: 1.05rem; line-height: 1.8; color: var(--text-soft-2); }
-.art-body .art-sub { margin: var(--space-4) 0 var(--space-2); font-size: 1.4rem; line-height: 1.2; color: var(--text); } /* subtitulo do texto (campo "subtitulos" da materia) */
-/* REVIEW: texto justificado, para a borda direita do texto acompanhar a das imagens (as duas tem a mesma largura de 1000 px); a hifenizacao automatica (pt-BR) evita buracos grandes entre as palavras */
-.art-reviews .art-body p, .art-opiniao .art-body p { text-align: justify; text-justify: inter-word; hyphens: auto; }
+.art-body p { margin: 0 0 var(--space-3); line-height: 1.8; color: var(--text-soft-2); font-size: 1.1rem; } /* subtitulo do texto (campo "subtitulos" da materia) */
 /* imagem entre os paragrafos (img-N_<site da fonte>.jpg na pasta da materia), com a fonte na legenda */
 .art-foto { margin: 0 0 var(--space-3); }
-.art-foto img { display: block; width: 100%; height: auto; border-radius: var(--radius); border: 2px solid var(--border); }
-.art-foto figcaption { margin: var(--space-1) 0 0; font-size: .85rem; line-height: 1.5; color: var(--muted); }
 /* POST / VIDEO DE FORA no meio do texto (X e Instagram: embeds.js; YouTube: a fachada de sempre): cartao com o link "Abrir no..." e o post ja desenhado logo abaixo */
-.embed-social { margin: 0 0 var(--space-3); padding: var(--space-3); border: 2px solid var(--border); border-radius: var(--radius); background: var(--surface); box-shadow: 4px 4px 0 var(--accent-2); }
+.embed-social { margin: 0 0 var(--space-3); padding: var(--space-3); border-radius: var(--radius); }
 .art-body .embed-social p { margin: 0; }
 .embed-tit { display: flex; align-items: center; gap: var(--space-1); font-family: var(--font-display); font-size: 1.1rem; letter-spacing: .5px; color: var(--text); }
 .embed-tit .ico { flex: none; }
@@ -927,29 +651,34 @@ body:has(.menu-painel[open]) { overflow: hidden; }
 .art-body .embed-social .embed-aviso { font-size: .9rem; color: var(--muted); }
 /* LANCAMENTO COM IMAGENS (um jogo por bloco): texto de um lado e imagem do outro, alternando (o 2o bloco inverte). A introducao, sem imagem, fica centralizada. No celular
    empilha: imagem em cima, texto embaixo. */
-.art-jogos > p { max-width: 760px; margin-left: auto; margin-right: auto; text-align: center; }
-.jogo { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-4); align-items: center; margin: 0 0 var(--space-4); }
-.jogo .art-foto { margin: 0; }
+.jogo { grid-template-columns: minmax(0, 1fr) minmax(0, 1fr); gap: var(--space-4); align-items: center; display: flow-root; margin: 0; padding: var(--space-4) 0; scroll-margin-top: 12px; }
 .jogo-inv .art-foto { order: -1; }
 .jogo-texto { min-width: 0; }
 .jogo-texto p { margin: 0 0 var(--space-2); }
 .art-body .jogo-texto .jogo-link { margin: 0; }
-.jogo-link a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--space-2); border-radius: 12px; border: 2px solid var(--accent); color: var(--accent); font-family: var(--font-display); letter-spacing: .5px; }
-.jogo-link a:hover { text-decoration: none; background: var(--accent); color: var(--on-accent); }
 @media (max-width: 760px) {
-  .jogo { grid-template-columns: minmax(0, 1fr); gap: var(--space-2); margin-bottom: var(--space-4); }
+  .jogo { grid-template-columns: minmax(0, 1fr); gap: var(--space-2); }
   .jogo .art-foto, .jogo-inv .art-foto { order: -1; }
-  .art-jogos > p { text-align: left; }
 }
 /* ficha de veredito da review (logo depois do resumo): a nota em destaque, a recomendacao e so os dados que o JSON traz */
-.veredito { display: grid; grid-template-columns: auto minmax(0, 1fr); gap: var(--space-1) var(--space-3); align-items: center; margin: var(--space-3) 0; padding: var(--space-3); border: 2px solid var(--accent); border-radius: var(--radius); background: var(--surface); box-shadow: 5px 5px 0 var(--accent-2); }
-.veredito-titulo { grid-column: 1 / -1; margin: 0; font-size: 1.15rem; letter-spacing: .5px; color: var(--muted); }
+.veredito {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: var(--space-1) var(--space-3);
+  align-items: center;
+  padding: var(--space-3);
+  order: 5;
+  scroll-margin-top: 16px;
+  border: 3px solid var(--accent-2);
+  border-radius: 18px;
+  background: var(--painel);
+  box-shadow: 0 5px 0 var(--espessura);
+}
+.veredito-titulo { grid-column: 1 / -1; margin: 0; font-size: 1.15rem; letter-spacing: .5px; color: var(--text); }
 .veredito-nota { grid-column: 1; grid-row: 2 / span 2; display: flex; align-items: baseline; gap: 4px; margin: 0; }
 .veredito-nota b { font-family: var(--font-display); font-weight: 400; font-size: 4rem; line-height: 1; color: var(--accent); }
-.veredito-nota span:last-child { font-size: 1.25rem; color: var(--muted); }
 .veredito-rec { grid-column: 2; display: inline-flex; align-items: center; gap: 8px; justify-self: start; margin: 0; padding: 4px 16px; border-radius: 999px; font-family: var(--font-display); letter-spacing: .5px; color: var(--on-accent); background: var(--accent); }
 .veredito-dados { grid-column: 2; display: grid; grid-template-columns: repeat(auto-fit, minmax(160px, 1fr)); gap: var(--space-1) var(--space-3); margin: 0; }
-.veredito-dados dt { font-family: var(--font-display); font-size: .8rem; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
 .veredito-dados dd { margin: 0; line-height: 1.5; }
 .veredito-largo { grid-column: 1 / -1; }
 @media (max-width: 520px) {
@@ -958,100 +687,48 @@ body:has(.menu-painel[open]) { overflow: hidden; }
   .veredito-rec, .veredito-dados { grid-column: 1; }
 }
 /* fontes (fim do texto de toda materia): lista de links, cada um com alvo de toque de 44 px ou mais */
-.fontes { margin: var(--space-4) 0 0; }
-.fontes-titulo { margin: 0 0 var(--space-1); font-size: 1.15rem; letter-spacing: .5px; }
-.fontes-lista { display: grid; margin: 0; padding: 0; list-style: none; }
-.fontes-lista li + li { border-top: 1px solid var(--border); }
-.fontes-lista a { display: block; width: fit-content; max-width: 100%; padding: 12px 0; overflow-wrap: anywhere; } /* a area clicavel tem a largura do nome da fonte, nao da coluna */
+.fontes-lista { display: grid; margin: 0; padding: 0; list-style: none; padding-bottom: 8px; } /* a area clicavel tem a largura do nome da fonte, nao da coluna */
 /* Shorts anexados à matéria ("Shorts desta review"): players verticais pequenos (fachada), vários por linha */
 .shorts { margin: var(--space-4) 0 0; }
 .shorts-titulo { margin: 0 0 var(--space-1); font-size: 1.15rem; letter-spacing: .5px; }
 .shorts-lista { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 150px), 1fr)); gap: var(--space-3) var(--space-2); margin: 0; padding: 0; list-style: none; }
-.short-item .art-video.is-short { max-width: none; margin: 0 0 var(--space-1); box-shadow: 3px 3px 0 var(--accent-2); }
+.short-item .art-video.is-short { max-width: none; margin: 0 0 var(--space-2); } /* a sombra e a da moldura nova (.art-video, secao "Visual novo"): 8 px para baixo, por isso a folga de 16 ate a legenda */
 .short-item .fachada-play { width: 56px; height: 56px; }
 .short-item .fachada-play .ico { width: 24px; height: 24px; margin-left: 2px; }
-.short-legenda { margin: 0; font-size: .92rem; line-height: 1.35; overflow-wrap: anywhere; }
-.related { margin-top: 40px; }
-.related .news-grid { grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); } /* 240px: cabem 3 cartoes por fileira na coluna de 1000px da materia (com 220px cabiam 4 e os 3 de "Veja tambem" deixavam um vazio a direita) */
+.short-legenda { margin: 0; font-size: .92rem; line-height: 1.35; overflow-wrap: anywhere; } /* 240px: cabem 3 cartoes por fileira na coluna de 1000px da materia (com 220px cabiam 4 e os 3 de "Veja tambem" deixavam um vazio a direita) */
 /* fim da materia: compartilhar (WhatsApp e Telegram sao links; "Copiar link" e "Mais opcoes" o compartilhar.js mostra) e o convite para o canal */
-.compartilhar { margin: var(--space-4) 0 0; }
 .compartilhar-titulo { margin: 0 0 var(--space-1); font-size: 1.15rem; letter-spacing: .5px; }
-.compartilhar-botoes { display: flex; flex-wrap: wrap; gap: var(--space-2); }
 .compartilhar-aviso { min-height: 1.5em; margin: 8px 0 0; line-height: 1.5; color: var(--muted); font-size: .92rem; }
-.article .convite { margin: var(--space-4) 0 0; }
 /* tempo de leitura (no alto, ao lado da categoria) e assinatura (no fim da materia, depois das fontes): Por Bruno Bem, a data e o apoio de IA */
 .leitura { display: inline-flex; align-items: center; gap: 8px; color: var(--muted); }
 .leitura .ico { width: 1.1em; height: 1.1em; }
 .autoria { display: flex; flex-wrap: wrap; align-items: center; gap: var(--space-1) var(--space-2); margin: var(--space-4) 0 0; color: var(--muted); }
 .autoria b { color: var(--text); font-weight: 600; }
-.autoria .avatar {
-  width: 32px;
-  height: 32px;
-  border-radius: 50%;
-  display: inline-grid;
-  place-items: center;
-  font-family: var(--font-display);
-  font-size: 1rem;
-  color: var(--on-accent);
-  background: var(--accent);
-  box-shadow: 0 0 0 2px var(--accent-2);
-  overflow: hidden;
-}
 .autoria .avatar img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .autoria-ia { padding: 12px 0; font-size: .9rem; color: var(--muted); text-decoration: underline; text-underline-offset: 3px; }
 .autoria-ia:hover { color: var(--accent); }
-/* fecho da materia: o veredito (review) ao lado das fontes (fontes numa coluna estreita de 176 px, o veredito leva o resto); sozinho, qualquer um dos dois ocupa a largura toda */
-.materia-fim { display: grid; gap: var(--space-4); margin: var(--space-4) 0 0; }
-.materia-fim > * { margin: 0; min-width: 0; }
-@media (min-width: 761px) {
-  .materia-fim.com-dois { grid-template-columns: minmax(0, 1fr) 176px; align-items: start; } /* as fontes ficam estreitas (22 x 8 px) e o veredito leva o resto da linha */
+/* fecho da materia: o veredito (review) ao lado das fontes (fontes numa coluna estreita de 176 px, o veredito leva o resto); sozinho, qualquer um dos dois ocupa a largura toda */ /* as fontes ficam estreitas (22 x 8 px) e o veredito leva o resto da linha */
+.aviso-spoiler {
+  display: flex;
+  align-items: center;
+  margin: 0 0 16px;
+  font-size: .95rem;
+  line-height: 1.4;
+  gap: 12px;
+  padding: 12px 16px;
+  border: 0;
+  border-radius: 14px;
+  background: var(--surface);
+  box-shadow: var(--cartao);
 }
-.art-split { display: grid; grid-template-columns: minmax(0, 1fr) 340px; gap: 40px; align-items: start; margin-bottom: var(--space-3); }
-.art-split .art-text { min-width: 0; }
-.art-split .art-lead { margin-top: 0; }
-.art-split .art-video { margin: 0; position: sticky; top: 20px; }
-.ir-video { display: none; margin: 0 0 var(--space-2); font-family: var(--font-display); font-size: .95rem; color: var(--accent); }
-.aviso-spoiler { display: flex; align-items: center; gap: var(--space-1); margin: 0 0 16px; padding: 12px 16px; font-size: .95rem; line-height: 1.4; background: rgba(var(--accent-rgb), .1); border: 2px solid var(--accent); border-radius: 12px; }
-.aviso-spoiler .ico { flex: none; width: 1.4em; height: 1.4em; color: var(--accent); }
 .aviso-spoiler b { color: var(--accent); font-family: var(--font-display); font-weight: 400; letter-spacing: .3px; }
 /* materia de opiniao: diz ao leitor, antes do texto, que e a visao de quem escreve */
-.aviso-opiniao { display: flex; align-items: center; gap: var(--space-1); margin: 0 0 16px; padding: 12px 16px; font-size: .95rem; line-height: 1.4; background: rgba(var(--accent-2-rgb), .24); border: 2px solid var(--accent-2); border-radius: 12px; }
-.aviso-opiniao .ico { flex: none; width: 1.4em; height: 1.4em; color: var(--accent); }
-.aviso-opiniao b { color: var(--accent); font-family: var(--font-display); font-weight: 400; letter-spacing: .3px; }
-@media (max-width: 860px) {
-  .art-split { grid-template-columns: 1fr; gap: var(--space-3); }
-  .art-split .art-video { position: relative; top: auto; margin: 0 auto; }
-  .ir-video { display: inline-block; }
-  .art-video { scroll-margin-top: 16px; }
-}
-@media (min-width: 861px) {
-  .art-split .art-video.is-short { width: min(340px, calc((100vh - 48px) * 9 / 16)); justify-self: center; max-width: none; }
-}
 @media (max-height: 560px) {
   .art-video { max-width: calc((100svh - 32px) * 16 / 9); margin-left: auto; margin-right: auto; }
   .art-video.is-short { max-width: min(340px, calc((100svh - 32px) * 9 / 16)); }
 }
 
-/* ===== 11. Pagina do GTA 6: novidades e perguntas frequentes ===== */
-.gta-news { margin-top: 8px; }
-.gta-destaque {
-  margin: var(--space-1) 0 var(--space-4);
-  padding: 24px;
-  border-radius: var(--radius);
-  background: var(--surface);
-  border: 2px solid var(--border);
-  box-shadow: 5px 5px 0 var(--accent-2);
-}
-.gta-destaque .art-meta { margin-top: 0; }
-.gta-destaque .art-video { position: relative; top: auto; margin-bottom: 0; }
-.gta-destaque .art-flow .art-video { margin-top: 16px; }
-.gd-title { margin: 0 0 var(--space-2); font-family: var(--font-display); font-weight: 400; font-size: clamp(1.4rem, 4vw, 1.9rem); line-height: 1.2; }
-.gd-title a { color: var(--text); }
-.gd-title a:hover { color: var(--accent); text-decoration: none; }
-.gta-destaque p { margin: 0 0 var(--space-2); }
-.gta-destaque .art-lead { font-size: 1.05rem; color: var(--muted); }
-.gd-mais { margin: 8px 0 0; font-family: var(--font-display); font-weight: 400; font-size: 1.1rem; color: var(--accent); }
-.gd-todas { margin: var(--space-1) 0 var(--space-3); }
+/* ===== 10. Perguntas frequentes (Wiki de GTA) ===== */
 .gta-faq h3 { margin: var(--space-3) 0 var(--space-1); font-family: var(--font-display); font-weight: 400; font-size: 1.15rem; }
 .gta-faq p { margin: 0; color: var(--text-soft); line-height: 1.7; }
 .gta-faq strong { color: var(--accent); font-weight: 600; }
@@ -1059,26 +736,11 @@ body:has(.menu-painel[open]) { overflow: hidden; }
 .gta-faq .gta-fontes a { text-decoration: underline; }
 .gta-faq { max-width: none; } /* as perguntas frequentes acompanham a largura da contagem e do resto da pagina */
 
-/* ===== 12. Paginas de playlist (cortes e lives) ===== */
+/* ===== 11. Paginas de playlist (cortes e lives) ===== */
 .pls { display: grid; gap: var(--space-3); margin: var(--space-2) 0 var(--space-1); }
-.pl {
-  padding: var(--space-3);
-  border-radius: var(--radius);
-  background: var(--surface);
-  border: 2px solid var(--border);
-  box-shadow: 5px 5px 0 var(--accent-2);
-}
+.pl { padding: var(--space-3); border-radius: var(--radius); }
 .pl h2 { margin: 0 0 4px; font-family: var(--font-display); font-weight: 400; font-size: 1.5rem; letter-spacing: .5px; }
 .pl p { margin: 0 0 var(--space-2); color: var(--muted); }
-.pl .video {
-  position: relative;
-  aspect-ratio: 16 / 9;
-  border-radius: 12px;
-  overflow: hidden;
-  background: var(--black);
-  margin-bottom: var(--space-2);
-  border: 2px solid var(--border);
-}
 .pl iframe { position: absolute; inset: 0; width: 100%; height: 100%; border: 0; }
 /* lista dos ultimos videos de cada playlist (gerada de assets/data/players.json): miniatura ao lado do titulo, cada um abre no YouTube */
 .pl-recentes { margin: var(--space-3) 0 var(--space-2); font-family: var(--font-display); font-weight: 400; font-size: 1.15rem; letter-spacing: .5px; }
@@ -1086,46 +748,30 @@ body:has(.menu-painel[open]) { overflow: hidden; }
 .pl-videos a { display: flex; align-items: center; gap: var(--space-2); height: 100%; color: var(--text); }
 .pl-videos a:hover { text-decoration: none; }
 .pl-videos a:hover b { color: var(--accent); }
-.pl-thumb { flex: none; width: 160px; aspect-ratio: 16 / 9; overflow: hidden; border: 2px solid var(--border); border-radius: 12px; background: var(--black); }
+.pl-thumb { flex: none; width: 160px; aspect-ratio: 16 / 9; overflow: hidden; background: var(--black); border: 0; border-radius: 10px; box-shadow: 0 3px 0 var(--espessura); }
 .pl-thumb img { display: block; width: 100%; height: 100%; object-fit: cover; }
 .pl-texto { display: grid; gap: 4px; min-width: 0; }
-.pl-texto b { font-weight: 600; font-size: .95rem; line-height: 1.3; overflow-wrap: anywhere; }
 .pl-texto small { color: var(--muted); font-size: .8rem; }
 @media (max-width: 480px) {
   .pl-thumb { width: 128px; }
 }
-@media (max-height: 560px) {
-  .pl .video { max-width: calc((100svh - 32px) * 16 / 9); margin-left: auto; margin-right: auto; }
-}
 
-/* ===== 13. Paginas legais (termos e privacidade) ===== */
-.doc {
-  margin: var(--space-3) 0 var(--space-5);
-  padding: var(--space-5) clamp(var(--space-3), 5vw, var(--space-6));
-  border-radius: var(--radius);
-  background: var(--surface);
-  border: 1px solid var(--border);
-  max-width: 880px;
-  margin-left: auto;
-  margin-right: auto;
-}
+/* ===== 12. Paginas legais (termos e privacidade) ===== */
 /* o titulo da versao em ingles e um h2 (cada pagina tem um so h1) com a mesma aparencia do h1 */
 .doc h1, .doc h2.doc-titulo { font-size: clamp(1.8rem, 5vw, 2.4rem); margin: 0 0 var(--space-1); line-height: 1.05; letter-spacing: -.5px; text-transform: uppercase; color: inherit; }
-.doc .updated { color: var(--muted); font-size: .9rem; margin: 0 0 8px; }
-.doc h2 { margin: var(--space-4) 0 var(--space-1); font-size: 1.1rem; color: var(--text); }
 .doc p { margin: 0 0 8px; color: var(--text-soft); }
 .doc hr { margin: var(--space-6) 0 var(--space-5); border: 0; border-top: 1px dashed var(--border); }
 .doc .btn { max-width: 100%; overflow-wrap: anywhere; text-align: center; }
 .doc ul { margin: 0 0 8px; padding-left: var(--space-3); color: var(--text-soft); }
 .doc li { margin: 0 0 4px; }
 /* Foto do autor na pagina Sobre: em cima do texto no celular, ao lado dele a partir de 700px; o subtitulo seguinte comeca abaixo dela */
-.doc-foto { display: block; width: 100%; max-width: 240px; height: auto; margin: var(--space-2) auto var(--space-3); border: 3px solid var(--border); border-radius: 16px; box-shadow: 6px 6px 0 var(--accent-2); }
+.doc-foto { display: block; width: 100%; max-width: 240px; height: auto; margin: var(--space-2) auto var(--space-3); border-radius: 16px; border: 0; box-shadow: 0 5px 0 var(--roxo-fundo), 0 8px 0 var(--espessura); }
 @media (min-width: 700px) {
   .doc-foto { float: right; max-width: 220px; margin: 8px 8px var(--space-2) var(--space-3); }
   .doc-foto ~ h2 { clear: right; }
 }
 
-/* ===== 14. Tags ===== */
+/* ===== 13. Tags ===== */
 .tag-list { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0 0 16px; }
 /* a tag sem pagina propria sai como <span> (sem link): mesma pilula, sem o realce de passar o mouse */
 .tag-list a, .tag-list li > span {
@@ -1136,37 +782,21 @@ body:has(.menu-painel[open]) { overflow: hidden; }
   border-radius: 999px;
   font-size: .85rem;
   color: var(--text);
-  background: var(--surface-2);
-  border: 2px solid var(--border);
   transition: border-color .15s, color .15s;
 }
-.tag-list a:hover { text-decoration: none; color: var(--accent); border-color: var(--accent); }
+.tag-list a:hover { text-decoration: none; border-color: var(--accent); }
 .tag-list .ico { width: .95em; height: .95em; color: var(--accent); }
 .tag-count { margin: var(--space-1) 0 0; color: var(--muted); font-size: .9rem; }
 @media (max-width: 700px), (pointer: coarse) { .tag-count a { display: inline-flex; align-items: center; min-height: 44px; } } /* alvo de toque de 44px (UX-08): a linha do link passa de 17px para 44px */
 .tag-cloud { list-style: none; display: flex; flex-wrap: wrap; gap: var(--space-1); padding: 0; margin: var(--space-3) 0 var(--space-5); }
-.tag-cloud a {
-  display: inline-flex;
-  align-items: center;
-  gap: 8px;
-  padding: 8px 16px;
-  border-radius: 999px;
-  font-family: var(--font-display);
-  color: var(--text);
-  background: var(--surface);
-  border: 2px solid var(--border);
-  box-shadow: 3px 3px 0 var(--accent-2);
-}
+.tag-cloud a { display: inline-flex; align-items: center; gap: 8px; padding: 8px 16px; border-radius: 999px; font-family: var(--font-display); color: var(--text); }
 .tag-cloud a:hover { text-decoration: none; border-color: var(--accent); }
 .tag-cloud span { padding: 0 8px; border-radius: 999px; font-size: .8rem; color: var(--on-accent); background: var(--accent); }
 @media (max-width: 820px) {
   .tag-list a, .tag-list li > span { padding: 8px 16px; min-height: 44px; } /* alvo de toque de 44px (UX-08); o span acompanha para a fileira ficar da mesma altura */
 }
 
-/* ===== 15. Rodape: cena e palmeiras ===== */
-.site-footer { margin-top: 72px; overflow-x: clip; }
-.footer-scene { height: clamp(130px, 19vw, 230px); background: url("../img/rodape/cena.svg") center bottom / cover no-repeat; position: relative; }
-.footer-body { background: var(--footer); padding: var(--space-1) 0 var(--space-4); color: var(--muted); font-size: .92rem; }
+/* ===== 14. Rodape: colunas de links ===== */
 .footer-grid { display: grid; grid-template-columns: 1.3fr 1.5fr 1fr; gap: var(--space-4); padding-top: var(--space-3); }
 .footer-col .footer-titulo {
   margin: 0 0 var(--space-1);
@@ -1182,30 +812,32 @@ nav.footer-col a { display: block; width: fit-content; padding: 4px 0; color: va
 nav.footer-col a:hover { color: var(--text); }
 .footer-links { columns: 2; column-gap: var(--space-3); } /* a lista de Navegar e longa: corre em duas colunas */
 .footer-links a { break-inside: avoid; }
-.footer-copy { margin: var(--space-4) auto 0; padding-top: var(--space-2); border-top: 1px solid var(--border); text-align: center; font-size: .85rem; }
-.fp { position: absolute; bottom: 0; width: auto; pointer-events: none; user-select: none; filter: drop-shadow(0 6px 14px rgba(0, 0, 0, .35)); }
-.fp-grupo-esq { left: -1%; height: 150%; }
-.fp-grupo-dir { right: -1%; height: 132%; transform: scaleX(-1); }
-.fp-a { left: 17%; height: 92%; opacity: .9; }
-.fp-b { right: 18%; height: 100%; opacity: .9; }
 @media (max-width: 820px) {
   .footer-grid { grid-template-columns: repeat(auto-fit, minmax(max(6.5rem, 50% - 15px), 1fr)); }
   .footer-brand, .footer-navegar { grid-column: 1 / -1; }
   nav.footer-col a { padding: 12px 0; }
 }
-@media (max-width: 700px) {
-  .fp-a, .fp-b { display: none; }
-  .fp-grupo-esq { height: 128%; }
-  .fp-grupo-dir { height: 112%; }
-}
 @media (pointer: coarse) {
   nav.footer-col a { padding: 12px 0; }
 }
 
-/* ===== 16. Anuncios e aviso de cookies (todas as paginas) ===== */
+/* ===== 15. Anuncios e aviso de cookies (todas as paginas) ===== */
 /* Espacos reservados para anuncio (por enquanto so a palavra ADS, para saber onde cada um fica: depois do carrossel, da contagem e de cada secao). Altura
    fixa, para a pagina nao pular quando o anuncio de verdade entrar: 90px no computador (faixa 728x90 ou 970x90) e 100px no celular (320x100). */
-.ads { display: grid; place-items: center; height: 90px; margin: var(--space-4) 0; border: 2px dashed var(--border); border-radius: var(--radius); color: var(--muted); font-family: var(--font-display); font-size: 1.1rem; letter-spacing: 6px; background: rgba(var(--accent-2-rgb), .08); }
+.ads {
+  display: grid;
+  place-items: center;
+  height: 90px;
+  margin: var(--space-4) 0;
+  border: 2px dashed var(--border);
+  border-radius: var(--radius);
+  color: var(--muted);
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  letter-spacing: 6px;
+  background: rgba(var(--accent-2-rgb), .08);
+  border-color: var(--roxo-fundo);
+}
 @media (max-width: 700px) {
   .ads { height: 100px; margin: var(--space-3) 0; }
 }
@@ -1233,7 +865,7 @@ nav.footer-col a:hover { color: var(--text); }
 @media (min-width: 500px) { .ads_bloco { width: 468px; height: 60px; } }
 @media (min-width: 800px) { .ads_bloco { width: 728px; height: 90px; } }
 
-/* ===== 17. Acessibilidade: foco do teclado, movimento reduzido e texto so para leitor de tela ===== */
+/* ===== 16. Acessibilidade: foco do teclado, movimento reduzido e texto so para leitor de tela ===== */
 :focus-visible { outline: 3px solid var(--accent); outline-offset: 3px; }
 main:focus-visible { outline: none; }
 .search-results a:focus-visible { outline-offset: -3px; }
@@ -1257,7 +889,7 @@ main:focus-visible { outline: none; }
 }
 @media (forced-colors: active) {
   .btn.primary, .tag, .tag-cloud span { border: 2px solid ButtonText; }
-  .busca-chip[aria-pressed="true"], .secao-item[aria-pressed="true"], .secao-subitem[aria-pressed="true"] { forced-color-adjust: none; color: HighlightText; background: Highlight; }
+  .busca-chip[aria-pressed="true"], .secao-item[aria-pressed="true"], .secao-subitem[aria-pressed="true"] { forced-color-adjust: none; }
   .nav-site-links a.ativo { border-bottom-color: Highlight; }
   .menu-painel { border-color: ButtonText; }
   .menu-lista a.ativo { forced-color-adjust: none; color: HighlightText; background: Highlight; }
@@ -1267,7 +899,6 @@ main:focus-visible { outline: none; }
 
 /* AO VIVO AGORA (fase 8): o bloco que assets/js/ao-vivo.js monta na home quando ha live. Player a esquerda (2 partes) e chat a direita (1 parte), com a
    MESMA altura: quem manda na altura e o player (16:9). No celular o chat vai para baixo. O player nunca fica menor que 200 px de altura (regra do YouTube). */
-.ao-vivo { margin: var(--space-3) 0; padding: var(--space-2); background: var(--surface-2); border: 2px solid var(--accent-2); border-radius: var(--radius); }
 .ao-vivo[hidden] { display: none; }
 .ao-vivo-cab { display: flex; flex-wrap: wrap; gap: var(--space-1) var(--space-2); align-items: center; margin-bottom: var(--space-2); }
 .ao-vivo-cab b { font-family: var(--font-display); letter-spacing: 1px; color: var(--accent); }
@@ -1289,3 +920,1087 @@ main:focus-visible { outline: none; }
   .ao-vivo-corpo { grid-template-columns: minmax(0, 1fr); }
   .ao-vivo-chat { height: 320px; }
 }
+/* VISUAL NOVO (22/12/2026), baseado no layout novo da live. As secoes daqui para baixo vieram do antigo visual-novo.css e continuam DEPOIS da base:
+   a ordem das regras no arquivo decide quem vale, por isso uma regra nova do visual novo entra na secao dela, aqui embaixo.
+   So as cores da paleta do canal. O relevo usa branco e preto transparentes por cima delas, como na live.
+   REGRA DAS CAIXAS
+     moldura grossa (6 px) = destaque, uma por tela: so o carrossel e o Discord
+     relevo = da para clicar: botoes, cartoes, bolinhas
+     pilula com contorno = so o menu e a faixa que corre
+   Nenhuma caixa tem sombra borrada (so o carrossel e os botoes): a "espessura" dura embaixo apoia a peca no chao. */
+
+/* ===== 17. Visual novo: fundo da pagina ===== */
+/* O chao da live: faixa roxa em cima (espelho da do rodape) com pecinhas soltas, e confete chapado no meio da pagina. Sem brilho e sem piscar. */
+/* D12: as pecinhas dos lados (cubo, losango, moeda, argola) so aparecem quando a tela e mais larga que a pagina e sobra margem para elas
+   (1880 px em diante). Em tela menor a pagina vai de ponta a ponta e elas caiam em cima do "voltar" e dos numeros. */
+body::before {
+  content: "";
+  position: absolute;
+  z-index: 0;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 520px;
+  pointer-events: none;
+  background:
+    url("../img/pecas/losango-amarelo.svg") 52% 52px / 28px no-repeat,
+    url("../img/pecas/cubo-roxo.svg") 61% 80px / 24px no-repeat;
+}
+@media (min-width: 1880px) {
+  body::before {
+    background:
+      url("../img/pecas/losango-amarelo.svg") 52% 52px / 28px no-repeat,
+      url("../img/pecas/cubo-roxo.svg") 61% 80px / 24px no-repeat,
+      url("../img/pecas/cubo-amarelo.svg") .600% 214px / 60px no-repeat,
+      url("../img/pecas/losango-roxo.svg") 99.400% 128px / 46px no-repeat,
+      url("../img/pecas/moeda-amarela.svg") 99% 410px / 38px no-repeat,
+      url("../img/pecas/argola-roxa.svg") 1% 436px / 42px no-repeat;
+  }
+}
+/* celular e tablet: o cabecalho e uma linha so e nao sobra lugar para enfeite em cima do conteudo */
+@media (max-width: 820px) { body::before { display: none; } }
+
+/* ===== 18. Visual novo: botoes e etiquetas ===== */
+.btn {
+  display: inline-block;
+  padding: 12px 24px;
+  border-radius: 12px;
+  font-size: .95rem;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: .5px;
+  border: 0;
+  background: var(--surface-2);
+  box-shadow: var(--relevo);
+  transition: transform .12s ease, box-shadow .12s ease;
+}
+.btn.primary:hover { box-shadow: var(--relevo-amarelo-baixo); }
+.tag {
+  display: inline-block;
+  padding: 4px 12px;
+  border-radius: 999px;
+  font-family: var(--font-display);
+  font-size: .8rem;
+  letter-spacing: .5px;
+  background: var(--accent);
+  color: var(--on-accent);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, .45), inset 0 -2px 0 rgba(156, 155, 65, .65), 0 2px 0 var(--espessura);
+}
+
+/* ===== 19. Visual novo: icones novos: cheios, de canto redondo, um estilo so ===== */
+.ico-bgg { fill: currentColor; }
+/* ficha: a moeda amarela com volume onde o icone de secao fica */
+.sec-ficha {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  color: var(--on-accent);
+  background: var(--accent);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, .5), inset 0 -3px 0 rgba(156, 155, 65, .7), 0 3px 0 var(--amarelo-escuro), 0 4px 0 var(--oliva-escuro);
+}
+.section-title .sec-ficha .ico { width: 22px; height: 22px; margin: 0; vertical-align: 0; color: inherit; }
+
+/* ===== 20. Visual novo: cabecalho ===== */
+/* marca: o logo vira medalha (aro com espessura) */
+.brand img, .menu-marca img { box-shadow: 0 3px 0 var(--roxo-meio), 0 4px 0 var(--espessura); }
+/* redes: so a bolinha muda (logo de empresa nao se redesenha) */
+.social-bar a:hover, .social-bar a:focus-visible, .social-bar a:active {
+  text-decoration: none;
+  color: var(--cor-rede);
+  background: var(--black);
+  border-color: var(--cor-rede);
+  transform: translateY(-2px);
+  box-shadow: inset 0 0 0 2px var(--cor-rede), 0 2px 0 var(--espessura), 0 5px 8px var(--sombra);
+}
+/* busca: campo afundado */
+.search input, .secao-campo input { background: var(--surface); box-shadow: var(--afundado); }
+.search input:focus, .secao-campo input:focus { box-shadow: var(--afundado); }
+
+/* faixa de secoes: pilula com contorno, como a faixa de texto da live; a secao da pagina vira botao amarelo */
+.nav-site {
+  display: flex;
+  align-items: center;
+  margin: 0 0 var(--space-4);
+  padding: 4px 6px;
+  overflow: hidden;
+  border: 3px solid var(--accent-2);
+  border-radius: 999px;
+  background: linear-gradient(180deg, var(--surface-2), var(--bg));
+  box-shadow: 0 4px 0 var(--espessura);
+}
+.nav-site-links { display: flex; flex: 1; min-width: 0; margin: 0; padding: 0; overflow-x: auto; list-style: none; scrollbar-width: none; align-items: center; gap: 4px; }
+.nav-site-links a {
+  display: block;
+  color: var(--text);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  line-height: 1.3;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+  padding: 9px 14px;
+  border-bottom: 0;
+  border-radius: 999px;
+  transition: color .15s;
+}
+.nav-site-links a:hover { color: var(--accent); }
+.nav-site-links a.ativo { color: var(--on-accent); background: var(--accent); box-shadow: inset 0 2px 0 rgba(255, 255, 255, .45), inset 0 -3px 0 rgba(156, 155, 65, .7); }
+.nav-site-links a.nav-casa { display: grid; place-items: center; min-width: 44px; padding: 9px 11px; }
+.nav-menu {
+  display: inline-flex;
+  align-items: center;
+  flex: none;
+  gap: 8px;
+  color: var(--accent);
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  letter-spacing: .06em;
+  text-transform: uppercase;
+  background: none;
+  border: 0;
+  cursor: pointer;
+  min-height: 40px;
+  margin: 0 var(--space-1) 0 4px;
+  padding: 0 12px;
+}
+@media (max-width: 820px) {
+  .nav-site-links a { padding: 9px 12px; }
+}
+/* painel do menu */
+.menu-topo, .menu-extras { border-color: var(--roxo-fundo); }
+.menu-fechar {
+  display: grid;
+  place-items: center;
+  width: 44px;
+  height: 44px;
+  padding: 0;
+  color: var(--text);
+  border-radius: 50%;
+  cursor: pointer;
+  transition: background .15s, border-color .15s;
+  border: 0;
+  background: var(--surface-2);
+  box-shadow: var(--relevo-baixo);
+}
+
+/* ===== 21. Visual novo: carrossel e convite ===== */
+/* o destaque da primeira tela: a unica moldura grossa e a unica caixa com sombra borrada; painel roxo vivo */
+.car-pista {
+  display: flex;
+  overflow-x: auto;
+  overflow-y: hidden;
+  scroll-snap-type: x mandatory;
+  scrollbar-width: none;
+  border: 6px solid var(--accent-2);
+  border-radius: 22px;
+  background: var(--painel-vivo);
+  box-shadow: 0 6px 0 var(--roxo-fundo), 0 8px 0 var(--espessura), 0 18px 20px rgba(0, 0, 0, .34);
+}
+.car-cta {
+  margin-top: 4px;
+  padding: 8px 16px;
+  border-radius: 12px;
+  color: var(--on-accent);
+  font-family: var(--font-display);
+  letter-spacing: .5px;
+  background: var(--accent);
+  box-shadow: var(--relevo-amarelo-baixo);
+  transition: transform .12s, box-shadow .12s;
+}
+.car-link:hover .car-cta { transform: translateY(2px); box-shadow: inset 0 2px 0 rgba(255, 255, 255, .45), inset 0 -2px 0 rgba(156, 155, 65, .65), 0 1px 0 var(--amarelo-fundo); }
+.car-seta {
+  display: grid;
+  place-items: center;
+  width: 40px;
+  height: 40px;
+  padding: 0;
+  border-radius: 50%;
+  color: var(--text);
+  cursor: pointer;
+  border: 0;
+  background: var(--surface-2);
+  box-shadow: var(--relevo-baixo);
+  transition: transform .12s;
+}
+.car-seta:hover { border-color: var(--accent-2); background: var(--surface-2); color: var(--accent); transform: translateY(1px); }
+.car-ponto::before { content: ""; position: absolute; inset: 8px; border-radius: 50%; transition: background .15s, transform .15s; background: var(--roxo-fundo); box-shadow: inset 0 1px 0 rgba(0, 0, 0, .4); }
+.car-ponto[aria-current="true"]::before { background: var(--accent); transform: scale(1.25); box-shadow: inset 0 1px 0 rgba(255, 255, 255, .5), 0 2px 0 var(--amarelo-fundo); }
+@media (max-width: 700px) {
+  .car-pista { border-width: 5px; border-radius: 18px; }
+}
+.convite {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: var(--space-2);
+  margin: 0;
+  padding: var(--space-2) var(--space-3);
+  border-radius: var(--radius);
+  border: 0;
+  background: var(--surface-2);
+  box-shadow: var(--cartao);
+}
+.convite-ico {
+  display: grid;
+  place-items: center;
+  flex: none;
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  color: var(--on-accent);
+  background: var(--accent);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, .5), inset 0 -3px 0 rgba(156, 155, 65, .7), 0 3px 0 var(--amarelo-escuro), 0 4px 0 var(--oliva-escuro);
+}
+.ao-vivo { margin: var(--space-3) 0; padding: var(--space-2); border-radius: var(--radius); border: 3px solid var(--accent-2); background: var(--painel); box-shadow: 0 5px 0 var(--espessura); }
+
+/* ===== 22. Visual novo: titulos de secao: a moeda, o texto e um fio que corre ate o "Ver todas" (nao parece botao) ===== */
+.section-title {
+  font-family: var(--font-display);
+  letter-spacing: 1px;
+  margin: var(--space-5) 0 var(--space-2);
+  text-transform: uppercase;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  font-size: 1.5rem;
+  line-height: 1.2;
+}
+.section-title::after {
+  content: "";
+  display: block;
+  flex: 1;
+  width: auto;
+  min-width: var(--space-3);
+  height: 3px;
+  margin: 0 0 0 4px;
+  border-radius: 2px;
+  background: var(--roxo-fundo);
+  box-shadow: none;
+}
+.feed-head { display: flex; justify-content: space-between; gap: var(--space-2); align-items: center; flex-wrap: nowrap; }
+.feed-head .section-title { min-width: 0; flex: 1; margin: var(--space-3) 0 var(--space-2); }
+.feed-all { font-family: var(--font-display); font-size: .95rem; color: var(--accent); flex: none; }
+@media (max-width: 480px) {
+  .section-title { gap: 10px; font-size: 1.2rem; }
+  .sec-ficha { width: 36px; height: 36px; }
+}
+
+/* ===== 23. Visual novo: cartoes ===== */
+/* pequenos: relevo, face oliva (o roxo fica para o destaque), a imagem encaixada na face */
+.news-card {
+  display: flex;
+  flex-direction: column;
+  border-radius: var(--radius);
+  overflow: hidden;
+  color: var(--text);
+  padding: 6px;
+  border: 0;
+  background: var(--surface);
+  box-shadow: var(--cartao);
+  transition: transform .12s, box-shadow .12s;
+}
+.news-card:hover { text-decoration: none; transform: translateY(3px); border-color: transparent; box-shadow: var(--cartao-baixo); }
+.news-card .thumb { display: block; aspect-ratio: 16 / 9; background: var(--black); overflow: hidden; border-radius: 11px; }
+.bloco-lista .news-card:hover { box-shadow: var(--cartao-baixo); }
+/* grande: moldura fina (3 px) e painel roxo; a grossa e so do carrossel e do Discord */
+.news-card.grande {
+  padding: 0;
+  border: 3px solid var(--accent-2);
+  border-radius: 18px;
+  background: var(--painel);
+  box-shadow: 0 5px 0 var(--espessura);
+  transition: border-color .15s;
+}
+.news-card.grande:hover { transform: none; border-color: var(--accent); box-shadow: 0 5px 0 var(--espessura); }
+.news-card.grande .thumb { border-radius: 0; }
+@media (max-width: 700px) {
+  .news-card.grande { box-shadow: 0 5px 0 var(--espessura); }
+}
+/* lugar vazio: a mesma face dos cartoes pequenos, baixo e em linha */
+.bloco-vazio, .bloco-lista .bloco-vazio {
+  display: flex;
+  flex: none;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: flex-start;
+  gap: 4px var(--space-2);
+  min-height: 72px;
+  padding: 12px var(--space-2);
+  border: 0;
+  text-align: left;
+  background: var(--surface);
+  box-shadow: var(--cartao);
+}
+.bloco-vazio b { color: var(--text); font-family: var(--font-display); font-weight: 400; text-transform: uppercase; font-size: 1.05rem; letter-spacing: 1px; }
+.bloco-vazio .ico { color: var(--accent); width: 26px; height: 26px; }
+
+/* ===== 24. Visual novo: faixa que corre, Sobre e Discord ===== */
+/* a faixa "CURTA A LIVE, AJUDA": pilula escura, estrelas amarelas e duas pecinhas na ponta direita */
+.ticker {
+  overflow: hidden;
+  white-space: nowrap;
+  font-family: var(--font-display);
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  position: relative;
+  margin: var(--space-4) 0 var(--space-3);
+  padding: 10px 0;
+  border: 4px solid var(--accent-2);
+  border-radius: 999px;
+  color: var(--text);
+  background: linear-gradient(180deg, var(--surface-2), var(--bg));
+  box-shadow: 0 4px 0 var(--espessura);
+  transform: none;
+}
+.ticker i { font-style: normal; color: var(--accent); }
+.ticker::after {
+  content: "";
+  position: absolute;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 132px;
+  background:
+    url("../img/pecas/cubo-amarelo.svg") 58px 50% / 26px no-repeat,
+    url("../img/pecas/losango-roxo.svg") 92px 50% / 30px no-repeat,
+    linear-gradient(90deg, transparent, var(--surface-2) 40px);
+}
+@media (max-width: 700px) {
+  .ticker::after { width: 104px; background: url("../img/pecas/cubo-amarelo.svg") 44px 50% / 22px no-repeat, url("../img/pecas/losango-roxo.svg") 72px 50% / 24px no-repeat, linear-gradient(90deg, transparent, var(--surface-2) 32px); }
+}
+/* Sobre: metade do vazio de cima; logo em medalha com duas pecinhas grandes, afastadas dela */
+.hero-art::before, .hero-art::after { content: ""; position: absolute; z-index: 1; inset: auto; border-radius: 0; background: center / contain no-repeat; filter: none; opacity: 1; animation: none; }
+.hero-art::before { top: -18px; left: -34px; width: 88px; height: 88px; background-image: url("../img/pecas/cubo-roxo.svg"); }
+.hero-art::after { right: -30px; bottom: -22px; width: 74px; height: 74px; background-image: url("../img/pecas/losango-amarelo.svg"); }
+/* as pecinhas saem um pouco da caixa; em tablet isso criava 6 px de rolagem para o lado */
+.hero.sobre { padding-top: var(--space-3); overflow-x: clip; }
+@media (max-width: 700px) {
+  .hero-art::before { top: -8px; left: -44px; width: 64px; height: 64px; }
+  .hero-art::after { right: -40px; bottom: -10px; width: 54px; height: 54px; }
+}
+/* Discord: o destaque do fim da pagina, com a moldura grossa */
+.discord {
+  display: flex;
+  align-items: center;
+  gap: var(--space-3);
+  flex-wrap: wrap;
+  margin: var(--space-4) 0;
+  padding: var(--space-3) var(--space-4);
+  position: relative;
+  overflow: hidden;
+  border: 6px solid var(--accent-2);
+  border-radius: 22px;
+  background: var(--painel-vivo);
+  box-shadow: 0 6px 0 var(--roxo-fundo), 0 8px 0 var(--espessura);
+}
+
+/* ===== 25. Visual novo: rodape novo: a faixa de baixo das molduras da live (barba, nome e pecinhas), sem cena e sem palmeiras ===== */
+.site-footer { overflow-x: clip; margin-top: 80px; }
+.footer-faixa {
+  display: grid;
+  place-items: center;
+  height: 96px;
+  border-top: 6px solid var(--accent-2);
+  background:
+    url("../img/pecas/cubo-amarelo.svg") 5% 50% / 64px no-repeat,
+    url("../img/pecas/losango-roxo.svg") 17% 24% / 30px no-repeat,
+    url("../img/pecas/moeda-amarela.svg") 28% 78% / 24px no-repeat,
+    url("../img/pecas/argola-roxa.svg") 72% 72% / 40px no-repeat,
+    url("../img/pecas/losango-amarelo.svg") 83% 26% / 28px no-repeat,
+    url("../img/pecas/cubo-roxo.svg") 95% 56% / 72px no-repeat,
+    linear-gradient(180deg, var(--roxo-fundo), var(--surface-2));
+}
+/* barba em pe ao lado do nome, como na live */
+.footer-marca { display: inline-flex; align-items: center; gap: 12px; color: var(--text); font-family: var(--font-display); font-size: 2rem; line-height: 1; letter-spacing: 1px; text-shadow: 0 3px 0 var(--espessura); }
+.footer-barba { display: block; width: auto; height: 58px; filter: drop-shadow(1.5px 1.5px 0 var(--amarelo-fundo)) drop-shadow(1.5px 1.5px 0 var(--amarelo-escuro)); }
+.footer-body { padding: var(--space-1) 0 var(--space-4); color: var(--muted); font-size: .92rem; background: linear-gradient(180deg, var(--surface-2), var(--bg) 70%); }
+.footer-copy { margin: var(--space-4) auto 0; padding-top: var(--space-2); border-top: 1px solid var(--border); text-align: center; font-size: .85rem; border-top-color: var(--roxo-fundo); }
+@media (max-width: 700px) {
+  .footer-faixa {
+    height: 80px;
+    background:
+      url("../img/pecas/cubo-amarelo.svg") 3% 60% / 40px no-repeat,
+      url("../img/pecas/losango-roxo.svg") 17% 20% / 22px no-repeat,
+      url("../img/pecas/losango-amarelo.svg") 84% 22% / 22px no-repeat,
+      url("../img/pecas/cubo-roxo.svg") 98% 62% / 44px no-repeat,
+      linear-gradient(180deg, var(--roxo-fundo), var(--surface-2));
+  }
+  .footer-marca { gap: 10px; font-size: 1.5rem; }
+  .footer-barba { height: 46px; }
+}
+
+/* ===== 26. Visual novo: paginas de secao, Wiki, busca, tags e arquivo ===== */
+/* titulo da pagina: a mesma ficha dos titulos de secao, maior */
+.cat-hero h1 { margin-top: 0; display: flex; align-items: center; gap: 14px; }
+.cat-hero h1 .sec-ficha { width: 52px; height: 52px; }
+.cat-hero h1 .sec-ficha .ico { width: 28px; height: 28px; margin: 0; color: inherit; vertical-align: 0; }
+@media (max-width: 480px) {
+  .cat-hero h1 { gap: 10px; }
+  .cat-hero h1 .sec-ficha { width: 40px; height: 40px; }
+  .cat-hero h1 .sec-ficha .ico { width: 22px; height: 22px; }
+}
+/* a materia em destaque no alto da lista: o mesmo painel do cartao grande da inicial */
+.news-card.featured { grid-column: 1 / -1; padding: 0; border: 3px solid var(--accent-2); border-radius: 18px; background: var(--painel); box-shadow: 0 5px 0 var(--espessura); transition: border-color .15s; }
+.news-card.featured:hover { transform: none; border-color: var(--accent); box-shadow: 0 5px 0 var(--espessura); }
+.news-card.featured .thumb { border-radius: 0; }
+/* tudo o que se clica para filtrar ou ir a uma lista: botao com relevo; o escolhido fica amarelo */
+.busca-chip, .busca-atalho, .secao-item, .secao-subitem, .secao-ordem select, .tag-cloud a, .tag-list a, .jogo-link a {
+  border: 0;
+  background: var(--surface-2);
+  box-shadow: var(--relevo-baixo);
+  transition: transform .12s, color .15s;
+}
+.busca-chip:hover, .busca-atalho:hover, .secao-item:hover, .secao-subitem:hover, .tag-cloud a:hover, .tag-list a:hover { color: var(--accent); transform: translateY(1px); }
+.busca-chip[aria-pressed="true"], .secao-item[aria-pressed="true"], .secao-subitem[aria-pressed="true"] { color: var(--on-accent); background: var(--accent); box-shadow: var(--relevo-amarelo-baixo); }
+.secao-item.secao-pai[aria-pressed="true"] { color: var(--accent); background: var(--surface-2); box-shadow: var(--relevo-baixo); }
+.jogo-link a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 var(--space-2); border-radius: 12px; font-family: var(--font-display); letter-spacing: .5px; color: var(--accent); }
+.jogo-link a:hover { text-decoration: none; color: var(--on-accent); background: var(--accent); box-shadow: var(--relevo-amarelo-baixo); }
+/* etiqueta de assunto que nao e link: chapada, sem relevo */
+.tag-list li > span { border: 0; background: var(--surface-2); box-shadow: inset 0 2px 0 var(--roxo-fundo); }
+/* caixas que nao se clicam (jogo da Wiki, playlist, pagina de texto): face lisa apoiada no chao, como o cartao */
+.wiki-jogo, .pl, .doc, .embed-social { border: 0; background: var(--surface); box-shadow: var(--cartao); }
+.fachada-play {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 72px;
+  height: 72px;
+  border-radius: 50%;
+  color: var(--on-accent);
+  background: var(--accent);
+  transition: transform .15s;
+  box-shadow: var(--relevo-amarelo);
+}
+
+/* ===== 27. Visual novo: materia: um molde so ===== */
+/* O molde e montado pelo gerador (paginas.mjs, construirMaterias). De cima para baixo:
+     alto      etiqueta e tempo de leitura, titulo, assinatura com foto e data, (review: nota e plataforma), abertura
+     texto     coluna com linha de ate umas 75 letras (42rem)
+     lateral   acompanha a rolagem e sempre cabe na tela:
+                 noticia e noticia de GTA 6   video em pe
+                 review                       veredito + video deitado
+                 opiniao e historia           video deitado + indice dos subtitulos
+     fim       botoes do video, fontes (abrem ao toque), assinatura com os assuntos, compartilhar
+     depois    relacionadas e, por ultimo, o convite do canal
+   Lancamentos nao tem lateral: no alto, video ao lado da abertura e do indice dos jogos; depois cada jogo com o nome em titulo e a foto ao lado.
+   Larguras:  ate 699 px uma coluna  ·  700 a 999 a noticia ja tem o video ao lado; as outras, uma coluna centrada  ·  1000 em diante, todas com lateral */
+.article { margin: 0 auto; max-width: none; }
+.art-video {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  width: 100%;
+  overflow: hidden;
+  background: var(--black);
+  margin-bottom: var(--space-3);
+  border: 6px solid var(--accent-2);
+  border-radius: 22px;
+  box-shadow: 0 6px 0 var(--roxo-fundo), 0 8px 0 var(--espessura);
+  order: 2;
+  scroll-margin-top: 16px;
+}
+.art-foto img { display: block; width: 100%; height: auto; border: 0; border-radius: 14px; box-shadow: 0 4px 0 var(--espessura); }
+.art-foto figcaption { margin: var(--space-1) 0 0; line-height: 1.5; color: var(--muted); font-size: .9rem; }
+.autoria .avatar {
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  display: inline-grid;
+  place-items: center;
+  font-family: var(--font-display);
+  font-size: 1rem;
+  color: var(--on-accent);
+  background: var(--accent);
+  overflow: hidden;
+  box-shadow: 0 2px 0 var(--roxo-meio), 0 3px 0 var(--espessura);
+}
+.art-reviews .art-body p, .art-opiniao .art-body p { text-justify: inter-word; text-align: left; hyphens: manual; }
+.art-body .art-sub { margin: var(--space-4) 0 var(--space-2); font-size: 1.4rem; line-height: 1.2; color: var(--text); scroll-margin-top: 20px; }
+@media (max-width: 860px) {
+  .art-video { border-width: 5px; border-radius: 18px; }
+  .back { display: inline-flex; align-items: center; min-height: 44px; margin-top: 0; }
+}
+
+/* --- o alto --- */
+.art-topo > :last-child { margin-bottom: var(--space-3); }
+.art-meta { display: flex; flex-wrap: wrap; gap: var(--space-2); align-items: center; margin: var(--space-2) 0 var(--space-1); font-size: .9rem; margin-top: var(--space-1); }
+/* o alto fica sobre a faixa roxa da pagina: ali o apoio e o claro do meio (o lilas some no roxo) */
+.pg-materia .back, .art-meta, .art-meta .leitura, .autoria-topo, .aviso-linha { color: var(--text-soft-2); }
+.art-title { margin: 0 0 var(--space-2); line-height: 1.1; text-transform: none; font-size: clamp(1.7rem, 5.2vw, 2.6rem); text-wrap: balance; }
+.autoria-topo { margin: 0 0 var(--space-2); gap: 12px; font-size: .95rem; line-height: 1.4; }
+.autoria-topo .avatar { flex: none; width: 44px; height: 44px; }
+.autoria-topo > span:last-child { flex: 1; min-width: 0; }
+.aviso-linha { margin: calc(-1 * var(--space-1)) 0 var(--space-2); font-size: .9rem; line-height: 1.4; color: var(--muted); }
+/* a abertura e a frase mais importante: a mais clara, nunca a mais apagada */
+.art-lead { margin: 0 0 var(--space-3); font-size: 1.2rem; font-weight: 500; line-height: 1.6; color: var(--text); }
+/* opiniao: a frase-resumo e a tese, com as aspas do selo */
+.art-opiniao .art-lead { position: relative; padding-left: 44px; font-size: 1.3rem; line-height: 1.5; }
+.art-opiniao .art-lead::before { content: "\201C"; position: absolute; left: 0; top: -6px; font-family: var(--font-display); font-size: 4rem; line-height: 1; color: var(--accent); }
+/* review: nota e plataforma numa faixa, com atalho para a caixa do veredito (so onde a caixa nao esta na primeira tela) */
+.nota-faixa { display: flex; align-items: center; gap: 12px; min-height: 56px; margin: 0 0 var(--space-2); padding: 6px 16px; border-radius: 14px; color: var(--text); background: var(--painel); box-shadow: inset 0 0 0 3px var(--accent-2), 0 4px 0 var(--espessura); }
+.nota-faixa:hover { text-decoration: none; }
+.nota-n { display: inline-flex; align-items: baseline; gap: 3px; color: var(--text-soft-2); }
+.nota-n b { font-family: var(--font-display); font-weight: 400; font-size: 2.5rem; line-height: 1; color: var(--accent); }
+.nota-plat { padding: 2px 10px; border-radius: 999px; font-size: .85rem; background: var(--bg); }
+.nota-ir { margin-left: auto; font-family: var(--font-display); font-size: .95rem; letter-spacing: .3px; color: var(--accent); }
+/* noticia no celular: o video em pe fica no fim do texto; este cartao leva ate ele */
+.video-cartao { display: flex; align-items: center; gap: 14px; padding: 8px 14px 8px 8px; border-radius: 14px; color: var(--text); background: var(--surface-2); box-shadow: var(--relevo-baixo); }
+.video-cartao:hover { text-decoration: none; }
+.video-cartao img { flex: none; width: 63px; height: 112px; border-radius: 9px; object-fit: cover; }
+.video-cartao-texto { display: grid; flex: 1; min-width: 0; line-height: 1.3; }
+.video-cartao-texto b { font-family: var(--font-display); font-weight: 400; font-size: 1.2rem; letter-spacing: .3px; }
+.video-cartao-texto small { font-size: .9rem; color: var(--text-soft-2); }
+.video-cartao .fachada-play { flex: none; width: 48px; height: 48px; box-shadow: var(--relevo-amarelo-baixo); }
+.video-cartao .fachada-play .ico { width: 22px; height: 22px; margin-left: 3px; }
+
+/* --- a grade: uma coluna no celular; a ordem vem daqui (as caixas .art-col e .art-lado "somem") --- */
+.art-grade { display: flex; flex-direction: column; }
+.art-col, .art-lado { display: contents; }
+.art-grade > * > * { width: 100%; max-width: var(--linha); margin-left: auto; margin-right: auto; }
+.art-topo { order: 1; }
+.indice { order: 3; padding: 0 16px; border-radius: 14px; background: var(--surface); box-shadow: var(--cartao); }
+.art-body { order: 4; }
+.art-grade .art-video { margin-bottom: var(--space-3); }
+.art-grade .art-video.is-short { max-width: 340px; margin-top: var(--space-2); aspect-ratio: 9 / 16; height: auto; }
+.veredito, .art-lado .indice { margin: 0 auto var(--space-3); }
+
+/* noticia (video em pe): de 700 px em diante o video ja fica ao lado, e o cartao do alto sai */
+@media (min-width: 700px) {
+  .has-split .art-grade { display: grid; grid-template-columns: minmax(0, 1.5fr) minmax(0, 1fr); gap: 0 40px; align-items: start; }
+  .has-split .art-col, .has-split .art-lado { display: block; }
+  .has-split .art-grade > * > * { max-width: none; }
+  .has-split .art-lado { position: sticky; top: 20px; }
+  .has-split .art-grade .art-video.is-short { width: min(100%, 480px, calc((var(--vh) - 60px) * 9 / 16)); max-width: none; margin: 0 auto; }
+  .has-split .video-cartao { display: none; }
+}
+/* tela larga: todas com lateral; a coluna do texto para em 42rem e a lateral fica com o resto */
+@media (min-width: 1000px) {
+  .art-grade, .has-split .art-grade { display: grid; grid-template-columns: minmax(0, var(--linha)) minmax(340px, 1fr); gap: 0 56px; align-items: start; }
+  .art-col, .art-lado { display: block; }
+  .art-grade > * > * { max-width: none; }
+  /* a lateral nunca passa da altura da tela: se faltar espaco, e o indice que rola por dentro */
+  .art-lado { position: sticky; top: 20px; display: flex; flex-direction: column; max-height: calc(var(--vh) - 40px); }
+  .art-lado > * { flex: none; order: 0; }
+  .art-lado .art-video:not(.is-short) { margin: 0 0 var(--space-3); max-width: calc((var(--vh) - 60px) * 16 / 9); }
+  .art-lado .veredito { margin: 0 0 var(--space-3); }
+  .art-lado .indice { flex: 0 1 auto; min-height: 0; margin: 0; overflow-y: auto; }
+  .nota-faixa { display: none; }
+}
+/* noticia em tela bem larga: sobra espaco ao lado do video em pe, e as fontes sobem para la (inteiras, sem corte) */
+@media (min-width: 1500px) {
+  .has-split .art-col { display: contents; }
+  .has-split .art-col > * { grid-column: 1; }
+  .has-split .art-lado { grid-column: 2; grid-row: 1 / span 8; justify-self: center; }
+  .has-split .art-col > .fontes .fontes-lista { grid-template-columns: minmax(0, 1fr); }
+  .has-split .art-col > .fontes .fontes-lista li:nth-child(2) { border-top: 1px solid var(--surface-2); }
+}
+
+/* --- veredito --- */
+.veredito-nota span:last-child { font-size: 1.25rem; color: var(--text-soft-2); }
+.veredito-dados dt { font-family: var(--font-display); letter-spacing: 1px; text-transform: uppercase; font-size: .875rem; color: var(--text-soft-2); }
+
+/* --- indice: "Neste texto" (abre ao toque; na lateral ja vem aberto) e "Os 10 jogos" --- */
+.art-grade .indice { margin-bottom: var(--space-3); }
+.indice-titulo { margin: 0; font-family: var(--font-display); font-size: 1.15rem; font-weight: 400; letter-spacing: .5px; color: var(--text); }
+.indice-titulo span { font-family: var(--font-body); font-size: .85rem; letter-spacing: 0; color: var(--muted); }
+summary.indice-titulo, summary.fontes-titulo { display: flex; align-items: center; gap: 8px; min-height: 48px; cursor: pointer; list-style: none; }
+summary.indice-titulo::-webkit-details-marker, summary.fontes-titulo::-webkit-details-marker { display: none; }
+summary.indice-titulo::after, summary.fontes-titulo::after { content: ""; width: 10px; height: 10px; margin: -4px 4px 0 auto; border-right: 3px solid var(--accent); border-bottom: 3px solid var(--accent); transform: rotate(45deg); transition: transform .15s; }
+details[open] > summary.indice-titulo::after, details[open] > summary.fontes-titulo::after { margin-top: 6px; transform: rotate(225deg); }
+.indice ol { margin: 0; padding: 0 0 8px; list-style: none; counter-reset: parte; }
+.indice li + li { border-top: 1px solid var(--surface-2); }
+.indice a { display: flex; align-items: center; gap: 12px; min-height: 44px; padding: 6px 0; line-height: 1.3; color: var(--text-soft-2); }
+.indice a:hover { text-decoration: none; color: var(--accent); }
+details.indice a::before { counter-increment: parte; content: counter(parte); flex: none; width: 1.4em; font-family: var(--font-display); color: var(--accent); }
+@media (min-width: 1000px) {
+  .art-lado .indice a { min-height: 0; padding: 4px 0; font-size: .92rem; }
+  .art-lado .indice ol { padding-bottom: 4px; }
+  .art-lado summary.indice-titulo { min-height: 40px; }
+}
+.indice-jogos { padding: 12px 16px 4px; }
+.indice-jogos .indice-titulo { margin: 0 0 4px; }
+.indice-jogos a b { flex: none; width: 1.4em; font-family: var(--font-display); font-weight: 400; color: var(--accent); }
+.indice-jogos li.indice-grupo { padding: 10px 0 2px; border-top: 0; font-size: .8rem; letter-spacing: 1px; text-transform: uppercase; color: var(--muted); }
+.indice-jogos li.indice-grupo + li { border-top: 0; }
+@media (min-width: 560px) {
+  .indice-jogos ol { column-count: 2; column-gap: 32px; }
+  .indice-jogos li { break-inside: avoid; }
+}
+/* volta ao indice: so aparece depois que o indice saiu da tela (materia.js) */
+.volta-indice { position: fixed; z-index: 40; right: 14px; bottom: 14px; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; font-family: var(--font-display); letter-spacing: .5px; color: var(--on-accent); background: var(--accent); box-shadow: var(--relevo-amarelo-baixo); }
+.volta-indice[hidden] { display: none; }
+.volta-indice:hover { text-decoration: none; }
+
+/* --- o fim: curto, alinhado a coluna do texto --- */
+.links { display: flex; flex-wrap: wrap; order: 7; gap: 12px; margin: var(--space-3) auto; }
+.links .btn { flex: 1 1 0; min-height: 50px; padding-left: 10px; padding-right: 10px; text-align: center; white-space: nowrap; }
+.links-titulo { flex: 1 1 100%; margin: 0; font-size: 1.4rem; letter-spacing: .5px; }
+@media (max-width: 380px) { .links .btn { font-size: .92rem; } }
+.fontes { order: 8; margin: 0 auto var(--space-2); padding: 0 16px; border-radius: 14px; background: var(--surface); box-shadow: var(--cartao); }
+.fontes-titulo { margin: 0; font-family: var(--font-display); font-size: 1.15rem; font-weight: 400; letter-spacing: .5px; color: var(--text); }
+.fontes-titulo span { font-family: var(--font-body); font-size: .9rem; color: var(--muted); }
+.fontes-lista li + li { border-top: 1px solid var(--border); border-top-color: var(--surface-2); }
+.fontes-lista a { width: fit-content; max-width: 100%; overflow-wrap: anywhere; display: flex; align-items: center; min-height: 44px; padding: 6px 0; line-height: 1.3; }
+@media (min-width: 700px) {
+  .fontes-lista { grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 32px; }
+  .fontes-lista li:nth-child(2) { border-top: 0; }
+}
+.art-fim { order: 9; margin: var(--space-3) auto 0; }
+.autoria-fim { margin: 0 0 var(--space-1); gap: 4px 12px; font-size: .95rem; }
+.autoria-fim .autoria-ia, .autoria-mais { display: inline-flex; align-items: center; min-height: 44px; padding: 0; }
+.autoria-mais { font-family: var(--font-display); letter-spacing: .3px; color: var(--accent); }
+/* assuntos: so o que e link tem cara de botao (e 44 px para o dedo); o que nao leva a lugar nenhum e texto simples */
+.art-fim .tag-list::before { content: "Assuntos:"; font-size: .9rem; color: var(--muted); }
+.art-fim .tag-list li > span .ico { display: none; }
+.art-fim .tag-list a { min-height: 44px; padding: 8px 16px; border: 0; background: var(--surface-2); box-shadow: var(--relevo-baixo); }
+.compartilhar { order: 10; margin: var(--space-2) auto 0; }
+.compartilhar-botoes { flex-wrap: wrap; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 12px; }
+.compartilhar-botoes .btn { display: inline-flex; align-items: center; justify-content: center; gap: 6px; min-height: 50px; padding-left: 6px; padding-right: 6px; font-size: .92rem; white-space: nowrap; }
+.compartilhar-botoes .btn[hidden] { display: none; }
+.compartilhar-botoes:has(> .btn:nth-of-type(4):not([hidden])) { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media (min-width: 560px) { .compartilhar-botoes:has(> .btn:nth-of-type(4):not([hidden])) { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.compartilhar-aviso:empty { min-height: 0; margin: 0; }
+.article .convite { margin: var(--space-4) 0 0; margin-top: var(--space-5); }
+.convite-texto span { font-size: .92rem; color: var(--text-soft-2); }
+/* relacionadas: no celular, cartao deitado (foto pequena e titulo) para ver varias de uma vez; em tela larga, colunas de cartao do tamanho das listas */
+.related { margin-top: var(--space-4); }
+.related .news-grid { grid-template-columns: repeat(auto-fill, minmax(250px, 1fr)); }
+@media (max-width: 699px) {
+  .related .news-grid { grid-template-columns: minmax(0, 1fr); gap: 12px; }
+  .related .news-card { flex-direction: row; align-items: center; gap: 12px; }
+  .related .news-card .thumb { flex: none; width: 128px; aspect-ratio: 16 / 9; }
+  .related .news-card .news-body { flex: 1; min-width: 0; padding: 4px 6px 4px 0; }
+  .related .news-card .tag, .related .news-card .news-excerpt { display: none; }
+  .related .news-card .news-title { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 3; -webkit-box-orient: vertical; font-size: 1rem; line-height: 1.25; }
+}
+
+/* --- aviso de spoiler (o de opiniao virou uma linha embaixo da assinatura) --- */
+.aviso-spoiler .ico {
+  flex: none;
+  box-sizing: border-box;
+  width: 34px;
+  height: 34px;
+  padding: 7px;
+  border-radius: 50%;
+  color: var(--on-accent);
+  background: var(--accent);
+  box-shadow: inset 0 2px 0 rgba(255, 255, 255, .5), inset 0 -2px 0 rgba(156, 155, 65, .7), 0 2px 0 var(--amarelo-escuro);
+}
+
+/* --- lancamentos: video | abertura + indice; cada jogo com o nome em titulo; a foto continua intercalada --- */
+.lanc-alto { margin: 0 0 var(--space-4); }
+.lanc-alto .art-video { margin-bottom: var(--space-3); }
+.lanc-chamada .art-lead { font-size: 1.1rem; }
+/* em tela larga a abertura e o indice ficam a esquerda e o video a direita, como a lateral dos outros tipos (a ordem vem do "order: 2" do video) */
+@media (min-width: 861px) {
+  .lanc-alto { display: grid; grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr); gap: 0 48px; align-items: start; }
+  .lanc-alto .art-video { margin: 0; }
+}
+.art-jogos .art-sub { margin: var(--space-5) 0 var(--space-3); padding-bottom: 10px; border-bottom: 3px solid var(--roxo-fundo); }
+.jogo + .jogo { border-top: 2px solid var(--surface-2); }
+.art-sub + .jogo { padding-top: 0; }
+.jogo .art-foto { margin: 0 0 var(--space-2); }
+.jogo-nome { margin: 0 0 12px; font-size: 1.6rem; line-height: 1.15; letter-spacing: .3px; color: var(--text); text-wrap: balance; }
+.jogo-nome small { display: block; margin: 0 0 4px; font-family: var(--font-body); font-size: .8rem; font-weight: 600; letter-spacing: 1px; text-transform: uppercase; color: var(--accent); }
+/* tablet: a foto encosta no alto do bloco, um lado de cada vez, e o texto da a volta nela (antes sobrava um buraco em cima e embaixo da foto) */
+@media (min-width: 700px) and (max-width: 1099px) {
+  .jogo .art-foto { float: right; width: 46%; margin: 4px 0 12px 28px; }
+  .jogo.jogo-inv .art-foto { float: left; margin: 4px 28px 12px 0; }
+}
+/* tela larga: foto de um lado, texto do outro (ate 42rem), alternando; a foto acompanha o texto do jogo */
+@media (min-width: 1100px) {
+  .jogo { display: grid; grid-template-columns: minmax(0, var(--linha)) minmax(0, 1fr); gap: 0 48px; align-items: start; }
+  .jogo .art-foto { order: 2; position: sticky; top: 20px; margin: 0; }
+  .jogo.jogo-inv { grid-template-columns: minmax(0, 1fr) minmax(0, var(--linha)); }
+  .jogo.jogo-inv .art-foto { order: 0; }
+}
+
+/* --- cabecalho no celular e no tablet (ate 820 px), em TODAS as paginas: uma linha so (marca, busca, Menu); as redes ficam no rodape ---
+   D2: fora das materias o cabecalho tomava um terco da primeira tela. E2: a regra vale so para o topo (.topbar): as redes e a marca do rodape continuam. */
+@media (max-width: 820px) {
+  .topbar { position: relative; flex-wrap: nowrap; gap: 10px; padding: 10px 104px 10px 0; }
+  .topbar .social-bar { display: none; }
+  .topbar .search { position: static; order: 2; flex: 1 1 0; min-width: 0; margin: 0; }
+  .topbar .search .s-ico { left: auto; margin-left: 14px; }
+  .topbar .search input { height: 44px; padding-top: 0; padding-bottom: 0; }
+  /* D32: as sugestoes abrem na largura da tela, nao na do campo */
+  .topbar .search-results { left: 0; right: 0; top: calc(100% - 2px); width: auto; }
+  .nav-site { position: absolute; top: 10px; right: var(--gutter); margin: 0; padding: 0; overflow: visible; border: 0; border-radius: 0; background: none; box-shadow: none; }
+  .nav-site-links { gap: 2px; display: none; }
+  .nav-menu, .nav-menu[hidden] { display: inline-flex; min-height: 44px; margin: 0; padding: 0 14px; border-radius: 999px; background: var(--surface-2); box-shadow: var(--relevo-baixo); }
+}
+@media (max-width: 480px) {
+  .topbar .brand { font-size: 0; gap: 0; }
+  .topbar .brand img { width: 44px; height: 44px; }
+}
+/* pecinhas: na materia ficam so as do alto; nenhuma cai em cima do "voltar" nem do texto */
+.pg-materia::before {
+  height: 140px;
+  background:
+    url("../img/pecas/losango-amarelo.svg") 52% 52px / 28px no-repeat,
+    url("../img/pecas/cubo-roxo.svg") 61% 80px / 24px no-repeat;
+}
+/* barra de leitura: mostra quanto falta (onde o navegador sabe ligar animacao a rolagem) */
+@supports (animation-timeline: scroll()) {
+  .pg-materia::after { content: ""; position: fixed; z-index: 50; top: 0; left: 0; right: 0; height: 3px; background: var(--accent); transform-origin: 0 50%; animation: leitura linear both; animation-timeline: scroll(root); }
+  @keyframes leitura { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+}
+
+/* ===== 28. Visual novo: a pagina cresce com a tela ===== */
+/* ate 1199 px   como era
+   1200 a 2199   a pagina vai ate 1760 px de largura: mais colunas de cartao; de 1600 em diante a letra sobe para 18 px
+   2200 em diante a pagina inteira e ampliada (zoom), para a tela 2K e 4K mostrar o mesmo desenho da 1080p, maior
+   Os degraus do zoom sao fixos porque o zoom nao aceita conta com a largura da tela. */
+/* nada passa da largura da tela (na inicial, em tablet, sobravam 6 px de rolagem para o lado) */
+html, body { overflow-x: clip; }
+/* --vh = a altura da tela em medida da pagina. Nas telas 2K e 4K a pagina e ampliada (zoom) e "100vh" passa a valer a tela vezes a ampliacao:
+   por isso cada degrau do zoom divide a conta. Tudo o que precisa caber na altura da tela usa --vh. D21: a altura minima da pagina tambem
+   (antes sobrava quase uma tela vazia depois do rodape nas paginas curtas em 4K). */
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  line-height: 1.7;
+  overflow-wrap: break-word;
+  color: var(--text);
+  position: relative;
+  background:
+    linear-gradient(180deg, var(--roxo-fundo), var(--bg)) top / 100% 520px no-repeat,
+    url("../img/pecas/confete.svg") 0 0 / 600px 600px repeat,
+    var(--bg);
+  min-height: var(--vh);
+}
+@media (min-width: 1200px) {
+  :root { --gutter: 32px; }
+  .wrap { max-width: 1760px; }
+  /* destaque do alto das listas: a foto nao estica mais que metade do cartao nem perde o formato */
+  .news-card.featured .thumb { flex: none; width: min(50%, 760px); min-height: 0; aspect-ratio: 16 / 9; }
+}
+@media (min-width: 1600px) {
+  html { font-size: 112.5%; }
+  .car-link { --h: clamp(300px, calc(100svh - 260px), 600px); }
+}
+@media (min-width: 2200px) { html { zoom: 1.15; } :root { --vh: calc(100vh / 1.15); } }
+@media (min-width: 2560px) { html { zoom: 1.3333; } :root { --vh: calc(100vh / 1.3333); } }
+@media (min-width: 3000px) { html { zoom: 1.6; } :root { --vh: calc(100vh / 1.6); } }
+@media (min-width: 3840px) { html { zoom: 2; } :root { --vh: calc(100vh / 2); } }
+
+/* ===== 29. Visual novo: listas: a ultima fileira fecha e o "Ordenar por" ===== */
+/* fileira.js marca com data-sobra os cartoes que sobrariam sozinhos na ultima fileira enquanto houver "Ver mais" */
+.news-card[data-sobra] { display: none; }
+.busca-mais { text-align: center; margin: var(--space-3) 0 var(--space-1); }
+/* seta do "Ordenar por": desenhada aqui, no meio da altura (a do navegador ficava torta); a cor e o amarelo da paleta, escrito por extenso porque dentro de imagem nao vale variavel */
+.secao-ordem select {
+  min-height: 44px;
+  font: inherit;
+  color: var(--text);
+  border-radius: 999px;
+  -webkit-appearance: none;
+  appearance: none;
+  padding: 8px 42px 8px 16px;
+  background: var(--surface-2) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23CFCD2D' stroke-width='3.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") right 14px center / 16px 16px no-repeat;
+}
+
+/* ===== 30. Visual novo: consertos dos dez testes de tela ===== */
+/* Cada bloco diz o numero do item da lista. A altura da tela vem de --vh (secao N), que ja desconta a ampliacao das telas 2K e 4K. */
+
+/* --- D3, D8, D9, D10, D25: a ultima fileira sempre fecha (fileira.js) ---
+   Sem "Ver mais", os cartoes que sobram na ultima fileira esticam ate fechar a fileira; com o dobro da largura ou mais, viram cartao deitado. */
+.news-grid[data-fecha], .wiki-lista[data-fecha], .pl-videos[data-fecha], .bloco-lista[data-fecha] { grid-template-columns: repeat(var(--fecha-trilhos), minmax(0, 1fr)); }
+[data-fecha] > * { grid-column: span var(--fecha-comum); }
+[data-fecha] > [data-fim] { grid-column: span var(--fecha-fim); }
+[data-fecha] > .featured, [data-fecha] > .ads, [data-fecha] > .busca-aviso { grid-column: 1 / -1; }
+.news-grid > .news-card[data-fim="larga"] { flex-direction: row; align-items: center; }
+.news-grid > .news-card[data-fim="larga"] .thumb { flex: none; width: min(42%, 400px); aspect-ratio: 16 / 9; }
+.news-grid > .news-card[data-fim="larga"] .news-body { flex: 1; min-width: 0; justify-content: center; padding: var(--space-1) var(--space-3); }
+.news-grid > .news-card[data-fim="larga"] .news-date { margin-top: 0; }
+.news-grid > .news-card[data-fim="larga"] .news-excerpt { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 3; -webkit-box-orient: vertical; }
+/* D8: bloco com um cartao so (Opiniao): ocupa a largura toda, foto de um lado e texto do outro, como o destaque das secoes */
+.bloco-grade > .news-card.grande:only-child { grid-column: 1 / -1; max-width: none; }
+@media (min-width: 701px) {
+  .bloco-grade > .news-card.grande:only-child { flex-direction: row; }
+  .bloco-grade > .news-card.grande:only-child .thumb { flex: none; width: min(52%, 760px); aspect-ratio: 16 / 9; align-self: center; }
+  .bloco-grade > .news-card.grande:only-child .news-body { flex: 1; min-width: 0; padding: var(--space-3) var(--space-4); }
+}
+
+/* --- D11: cartao de destaque sem o buraco entre o titulo e a data: o resumo aparece, a data encosta no texto e o conjunto fica no meio --- */
+.news-card.grande .news-body, .news-card.featured .news-body { justify-content: center; }
+.news-card.grande .news-date, .news-card.featured .news-date { margin-top: 0; }
+.bloco-grade .news-card.grande .news-excerpt { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 3; -webkit-box-orient: vertical; color: var(--text-soft-2); }
+.news-card.featured .news-excerpt { font-size: 1.02rem; color: var(--text-soft-2); }
+.news-card.featured .news-body::after { content: "Ler a mat\00E9ria \2192"; margin-top: 6px; padding: 8px 16px; border-radius: 12px; font-family: var(--font-display); letter-spacing: .5px; color: var(--on-accent); background: var(--accent); box-shadow: var(--relevo-amarelo-baixo); }
+.bloco-lista .news-date { margin-top: 0; } /* D35: nos cartoes pequenos a data encosta no titulo */
+
+/* --- D28: no destaque do alto das secoes a foto tem o formato da capa (16:9), sem corte; no tablet em pe o texto vai para baixo --- */
+@media (min-width: 700px) and (max-width: 1199px) {
+  .news-card.featured .thumb { flex: none; width: 56%; min-height: 0; aspect-ratio: 16 / 9; align-self: center; }
+}
+@media (min-width: 700px) and (max-width: 899px) {
+  .news-card.featured { flex-direction: column; }
+  .news-card.featured .thumb { width: 100%; }
+  .news-card.featured .news-body { padding: var(--space-3); }
+}
+
+/* --- D11, D36: no tablet (701 a 1099) o bloco "grande + pequenos" empilha: o grande em cima, deitado, e os pequenos embaixo em duas colunas --- */
+@media (min-width: 701px) and (max-width: 1099px) {
+  .bloco-grade, .bloco-invertido { grid-template-columns: minmax(0, 1fr); }
+  .bloco-invertido .news-card.grande { order: 0; }
+  .bloco-grade > .news-card.grande { flex-direction: row; }
+  .bloco-grade > .news-card.grande .thumb { flex: none; width: 54%; aspect-ratio: 16 / 9; align-self: center; }
+  .bloco-grade > .news-card.grande .news-body { flex: 1; min-width: 0; }
+  .bloco-lista { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--space-2); }
+  .bloco-lista .news-card, .bloco-lista .bloco-vazio { flex: none; }
+}
+
+/* --- D16, D34: miniatura dos cartoes pequenos: a mesma caixa de 150 px para todas (os titulos alinham); a capa aparece inteira, sem corte e sem faixa preta --- */
+.bloco-lista .news-card .thumb, .bloco-lista .news-card .thumb.vert { flex: none; width: 150px; min-height: 0; aspect-ratio: 16 / 9; margin: 0; background: none; }
+.bloco-lista .news-card .thumb.vert { aspect-ratio: auto; align-self: stretch; min-height: 132px; isolation: isolate; }
+.bloco-lista .news-card .thumb.vert::before { content: ""; position: absolute; z-index: -1; inset: -12px; background: var(--capa, none) center / cover no-repeat; filter: blur(10px) brightness(.55); }
+.bloco-lista .news-card .thumb.vert img { object-fit: contain; }
+.bloco-lista .news-card .news-body { align-self: stretch; }
+/* D7: o cartao da franquia (Wiki) na lista pequena tem o desenho do cartao comum: capa deitada em cima, texto embaixo, altura do proprio conteudo */
+.bloco-lista .news-card.wiki-card { flex: none; flex-direction: column; align-items: stretch; }
+.bloco-lista .news-card.wiki-card .thumb { position: static; width: 100%; aspect-ratio: 16 / 9; }
+.bloco-lista .news-card.wiki-card .thumb img { position: static; }
+@media (max-width: 700px) { .bloco-lista .news-card.wiki-card .thumb { max-height: 200px; } }
+
+/* --- D2: cabecalho mais baixo. Tela larga: menos espaco em cima e embaixo, e o titulo da secao divide a linha com a busca dela --- */
+@media (min-width: 821px) {
+  .topbar { padding: 14px 0; }
+  .nav-site { margin-bottom: var(--space-2); }
+  .cat-hero { padding: 10px 0 4px; }
+  .cat-hero .lead { margin-bottom: 4px; }
+}
+.secao-busca .cat-hero { padding-bottom: 0; }
+@media (min-width: 1000px) {
+  .secao-topo { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 8px var(--space-5); }
+  .secao-topo .cat-hero { flex: 1 1 320px; min-width: 0; }
+  .secao-topo .secao-form { flex: 0 1 640px; min-width: 0; margin-bottom: 10px; }
+  .secao-topo .secao-linha { justify-content: flex-end; }
+  .secao-topo .busca-status { text-align: right; }
+}
+
+/* --- D1: filtro da esquerda (Reviews, Wiki). Tela larga: acompanha a rolagem. De 701 a 1199: vira uma linha em cima da lista (a lista ganha a largura toda) --- */
+@media (min-width: 1200px) {
+  .secao-menu:not([hidden]) { position: sticky; top: 16px; max-height: calc(var(--vh) - 32px); overflow-y: auto; padding: 2px 8px 10px 2px; scrollbar-width: thin; scrollbar-color: var(--roxo-fundo) transparent; }
+}
+@media (min-width: 701px) and (max-width: 1199px) {
+  .secao-layout.com-menu, .secao-layout:has(> .secao-menu[hidden]) { grid-template-columns: minmax(0, 1fr); gap: var(--space-2); margin-top: var(--space-2); }
+  .secao-menu:not([hidden]), .secao-menu[hidden] { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; }
+  .secao-rot { margin: 0 8px 0 0; }
+  .secao-sub:not([hidden]) { display: flex; flex-basis: 100%; margin: 0; padding-left: 0; border-left: 0; }
+}
+/* D31: os jogos da franquia escolhida ficam numa fileira so, que rola para o lado (antes eram 16 a 18 botoes em 9 linhas) */
+@media (max-width: 1199px) {
+  .secao-sub:not([hidden]) { flex-wrap: nowrap; gap: 8px; min-width: 0; max-width: 100%; padding: 4px 2px 10px; overflow-x: auto; scrollbar-width: thin; scrollbar-color: var(--roxo-fundo) transparent; overscroll-behavior-x: contain; }
+  .secao-subitem { flex: none; min-height: 44px; white-space: nowrap; }
+  .secao-menu { min-width: 0; }
+}
+
+/* --- D13: Sobre, Termos e Privacidade com a letra e a linha das materias (umas 75 letras) --- */
+.doc {
+  margin: var(--space-3) 0 var(--space-5);
+  padding: var(--space-5) clamp(var(--space-3), 5vw, var(--space-6));
+  border-radius: var(--radius);
+  margin-left: auto;
+  margin-right: auto;
+  max-width: calc(var(--linha) + 2 * clamp(var(--space-3), 5vw, var(--space-6)));
+}
+.doc p, .doc li { font-size: 1.1rem; line-height: 1.7; }
+.doc .updated { color: var(--muted); margin: 0 0 8px; font-size: .95rem; }
+.doc h2 { margin: var(--space-4) 0 var(--space-1); color: var(--text); font-size: 1.3rem; }
+@media (min-width: 1000px) {
+  /* Sobre: texto de um lado e a foto do outro, acompanhando a rolagem */
+  .doc:has(> .doc-foto) { display: grid; grid-template-columns: minmax(0, var(--linha)) minmax(240px, 1fr); column-gap: 56px; max-width: none; align-items: start; }
+  .doc:has(> .doc-foto) > * { grid-column: 1; }
+  .doc:has(> .doc-foto) > .doc-foto { grid-column: 2; grid-row: 1 / span 60; position: sticky; top: 24px; float: none; width: min(100%, 460px); max-width: none; margin: 0 auto; }
+}
+@media (min-width: 1300px) {
+  /* Termos e Privacidade: portugues de um lado, ingles do outro */
+  .doc:has(> [lang]) { display: grid; grid-template-columns: repeat(2, minmax(0, var(--linha))); justify-content: space-between; column-gap: 56px; max-width: calc(2 * var(--linha) + 56px + 2 * var(--space-6)); align-items: start; }
+  .doc:has(> [lang]) > * { grid-column: 1; }
+  .doc:has(> [lang]) > hr { display: none; }
+  .doc:has(> [lang]) > [lang] { grid-column: 2; grid-row: 1 / span 80; }
+  .doc [lang] > :first-child { margin-top: 0; }
+}
+
+/* --- D14: lancamentos: o fecho e o bloco do fim alinhados a esquerda, na largura do texto dos jogos; a linha nao passa de 42rem nem embaixo da foto --- */
+.art-pe { max-width: var(--linha); margin: var(--space-4) auto 0; margin-left: 0; margin-right: 0; }
+.art-lancamentos .art-jogos > p, .art-jogos > p { max-width: var(--linha); margin-left: 0; margin-right: 0; text-align: left; }
+@media (min-width: 700px) and (max-width: 899px) {
+  .jogo-texto { max-width: var(--linha); }
+}
+@media (min-width: 900px) and (max-width: 1099px) {
+  .jogo { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 2fr); gap: 0 36px; align-items: start; }
+  .jogo .art-foto, .jogo.jogo-inv .art-foto { float: none; width: auto; order: 2; position: sticky; top: 20px; margin: 4px 0 0; }
+  .jogo.jogo-inv { grid-template-columns: minmax(0, 2fr) minmax(0, 3fr); }
+  .jogo.jogo-inv .art-foto { order: 0; }
+}
+
+/* --- D15: "Assuntos": todos no mesmo formato, sem virgula. O que leva a uma lista tem relevo; o que nao leva e a mesma ficha, lisa --- */
+.art-fim .tag-list { align-items: center; margin: 0; gap: 8px 10px; }
+.art-fim .tag-list li > span {
+  border: 0;
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: 8px 16px;
+  border-radius: 999px;
+  font-size: inherit;
+  color: var(--text-soft-2);
+  background: var(--surface);
+  box-shadow: inset 0 0 0 2px var(--surface-2);
+}
+.art-fim .tag-list li:not(:last-child) > span::after { content: none; }
+
+/* --- D18: as letrinhas "GG" e "FGP" dos dois canais do YouTube: de 9 para 11 px --- */
+.social-tag {
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  text-align: center;
+  border: 1px solid var(--border);
+  border-radius: 6px;
+  background: var(--bg);
+  font-weight: 700;
+  letter-spacing: .3px;
+  transition: border-color .15s;
+  border-color: var(--roxo-fundo);
+  bottom: -10px;
+  min-width: 26px;
+  padding: 0 2px;
+  font-size: .7rem;
+  line-height: 1.3;
+}
+
+/* --- D19, D6, D25, D42: Cortes e Lives ---
+   O video nunca passa da altura da tela. Os cortes sao videos em pe: caixa em pe, com os "Ultimos videos" ao lado. */
+.pl .video {
+  position: relative;
+  aspect-ratio: 16 / 9;
+  overflow: hidden;
+  background: var(--black);
+  margin-bottom: var(--space-2);
+  border: 3px solid var(--accent-2);
+  border-radius: 14px;
+  max-width: max(320px, calc((var(--vh) - 340px) * 16 / 9));
+  margin-left: auto;
+  margin-right: auto;
+}
+.pl-texto b { font-weight: 600; font-size: .95rem; line-height: 1.3; overflow-wrap: break-word; hyphens: auto; }
+.pl-pe .video { width: min(100%, 340px, max(220px, calc((var(--vh) - 340px) * 9 / 16))); max-width: none; aspect-ratio: 9 / 16; }
+.pl-pe .pl-thumb { width: 68px; aspect-ratio: 9 / 16; }
+.pl-pe .pl-videos { grid-template-columns: repeat(auto-fill, minmax(min(100%, 280px), 1fr)); }
+@media (min-width: 700px) {
+  .pl-pe { display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: auto auto auto 1fr auto; column-gap: var(--space-4); align-items: start; }
+  .pl-pe > h2, .pl-pe > p { grid-column: 1 / -1; }
+  .pl-pe > .video { grid-column: 1; grid-row: 3 / span 3; width: min(340px, max(220px, calc((var(--vh) - 340px) * 9 / 16))); margin: 0; }
+  .pl-pe > .pl-recentes { grid-column: 2; margin-top: 0; }
+  .pl-pe > .pl-videos { grid-column: 2; }
+  .pl-pe > .btn { grid-column: 2; justify-self: start; }
+}
+@media (max-width: 400px) { .pl-thumb { width: 112px; } .pl-pe .pl-thumb { width: 62px; } }
+
+/* --- D20: a lista do mes corre em colunas na tela larga --- */
+@media (min-width: 900px) {
+  .arquivo-lista { display: block; columns: 26rem; column-gap: var(--space-6); }
+  .arquivo-lista li { break-inside: avoid; margin-bottom: 4px; }
+}
+
+/* --- D22, D23: noticia em tela bem larga: as fontes ficam embaixo do video (a terceira coluna vazia saiu); os dois acompanham a rolagem ---
+   A altura do video e conhecida (--vv), entao as fontes sabem onde comecar. A caixa do video tem o formato da capa (9:16). */
+@media (min-width: 1500px) {
+  .has-split .art-grade { --vv: min(760px, calc(var(--vh) - 340px)); grid-template-columns: minmax(0, var(--linha)) minmax(340px, 1fr); }
+  .has-split .art-grade .art-video.is-short { width: calc(var(--vv) * 9 / 16); }
+  .has-split .art-col > .fontes {
+    grid-row: 1 / span 8;
+    position: sticky;
+    align-self: start;
+    grid-column: 2;
+    justify-self: center;
+    width: min(100%, 460px);
+    top: calc(20px + var(--vv) + 30px);
+    margin: calc(var(--vv) + 30px) 0 0;
+  }
+}
+
+/* --- D27: listas no celular: so o primeiro cartao e grande; os outros sao deitados (foto pequena ao lado do titulo), como na inicial --- */
+@media (max-width: 699px) {
+  .news-grid > .news-card:not(.featured):not(:first-child) { flex-direction: row; align-items: center; gap: 12px; }
+  .news-grid > .news-card:not(.featured):not(:first-child) .thumb { flex: none; width: 128px; aspect-ratio: 16 / 9; }
+  .news-grid > .news-card:not(.featured):not(:first-child) .news-body { flex: 1; min-width: 0; gap: 4px; padding: 4px 6px 4px 0; }
+  .news-grid > .news-card:not(.featured):not(:first-child) .tag, .news-grid > .news-card:not(.featured):not(:first-child) .news-excerpt { display: none; }
+  .news-grid > .news-card:not(.featured):not(:first-child) .news-title { display: -webkit-box; overflow: hidden; -webkit-line-clamp: 3; -webkit-box-orient: vertical; font-size: 1rem; line-height: 1.25; }
+  .news-grid > .news-card:not(.featured):not(:first-child) .news-date { margin-top: 0; }
+  .news-grid { gap: 12px; }
+}
+
+/* --- D35, D38: carrossel. Celular: o texto comeca logo embaixo da foto e o botao fica no pe do cartao (sem a faixa vazia no meio). Tablet: o titulo pode ter 5 linhas --- */
+@media (max-width: 700px) and (orientation: portrait) {
+  /* a altura do cartao e a da foto mais o que o texto ocupa (etiqueta, titulo, duas linhas de resumo e o botao): nao sobra faixa vazia */
+  .car-link { --h: min(calc(100cqw * 9 / 16 + 252px), calc(100svh - 120px)); }
+  @container (min-height: 196px) and (max-height: 250px) { .car-resumo { display: -webkit-box; } }
+  .car-texto { justify-content: flex-start; }
+  .car-cta { margin-top: auto; }
+}
+@media (min-width: 701px) and (max-width: 1099px) { .car-titulo { -webkit-line-clamp: 5; } }
+
+/* --- D37, D41: caixas "Jogos de ..." da Wiki. Celular: uma linha por jogo (nome e o que ha dele lado a lado). A palavra amarela alinha com o texto --- */
+.wiki-jogo-itens li { display: flex; gap: var(--space-1); align-items: center; }
+@media (max-width: 699px) {
+  .wiki-lista { gap: 10px; }
+  .wiki-jogo { display: flex; flex-wrap: wrap; align-items: center; gap: 0 14px; padding: 4px 14px; }
+  .wiki-jogo-nome { flex: 1 1 9rem; margin: 0; font-size: 1.05rem; }
+  .wiki-jogo-itens { flex: 0 1 auto; gap: 0; }
+  .wiki-rot { width: auto; margin-right: 8px; }
+}
+
+/* --- D39: rodape com a marca uma vez so (a faixa da barba); D40: no celular o fio some quando o titulo precisa da linha toda --- */
+@media (max-width: 480px) {
+  .section-title::after { flex: 1 1 0; min-width: 0; margin-left: 0; }
+}
+@media (max-width: 700px) {
+  .tag-count:has(.tc-sep) .tc-sep { display: none; }
+  .tag-count:has(.tc-sep) a { display: flex; width: fit-content; }
+}
+
+/* --- D26: tudo o que se toca tem 44 px no celular e no tablet (o desenho continua pequeno; cresce a area de toque) --- */
+@media (max-width: 1024px), (pointer: coarse) {
+  .social-bar { gap: 14px; }
+  .social-bar a { position: relative; }
+  .social-bar a::before { content: ""; position: absolute; inset: calc((44px - 100%) / -2); }
+  .car-controles { gap: 4px; min-height: 44px; }
+  .car-seta { flex: none; width: 44px; height: 44px; }
+  /* as bolinhas: 44 px de altura; na largura, o que cabe (sete bolinhas e duas setas numa tela de 360 px dao 33 px cada) */
+  .car-ponto { width: min(44px, calc((100vw - 136px) / 7)); height: 44px; }
+  .car-ponto::before { inset: 0; width: 12px; height: 12px; margin: auto; }
+  .nav-site-links a { display: inline-flex; align-items: center; min-height: 44px; }
+  .nav-menu { min-height: 44px; }
+  .btn, .busca-chip, .secao-item, .secao-subitem, .secao-ordem select { min-height: 44px; }
+  .btn { display: inline-flex; align-items: center; justify-content: center; }
+  .feed-all, .back, .busca-atalho, .secao-ver a, .autoria-ia, .sr-retry { display: inline-flex; align-items: center; min-height: 44px; }
+  .busca-atalho { padding-top: 0; padding-bottom: 0; }
+  .arquivo-lista a, .arquivo-nav a { display: inline-flex; align-items: center; min-height: 44px; padding-top: 4px; padding-bottom: 4px; }
+  .wiki-jogo-nome a, .wiki-jogo-itens a { display: inline-flex; align-items: center; min-height: 44px; }
+  nav.footer-col a { display: flex; align-items: center; min-width: 44px; min-height: 44px; padding-top: 0; padding-bottom: 0; }
+  .wiki-jogo-nome a { min-width: 44px; }
+  .art-lado summary.indice-titulo { min-height: 44px; }
+  .art-foto figcaption a { display: inline-flex; align-items: center; min-height: 44px; padding: 0 4px; }
+  .indice a, .art-lado .indice a { min-height: 44px; }
+  .brand { min-height: 44px; }
+  .tag-cloud a { min-height: 44px; }
+  .menu-fechar { min-width: 44px; min-height: 44px; }
+  .doc a:not(.btn), .lead a, .wiki-aviso a, .hero .lead a { padding: 10px 0; }
+}
+
+/* ===== 31. Visual novo: o que o gerador de verdade pediu a mais ===== */
+/* O prototipo tinha seis materias-modelo; o site tem mais de 400, e algumas nao cabem no molde como ele foi desenhado. */
+/* materia sem nada para a lateral (conteudo da Wiki so de texto, sem video, sem veredito e sem indice): uma coluna so, centrada */
+@media (min-width: 1000px) {
+  .art-grade.sem-lado { display: block; max-width: var(--linha); margin-left: auto; margin-right: auto; }
+}
+/* Shorts anexados a uma review: ficam na coluna do texto, depois dos botoes. No celular e no tablet a ordem das pecas vem de `order` (parte M): sem ela o bloco
+   subia para antes do titulo. Mesma ordem dos botoes (7): entre pecas de ordem igual vale a ordem do HTML, e o bloco vem logo depois deles. */
+.art-grade .shorts { order: 7; margin: var(--space-3) auto; }

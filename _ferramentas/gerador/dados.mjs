@@ -11,7 +11,7 @@ import { fonteDaImagem, prepararImagens } from './imagens.mjs';
 import { listarConteudos, tipoDaCategoria } from './pastas.mjs';
 import { ErroDeDados, cartoesPropios, paginasComHtml, duracoesDosVideos, imagensPropias, lerJson, miniatura, miniaturasGrandes } from './util.mjs';
 
-// as datas de GTA6 (config.mjs) precisam de HORA e FUSO: "2026-11-19" sem fuso e lido como UTC e a contagem regressiva terminaria 3 horas antes
+// as datas de GTA6 (config.mjs) precisam de HORA e FUSO: "2026-11-19" sem fuso e lido como UTC e a data sairia errada nos textos
 function validarDatasDoGta6() {
   const formato = /^\d{4}-\d{2}-\d{2}T\d{2}:\d{2}:\d{2}(Z|[+-]\d{2}:\d{2})$/;
   for (const campo of ['alvo', 'preload']) {
@@ -19,11 +19,6 @@ function validarDatasDoGta6() {
     if (typeof v !== 'string' || !formato.test(v) || Number.isNaN(Date.parse(v))) {
       throw new ErroDeDados(`config.mjs, GTA6.${campo}: "${v}" nao e uma data valida com hora e fuso. Use o formato 2026-11-19T00:00:00-03:00 (o -03:00 e o horario de Brasilia).`);
     }
-  }
-  // textos do estado "lancado": sem eles a pagina do dia do lancamento ficaria com campo vazio
-  for (const campo of ['kicker', 'titulo', 'texto', 'botao']) {
-    const v = GTA6.lancado?.[campo];
-    if (typeof v !== 'string' || !v.trim()) throw new ErroDeDados(`config.mjs, GTA6.lancado.${campo}: falta o texto do estado "lancado" (o que aparece no lugar da contagem a partir de ${GTA6.alvo}).`);
   }
 }
 

@@ -1,19 +1,4 @@
-<!-- @license lucide-static v1.52.0 - ISC -->
-<svg
-  class="lucide lucide-scissors"
-  xmlns="http://www.w3.org/2000/svg"
-  width="24"
-  height="24"
-  viewBox="0 0 24 24"
-  fill="none"
-  stroke="currentColor"
-  stroke-width="2"
-  stroke-linecap="round"
-  stroke-linejoin="round"
->
-  <circle cx="6" cy="6" r="3" />
-  <path d="M8.12 8.12 12 12" />
-  <path d="M20 4 8.12 15.88" />
-  <circle cx="6" cy="18" r="3" />
-  <path d="M14.8 14.8 20 20" />
+<!-- BRUBAOGG: icone do visual novo (22/12/2026), cheio e de canto redondo. class="bgg" faz o gerador marca-lo como ico-bgg -->
+<svg class="bgg" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+  <path fill-rule="evenodd" d="M6 2.500a3.500 3.500 0 1 0 0 7 3.500 3.500 0 0 0 0-7Zm0 2.200a1.300 1.300 0 1 1 0 2.600 1.300 1.300 0 0 1 0-2.600ZM6 14.500a3.500 3.500 0 1 0 0 7 3.500 3.500 0 0 0 0-7Zm0 2.200a1.300 1.300 0 1 1 0 2.600 1.300 1.300 0 0 1 0-2.600Z"/><path d="M7.600 9.800 9.800 7.900l11.500 9.300c.600.500.300 1.500-.500 1.500h-2a1.500 1.500 0 0 1-.900-.300Z"/><path d="M7.600 14.200l2.200 1.900 11.500-9.300c.600-.500.300-1.500-.500-1.500h-2a1.500 1.500 0 0 0-.900.300Z"/>
 </svg>

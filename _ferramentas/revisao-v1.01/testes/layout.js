@@ -117,7 +117,7 @@ async function abrir(pagina, w, h) {
 async function rodar({ paginas, telas, aoProgresso }) {
   const achados = []; let total = 0;
   // o navegador guarda CSS, JS e paginas em cache: sem isto o teste pode medir a versao ANTIGA do site depois de uma mudanca
-  await Promise.all(['/assets/css/style.css', '/assets/js/busca.js', '/assets/js/contador.js', ...paginas.map((p) => `/${p}`)].map((u) => fetch(u, { cache: 'reload' }).catch(() => {})));
+  await Promise.all(['/assets/css/style.css', '/assets/js/busca.js', ...paginas.map((p) => `/${p}`)].map((u) => fetch(u, { cache: 'reload' }).catch(() => {})));
   for (const pagina of paginas) {
     for (const [w, h] of telas) {
       total++;
@@ -237,7 +237,7 @@ function medirCss(win, w, h) {
 
 async function rodarCss({ paginas, telas, aoProgresso }) {
   const achados = []; let total = 0;
-  await Promise.all(['/assets/css/style.css', '/assets/js/busca.js', '/assets/js/contador.js', ...paginas.map((p) => `/${p}`)].map((u) => fetch(u, { cache: 'reload' }).catch(() => {})));
+  await Promise.all(['/assets/css/style.css', '/assets/js/busca.js', ...paginas.map((p) => `/${p}`)].map((u) => fetch(u, { cache: 'reload' }).catch(() => {})));
   for (const pagina of paginas) {
     for (const [w, h] of telas) {
       total++; let f;

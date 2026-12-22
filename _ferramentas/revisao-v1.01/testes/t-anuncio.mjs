@@ -66,7 +66,9 @@ export default async function () {
     if (h.includes('pagead2.googlesyndication.com')) comScript++;
     if (h.includes('class="adsbygoogle')) comBloco++;
     if (h.includes('pagead2.googlesyndication.com')) ach('critico', 'o script do Google veio escrito na pagina: quem busca e o anuncio.js, so depois do aceite no aviso de cookies', rel);
-    if (!atual.anuncios && (h.includes('class="adsbygoogle') || h.includes('assets/js/anuncio.js') || h.includes('data-cookies-preferencias'))) ach('alto', 'pagina com codigo de anuncio ou link de preferencias de cookies, mas os anuncios nao estao ligados em config.mjs (rode npm run gerar)', rel);
+    if (!atual.anuncios && (h.includes('class="adsbygoogle') || h.includes('assets/js/anuncio.js'))) ach('alto', 'pagina com codigo de anuncio, mas os anuncios nao estao ligados em config.mjs (rode npm run gerar)', rel);
+    // o link "Preferencias de cookies" fica no rodape de TODA pagina, com os anuncios ligados ou nao (22/12/2026): a Politica de Privacidade manda usa-lo. Sem o anuncio.js ele leva a parte "Cookies" dela
+    if (/<footer class="site-footer">/.test(h) && !/<a href="(?:\.\.\/|\/)?privacidade\.html#cookies" data-cookies-preferencias>Preferências de cookies<\/a>/.test(h)) ach('alto', 'faltou no rodape o link "Preferencias de cookies" (leva a privacidade.html#cookies)', rel);
     if (atual.anuncios && (!h.includes('assets/js/anuncio.js') || !h.includes('data-cookies-preferencias'))) ach('alto', 'os anuncios estao ligados, mas a pagina nao carrega o anuncio.js ou nao tem o link "Preferencias de cookies" no rodape (rode npm run gerar)', rel);
     if (!atual.verificacao && h.includes('name="google-adsense-account"')) ach('alto', 'pagina com a meta de verificacao do AdSense, mas ADS_CLIENTE esta vazio (rode npm run gerar)', rel);
     if (atual.anuncios && />ADS<\/div>/.test(h)) ach('alto', 'os anuncios estao ligados, mas a pagina ainda tem o marcador "ADS" no lugar do bloco (rode npm run gerar)', rel);
@@ -105,7 +107,7 @@ export default async function () {
       if (!fs.existsSync(path.join(tmp, 'ads.txt')) || lerT('ads.txt') !== `${linhaDoAdsTxt(C)}\n`) ach('critico', 'so com a conta: o ads.txt devia existir na raiz com a linha da conta e mais nada');
       for (const p of ['index.html', 'noticias.html', materia].filter(Boolean)) if (!lerT(p).includes(metaDeVerificacao(C))) ach('alto', 'so com a conta: faltou a meta de verificacao do AdSense no <head>', p);
       if (lerT('404.html').includes('google-adsense-account')) ach('medio', 'pagina fora do indice (404) nao precisa da meta de verificacao', '404.html');
-      for (const p of ['index.html', 'noticias.html']) { const h = lerT(p); if (h.includes('pagead2.googlesyndication.com') || h.includes('adsbygoogle') || h.includes('assets/js/anuncio.js') || h.includes('data-cookies-preferencias') || !/<div class="ads" data-ads="[^"]*" aria-hidden="true" hidden>ADS<\/div>/.test(h)) ach('alto', 'so com a conta: nao pode haver script, bloco de anuncio nem aviso de cookies, e os marcadores continuam escondidos', p); }
+      for (const p of ['index.html', 'noticias.html']) { const h = lerT(p); if (h.includes('pagead2.googlesyndication.com') || h.includes('adsbygoogle') || h.includes('assets/js/anuncio.js') || !/<div class="ads" data-ads="[^"]*" aria-hidden="true" hidden>ADS<\/div>/.test(h)) ach('alto', 'so com a conta: nao pode haver script, bloco de anuncio nem aviso de cookies, e os marcadores continuam escondidos', p); }
     }
 
     // estado 3: anuncio ligado

@@ -13,16 +13,12 @@ const OCULTO = ADS_ATIVOS ? '' : ' hidden';
 const marcador = (id) => `<div class="ads" data-ads="${id}" aria-hidden="true"${OCULTO}>ADS</div>`;
 
 // [id, o que vem logo ANTES do marcador (termina nele), o que vem logo DEPOIS (comeca nele)]. O HTML e comparado sem comentarios e sem espaco entre as tags.
-const FILTRO = [/<form [^>]*class="secao-form"[^>]*>(?:(?!<\/form>)[\s\S])*<\/form>$/, /^<div class="secao-layout">/];
+const FILTRO = [/<form [^>]*class="secao-form"[^>]*>(?:(?!<\/form>)[\s\S])*<\/form>(?:<\/div>)?$/, /^<div class="secao-layout">/]; // </div> = a caixa .secao-topo (titulo e busca da secao na mesma linha, visual novo)
 const HERO = /<section class="cat-hero"[^>]*>(?:(?!<section)[\s\S])*<\/section>$/;
-const PLAYLIST = /<article class="pl">(?:(?!<article)[\s\S])*<\/article>$/;
+const PLAYLIST = /<article class="pl(?: pl-pe)?">(?:(?!<article)[\s\S])*<\/article>$/; // pl-pe = playlist de videos em pe (os cortes)
+const SUBTITULO = /<h2 class="art-sub"(?: id="parte-\d+")?>/g; // com indice ("Neste texto"), cada subtitulo leva um id
 const BOTOES = /<div class="links">(?:(?!<\/div>)[\s\S])*<\/div>$/;
 export const FIXOS = {
-  'gta6.html': [
-    ['gta6-apos-contagem', /<section class="(?:gta(?: gta-lancado)?|cat-hero)"[^>]*>(?:(?!<section)[\s\S])*<\/section>$/, /^<section class="gta-news"/],
-    ['gta6-apos-destaque', /<article class="gta-destaque[^"]*"(?:(?!<article)[\s\S])*<\/article>$/, /^<h3 class="gd-mais">/],
-    ['gta6-apos-playlist', /<p class="gd-todas">(?:(?!<\/p>)[\s\S])*Ver a playlist completa no YouTube<\/a><\/p>$/, /^<\/section>/],
-  ],
   'noticias.html': [['noticias-apos-filtro', ...FILTRO]],
   'reviews.html': [['reviews-apos-filtro', ...FILTRO]],
   'lancamentos.html': [['lancamentos-apos-filtro', ...FILTRO]],
@@ -34,12 +30,12 @@ export const FIXOS = {
   ],
   'cortes.html': [
     ['cortes-apos-abertura', HERO, /^<section class="pls">/],
-    ['cortes-entre-playlists', PLAYLIST, /^<article class="pl">/],
+    ['cortes-entre-playlists', PLAYLIST, /^<article class="pl(?: pl-pe)?">/],
     ['cortes-fim', BOTOES, /^<\/main>/],
   ],
   'lives.html': [
     ['lives-apos-abertura', HERO, /^<section class="pls">/],
-    ['lives-entre-playlists', PLAYLIST, /^<article class="pl">/],
+    ['lives-entre-playlists', PLAYLIST, /^<article class="pl(?: pl-pe)?">/],
     ['lives-fim', BOTOES, /^<\/main>/],
   ],
   // a home ja tinha os dela (nao faz parte desta lista de pedidos): so confere que continuam os mesmos
@@ -105,20 +101,21 @@ export default async function () {
       // PAGINA DE MATERIA: UM espaco de anuncio, dentro do envelope <div class="ads-materia" data-pagefind-ignore>. Materia longa (2 subtitulos ou mais, texto em
       // coluna inteira): no meio do texto, antes do subtitulo do meio. As outras: antes de "Veja tambem". Materia fora da busca (noindex): nenhum.
       const indexavel = !/<meta name="robots" content="noindex/.test(bruto);
-      const subs = (h.match(/<h2 class="art-sub">/g) ?? []).length;
+      const subs = (h.match(SUBTITULO) ?? []).length;
       const envelopes = [...h.matchAll(/<div class="ads-materia" data-pagefind-ignore><div class="ads" data-ads="([^"]*)" aria-hidden="true"(?: hidden)?>ADS<\/div><\/div>/g)];
       if (!indexavel) { if (todos.length) ach('alto', 'materia fora da busca (sem texto, de mentira ou rascunho) nao leva espaco de anuncio', pagina); }
       else if (todos.length !== 1 || envelopes.length !== 1) ach('alto', `a materia leva UM espaco de anuncio, dentro de <div class="ads-materia" data-pagefind-ignore> (tem ${todos.length} marcador(es) e ${envelopes.length} envelope(s))`, pagina);
       else {
         const [todo, id] = envelopes[0], i = h.indexOf(todo), antes = h.slice(0, i), depois = h.slice(i + todo.length);
-        const cabiaNoMeio = subs >= 2 && !h.includes('<div class="art-split">') && !/<div class="art-body art-jogos">/.test(h);
+        const cabiaNoMeio = subs >= 2 && !/<main class="article [^"]*\bhas-split\b/.test(h) && !/<div class="art-body art-jogos">/.test(h); // has-split = video em pe ao lado do texto
         if (id === 'materia-meio') {
-          const antesDele = (antes.match(/<h2 class="art-sub">/g) ?? []).length;
+          const antesDele = (antes.match(SUBTITULO) ?? []).length;
           if (!cabiaNoMeio) ach('alto', 'anuncio no meio do texto numa materia que nao comporta (menos de 2 subtitulos, ou texto ao lado do video)', pagina);
-          else if (!/^<h2 class="art-sub">/.test(depois) || antesDele !== Math.ceil(subs / 2) || !/<div class="art-body[^"]*">/.test(antes)) ach('alto', `o anuncio do meio devia ficar dentro do texto, logo antes do subtitulo do meio (ha ${antesDele} subtitulo(s) antes dele, de ${subs})`, pagina);
+          else if (!/^<h2 class="art-sub"(?: id="parte-\d+")?>/.test(depois) || antesDele !== Math.ceil(subs / 2) || !/<div class="art-body[^"]*">/.test(antes)) ach('alto', `o anuncio do meio devia ficar dentro do texto, logo antes do subtitulo do meio (ha ${antesDele} subtitulo(s) antes dele, de ${subs})`, pagina);
         } else if (id === 'materia-antes-relacionadas') {
           if (cabiaNoMeio) ach('alto', 'materia com 2 subtitulos ou mais leva o anuncio no MEIO do texto, nao no fim', pagina);
-          if (!/^(?:<section class="related"(?! data-irmas)[^>]*>|<\/main>)/.test(depois)) ach('alto', 'o anuncio do fim devia ficar logo antes de "Veja tambem" (ou do fim do <main>, se nao ha relacionadas)', pagina);
+          // molde novo (22/12/2026): depois do </article> vem o anuncio, as relacionadas ("Mais opinioes", "Mais sobre este assunto", "Veja tambem") e, por ultimo, o convite do canal
+          if (!/<\/article>$/.test(antes) || !/^(?:<section class="related"[^>]*>|<div class="convite")/.test(depois)) ach('alto', 'o anuncio do fim devia ficar logo depois do </article>, antes das relacionadas e do convite do canal', pagina);
         } else ach('alto', `espaco de anuncio desconhecido na materia: ${id}`, pagina);
       }
     } else if (!esperado.length) { if (todos.length) ach('alto', `marcador de ADS numa pagina que nao pediu (${ids.join(', ')}): so entram nas paginas do inventario FIXOS de t-ads.mjs`, pagina); }
