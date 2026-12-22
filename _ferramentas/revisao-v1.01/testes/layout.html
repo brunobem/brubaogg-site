@@ -29,7 +29,11 @@ document.getElementById('rodar').onclick = async () => {
   let larguras = matriz.larguras; if (document.getElementById('so-celulares').checked) larguras = larguras.filter((w) => w <= 440);
   const telas = [...larguras.map((w) => [w, matriz.alturaPadrao]), ...matriz.deitados, ...matriz.baixas];
   const estado = document.getElementById('estado'); const t0 = performance.now(); let feitas = 0;
-  const r = await layoutTeste.rodar({ paginas: amostra.map((x) => x.pagina), telas, aoProgresso: (p) => { feitas++; estado.textContent = `${feitas}/${amostra.length} paginas (${p})`; } });
+  // os dois modos (22/12/2026): primeiro o escuro, que e o padrao, depois o claro; o achado do claro vem marcado
+  const r = await layoutTeste.rodar({ paginas: amostra.map((x) => x.pagina), telas, aoProgresso: (p) => { feitas++; estado.textContent = `escuro: ${feitas}/${amostra.length} paginas (${p})`; } });
+  feitas = 0;
+  const claro = await layoutTeste.rodar({ paginas: amostra.map((x) => x.pagina), telas, tema: 'claro', aoProgresso: (p) => { feitas++; estado.textContent = `claro: ${feitas}/${amostra.length} paginas (${p})`; } });
+  r.achados.push(...claro.achados.map((x) => ({ ...x, msg: `[modo claro] ${x.msg}` }))); r.total += claro.total;
   window.__resultado = layoutTeste.resumir(r.achados);
   estado.textContent = `${r.total} medicoes em ${((performance.now() - t0) / 1000).toFixed(0)}s: ${window.__resultado.filter((x) => x.sev === 'alto' || x.sev === 'critico').length} achado(s) alto(s)`;
   document.querySelector('#tabela tbody').innerHTML = window.__resultado.map((x) => `<tr><td class="${x.sev}">${x.sev}</td><td>${x.pagina}</td><td>${x.msg}</td><td>${x.telas.join(', ')}</td></tr>`).join('');

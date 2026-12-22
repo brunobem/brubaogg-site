@@ -112,7 +112,7 @@ export const COBERTURA = {
 // mostra a mais quando ha largura. `descricao` (opcional) = o texto de abertura da pagina da franquia e a descricao dela no Google. Para acrescentar uma franquia, um bloco aqui.
 // A home mostra a primeira no cartao grande e as demais nos pequenos.
 export const WIKI = {
-  seriesQtd: 5,                       // quantas historias (categoria "series") a Wiki mostra abaixo dos jogos: 1 cartao grande + (seriesQtd - 1) pequenos
+  seriesQtd: 4,                       // quantas historias (categoria "series") a Wiki mostra abaixo dos jogos: 1 cartao grande + (seriesQtd - 1) pequenos
   // Tipos de conteudo da Wiki (campo "tipo" em _conteudo/materias/wiki/<arquivo>/<arquivo>.json): o nome aparece no cartao e na pagina do jogo. Para um tipo novo (ex.: "arma"), uma linha aqui.
   tipos: { historia: 'História', personagem: 'Personagem', guia: 'Guia', curiosidade: 'Curiosidade' },
   jogos: [

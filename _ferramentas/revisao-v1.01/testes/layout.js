@@ -19,6 +19,21 @@ function medir(win, w, h) {
   const push = (sev, msg) => a.push({ sev, msg });
   const root = d.documentElement;
 
+  // 0) busca do cabecalho (modo claro, 22/12/2026): o texto de exemplo cabe inteiro no campo, de 360 px para cima (o botao de modo nao pode tirar largura da busca),
+  //    e o botao de modo do cabecalho, quando aparece, nao encosta na busca nem nas redes
+  const campo = d.querySelector('.topbar .search input');
+  if (campo && w >= 360 && visivel(campo, win)) {
+    const cs = win.getComputedStyle(campo), tela = d.createElement('canvas').getContext('2d');
+    tela.font = `${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`;
+    const texto = campo.getAttribute('placeholder') || '', largura = tela.measureText(texto).width, espaco = campo.clientWidth - parseFloat(cs.paddingLeft) - parseFloat(cs.paddingRight);
+    if (largura > espaco + 1) push('alto', `o texto de exemplo da busca do cabecalho ("${texto}") nao cabe no campo: ${Math.round(largura)} px de texto para ${Math.round(espaco)} px de espaco`);
+    const botao = d.querySelector('.topbar .tema-botao');
+    if (botao && visivel(botao, win)) {
+      const b = botao.getBoundingClientRect(), s = campo.getBoundingClientRect(), redes = d.querySelector('.topbar .social-bar')?.getBoundingClientRect();
+      const naLinha = b.top < s.bottom && b.bottom > s.top; // de 821 a 1024 px o botao fica abaixo da linha, na faixa de secoes: ali nao ha busca nem redes ao lado
+      if (naLinha && (b.left < s.right + 8 || (redes && redes.width && b.right > redes.left - 8))) push('alto', `o botao de modo do cabecalho esta a menos de 8 px da busca ou das redes (botao ${Math.round(b.left)} a ${Math.round(b.right)})`);
+    }
+  }
   // 1) rolagem horizontal da pagina
   if (root.scrollWidth > w + 1) {
     const culpados = [...d.querySelectorAll('body *')].filter((el) => {
@@ -93,7 +108,8 @@ function medir(win, w, h) {
   return a;
 }
 
-async function abrir(pagina, w, h) {
+// `tema`: 'claro' abre a pagina no modo claro (poe data-tema="claro" no <html>, como o botao de modo); sem ele, o escuro, que e o padrao do site.
+async function abrir(pagina, w, h, tema) {
   const f = document.createElement('iframe');
   f.style.cssText = `position:fixed;left:0;top:0;width:${w}px;height:${h}px;border:0;opacity:.01;z-index:-1;background:#fff`;
   await new Promise((ok, falha) => {
@@ -102,6 +118,8 @@ async function abrir(pagina, w, h) {
     f.src = '/' + pagina;
     document.body.appendChild(f);
   });
+  // o tema.js confere a escolha guardada no evento pageshow, que vem logo depois do load, e devolveria a pagina ao escuro: o claro entra depois dele
+  if (tema === 'claro') { await new Promise((r) => setTimeout(r, 60)); f.contentDocument.documentElement.setAttribute('data-tema', 'claro'); }
   try { await f.contentWindow.document.fonts?.ready; } catch {}
   await new Promise((r) => setTimeout(r, 300));
   // pagina de busca com pedido na URL: espera o resultado (o motor da busca carrega depois da pagina) e as imagens
@@ -113,8 +131,8 @@ async function abrir(pagina, w, h) {
   return f;
 }
 
-/** rodar({ paginas: ['index.html'], telas: [[375,800],[1280,800]] }) -> { achados, total } */
-async function rodar({ paginas, telas, aoProgresso }) {
+/** rodar({ paginas: ['index.html'], telas: [[375,800],[1280,800]], tema: 'claro' }) -> { achados, total }. Sem `tema`, mede o escuro; rode as duas vezes para cobrir os dois modos. */
+async function rodar({ paginas, telas, aoProgresso, tema }) {
   const achados = []; let total = 0;
   // o navegador guarda CSS, JS e paginas em cache: sem isto o teste pode medir a versao ANTIGA do site depois de uma mudanca
   await Promise.all(['/assets/css/style.css', '/assets/js/busca.js', ...paginas.map((p) => `/${p}`)].map((u) => fetch(u, { cache: 'reload' }).catch(() => {})));
@@ -122,7 +140,7 @@ async function rodar({ paginas, telas, aoProgresso }) {
     for (const [w, h] of telas) {
       total++;
       let f;
-      try { f = await abrir(pagina, w, h); for (const x of medir(f.contentWindow, w, h)) achados.push({ pagina, w, h, ...x }); }
+      try { f = await abrir(pagina, w, h, tema); for (const x of medir(f.contentWindow, w, h)) achados.push({ pagina, w, h, ...x }); }
       catch (e) { achados.push({ pagina, w, h, sev: 'alto', msg: `nao conseguiu medir: ${e.message}` }); }
       finally { f?.remove(); }
     }
@@ -235,13 +253,13 @@ function medirCss(win, w, h) {
   return a;
 }
 
-async function rodarCss({ paginas, telas, aoProgresso }) {
+async function rodarCss({ paginas, telas, aoProgresso, tema }) {
   const achados = []; let total = 0;
   await Promise.all(['/assets/css/style.css', '/assets/js/busca.js', ...paginas.map((p) => `/${p}`)].map((u) => fetch(u, { cache: 'reload' }).catch(() => {})));
   for (const pagina of paginas) {
     for (const [w, h] of telas) {
       total++; let f;
-      try { f = await abrir(pagina, w, h); for (const x of medirCss(f.contentWindow, w, h)) achados.push({ pagina, w, h, ...x }); }
+      try { f = await abrir(pagina, w, h, tema); for (const x of medirCss(f.contentWindow, w, h)) achados.push({ pagina, w, h, ...x }); }
       catch (e) { achados.push({ pagina, w, h, sev: 'alto', msg: `nao conseguiu medir: ${e.message}` }); }
       finally { f?.remove(); }
     }

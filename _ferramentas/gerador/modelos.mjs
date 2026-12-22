@@ -67,6 +67,14 @@ ${JSON.stringify(obj, null, 2)}
   // FICHA: a moeda amarela com volume onde fica o icone do titulo de uma secao ou de uma pagina (visual novo, 22/12/2026; style.css, secao 19). O texto vem colado nela.
   const ficha = (nome) => `<span class="sec-ficha">${icone(nome)}</span>`;
 
+  // BOTAO DE MODO (claro / escuro; 22/12/2026). O padrao e o escuro; so o botao troca (assets/js/tema.js) e a escolha fica no navegador da pessoa (chave "bgg-tema").
+  // Sao TRES botoes iguais por pagina, sempre em sincronia: no cabecalho (aparece de 1025 px em diante, no espaco livre ao lado das redes, sem tirar largura da busca),
+  // no alto do painel do Menu (celular e tablet) e no rodape. O desenho esta no style.css (secao 33); sol = leva ao claro, lua = leva ao escuro.
+  // Nasce no lugar, sem `hidden`: nada pula quando o script chega. Sem JavaScript, o <noscript> do saida.mjs esconde os tres.
+  const SOL = '<svg class="ico ico-bgg tema-sol" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="4.600"/><path fill="none" stroke="currentColor" stroke-width="2.400" stroke-linecap="round" d="M12 2.300v2.100M12 19.600v2.100M2.300 12h2.100M19.600 12h2.100M5.100 5.100l1.500 1.500M17.400 17.400l1.500 1.500M5.100 18.900l1.500-1.500M17.400 6.600l1.500-1.500"/></svg>';
+  const LUA = '<svg class="ico ico-bgg tema-lua" viewBox="0 0 24 24" aria-hidden="true" focusable="false"><path stroke="currentColor" stroke-width="1.800" stroke-linejoin="round" d="M20.200 14.200A8.170 8.170 0 0 1 9.800 3.800 8.900 8.900 0 1 0 20.200 14.200Z"/></svg>';
+  const botaoTema = () => `<button class="tema-botao" type="button" aria-label="Mudar para o modo claro" title="Mudar para o modo claro">${SOL}${LUA}<span class="tema-rotulo">Modo claro</span></button>`;
+
   const redesHtml = () =>
     `<div class="social-bar">${SOCIAIS.map((s) => `<a href="${s.url}" target="_blank" rel="noopener" aria-label="${s.nome}" title="${s.nome}" data-rede="${s.icone}">${icone(s.icone)}${s.etiqueta ? `<span class="social-tag" aria-hidden="true">${s.etiqueta}</span>` : ''}</a>`).join('')}</div>`;
 
@@ -104,6 +112,7 @@ ${JSON.stringify(obj, null, 2)}
     return `<header class="topbar">
       <a class="brand" href="/" aria-label="BRUBAOGG, página inicial"><img src="${base}assets/img/logo-96.png" alt="" width="44" height="44"> BRUBAOGG</a>
       ${formBusca(base)}
+      ${botaoTema()}
       ${redesHtml()}
     </header>
     <nav class="nav-site" aria-label="Seções do site">
@@ -117,6 +126,7 @@ ${lis(secoes, '        ')}
       <div class="menu-caixa">
         <div class="menu-topo">
           <a class="menu-marca" href="/" aria-label="BRUBAOGG, página inicial"><img src="${base}assets/img/logo-96.png" alt="" width="56" height="56"></a>
+          ${botaoTema()}
           <button class="menu-fechar" type="button" aria-label="Fechar menu" autofocus>${icone('x')}</button>
         </div>
         <ul class="menu-lista">
@@ -129,7 +139,8 @@ ${lis(extras, '          ')}
     </dialog>
     <script src="${base}assets/js/nav.js" defer></script>
     <script src="${base}assets/js/fileira.js" defer></script>
-    <script src="${base}assets/js/ajustes.js" defer></script>`;
+    <script src="${base}assets/js/ajustes.js" defer></script>
+    <script src="${base}assets/js/tema.js" defer></script>`;
   }
 
   // O rodape tem 3 colunas (marca, Navegar e Legal) em TODAS as paginas; a lista de Navegar e longa e corre em duas colunas. As paginas do MCP TikTok e do MCP YouTube (mcp-*.html, termos-*.html e privacidade-*.html)
@@ -146,6 +157,7 @@ ${lis(extras, '          ')}
         <div class="footer-col footer-brand">
           <p>Notícias, reviews, lançamentos e cortes de games.</p>
           ${redesHtml()}
+          ${botaoTema()}
         </div>
         <nav class="footer-col footer-navegar" aria-label="Navegar">
           <p class="footer-titulo">Navegar</p>

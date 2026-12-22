@@ -26,6 +26,12 @@
     if (marcado) marcado.removeAttribute('aria-current');
     if (agora) agora.setAttribute('aria-current', 'true');
     marcado = agora;
+    // (M15, teste do modo claro) quando o indice rola por dentro (lateral em janela baixa), a parte marcada vem para a vista. So mexe na rolagem do proprio indice.
+    if (agora && indice.scrollHeight > indice.clientHeight + 1) {
+      var caixa = indice.getBoundingClientRect(), item = agora.getBoundingClientRect();
+      if (item.top < caixa.top + 48) indice.scrollTop += item.top - caixa.top - 48; // 48 px: o titulo "Neste texto"
+      else if (item.bottom > caixa.bottom - 8) indice.scrollTop += item.bottom - caixa.bottom + 8;
+    }
   }
   if (partes.length) { window.addEventListener('scroll', marcarParte, { passive: true }); marcarParte(); }
 

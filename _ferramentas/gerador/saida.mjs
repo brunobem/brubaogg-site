@@ -119,6 +119,9 @@ function jsonLdDaPagina(ctx, r, html) {
 // anuncio de verdade (AdSense): o que esta ligado com os valores de config.mjs (anuncio.mjs explica os tres estados). Com ADS_CLIENTE vazio, nada.
 const ADS = situacaoDosAds({ ativos: ADS_ATIVOS, cliente: ADS_CLIENTE, bloco: ADS_BLOCO });
 
+// A linha do modo claro (passo 6a de montarPagina). So le; quem guarda e o assets/js/tema.js. Tambem troca a cor da barra do navegador do celular (theme-color, que vem antes no <head>).
+export const LINHA_DO_TEMA = `<!--site:tema--><script>try{if(localStorage.getItem("bgg-tema")==="claro"){document.documentElement.setAttribute("data-tema","claro");var m=document.querySelector('meta[name="theme-color"]');if(m)m.setAttribute("content","#eeede6")}}catch(e){}</script><!--/site:tema-->`;
+
 function montarPagina(ctx, r, original, problemas) {
   const { saidas, icone, headerHtml, footerHtml, social, jsonLd, dado, modelo } = ctx;
   const erro = (msg) => problemas.push(`${r}: ${msg}`);
@@ -179,6 +182,10 @@ function montarPagina(ctx, r, original, problemas) {
   // 6) recursos que o navegador deve buscar ANTES de precisar: a fonte dos titulos (sem isso o texto de abertura pinta com a fonte errada e "pula" quando
   //    ela chega) e as conexoes com o YouTube (miniaturas nos cartoes, player nas materias). Bloco gerenciado: refeito a cada geracao, em toda pagina.
   html = html.replace(/\n?<!--site:recursos-->[\s\S]*?<!--\/site:recursos-->\n?/, (bloco) => (bloco.startsWith('\n') ? '\n' : '')); // o bloco fica DEPOIS do style.css (ate a v1.03 ficava antes)
+  // 6a) MODO CLARO (22/12/2026): a linha que le a escolha guardada ANTES do CSS, para a pagina de quem escolheu o claro nao piscar no escuro. Entra aqui, e nao no molde
+  //     das paginas (modelos.mjs), porque as paginas da raiz (inicial, Sobre, Termos...) tem o topo escrito a mao e so passam por este ponto. Bloco gerenciado, como o de
+  //     baixo. E script escrito dentro da pagina: se o site ganhar regra de seguranca de conteudo (CSP), ela precisa liberar esta linha.
+  html = html.replace(/<!--site:tema-->[\s\S]*?<!--\/site:tema-->\n?/, '');
   html = html.replace(/<link rel="stylesheet" href="((?:[^"]*\/)?)assets\/css\/style\.css">/, (link, base) => {
     const linhas = [`<link rel="preload" href="${base}assets/fonts/lilita-one-latin.woff2" as="font" type="font/woff2" crossorigin>`, `<link rel="preload" href="${base}assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>`];
     if (!/<meta name="robots" content="noindex[,"]/.test(html)) linhas.unshift('<meta name="robots" content="max-image-preview:large">'); // o Google pode mostrar a imagem grande (Discover, resultados com miniatura)
@@ -191,8 +198,8 @@ function montarPagina(ctx, r, original, problemas) {
     if (ADS.anuncios) linhas.push(...scriptsDoAnuncio(ADS_CLIENTE, ADS_BLOCO, base));
     // VISUAL NOVO (22/12/2026): ate 820 px o cabecalho e uma linha (marca, busca e o
     // botao Menu), e o botao so abre com o nav.js: sem JavaScript, o <noscript> devolve a faixa de secoes que rola, para o menu nunca ficar sem caminho.
-    linhas.push('<noscript><style>@media (max-width: 820px) { .topbar { padding-right: 0; } .nav-site { position: static; margin: 0 0 12px; overflow: hidden; } .nav-site-links { display: flex; } .nav-menu, .nav-menu[hidden] { display: none; } }</style></noscript>');
-    return `${link}\n<!--site:recursos-->\n${linhas.join('\n')}\n<!--/site:recursos-->`;
+    linhas.push('<noscript><style>.tema-botao, .topbar .tema-botao { display: none; } @media (max-width: 820px) { .topbar { padding-right: 0; } .nav-site { position: static; margin: 0 0 12px; overflow: hidden; } .nav-site-links { display: flex; } .nav-menu, .nav-menu[hidden] { display: none; } }</style></noscript>');
+    return `${LINHA_DO_TEMA}\n${link}\n<!--site:recursos-->\n${linhas.join('\n')}\n<!--/site:recursos-->`;
   });
   // 7) espacos de ADS: ligados ou escondidos por ADS_ATIVOS (config.mjs), em toda pagina (os marcadores escritos a mao tambem). Escondido = atributo hidden; o codigo fica.
   //    Com a conta do AdSense preenchida e os anuncios ligados (ADS.anuncios), o marcador da lugar ao bloco de anuncio (anuncio.mjs); o caminho tem volta.
