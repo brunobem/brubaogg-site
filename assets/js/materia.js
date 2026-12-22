@@ -15,6 +15,20 @@
     if (larga.addEventListener) larga.addEventListener('change', acompanhar); else if (larga.addListener) larga.addListener(acompanhar);
   }
 
+  // 4. (P26) O indice marca a parte que esta sendo lida: o ultimo titulo que ja passou do alto da tela. So troca o atributo quando muda.
+  var links = [].slice.call(indice.querySelectorAll('a[href^="#"]'));
+  var partes = links.map(function (a) { return document.getElementById(a.getAttribute('href').slice(1)); });
+  var marcado = null;
+  function marcarParte() {
+    var agora = null;
+    for (var i = 0; i < partes.length; i++) { if (partes[i] && partes[i].getBoundingClientRect().top < 140) agora = links[i]; }
+    if (agora === marcado) return;
+    if (marcado) marcado.removeAttribute('aria-current');
+    if (agora) agora.setAttribute('aria-current', 'true');
+    marcado = agora;
+  }
+  if (partes.length) { window.addEventListener('scroll', marcarParte, { passive: true }); marcarParte(); }
+
   var volta = document.querySelector('.volta-indice');
   if (!volta) return;
   var fim = document.querySelector('.art-pe') || document.querySelector('.art-grade .links') || document.querySelector('.art-fim');

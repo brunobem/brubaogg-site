@@ -1,7 +1,8 @@
 // Paginas de player (cortes.html e lives.html): cada playlist de PLAYERS (config.mjs) com o player, o texto e a lista dos ultimos videos (assets/data/players.json).
 // Confere o que o gerador fez (marcadores, um bloco por playlist, a lista certa, os links) e o proprio players.json.
 import { achado, decodificar, existe, ler, limparHtml } from './lib.mjs';
-import { PLAYER_DIRETO, PLAYERS, VIDEOS_POR_PLAYER } from '../../gerador/config.mjs';
+import { CAPA_SOB_O_PLAYER, PLAYER_DIRETO, PLAYERS, VIDEOS_POR_PLAYER } from '../../gerador/config.mjs';
+const SO_PLAYER = PLAYER_DIRETO && !CAPA_SOB_O_PLAYER; // G4 (22/12/2026): so o player, sem a capa por baixo
 
 const T = 'player';
 const ID_DE_VIDEO = /^[\w-]{11}$/;
@@ -45,6 +46,11 @@ export default async function () {
       // PLAYER_DIRETO (config.mjs): ligado, o player da playlist vem direto no HTML e a fachada (link com miniatura e play) fica de fundo; desligado (visual novo, 22/12/2026),
       // so a fachada, e o player nasce no clique
       if ((art.match(/<iframe\b/g) ?? []).length !== (PLAYER_DIRETO ? 1 : 0)) a.push(achado('alto', T, PLAYER_DIRETO ? `"${p.titulo}" devia ter 1 iframe: o player da playlist vem direto no HTML (video do canal)` : `"${p.titulo}" nao devia ter iframe: com PLAYER_DIRETO desligado o player nasce no clique`, pagina));
+      if (SO_PLAYER) {
+        const pl = art.match(/<div class="video"><iframe src="https:\/\/www\.youtube-nocookie\.com\/embed\/videoseries\?list=([\w-]+)" title="([^"]*)" loading="lazy" allow="[^"]*" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen><\/iframe><\/div>/);
+        if (!pl || pl[1] !== p.playlist) a.push(achado('alto', T, `o player de "${p.titulo}" nao existe ou nao toca a playlist ${p.playlist} (so o iframe do YouTube dentro da caixa, sem a capa por baixo)`, pagina));
+        else if (texto(pl[2]) !== p.titulo) a.push(achado('medio', T, `titulo do player de "${p.titulo}" difere do de PLAYERS ("${texto(pl[2])}")`, pagina));
+      } else {
       const fachada = art.match(/<div class="video"><a class="fachada" href="https:\/\/www\.youtube\.com\/playlist\?list=([\w-]+)" target="_blank" rel="noopener" data-embed="https:\/\/www\.youtube-nocookie\.com\/embed\/videoseries\?list=([\w-]+)" data-titulo="([^"]*)" aria-label="Assistir: ([^"]*)"( tabindex="-1" aria-hidden="true")?>(<img src="([^"]*)"(?: srcset="[^"]*" sizes="[^"]*"(?: data-reserva)?)? alt="" loading="lazy" width="480" height="360">)?<span class="fachada-play">/);
       if (fachada && !!fachada[5] !== PLAYER_DIRETO) a.push(achado('alto', T, `a fachada de "${p.titulo}" ${PLAYER_DIRETO ? 'devia sair do teclado (o player esta por cima)' : 'e o proprio botao do video: nao pode estar fora do teclado nem do leitor de tela'}`, pagina));
       if (!fachada || fachada[1] !== p.playlist || fachada[2] !== p.playlist) a.push(achado('alto', T, `a fachada do player de "${p.titulo}" nao existe ou nao aponta (link e player) para a playlist ${p.playlist}`, pagina));
@@ -52,6 +58,7 @@ export default async function () {
         if (texto(fachada[3]) !== p.titulo || texto(fachada[4]) !== p.titulo) a.push(achado('medio', T, `titulo da fachada de "${p.titulo}" difere do de PLAYERS ("${texto(fachada[3])}")`, pagina));
         const primeiro = (dados?.[p.playlist] ?? [])[0];
         if (primeiro && fachada[7] !== `https://i.ytimg.com/vi/${primeiro.id}/hqdefault.jpg`) a.push(achado('medio', T, `a miniatura da fachada de "${p.titulo}" devia ser a do primeiro video da playlist (${primeiro.id})`, pagina));
+      }
       }
       if (!art.includes(`<a class="btn" href="https://www.youtube.com/playlist?list=${p.playlist}" target="_blank" rel="noopener" aria-label="Ver playlist completa no YouTube: `)) a.push(achado('alto', T, `o botao "Ver playlist completa" de "${p.titulo}" nao leva para a playlist`, pagina));
       // a lista dos ultimos videos
@@ -71,7 +78,7 @@ export default async function () {
         if (!/\d{2} de [a-zç]{3}\. de \d{4}|\d{1,2} de [a-zç]+\.? de \d{4}/i.test(m[4])) a.push(achado('medio', T, `data do video ${k + 1} de "${p.titulo}" com formato estranho: "${m[4]}"`, pagina));
       });
     });
-    if (!/<script src="assets\/js\/fachada\.js" defer><\/script>/.test(bruto)) a.push(achado('alto', T, 'pagina sem <script src="assets/js/fachada.js" defer>: o clique na fachada nao toca o video aqui mesmo (so abre o YouTube)', pagina));
+    if (!SO_PLAYER && !/<script src="assets\/js\/fachada\.js" defer><\/script>/.test(bruto)) a.push(achado('alto', T, 'pagina sem <script src="assets/js/fachada.js" defer>: o clique na fachada nao toca o video aqui mesmo (so abre o YouTube)', pagina));
     if (/<h3 class="pl-recentes">/.test(html) === false && Object.keys(dados ?? {}).length) a.push(achado('alto', T, 'nenhuma lista "Ultimos videos" na pagina', pagina));
   }
   a.push(achado('info', T, `${Object.keys(PLAYERS).length} paginas de player, ${blocos} playlists, ${itensTotal} videos listados (ate ${VIDEOS_POR_PLAYER} por playlist)`));

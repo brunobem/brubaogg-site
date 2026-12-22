@@ -49,20 +49,23 @@
   // o texto de uma materia para a busca, calculado uma vez: com espacos e sem espacos (o segundo e o que faz "gta6" achar "gta 6")
   function textoDoItem(it) {
     if (!it.$h) {
-      const h = chave([it.t, it.r, it.b].join(' '));
-      it.$h = { h: h, c: h.replace(/ /g, '') };
+      // M13: a plataforma do review tambem e texto da busca ("ps5" digitado traz o mesmo que o botao PS5)
+      const h = chave([it.t, it.r, it.b, it.f && it.f.pl ? it.f.pl.join(' ') : ''].join(' '));
+      it.$h = { h: ' ' + h };
     }
     return it.$h;
   }
   function filtrar(itens, e) {
     const q = textoValido(e.q) ? chave(e.q) : '';
     const palavras = q ? q.split(' ') : [];
-    const junto = q.replace(/ /g, '');
+    // M12: a palavra digitada tem de ser o COMECO de uma palavra do texto ("ia" nao acha mais "noticia", "od" nao acha "episodio").
+    // O texto digitado junto tambem vale, sempre a partir do comeco de uma palavra e podendo pular espacos: "gta6" acha "gta 6", "eldenring" acha "elden ring".
+    const junto = q ? new RegExp(' ' + q.replace(/ /g, '').split('').map((c) => c.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')).join(' ?')) : null;
     const grupos = Object.keys(e.f).filter((g) => e.f[g] && e.f[g].length);
     return itens.filter((it) => {
       if (palavras.length) {
         const x = textoDoItem(it);
-        if (x.c.indexOf(junto) < 0 && !palavras.every((w) => x.h.indexOf(w) >= 0)) return false;
+        if (!palavras.every((w) => x.h.indexOf(' ' + w) >= 0) && !junto.test(x.h)) return false;
       }
       return grupos.every((g) => {
         const vs = (it.f && it.f[g]) || [];

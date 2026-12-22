@@ -256,7 +256,7 @@ export function comDataDeModificacao(html, dia) {
 // a assinatura foi tirada (`v`; sem `v` = 1): numa pagina de MATERIA, se a versao do registro e outra, a assinatura e renovada e a DATA FICA. Ao trocar o desenho da materia
 // de novo, some 1 aqui. As outras paginas (inicial, listas, tags, Wiki) ganham a data do dia, como em toda mudanca: elas mudam mesmo a cada materia nova.
 // Limite conhecido: materia cujo texto mude na MESMA geracao em que o molde muda mantem a data antiga (o campo "atualizado" do JSON continua valendo).
-const MOLDE = 2;
+const MOLDE = 3; // 3 = 22/12/2026, consertos do teste no ar: fontes na lateral da noticia (G1) e so o player, sem a capa por baixo (G4)
 function atualizarLastmod(ctx, finais) {
   const { site } = ctx;
   const arq = path.join(site, '_conteudo', 'lastmod.json');

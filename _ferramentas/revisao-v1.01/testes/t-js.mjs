@@ -5,6 +5,8 @@ import zlib from 'node:zlib';
 import { achado, arquivoDe, arquivosPublicados, assuntosDoSite, existe, ler, limparHtml, tags } from './lib.mjs';
 import { documentoVazio, montarPagina, rodarScript } from './dom-falso.mjs';
 import { WIKI, categorias } from '../../gerador/config.mjs';
+// um atalho pode terminar numa ancora (#gta-6: a lista da tag dentro da Wiki de GTA): a pagina tem de existir e ter esse id
+const existeComAncora = (u) => { const [pag, anc] = String(u).split('#'); return existe(pag) && (!anc || new RegExp(`id="${anc}"`).test(ler(arquivoDe(pag)))); };
 
 const T = 'js';
 const lerJson = (rel) => JSON.parse(ler(rel));
@@ -86,7 +88,7 @@ export default async function () {
   if (!/<noscript>/.test(busca)) a.push(achado('baixo', T, 'busca.html sem aviso <noscript>', 'busca.html'));
 
   const atalhos = lerJson('assets/data/atalhos.json');
-  for (const e of atalhos) if (!e.t || !existe(e.u)) a.push(achado('alto', T, `atalho para pagina que nao existe: ${e.t} -> ${e.u}`, 'assets/data/atalhos.json'));
+  for (const e of atalhos) if (!e.t || !existeComAncora(e.u)) a.push(achado('alto', T, `atalho para pagina que nao existe: ${e.t} -> ${e.u}`, 'assets/data/atalhos.json'));
   if (gz('assets/data/atalhos.json') / 1024 > 80) a.push(achado('baixo', T, `atalhos.json com ${(gz('assets/data/atalhos.json') / 1024).toFixed(0)} KB comprimidos (baixa na primeira busca)`));
 
   // ---------- 3b) "Ver mais" das listas: pagina 1 + blocos de 90 = a lista inteira, sem repetir nem pular ----------
@@ -268,7 +270,7 @@ export default async function () {
             const nSub = itens.filter((it) => (it.f?.[g] ?? []).includes(it0.v) && (it.f?.sub ?? []).includes(s.v)).length;
             if (nSub !== s.n) a.push(achado('alto', T, 'jogo ' + it0.v + '/' + s.v + ' diz ' + s.n + ' mas os dados tem ' + nSub, rel));
             if (s.vazio !== (s.n === 0)) a.push(achado('medio', T, 'jogo ' + it0.v + '/' + s.v + ': a marca de vazio (' + s.vazio + ') nao bate com a contagem (' + s.n + ')', rel));
-            if (s.href && !existe(s.href)) a.push(achado('alto', T, 'jogo ' + it0.v + '/' + s.v + ' aponta para pagina que nao existe: ' + s.href, rel));
+            if (s.href && !existeComAncora(s.href)) a.push(achado('alto', T, 'jogo ' + it0.v + '/' + s.v + ' aponta para pagina que nao existe: ' + s.href, rel));
           }
         }
       });

@@ -48,6 +48,7 @@
   // comeco (3 letras ou mais) e o que sobra de cada uma e um fim comum do portugues ("jog|ando" e "jog|o", "anunci|ando" e "anunci|ou").
   // "bananada" nao vale "bananza": "za" nao e fim de palavra.
   const CONFERE = 10;
+  const NO_TITULO = 24;
   const FIM_DE_PALAVRA = /^[aeiou]{0,2}(?:s|r|m|u|i|l|ndo|d[ao]s?|v[ae][ms]?|ri[ao]m?|mos|r[ae]m|ss[ae]m?|ment[eo]s?|dor(?:[ae]s?)?|vel|veis|c[ao]o|coes|nt[ae]s?|dades?|is|ns|[rl]es)?$/;
   function mesmaPalavra(w, x) {
     if (x.indexOf(w) === 0) return true;
@@ -64,6 +65,29 @@
   }
   function casaDeVerdade(q, textoDaPagina) {
     return !palavrasQueFaltam(chave(q).split(' ').filter(Boolean), textoDaPagina).length;
+  }
+  // G6 (22/12/2026): o titulo "tem tudo o que foi digitado" quando cada palavra digitada e o comeco de uma palavra do titulo; NUMERO tem de ser igual
+  // ("resident evil 4" casa "Resident Evil 4 Remake", nao "Resident Evil Requiem" nem "Resident Evil 2"). Essas materias vao para a frente da lista.
+  function tituloTemTudo(q, titulo) {
+    const nomes = chave(titulo).split(' ');
+    return variantes(q).some((v) => { const toks = v.split(' ').filter(Boolean); return toks.length > 0 && toks.every((t) => nomes.some((w) => (/^\d+$/.test(t) ? w === t : w.indexOf(t) === 0))); });
+  }
+  // M10: nome mais parecido com o que foi digitado (erro de digitacao): distancia de edicao entre os textos sem espaco; so vale se for pequena
+  function distancia(a, b) {
+    if (Math.abs(a.length - b.length) > 3) return 99;
+    let ant = []; for (let j = 0; j <= b.length; j++) ant[j] = j;
+    for (let i = 1; i <= a.length; i++) {
+      const atual = [i];
+      for (let j = 1; j <= b.length; j++) atual[j] = Math.min(ant[j] + 1, atual[j - 1] + 1, ant[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      ant = atual;
+    }
+    return ant[b.length];
+  }
+  function parecidos(nomes, q, max) {
+    const alvo = chave(q).replace(/ /g, '');
+    if (alvo.length < 4) return [];
+    const limite = alvo.length <= 6 ? 1 : alvo.length <= 12 ? 2 : 3, vistos = {};
+    return nomes.map((t) => ({ t: t, d: distancia(alvo, chave(t).replace(/ /g, '')) })).filter((x) => x.d <= limite && !vistos[chave(x.t)] && (vistos[chave(x.t)] = true)).sort((a, b) => a.d - b.d).slice(0, max || 3).map((x) => x.t);
   }
   // estado da pagina de resultados <-> URL
   function estadoDaUrl(search) {
@@ -89,17 +113,18 @@
   function atalhosPara(lista, q) {
     const vs = variantes(q), exato = chave(q);
     return lista.filter((a) => vs.some((v) => casaAtalho(a, v)))
-      .sort((a, b) => (chave(b.t) === exato) - (chave(a.t) === exato) || chave(a.t).split(' ').length - chave(b.t).split(' ').length);
+      // P2: nome igual ao digitado primeiro; depois a Wiki do jogo (a pagina que junta tudo); depois o nome mais curto
+      .sort((a, b) => (chave(b.t) === exato) - (chave(a.t) === exato) || (b.c === 'Wiki') - (a.c === 'Wiki') || chave(a.t).split(' ').length - chave(b.t).split(' ').length);
   }
   function fmtData(iso) {
     const d = new Date(iso);
     return isNaN(d) ? '' : d.toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', year: 'numeric', timeZone: 'America/Sao_Paulo' });
   }
   // so caminhos do proprio site (letras, numeros, - _ . /, sem comecar por barra) e imagens https
-  const caminhoSeguro = (u) => typeof u === 'string' && /^[\w-][\w\-./]*$/.test(u) && u.indexOf('..') < 0; // nunca comeca com / (// e outro site)
+  const caminhoSeguro = (u) => typeof u === 'string' && /^[\w-][\w\-./]*(?:#[\w-]+)?$/.test(u) && u.indexOf('..') < 0; // pode terminar numa ancora (#gta-6: a lista da tag dentro da Wiki) // nunca comeca com / (// e outro site)
   const imagemSegura = (u) => typeof u === 'string' && (/^https:\/\/[\w.\-]+\/[\w\-./]+$/.test(u) || /^\/assets\/img\/(?:m\/[a-z0-9_-]+\/)?[\w\-.]+$/.test(u)); // https ou uma imagem do proprio site (capa da Wiki, imagem propria de uma materia em /assets/img/m/<id>/); nunca //outro-site
 
-  const api = { PASSO: PASSO, norm: norm, chave: chave, variantes: variantes, consultaValida: consultaValida, combinar: combinar, estadoDaUrl: estadoDaUrl, urlDoEstado: urlDoEstado, atalhosPara: atalhosPara, casaAtalho: casaAtalho, casaDeVerdade: casaDeVerdade, mesmaPalavra: mesmaPalavra, palavrasQueFaltam: palavrasQueFaltam, fmtData: fmtData, caminhoSeguro: caminhoSeguro, imagemSegura: imagemSegura };
+  const api = { PASSO: PASSO, norm: norm, chave: chave, variantes: variantes, consultaValida: consultaValida, combinar: combinar, estadoDaUrl: estadoDaUrl, urlDoEstado: urlDoEstado, atalhosPara: atalhosPara, casaAtalho: casaAtalho, casaDeVerdade: casaDeVerdade, tituloTemTudo: tituloTemTudo, parecidos: parecidos, mesmaPalavra: mesmaPalavra, palavrasQueFaltam: palavrasQueFaltam, fmtData: fmtData, caminhoSeguro: caminhoSeguro, imagemSegura: imagemSegura };
   // o navegador de verdade importa modulos assim; os testes trocam esta funcao por uma de mentira
   api.importar = (url) => import(url);
   window.BrubaoBusca = api;
@@ -146,7 +171,13 @@
         const meta = d.meta || {};
         return existeMesmo(q, r[0].results).then((existe) => {
           if (!existe) return { lista: [], totais: {} }; // a palavra nao existe: o Pagefind so casou um pedaco dela
-          return { lista: chave(meta.title) === chave(q) ? [melhor].concat(lista.filter((x) => x.id !== melhor.id)) : lista, totais: totais };
+          // G6: entre os NO_TITULO mais relevantes, quem tem no titulo tudo o que foi digitado vai para a frente (na ordem em que ja estava: o mais novo primeiro)
+          return Promise.all(r[0].results.slice(0, NO_TITULO).map((x) => x.data().then((dx) => (tituloTemTudo(q, (dx.meta || {}).title) ? x.id : null), () => null))).then((ids) => {
+            const noTitulo = {};
+            ids.forEach((id) => { if (id) noTitulo[id] = true; });
+            const ordenada = lista.filter((x) => noTitulo[x.id]).concat(lista.filter((x) => !noTitulo[x.id]));
+            return { lista: chave(meta.title) === chave(q) ? [melhor].concat(ordenada.filter((x) => x.id !== melhor.id)) : ordenada, totais: totais };
+          });
         });
       });
     });
@@ -270,9 +301,11 @@
   function sugerir(valor) {
     const minha = ++sug.seq;
     sug.itens = []; sug.q = valor;
-    if (!consultaValida(valor)) { box.textContent = ''; abrir(false); anunciar(''); sug.pronta = Promise.resolve(); return sug.pronta; }
+    if (!consultaValida(valor)) { box.classList.remove('carregando'); box.textContent = ''; abrir(false); anunciar(''); sug.pronta = Promise.resolve(); return sug.pronta; }
+    box.classList.add('carregando'); // P4: as sugestoes da busca anterior ficam apagadas ate as novas chegarem
     sug.pronta = Promise.all([carregarAtalhos().catch(() => []), pesquisar(valor, '')]).then((r) => {
       if (minha !== sug.seq) return;
+      box.classList.remove('carregando');
       const atalhos = atalhosPara(r[0], valor).slice(0, MAX_ATALHOS).map((a) => ({ t: a.t, u: a.u, c: a.c, i: '', dt: '' }));
       return Promise.all(r[1].lista.slice(0, Math.max(2, MAX_SUGESTOES - atalhos.length)).map((x) => x.data())).then((dados) => {
         if (minha !== sug.seq) return;
@@ -289,6 +322,7 @@
       });
     }).catch(() => {
       if (minha !== sug.seq) return;
+      box.classList.remove('carregando');
       mensagemNaCaixa('Não foi possível carregar a busca agora.', true);
       anunciar('Não foi possível carregar a busca');
     });
@@ -323,7 +357,7 @@
   input.addEventListener('keydown', (ev) => {
     const n = box.querySelectorAll('[role="option"]').length;
     if (ev.key === 'ArrowDown' && n && !box.hidden) { ev.preventDefault(); sug.ativo = (sug.ativo + 1) % n; marcar(); }
-    else if (ev.key === 'ArrowUp' && n && !box.hidden) { ev.preventDefault(); sug.ativo = (sug.ativo - 1 + n) % n; marcar(); }
+    else if (ev.key === 'ArrowUp' && n && !box.hidden) { ev.preventDefault(); sug.ativo = sug.ativo < 0 ? n - 1 : (sug.ativo - 1 + n) % n; marcar(); } // P24: sem nada marcado, a seta para cima comeca pelo ultimo
     else if (ev.key === 'ArrowDown' && box.hidden && !naPaginaDeBusca && consultaValida(input.value)) { ev.preventDefault(); sugerir(input.value); }
     else if (ev.key === 'Escape' && !box.hidden) { ev.preventDefault(); abrir(false); }
   });
@@ -331,6 +365,52 @@
   form.addEventListener('focusout', (ev) => { if (ev.relatedTarget && !form.contains(ev.relatedTarget)) abrir(false); });
   document.addEventListener('click', (ev) => { if (!form.contains(ev.target)) abrir(false); });
   box.tabIndex = -1; // clicar na barra de rolagem da lista nao tira o foco do formulario
+
+  /* ---------------- G5: "voltar" devolve a pessoa ao lugar da lista ---------------- */
+  // As listas crescem por JavaScript ("Ver mais", resultados da busca). Ao voltar de uma materia, o navegador recarrega a pagina com a lista curta, tenta
+  // devolver a rolagem antes de a lista crescer e a pessoa cai no topo. Aqui a altura e guardada ao sair e devolvida quando a lista termina de montar.
+  // So age quando a pessoa chegou pelo voltar/avancar e ainda nao rolou a pagina por conta propria.
+  const chaveDaRolagem = 'rolagem:' + window.location.pathname;
+  let voltou = false;
+  try { const nav = performance.getEntriesByType('navigation')[0]; voltou = !!nav && nav.type === 'back_forward'; } catch (e) { /* navegador antigo: sem devolucao */ }
+  // guarda a altura e, mais firme que ela, o primeiro cartao que estava na tela e a que distancia do alto (a lista pode remontar com uma fileira diferente)
+  window.addEventListener('pagehide', () => {
+    try {
+      const g = { u: window.location.search, y: Math.round(window.scrollY) };
+      const cartoes = document.querySelectorAll('[data-lista] .news-card, #busca-lista .news-card');
+      for (let i = 0; i < cartoes.length; i++) {
+        const r = cartoes[i].getBoundingClientRect();
+        if (r.height && r.bottom > 0) { g.h = cartoes[i].getAttribute('href'); g.t = Math.round(r.top); break; }
+      }
+      sessionStorage.setItem(chaveDaRolagem, JSON.stringify(g));
+    } catch (e) { /* armazenamento bloqueado */ }
+  });
+  let mexeu = false;
+  ['wheel', 'touchstart', 'keydown', 'mousedown'].forEach((t) => window.addEventListener(t, () => { mexeu = true; }, { passive: true, once: true }));
+  function devolverRolagem() {
+    if (!voltou || mexeu) return;
+    voltou = false; // uma vez so
+    let g = null;
+    try { g = JSON.parse(sessionStorage.getItem(chaveDaRolagem) || 'null'); } catch (e) { g = null; }
+    if (!g || g.u !== window.location.search || !(g.y > 0)) return;
+    const ir = () => {
+      if (mexeu) return;
+      let y = g.y;
+      if (typeof g.h === 'string') {
+        const cartoes = document.querySelectorAll('[data-lista] .news-card, #busca-lista .news-card');
+        for (let i = 0; i < cartoes.length; i++) {
+          if (cartoes[i].getAttribute('href') !== g.h) continue;
+          const r = cartoes[i].getBoundingClientRect();
+          if (r.height) y = Math.round(window.scrollY + r.top - g.t);
+          break;
+        }
+      }
+      window.scrollTo({ top: y, left: 0, behavior: 'instant' });
+    };
+    ir();
+    setTimeout(ir, 80); // de novo depois de a ultima fileira ser acertada (fileira.js)
+    setTimeout(ir, 400);
+  }
 
   /* ---------------- busca.html: resultados e "mais recentes" ---------------- */
   const lista = document.getElementById('busca-lista');
@@ -344,6 +424,7 @@
     const maisBtn = document.getElementById('busca-mais');
     const raiz = document.documentElement;
     let sequencia = 0, desenhados = 0, meses = null, proximoMes = 0, carregadas = [], ultima = null, resultados = [], totais = {};
+    let assentou = Date.now(), doHistorico = false; // P3: desde quando a busca da URL esta na tela; e se o desenho de agora veio do voltar/avancar
     let categorias = (filtros.getAttribute('data-categorias') || '').split('|').filter(Boolean); // vem pronto no HTML: os botoes nao "pulam" na tela
     if (estadoBusca.cat && categorias.indexOf(estadoBusca.cat) < 0) estadoBusca.cat = ''; // categoria inventada na URL
 
@@ -361,6 +442,7 @@
       maisBtn.hidden = true;
     }
 
+    let focoNoFiltro = null;
     // chips de categoria (Todas + as que existem)
     function desenharFiltros(contagens) {
       filtros.textContent = '';
@@ -371,8 +453,10 @@
         if (contagens && c && !n && c !== estadoBusca.cat) return; // categoria sem resultado nao aparece
         const b = el('button', { type: 'button', className: 'busca-chip', textContent: (c || 'Todas') + (n !== null ? ' (' + n + ')' : '') });
         b.setAttribute('aria-pressed', String(estadoBusca.cat === c));
-        b.addEventListener('click', () => { estadoBusca.cat = c; estadoBusca.n = PASSO; desenhar(false); });
+        b.addEventListener('click', () => { estadoBusca.cat = c; estadoBusca.n = PASSO; focoNoFiltro = c; desenhar(false); });
         filtros.appendChild(b);
+        // M18: os botoes sao refeitos a cada busca; o foco volta para o filtro que a pessoa escolheu
+        if (focoNoFiltro === c && contagens !== undefined && estadoBusca.cat === c) { focoNoFiltro = null; b.focus({ preventScroll: true }); }
       });
       filtros.hidden = false;
     }
@@ -392,6 +476,7 @@
       const minha = ++sequencia;
       estadoBusca.q = estadoBusca.q.slice(0, MAX_Q);
       const busca = consultaValida(estadoBusca.q);
+      let primeiroNovo = manter ? lista.querySelector('.news-card[data-sobra]') : null;
       const adicionar = (itens) => {
         if (!manter) { lista.textContent = ''; desenhados = 0; }
         const antes = lista.children.length;
@@ -403,8 +488,19 @@
       const fim = (antes, total, mais) => {
         maisBtn.hidden = !mais;
         if (!mais) estadoBusca.n = Math.max(PASSO, Math.ceil(total / PASSO) * PASSO); // nao deixa "n=90" na URL de uma lista de 37
-        history.replaceState(null, '', window.location.pathname + urlDoEstado(estadoBusca));
-        if (manter && lista.children[antes]) { const link = lista.children[antes]; link.focus(); }
+        // P3: busca nova depois de a anterior ter ficado na tela (2 s ou mais): entra no historico, e o "voltar" devolve a busca anterior. Enquanto a pessoa
+        // digita, a URL so e trocada (senao cada letra viraria um passo do voltar). O nome da aba acompanha a busca.
+        const qNaUrl = estadoDaUrl(window.location.search).q.trim(), qAgora = estadoBusca.q.trim();
+        const destino = window.location.pathname + urlDoEstado(estadoBusca);
+        if (!doHistorico && qNaUrl !== qAgora && consultaValida(qNaUrl) && Date.now() - assentou >= 2000) history.pushState(null, '', destino);
+        else if (!doHistorico) history.replaceState(null, '', destino);
+        if (qNaUrl !== qAgora) assentou = Date.now();
+        doHistorico = false;
+        document.title = (qAgora ? 'Busca: ' + qAgora : 'Busca') + ' | BRUBAOGG';
+        // P21: o foco vai para o primeiro cartao que APARECEU (pode ser um que estava guardado da fileira anterior), nao para o primeiro acrescentado
+        if (manter) { const alvo = primeiroNovo && primeiroNovo.isConnected && !primeiroNovo.hasAttribute('data-sobra') ? primeiroNovo : lista.children[antes]; if (alvo) alvo.focus(); }
+        primeiroNovo = null;
+        devolverRolagem();
         return total;
       };
       if (!busca) {
@@ -432,14 +528,20 @@
         return Promise.all(fatia.map((x) => x.data())).then((dados) => {
           if (minha !== sequencia) return;
           desenharFiltros(totais);
-          if (!Object.keys(totais).length) filtros.hidden = true; // nada encontrado: sem botoes de filtro ("Todas (0)" nao ajuda)
+          if (!Object.keys(totais).length || (!resultados.length && !estadoBusca.cat)) filtros.hidden = true; // nada encontrado: sem botoes de filtro ("Todas (0)" nao ajuda; P5)
           const tags = atalhosPara(p[1], estadoBusca.q).filter((a) => a.c === 'Tag').slice(0, 5);
           atalhosEl.textContent = '';
           if (tags.length) {
             atalhosEl.appendChild(document.createTextNode('Ir para a tag: '));
             tags.forEach((a) => { if (caminhoSeguro(a.u)) atalhosEl.appendChild(el('a', { href: base + a.u, className: 'busca-atalho', textContent: a.t })); });
           }
-          atalhosEl.hidden = !tags.length;
+          // M10: nada encontrado e nenhum atalho: se o que foi digitado parece o nome de uma tag ou pagina (erro de digitacao), oferece a busca certa
+          const quis = !resultados.length && !tags.length && !estadoBusca.cat ? parecidos(p[1].map((a) => a.t.replace(/ \(Wiki\)$/, '')), estadoBusca.q, 3) : [];
+          if (quis.length) {
+            atalhosEl.appendChild(document.createTextNode('Você quis dizer: '));
+            quis.forEach((t) => atalhosEl.appendChild(el('a', { href: paginaDeResultados(t), className: 'busca-atalho', textContent: t })));
+          }
+          atalhosEl.hidden = !tags.length && !quis.length;
           const antes = adicionar(dados.map(itemDoPagefind));
           const total = resultados.length;
           if (!total) dizer('Nenhum resultado ' + (estadoBusca.cat ? 'em ' + estadoBusca.cat + ' ' : '') + 'para "' + estadoBusca.q.trim() + '". ' + (estadoBusca.cat ? 'Escolha outra categoria ou tente outra palavra.' : 'Tente outra palavra.'));
@@ -450,6 +552,8 @@
     };
 
     maisBtn.addEventListener('click', () => { estadoBusca.n += PASSO; desenhar(true); });
+    // P3: voltar/avancar entre buscas feitas nesta pagina
+    window.addEventListener('popstate', () => { const e = estadoDaUrl(window.location.search); estadoBusca.q = e.q; estadoBusca.cat = categorias.indexOf(e.cat) >= 0 ? e.cat : ''; estadoBusca.n = e.n; input.value = e.q; doHistorico = true; desenhar(false); });
     input.value = estadoBusca.q;
     document.title = (estadoBusca.q.trim() ? 'Busca: ' + estadoBusca.q.trim() : 'Busca') + ' | BRUBAOGG';
     const pedido = estadoBusca.q.trim() || estadoBusca.cat || estadoBusca.n > PASSO;
@@ -457,6 +561,7 @@
     else {
       // pagina 1 ja veio no HTML: so liga o botao (o total vem do atributo, sem baixar nada)
       desenhados = lista.children.length;
+      raiz.classList.remove('com-busca'); // P1: "/busca?q=" (campo vazio) e a pagina 1 de sempre: a lista que veio no HTML aparece
       maisBtn.hidden = !(Number(maisBtn.getAttribute('data-total')) > desenhados);
       desenharFiltros(null);
     }
@@ -484,17 +589,22 @@
         return ate(qtd);
       });
     }
-    const atualizar = (antes) => {
+    const atualizar = (antes, guardado) => {
       botao.hidden = mostrados >= total;
-      history.replaceState(null, '', window.location.pathname + urlDoEstado({ q: '', cat: '', n: PASSO + mostrados }));
-      anunciar('Mostrando ' + (PASSO + mostrados) + ' de ' + (PASSO + total) + ' matérias.');
-      if (antes !== undefined && grade.children[antes]) grade.children[antes].focus();
+      history.replaceState(null, '', window.location.pathname + urlDoEstado({ q: '', cat: '', n: PASSO + mostrados }) + window.location.hash);
+      // P21: conta so os cartoes que estao mesmo na tela (os da ultima fileira incompleta ficam guardados ate o proximo "Ver mais": fileira.js) e leva o
+      // foco ao primeiro que apareceu, que pode ser um dos guardados da vez anterior
+      const naTela = grade.querySelectorAll('.news-card:not([data-sobra])').length || PASSO + mostrados;
+      anunciar('Mostrando ' + naTela + ' de ' + (PASSO + total) + ' matérias.');
+      const alvo = guardado && guardado.isConnected && !guardado.hasAttribute('data-sobra') ? guardado : antes !== undefined ? grade.children[antes] : null;
+      if (alvo) alvo.focus();
+      if (antes === undefined) devolverRolagem(); // G5: chegou pelo "voltar" com ?n=: a lista voltou ao tamanho de antes; agora a altura
     };
     botao.hidden = false;
     botao.addEventListener('click', () => {
-      const antes = grade.children.length;
+      const antes = grade.children.length, guardado = grade.querySelector('.news-card[data-sobra]');
       botao.disabled = true;
-      ate(mostrados + PASSO).then(() => atualizar(antes)).catch(() => anunciar('Não foi possível carregar mais agora. Toque em "Ver mais" para tentar de novo.')).then(() => { botao.disabled = false; });
+      ate(mostrados + PASSO).then(() => new Promise((ok) => setTimeout(ok, 0))).then(() => atualizar(antes, guardado)).catch(() => anunciar('Não foi possível carregar mais agora. Toque em "Ver mais" para tentar de novo.')).then(() => { botao.disabled = false; });
     });
     const pedido = estadoDaUrl(window.location.search).n; // voltou para a pagina (?n=90): mostra de novo ate onde a pessoa estava
     if (pedido > PASSO) ate(pedido - PASSO).then(() => atualizar()).catch(() => {});

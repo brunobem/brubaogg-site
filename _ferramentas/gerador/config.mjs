@@ -160,6 +160,10 @@ export const ENDERECOS_QUE_MUDARAM = [
 // Os dados estruturados (VideoObject, com embedUrl) saem iguais nos dois modos. Para voltar ao player direto, troque para true e rode npm run gerar: nada mais muda.
 // 22/12/2026, o Bruno, ao ver a previa do visual novo: volta o player direto (a indexacao do video pesa mais que o ganho de velocidade).
 export const PLAYER_DIRETO = true;
+// Com o player direto, a capa (miniatura com o botao amarelo) vem por baixo do player? true (o Bruno, 22/12/2026): fica como estava no ar, porque a capa propria do
+// video (thumb.jpg da pasta da materia) so entra na lista de imagens do sitemap se estiver na pagina (215 materias). O preco: a capa aparece e some sozinha quando o
+// player carrega. false deixa SO o player na pagina (testado em 22/12 e desfeito): as 215 capas saem do sitemap.
+export const CAPA_SOB_O_PLAYER = true;
 
 // ---- Mini-busca de cada secao (Noticias, Reviews, Lancamentos e Wiki): um campo de busca acima da lista (assets/js/secao.js) ----
 // Cortes e Lives nao tem. Reviews e Wiki tem tambem um MENU LATERAL, com os cartoes ao lado: `menu.filtro` diz o que vira item do menu (pl = plataforma principal do

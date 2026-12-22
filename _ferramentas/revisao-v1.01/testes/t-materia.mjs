@@ -3,7 +3,9 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { achado, arquivoDe, urlPublica, arquivosPublicados, assuntosDoSite, conteudosDaWiki, decodificar, existe, ler, limparHtml, materias, paginasHtml, raiz, DOMINIO } from './lib.mjs';
-import { AUTOR, AUTOR_FOTO, PALAVRAS_POR_MINUTO, PLAYER_DIRETO, RECOMENDACOES, categorias } from '../../gerador/config.mjs';
+import { AUTOR, AUTOR_FOTO, CAPA_SOB_O_PLAYER, PALAVRAS_POR_MINUTO, PLAYER_DIRETO, RECOMENDACOES, categorias } from '../../gerador/config.mjs';
+// G4 (22/12/2026): com o player direto e CAPA_SOB_O_PLAYER desligado, o video do canal vem SO como player (iframe), sem a capa (fachada) por baixo
+const SO_PLAYER = PLAYER_DIRETO && !CAPA_SOB_O_PLAYER;
 import { esperar, montarPagina, rodarScript } from './dom-falso.mjs';
 
 const T = 'materia';
@@ -70,6 +72,22 @@ export default async function () {
     const nShorts = jsonDaPagina.get(rel)?.shorts?.length ?? 0, temPrincipal = fachadas.length > nShorts;
     // PLAYER_DIRETO (config.mjs). Ligado (regra de 18/11/2026): todo video DO CANAL traz tambem o iframe no HTML e a fachada fica de fundo, fora do teclado.
     // Desligado (visual novo, 22/12/2026): nenhum iframe no HTML; a fachada (capa e botao) e o proprio controle e o player nasce no clique (fachada.js).
+    if (SO_PLAYER) {
+      // so o player: a moldura traz o iframe do YouTube e mais nada. Fachada (capa e clique) so existe para video de FORA do canal citado no texto.
+      const temCaixa = /<div class="art-video(?: is-short)?" id="video">/.test(h);
+      const pr = h.match(/<div class="art-video(?: is-short)?" id="video"><iframe src="https:\/\/www\.youtube-nocookie\.com\/embed\/([\w-]{11})" title="([^"]*)" loading="lazy" allow="[^"]*" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen><\/iframe><\/div>/);
+      const nQuadros = (h.match(/<iframe\b/g) ?? []).length, esperados = (temCaixa ? 1 : 0) + nShorts;
+      if (nQuadros !== esperados) a.push(achado('alto', T, `${nQuadros} iframe(s) no HTML (deve ter ${esperados}: o do video principal e um por Short anexado)`, rel));
+      if (/<div class="art-video[^"]*"(?: id="video")?><a class="fachada"/.test(h)) a.push(achado('alto', T, 'CAPA_SOB_O_PLAYER desligado: o video do canal nao pode trazer a capa (fachada) por baixo do player', rel));
+      if (temCaixa && !pr) a.push(achado('alto', T, 'o player principal esta fora do formato (dentro da moldura, so o iframe do YouTube: endereco youtube-nocookie, titulo, loading="lazy")', rel));
+      if (pr) {
+        if (decodificar(pr[2]) !== titulo) a.push(achado('medio', T, 'o titulo do player difere do titulo da pagina', rel));
+        const ld = (bruto.match(/"embedUrl":"https:\/\/www\.youtube-nocookie\.com\/embed\/([\w-]{11})"/) ?? [])[1];
+        if (ld && ld !== pr[1]) a.push(achado('alto', T, `o VideoObject aponta para o video ${ld} e o player toca o ${pr[1]}`, rel));
+      }
+      if (fachadas.length && !temScript) a.push(achado('alto', T, 'falta <script src="../assets/js/fachada.js" defer>: o clique na fachada (video de fora do canal) so abre o YouTube em vez de tocar aqui', rel));
+      if (!fachadas.length && temScript) a.push(achado('medio', T, 'carrega fachada.js mas a pagina nao tem nenhuma fachada (o player do canal vem direto)', rel));
+    } else {
     const quadros = h.match(/<iframe\b/g) ?? [];
     const quadrosEsperados = PLAYER_DIRETO ? (temPrincipal ? 1 : 0) + nShorts : 0;
     if (quadros.length !== quadrosEsperados) a.push(achado('alto', T, `${quadros.length} iframe(s) no HTML (deve ter ${quadrosEsperados}: ${PLAYER_DIRETO ? 'o do video principal e um por Short anexado' : 'com PLAYER_DIRETO desligado o player nasce no clique'})`, rel));
@@ -88,6 +106,7 @@ export default async function () {
         if (ld && ld !== m[2]) a.push(achado('alto', T, `o VideoObject aponta para o video ${ld} e a fachada toca o ${m[2]}`, rel));
       }
       if (!temScript) a.push(achado('alto', T, 'falta <script src="../assets/js/fachada.js" defer>: o clique na fachada so abre o YouTube em vez de tocar aqui', rel));
+    }
     }
 
     const convites = h.match(/<div class="convite"[\s\S]*?<\/div>/g) ?? [];
@@ -122,7 +141,10 @@ export default async function () {
         if (JSON.stringify(itens) !== JSON.stringify(fontes.map((f) => [f.url, f.nome]))) a.push(achado('alto', T, `as fontes da pagina nao sao as do JSON (pagina: ${itens.map((x) => x[1]).join(', ')}; JSON: ${fontes.map((f) => f.nome).join(', ')})`, rel));
         if (!/data-pagefind-ignore/.test(blocoFontes[0].split('>')[0])) a.push(achado('medio', T, 'as fontes entram no indice da busca (falta data-pagefind-ignore)', rel));
         const posDoTexto = h.search(/class="art-body/);
-        if (!(posDoTexto < h.indexOf('class="fontes"') && h.indexOf('<div class="links"') < h.indexOf('class="fontes"') && h.indexOf('class="fontes"') < h.indexOf('<p class="autoria autoria-fim"'))) a.push(achado('medio', T, 'as fontes devem vir depois do texto e dos botoes, antes da assinatura do fim', rel));
+        // G1 (22/12/2026): na materia com video em pe ao lado do texto (has-split), as fontes moram na lateral, logo depois do video (uma caixa so em tela larga)
+        const naLateral = /<main class="article [^"]*has-split/.test(h);
+        if (naLateral) { if (!(h.indexOf('<aside class="art-lado">') >= 0 && h.indexOf('<aside class="art-lado">') < h.indexOf('id="video"') && h.indexOf('id="video"') < h.indexOf('class="fontes"') && !h.slice(h.indexOf('<aside class="art-lado">'), h.indexOf('class="fontes"')).includes('</aside>'))) a.push(achado('medio', T, 'materia com video em pe: as fontes devem vir na lateral, logo depois do video', rel)); }
+        else if (!(posDoTexto < h.indexOf('class="fontes"') && h.indexOf('<div class="links"') < h.indexOf('class="fontes"') && h.indexOf('class="fontes"') < h.indexOf('<p class="autoria autoria-fim"'))) a.push(achado('medio', T, 'as fontes devem vir depois do texto e dos botoes, antes da assinatura do fim', rel));
         const abertas = / open>/.test(blocoFontes[0].split('>')[0] + '>');
         if (abertas !== (fontes.length <= 4) || !new RegExp(`<summary class="fontes-titulo">Fontes <span>\\(${fontes.length}\\)</span></summary>`).test(blocoFontes[0])) a.push(achado('medio', T, `o bloco de fontes devia dizer "Fontes (${fontes.length})" e vir ${fontes.length <= 4 ? 'aberto (ate 4 fontes)' : 'fechado (mais de 4 fontes)'}`, rel));
       }
@@ -152,7 +174,7 @@ export default async function () {
       else if (rv.reviewRating?.ratingValue !== v.nota || rv.reviewRating?.bestRating !== 10 || rv.reviewRating?.worstRating !== 0 || rv.itemReviewed?.name !== decodificar(p.tags[0] ?? '')) a.push(achado('alto', T, `Review estruturado diferente da ficha (nota ${rv.reviewRating?.ratingValue}/${rv.reviewRating?.bestRating}, jogo "${rv.itemReviewed?.name}")`, rel));
     }
     // botao "Comentar no video"
-    const idDoVideo = (h.match(/<a class="fachada" href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})"/) ?? [])[1];
+    const idDoVideo = (h.match(/<a class="fachada" href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})"/) ?? [])[1] ?? (SO_PLAYER ? (h.match(/id="video"><iframe src="https:\/\/www\.youtube-nocookie\.com\/embed\/([\w-]{11})"/) ?? [])[1] : undefined);
     const comentar = h.match(/<a class="btn(?: primary)?" href="https:\/\/www\.youtube\.com\/watch\?v=([\w-]{11})#comments" target="_blank" rel="noopener">Comentar no vídeo<\/a>/);
     if (idDoVideo && (!comentar || comentar[1] !== idDoVideo)) a.push(achado('alto', T, 'falta o botao "Comentar no vídeo" (ou ele leva para outro video)', rel));
     if (!idDoVideo && /Comentar no vídeo/.test(h)) a.push(achado('alto', T, 'materia sem video tem o botao "Comentar no vídeo"', rel));
@@ -172,6 +194,8 @@ export default async function () {
       else {
         const b = blocosS[0], esperado = rel.startsWith('reviews/') ? 'Shorts desta review' : 'Shorts desta matéria';
         const itens = [...b.matchAll(/<li class="short-item"><div class="art-video is-short"><a class="fachada" href="https:\/\/www\.youtube\.com\/shorts\/([\w-]{11})" target="_blank" rel="noopener" data-embed="https:\/\/www\.youtube-nocookie\.com\/embed\/([\w-]{11})" data-titulo="([^"]*)" aria-label="Assistir: ([^"]*)"(?: tabindex="-1" aria-hidden="true")?><img src="https:\/\/i\.ytimg\.com\/vi\/([\w-]{11})\/hqdefault\.jpg"(?: srcset="[^"]+" sizes="[^"]+"(?: data-reserva)?)? alt="" loading="lazy" width="480" height="360"><span class="fachada-play"><svg [^>]*>[\s\S]*?<\/svg><\/span><\/a>(?:<iframe src="https:\/\/www\.youtube-nocookie\.com\/embed\/[^"]+" title="[^"]*" loading="lazy" allow="[^"]*" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen><\/iframe>)?<\/div><p class="short-legenda">([^<]*)<\/p><\/li>/g)];
+        // so o player (G4): cada Short e o iframe dentro da moldura e a legenda; os grupos sao remontados na ordem que as conferencias abaixo esperam
+        if (SO_PLAYER) { itens.length = 0; for (const x of b.matchAll(/<li class="short-item"><div class="art-video is-short"><iframe src="https:\/\/www\.youtube-nocookie\.com\/embed\/([\w-]{11})" title="([^"]*)" loading="lazy" allow="[^"]*" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen><\/iframe><\/div><p class="short-legenda">([^<]*)<\/p><\/li>/g)) itens.push([x[0], x[1], x[1], x[2], x[2], x[1], x[3]]); }
         if (itens.length !== S.length) a.push(achado('alto', T, `${itens.length} Short(s) no formato certo na pagina e ${S.length} no JSON (fachada com link /shorts/ID em nova aba, data-embed, miniatura lazy e legenda)`, rel));
         else itens.forEach((m, k) => {
           if (new Set([m[1], m[2], m[5]]).size !== 1) a.push(achado('alto', T, `o Short ${k + 1} mistura videos: link ${m[1]}, player ${m[2]}, miniatura ${m[5]}`, rel));
@@ -181,7 +205,7 @@ export default async function () {
         if (!/data-pagefind-ignore/.test(b.split('>')[0])) a.push(achado('medio', T, 'os Shorts entram no indice da busca (falta data-pagefind-ignore)', rel));
         if ((b.match(/id="shorts-titulo">([^<]*)</) ?? [])[1] !== esperado) a.push(achado('medio', T, `titulo do bloco de Shorts "${(b.match(/id="shorts-titulo">([^<]*)</) ?? [])[1]}" (esperado "${esperado}")`, rel));
       }
-      if (!/<script src="\.\.\/assets\/js\/fachada\.js" defer><\/script>/.test(ler(rel))) a.push(achado('alto', T, 'tem Shorts anexados mas falta fachada.js (o clique so abriria o YouTube)', rel));
+      if (!SO_PLAYER && !/<script src="\.\.\/assets\/js\/fachada\.js" defer><\/script>/.test(ler(rel))) a.push(achado('alto', T, 'tem Shorts anexados mas falta fachada.js (o clique so abriria o YouTube)', rel));
     }
   }
 
@@ -277,7 +301,7 @@ export default async function () {
     const fimCerto = `<p class="autoria autoria-fim">${avatar}<span>Texto de <b>${AUTOR}</b></span><a class="autoria-ia" href="../sobre">Texto com apoio de IA</a>`;
     if (![`${fimCerto}</p>`, `${fimCerto}<a class="autoria-mais" href="../opiniao">Mais opiniões</a></p>`].includes(semEspaco(doFim[0]))) a.push(achado('alto', T, 'a assinatura do fim esta fora do formato ("Texto de Bruno Bem" e o apoio de IA com link para Sobre)', rel));
     const iAlto = h.indexOf('<p class="autoria autoria-topo"'), iFim = h.indexOf('<p class="autoria autoria-fim"'), iTexto = h.search(/class="art-body/);
-    const depoisDe = Math.max(iTexto, h.indexOf('class="fontes"')), antesDe = h.indexOf('<section class="compartilhar"');
+    const depoisDe = /<main class="article [^"]*has-split/.test(h) ? iTexto : Math.max(iTexto, h.indexOf('class="fontes"')), antesDe = h.indexOf('<section class="compartilhar"');
     if (!(iAlto > h.indexOf('<h1 class="art-title"') && (iTexto < 0 || iAlto < iTexto) && iFim > depoisDe && iFim < antesDe)) a.push(achado('medio', T, 'a assinatura do alto vem logo depois do titulo (antes do texto) e a do fim, depois do texto e das fontes e antes do compartilhar', rel));
     const autores = ldDe(ler(rel)).filter((x) => ARTIGO.includes(x['@type']) || x['@type'] === 'Review').map((x) => x.author);
     if (!autores.length || autores.some((x) => !x || x['@type'] !== 'Person' || x.name !== AUTOR)) a.push(achado('alto', T, `o autor nos dados estruturados devia ser a pessoa ${AUTOR} (Person)`, rel));

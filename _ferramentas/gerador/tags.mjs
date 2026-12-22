@@ -26,7 +26,9 @@ export function criarTags(ctx) {
     }
     return out;
   }
-  const tagPage = (slug) => urlDe(tagsCfg[slug]?.pagina ?? `tag/${slug}.html`); // endereco relativo a raiz do site
+  // endereco relativo a raiz do site. G3 (22/12/2026): a tag que mora em outra pagina (GTA 6, na Wiki de GTA) aponta para a LISTA dela dentro dessa pagina
+  // (a ancora #<slug>, que construirWiki cria): antes o link caia no alto da Wiki, que so mostrava 5 noticias, e a lista completa das materias nao existia.
+  const tagPage = (slug) => (tagsCfg[slug]?.pagina ? `${urlDe(tagsCfg[slug].pagina)}#${slug}` : urlDe(`tag/${slug}.html`));
   // so ganha pagina a tag com 2+ materias, com descricao propria ou com pagina fixa
   const temPaginaTag = (slug) => !!tagsCfg[slug]?.pagina || !!tagsCfg[slug]?.descricao || (ctx.contagemTags.get(slug) ?? 0) >= 2;
   return { resolverTags, tagPage, temPaginaTag };

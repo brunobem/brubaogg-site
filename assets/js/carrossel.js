@@ -70,13 +70,23 @@
     }
   }
 
-  anterior.addEventListener('click', function () { ir(atual - 1, true); agendar(); });
-  proximo.addEventListener('click', function () { ir(atual + 1, true); agendar(); });
+  // P22: quem usa leitor de tela ouve qual materia entrou quando aperta uma seta ou uma bolinha (a troca automatica continua muda)
+  var falar = document.createElement('span');
+  falar.className = 'sr-only';
+  falar.setAttribute('role', 'status');
+  controles.appendChild(falar);
+  function anunciar() {
+    var t = slides[atual].querySelector('.car-titulo');
+    falar.textContent = 'Slide ' + (atual + 1) + ' de ' + n + (t ? ': ' + t.textContent.trim() : '');
+  }
+  anterior.addEventListener('click', function () { ir(atual - 1, true); agendar(); anunciar(); });
+  proximo.addEventListener('click', function () { ir(atual + 1, true); agendar(); anunciar(); });
   pontosBox.addEventListener('click', function (e) {
     var alvo = e.target.closest ? e.target.closest('.car-ponto') : null;
     if (!alvo) return;
     ir(parseInt(alvo.getAttribute('data-slide'), 10), true);
     agendar();
+    anunciar();
   });
   // arrastar com o dedo ou o mouse, roda do mouse e teclas: gestos da pessoa (a rolagem que o proprio codigo faz nao dispara nada disso)
   ['touchstart', 'pointerdown', 'wheel', 'keydown'].forEach(function (nome) {

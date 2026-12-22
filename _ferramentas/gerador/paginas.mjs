@@ -1,6 +1,6 @@
 // Monta as paginas do site em memoria (nada e gravado aqui; quem grava e saida.mjs):
 // materias e listas de categoria, paginas de tag, Wiki, feed da home, 404, busca (pagina e listas por mes) e atalhos da busca.
-import { ADS_ATIVOS, ADS_NAS_LISTAS, AO_VIVO, AUTOR, AUTOR_FOTO, BUSCA_DA_SECAO, CARROSSEL, COBERTURA, DOMINIO, ENDERECOS_QUE_MUDARAM, PALAVRAS_POR_MINUTO, PLAYER_DIRETO, PLAYERS, RECOMENDACOES, SOCIAIS, TAG_MIN_MATERIAS_INDEXAVEL, VIDEOS_POR_PLAYER, WIKI, abas, categorias, lorem, paginasFixasNaBusca, resumosLorem } from './config.mjs';
+import { ADS_ATIVOS, ADS_NAS_LISTAS, AO_VIVO, AUTOR, AUTOR_FOTO, BUSCA_DA_SECAO, CARROSSEL, COBERTURA, DOMINIO, ENDERECOS_QUE_MUDARAM, PALAVRAS_POR_MINUTO, PLAYER_DIRETO, CAPA_SOB_O_PLAYER, PLAYERS, RECOMENDACOES, SOCIAIS, TAG_MIN_MATERIAS_INDEXAVEL, VIDEOS_POR_PLAYER, WIKI, abas, categorias, lorem, paginasFixasNaBusca, resumosLorem } from './config.mjs';
 import { caminhoAntigo } from './enderecos.mjs';
 import { posicoesDasImagens, fonteDaImagem } from './imagens.mjs';
 import { redeDoLink, SIZES_CARROSSEL, SIZES_CARTAO, SIZES_CARTAO_GRANDE, SIZES_CARTAO_PEQUENO, SIZES_CARTAO_WIKI, capaDoYouTube, cortar, dataCurta, dataLonga, duracaoIso, esc, imagemDoCartao, limparTitulo, mesDe, miniatura, miniaturaGrande, slugify, urlDe } from './util.mjs';
@@ -407,7 +407,11 @@ ${itens.map((x) => x.html).join('\n')}
       const fim = `<div class="art-fim"${ign}>
         <p class="autoria autoria-fim">${avatarHtml()}<span>Texto de <b>${AUTOR}</b></span> <a class="autoria-ia" href="../sobre.html">Texto com apoio de IA</a>${cat.pasta === 'opiniao' && ctx.visiveis.has('opiniao') ? ' <a class="autoria-mais" href="../opiniao.html">Mais opiniões</a>' : ''}</p>${assuntos ? `\n        ${assuntos}` : ''}
       </div>`;
-      const pe = [botoes, blocoShorts, fontes, fim, compartilharHtml(ctx, { titulo: m.titulo, url }).trim()].filter(Boolean);
+      // G1 (22/12/2026): na materia com video em pe ao lado do texto (has-split), as FONTES saem do fim do texto e vao para a lateral, logo depois do video:
+      // em tela larga os dois formam uma caixa so, que acompanha a rolagem inteira (antes eram duas pecas soltas e o video passava por cima das fontes).
+      // No celular e no tablet nada muda na tela: a ordem das pecas vem do CSS (`order`), e as fontes continuam entre os botoes e a assinatura.
+      const fontesNoLado = Boolean(dividido && fontes);
+      const pe = [botoes, blocoShorts, fontesNoLado ? '' : fontes, fim, compartilharHtml(ctx, { titulo: m.titulo, url }).trim()].filter(Boolean);
       const juntar = (linhas) => linhas.filter(Boolean).join('\n      ');
       let dentro;
       if (emLista && corpoHtml.includes('<div class="jogo')) {
@@ -416,7 +420,7 @@ ${itens.map((x) => x.html).join('\n')}
           '<div class="lanc-alto">', video, '<div class="lanc-chamada">', lead, indice, '</div>', '</div>',
           texto, '<div class="art-pe">', ...pe, '</div>', indice ? '<a class="volta-indice" href="#indice" hidden>&uarr; Jogos</a>' : '']);
       } else {
-        const lado = [ficha, video, indice].filter(Boolean);
+        const lado = [ficha, video, indice, fontesNoLado ? fontes : ''].filter(Boolean);
         dentro = juntar([`<div class="art-grade${lado.length ? '' : ' sem-lado'}">`, '<div class="art-col">', '<header class="art-topo">', etiqueta, titulo, assinatura, aviso, faixa, lead, cartaoDoVideo, '</header>',
           texto, ...pe, '</div>', ...(lado.length ? ['<aside class="art-lado">', ...lado, '</aside>'] : []), '</div>',
           indice ? '<a class="volta-indice" href="#indice" hidden>&uarr; Índice</a>' : '']);
@@ -463,7 +467,7 @@ ${conviteHtml(ctx, ign)}
       escrever(`${cat.pasta}/${m.slug}.html`, pagina({
         base: '../', titulo: `${m.titulo} | BRUBAOGG`, descricao: m.resumo || (m.video ? `Assista: ${m.titulo}. Vídeo do canal BRUBAOGG.` : m.titulo), og: miniaturaGrande(m.id), corpo, caminho: `${cat.pasta}/${m.slug}.html`,
         noindex: m.ficticio || m.semTexto || m.rascunho, // exemplo, so video ou rascunho: fora do Google
-        tipo: indexavel ? 'article' : 'website', publicado: m.publicado, estruturados, scripts: [...scriptsDaMateria(m), ...(indice ? ['materia.js'] : [])], materia: true,
+        tipo: indexavel ? 'article' : 'website', publicado: m.publicado, estruturados, scripts: [...scriptsDaMateria(m).filter((s) => s !== 'fachada.js' || corpo.includes('class="fachada"')), ...(indice ? ['materia.js'] : [])], materia: true, // fachada.js so entra se a pagina tem uma fachada (com so o player, G4, so o video de fora do canal citado no texto)
       }));
       total++;
     }
@@ -827,6 +831,9 @@ function figuraDaMateria(m, f, ign, sizes) {
 // teclado e do leitor de tela. Sem `direto` (video de FORA do canal): so a fachada, e o player nasce no clique.
 function fachadaHtml({ icone }, { embed, href, titulo, imagem = '', lazy = false, direto = false }) {
   direto = direto && PLAYER_DIRETO; // config.mjs: com a chave desligada (visual novo), todo video sai so com a capa e o player nasce no clique
+  // G4 (22/12/2026): com o player direto, a pagina traz SO o player. Antes a capa (com o botao amarelo) vinha por baixo e sumia sozinha quando o player carregava:
+  // parecia um botao que se desfazia e, no Short, virava uma caixa preta. CAPA_SOB_O_PLAYER (config.mjs) volta a capa por baixo, se um dia fizer falta.
+  if (direto && !CAPA_SOB_O_PLAYER) return playerDiretoHtml({ embed, titulo });
   const foto = !imagem ? '' : typeof imagem === 'string' ? `<img ${capaDoYouTube(imagem, true)} alt="" ${lazy ? 'loading="lazy"' : 'fetchpriority="high"'} width="480" height="360">`
     : `<img src="${imagem.src}" srcset="${imagem.srcset}" sizes="${imagem.sizes}" alt="${esc(imagem.alt ?? '')}" ${lazy ? 'loading="lazy"' : 'fetchpriority="high"'} width="${imagem.w}" height="${imagem.h}">`; // imagem propria (thumb.jpg da pasta da materia): varias larguras, sem aumentar a original
   return `<a class="fachada" href="${href}" target="_blank" rel="noopener" data-embed="${embed}" data-titulo="${esc(titulo)}" aria-label="Assistir: ${esc(titulo)}"${direto ? ' tabindex="-1" aria-hidden="true"' : ''}>${foto}<span class="fachada-play">${icone('play')}</span></a>${direto ? playerDiretoHtml({ embed, titulo }) : ''}`;
@@ -1186,6 +1193,22 @@ export function construirWiki(ctx) {
     const titulo = `${j.nome}: wiki com histórias, reviews e notícias`;
     const desc = j.descricao ?? `A wiki de ${j.nome} no BRUBAOGG: a história de cada jogo, os reviews e as notícias do canal, num lugar só.`;
 
+    // G3 (22/12/2026): a LISTA COMPLETA das materias de uma tag que mora nesta pagina (hoje "gta-6", que em _conteudo/tags.json aponta para wiki/gta.html). A pagina /gta6
+    // listava as materias de GTA 6 com "Ver mais"; quando ela virou a Wiki de GTA, a lista sumiu e a tag passou a apontar para uma pagina que mostrava 5 noticias.
+    // Aqui a lista volta inteira: as 30 mais novas no HTML e o resto pelo "Ver mais" (colecao), como nas paginas de tag. A ancora e o slug da tag (tagPage, em tags.mjs).
+    const listasDaPagina = Object.entries(ctx.tagsCfg).filter(([, c]) => c?.pagina === caminho).map(([slug]) => ctx.porTag.get(slug)).filter((tg) => tg?.itens.length);
+    const secaoListas = listasDaPagina.map((tg) => `
+      <section class="feed-sec wiki-todas" id="${tg.slug}">
+        <div class="feed-head">
+          <h2 class="section-title">${ctx.ficha('tag')}Todas as matérias de ${esc(tg.nome)}</h2>
+        </div>
+        <p class="wiki-aviso">${tg.itens.length} ${tg.itens.length === 1 ? 'matéria' : 'matérias'}, da mais nova para a mais antiga.</p>
+        <div class="news-grid" data-lista="tag-${tg.slug}">
+${tg.itens.slice(0, PASSO_DA_LISTA).map(({ m, cat }) => cartao(m, cat, '../')).join('\n')}
+        </div>
+${colecao(ctx, `tag-${tg.slug}`, tg.itens)}
+      </section>`).join('');
+
     // indice jogo a jogo: o que o canal tem de cada um (o titulo da materia perde o nome do jogo quando comeca com ele: "Resident Evil 4 Remake: a historia..." -> "A historia...")
     const semNome = (t, nome) => { const r = t.replace(new RegExp(`^${nome.replace(/[.*+?^${}()|[\]\\]/g, '\\$&')}\\s*[:\\-–—]\\s*`, 'i'), ''); return r === t ? t : r.charAt(0).toUpperCase() + r.slice(1); };
     const linhas = jogosDaSerieDoJogo.filter((g) => g.itens.length).map((g) => {
@@ -1193,9 +1216,11 @@ export function construirWiki(ctx) {
       const temProprio = (x) => x.cat.pasta === 'series' || x.cat.pasta === 'reviews' || x.cat.pasta === 'opiniao';
       const proprios = g.itens.filter(temProprio);
       const outros = g.itens.filter((x) => !temProprio(x));
-      const itens = [...proprios.map((x) => item(x)), ...(outros.length === 1 ? [item(outros[0])] : outros.length > 1 ? [`            <li><span class="wiki-rot">Notícias</span> <a href="../${tagPage(g.slug)}">${outros.length} matérias</a></li>`] : [])];
+      // G3: o jogo cuja tag mora NESTA pagina (GTA 6) aponta para a lista completa aqui embaixo, e a conta e a da lista (todas as materias da tag), para os numeros baterem
+      const listaAqui = listasDaPagina.find((l) => l.slug === g.slug);
+      const itens = [...proprios.map((x) => item(x)), ...(listaAqui ? [`            <li><span class="wiki-rot">Todas</span> <a href="#${listaAqui.slug}">${listaAqui.itens.length} matérias</a></li>`] : outros.length === 1 ? [item(outros[0])] : outros.length > 1 ? [`            <li><span class="wiki-rot">Notícias</span> <a href="../${tagPage(g.slug)}">${outros.length} matérias</a></li>`] : [])];
       return `        <li class="wiki-jogo">
-          <h3 class="wiki-jogo-nome">${temPaginaTag(g.slug) ? `<a href="../${tagPage(g.slug)}">${esc(g.nome)}</a>` : esc(g.nome)}</h3>
+          <h3 class="wiki-jogo-nome">${listaAqui ? `<a href="#${listaAqui.slug}">${esc(g.nome)}</a>` : temPaginaTag(g.slug) ? `<a href="../${tagPage(g.slug)}">${esc(g.nome)}</a>` : esc(g.nome)}</h3>
           <ul class="wiki-jogo-itens">
 ${itens.join('\n')}
           </ul>
@@ -1228,7 +1253,7 @@ ${linhas.join('\n')}
       return `
       <section class="feed-sec" id="${b.id}">
         <div class="feed-head">
-          <h2 class="section-title">${ctx.ficha(cat.icone)}${esc(b.titulo)}</h2>${b.todas ? `\n          <a class="feed-all" href="../${b.todas}" aria-label="Ver todas: ${esc(b.titulo)}">Ver todas &rarr;</a>` : ''}
+          <h2 class="section-title">${ctx.ficha(cat.icone)}${esc(b.titulo)}</h2>${b.todas ? `\n          <a class="feed-all" href="../${b.todas}" aria-label="Ver todas: ${esc(b.titulo)}">Ver todas &rarr;</a>` : b.pasta === 'noticias' && listasDaPagina.length === 1 && da(b.pasta).length > itens.length ? `\n          <a class="feed-all" href="#${listasDaPagina[0].slug}" aria-label="Ver todas as matérias de ${esc(listasDaPagina[0].nome)}">Ver todas &rarr;</a>` : ''}
         </div>
 ${blocoHtml(cards, b.lado)}
       </section>`;
@@ -1248,7 +1273,7 @@ ${j.faq.itens.map((q) => `        <h3>${esc(q.pergunta)}</h3>\n        <p>${ctx.
         <p class="lead">${esc(desc)}</p>
         <p class="tag-count">${todos.length} ${todos.length === 1 ? 'conteúdo' : 'conteúdos'}${nTipo('series', 'história', 'histórias')}${nTipo('reviews', 'review', 'reviews')}${nTipo('noticias', 'notícia', 'notícias')}${nTipo('opiniao', 'artigo de opinião', 'artigos de opinião')}${temPaginaTag(j.tag) ? ` ${PONTO}<a href="../${tagPage(j.tag)}">todas as matérias de ${esc(j.nome)}</a>` : ''}</p>
       </section>
-${secaoJogos}${secoes}${perguntas}
+${secaoJogos}${secoes}${secaoListas}${perguntas}
     </main>`;
     escrever(caminho, pagina({
       base: '../', titulo: `${titulo} | BRUBAOGG`, descricao: desc, og: miniatura(todos[0].m.id), corpo, caminho,
@@ -1258,6 +1283,7 @@ ${secaoJogos}${secoes}${perguntas}
       }),
     }));
     indice.push({ t: `${j.nome} (Wiki)`, u: urlDe(caminho), c: 'Wiki' });
+    for (const tg of listasDaPagina) indice.push({ t: tg.nome, u: tagPage(tg.slug), c: 'Tag' }); // P2: a tag que mora nesta pagina (GTA 6) tambem e atalho da busca, e leva a lista dela
   }
 }
 
