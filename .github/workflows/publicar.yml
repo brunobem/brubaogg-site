@@ -43,10 +43,9 @@ jobs:
       - name: Conferir o site
         run: npm run verificar
 
-      # os testes completos tambem rodam, mas por enquanto so avisam (continue-on-error): depois da primeira rodada verde, tire esta linha
+      # os testes completos: erro critico ou alto PARA a publicacao, a rodada fica vermelha e o site no ar nao muda
       - name: Testes
         run: npm run testar
-        continue-on-error: true
 
       - name: Montar o site e criar o indice da busca
         run: npm run indexar

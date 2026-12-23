@@ -1,6 +1,6 @@
 # brubaogg.com.br
 
-Site do canal **BRUBAOGG**, publicado no GitHub Pages. Páginas estáticas em HTML/CSS/JS: o que está na raiz deste repositório
+Site do canal **BRUBAOGG**, publicado na Cloudflare (o GitHub Pages recebe a mesma pasta, só como reserva). Páginas estáticas em HTML/CSS/JS: o que está na raiz deste repositório
 é o que vai ao ar. A única coisa que **não** está no repositório é o índice da busca (Pagefind): o GitHub o monta a cada envio
 (veja "Publicação" abaixo).
 
@@ -50,7 +50,7 @@ _marca/                      Imagens da marca que o site não usa hoje
 ## URLs que NÃO podem mudar
 
 O endereço de cada página é o nome do arquivo. Mudar o nome ou mover o arquivo quebra o link e faz o Google perder o que já indexou.
-Não há redirecionamento no GitHub Pages, então **não renomeie, mova nem apague** estas páginas:
+Endereço que muda sem redirecionamento (`_ferramentas/cloudflare/_redirects`) perde o link que o Google já conhece, então **não renomeie, mova nem apague** estas páginas:
 
 | Página | Endereço | Por quê |
 |---|---|---|
@@ -154,7 +154,7 @@ rode `npm run gerar` de novo antes do commit.
 
 ## Publicação (GitHub Actions)
 
-O arquivo `.github/workflows/publicar.yml` roda a cada envio para a `main`: `npm ci` → `npm run verificar` (falhou = nada é publicado) → `npm run testar` (por enquanto só avisa) → `npm run indexar` (monta `_site/` e cria o índice da busca) → publica `_site/`.
+O arquivo `.github/workflows/publicar.yml` roda a cada envio para a `main`: `npm ci` → `npm run verificar` (falhou = nada é publicado) → `npm run testar` (falhou = nada é publicado) → `npm run indexar` (monta `_site/` e cria o índice da busca) → publica `_site/`.
 **Configuração única (feita uma vez no site do GitHub):** repositório > **Settings > Pages > Build and deployment > Source: GitHub Actions**. Depois disso, cada envio publica sozinho; também dá para rodar na mão na aba **Actions > Publicar site > Run workflow**.
 Se a Source continuar em "Deploy from a branch", o GitHub publica a raiz do repositório **sem** o índice da busca e a busca por texto não acha nada.
 **O site no ar vem da Cloudflare (desde 17/11/2026):** os dois últimos passos do `publicar.yml` mandam a mesma pasta `_site/` para a Cloudflare (Workers com arquivos estáticos). O domínio `brubaogg.com.br` está ligado a esse Worker; existe também um endereço `*.workers.dev` de teste, marcado para não ser indexado. O GitHub Pages continua recebendo a mesma publicação, como reserva, mas o domínio não aponta mais para ele. A configuração fica em `_ferramentas/cloudflare/` (`wrangler.jsonc`, `worker.mjs`, `_headers`). Se esses passos falharem, só aparece um aviso: o site do GitHub sai normalmente. Dependem de dois segredos do repositório (`CLOUDFLARE_API_TOKEN` e `CLOUDFLARE_ACCOUNT_ID`); a chave nunca entra em arquivo. **Atenção:** se esses passos falharem, o site no ar NÃO é atualizado (o aviso aparece na aba Actions). Como voltar para o GitHub Pages: comentários do `wrangler.jsonc`.
