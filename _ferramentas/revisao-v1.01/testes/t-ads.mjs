@@ -23,7 +23,11 @@ export const FIXOS = {
   'reviews.html': [['reviews-apos-filtro', ...FILTRO]],
   'lancamentos.html': [['lancamentos-apos-filtro', ...FILTRO]],
   ...(OPINIOES >= 2 ? { 'opiniao.html': [['opiniao-apos-filtro', ...FILTRO]] } : {}),
-  'wiki.html': [
+  'wiki.html': existe('_conteudo/wikis/estante.json') ? [
+    ['wiki-apos-filtro', ...FILTRO],
+    ['wiki-antes-das-series', /<\/(?:section|div)>$/, /^<section class="feed-sec">/], // entre as portas e as Series
+    ['wiki-fim', /<script src="assets\/js\/secao\.js" defer><\/script>$/, /^<\/main>/],
+  ] : [
     ['wiki-apos-filtro', ...FILTRO],
     ['wiki-antes-das-series', /<\/div>$/, /^<section class="feed-sec">/],
     ['wiki-fim', /<div class="bloco-vazio">(?:(?!<\/div>)[\s\S])*Em construção<\/b><span>[^<]+<\/span><\/div>$/, /^<\/main>/],
@@ -41,6 +45,7 @@ export const FIXOS = {
   // a home ja tinha os dela (nao faz parte desta lista de pedidos): so confere que continuam os mesmos
   'index.html': ['apos-carrossel', 'apos-noticias', 'apos-reviews', 'apos-lancamentos', ...(OPINIOES ? ['apos-opiniao'] : []), 'apos-wiki'].map((id) => [id, null, null]),
 };
+const COM_ESTANTE = existe('_conteudo/wikis/estante.json');
 const compactar = (h) => h.replace(/<!--[\s\S]*?-->/g, '').replace(/>\s+</g, '><');
 
 // ---- lista de mentira para rodar o ads.js sem navegador ----
@@ -157,7 +162,8 @@ export default async function () {
     if (!paginas.includes(`${secao}.html`) && !(secao === 'opiniao' && !OPINIOES)) ach('alto', `ADS_NAS_LISTAS.${secao} nao tem pagina`, 'config.mjs');
   }
   // o "Em construcao" da Wiki e um componente (icone + titulo + texto), nao um paragrafo solto
-  if (existe('wiki.html')) {
+  // com wiki de jogo (estante.json), a Wiki mostra as portas das series, sem o bloco das Series nem o "Em construcao"
+  if (existe('wiki.html') && !COM_ESTANTE) {
     const w = compactar(ler('wiki.html'));
     if (!/<div class="bloco-vazio"><svg class="ico[^"]*"[^>]*>[\s\S]*?<\/svg><b>Em construção<\/b><span>[^<]+<\/span><\/div>/.test(w)) ach('alto', 'a Wiki precisa do componente "Em construção" (.bloco-vazio com icone, titulo e texto)', 'wiki.html');
     if (/<p[^>]*>[^<]*Novos jogos entram aqui/.test(w)) ach('medio', 'texto solto "Novos jogos entram aqui" em paragrafo: ele vive dentro do componente Em construção', 'wiki.html');

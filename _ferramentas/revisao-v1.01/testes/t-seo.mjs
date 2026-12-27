@@ -1,7 +1,7 @@
 // Sitemap, robots, paginas protegidas e coerencia entre o que e indexavel e o que o sitemap diz.
 import { posix } from 'node:path';
 import { achado, arquivoDe, arquivosPublicados, conteudosDaWiki, DOMINIO, existe, existeExato, ler, limparHtml, paginasHtml, raiz, aprovada, materias, urlPublica } from './lib.mjs';
-import { ENDERECO_DAS_IMAGENS, PASTA_NO_R2, chaveNoR2, lerEnviadas } from '../../gerador/imagens.mjs';
+import { ENDERECO_DAS_IMAGENS, PASTA_NO_R2, chaveNoR2, lerEnviadas, lerImagensDaWiki } from '../../gerador/imagens.mjs';
 import { ENDERECOS_QUE_MUDARAM } from '../../gerador/config.mjs';
 
 const T = 'seo';
@@ -129,6 +129,17 @@ export default async function () {
     const blocos = [...ler('index.html').matchAll(/<script type="application\/ld\+json">([\s\S]*?)<\/script>/g)];
     if (!blocos.length) a.push(achado('baixo', T, 'home sem dados estruturados (JSON-LD)', 'index.html'));
     for (const b of blocos) { try { JSON.parse(b[1]); } catch (e) { a.push(achado('alto', T, `JSON-LD invalido: ${e.message}`, 'index.html')); } }
+  }
+  // ---- imagens da wiki de cada jogo: toda imagem citada tem de estar no registro (imagens-wiki.json) e ja enviada ao R2 ----
+  {
+    const registro = new Set(lerImagensDaWiki(raiz)), enviadas = lerEnviadas(raiz);
+    const faltam = [...registro].filter((k) => !enviadas.has(k));
+    if (faltam.length) a.push(achado('alto', T, `${faltam.length} imagem(ns) da wiki ainda nao enviada(s) ao R2 (npm run enviar-imagens)`, faltam[0]));
+    const semRegistro = new Set();
+    for (const rel of arquivosPublicados().filter((r) => r.startsWith('wiki') && /\.(html|css)$/.test(r))) {
+      for (const m of ler(rel).matchAll(/https:\/\/img\.brubaogg\.com\.br\/(wiki\/[^"')\s]+)/g)) if (!registro.has(m[1])) semRegistro.add(`${m[1]} em ${rel}`);
+    }
+    if (semRegistro.size) a.push(achado('alto', T, `${semRegistro.size} imagem(ns) da wiki fora do registro imagens-wiki.json`, [...semRegistro][0]));
   }
   // ---- paginas indexaveis: dados estruturados, previa de compartilhamento, imagem grande ----
   const paginas = paginasHtml().map((rel) => ({ rel, bruto: ler(rel) })).filter(({ bruto }) => !/http-equiv=["']refresh["']/i.test(bruto));

@@ -8,6 +8,7 @@ import fs from 'node:fs';
 import path from 'node:path';
 import { spawnSync } from 'node:child_process';
 import { arquivosPublicados, raizDoSite } from './publicado.mjs';
+import { PASTA_DE_ENVIO, ENDERECO_DAS_IMAGENS, lerEnviadas, lerImagensDaWiki, registroPeloGit } from './gerador/imagens.mjs';
 
 const destino = path.join(raizDoSite, '_site');
 const comTestes = process.argv.includes('--com-testes');
@@ -21,6 +22,27 @@ for (const rel of arquivos) {
 }
 if (comTestes) fs.cpSync(path.join(raizDoSite, '_ferramentas', 'revisao-v1.01', 'testes'), path.join(destino, '_testes'), { recursive: true });
 console.log(`_site/: ${arquivos.length} arquivos publicaveis copiados${comTestes ? ' (+ telas de teste em _site/_testes/)' : ''}`);
+
+// SO NA PREVIA DESTE PC: imagem da wiki que ainda nao subiu ao R2 aparece daqui mesmo (_site/previa-imagens/). Na publicacao e nos ambientes
+// (GITHUB_ACTIONS) nada muda: la a pagina aponta sempre para o R2, e o npm run testar barra o que nao foi enviado.
+if (!registroPeloGit()) {
+  const enviadas = lerEnviadas(raizDoSite);
+  const locais = lerImagensDaWiki(raizDoSite).filter((k) => !enviadas.has(k) && fs.existsSync(path.join(raizDoSite, PASTA_DE_ENVIO, k)));
+  for (const k of locais) {
+    const alvo = path.join(destino, 'previa-imagens', k);
+    fs.mkdirSync(path.dirname(alvo), { recursive: true });
+    fs.copyFileSync(path.join(raizDoSite, PASTA_DE_ENVIO, k), alvo);
+  }
+  const fora = new Set(locais);
+  if (fora.size) {
+    for (const rel of arquivos.filter((r) => (r.startsWith('wiki') && /\.(html|css)$/.test(r)) || r === 'assets/data/secao/wiki-paginas.json')) {
+      const arq = path.join(destino, rel), texto = fs.readFileSync(arq, 'utf8');
+      const novo = texto.replace(new RegExp(`${ENDERECO_DAS_IMAGENS}/(wiki/[^"')\\s]+)`, 'g'), (todo, k) => (fora.has(k) ? `/previa-imagens/${k}` : todo));
+      if (novo !== texto) fs.writeFileSync(arq, novo);
+    }
+    console.log(`Previa: ${fora.size} imagens da wiki servidas deste PC (ainda nao enviadas ao R2)`);
+  }
+}
 
 // o indexador: so le paginas com data-pagefind-body (as materias). Escreve _site/pagefind/
 // Sem nenhuma materia marcada o Pagefind indexaria o site INTEIRO (paginas fixas, termos...): nesse caso nao cria indice

@@ -1,0 +1,20 @@
+/* A chamada "Jill na serie inteira", dentro da pagina do personagem em cada jogo. Cores proprias, iguais em todo jogo: ela sai da wiki do jogo. */
+.serie-chamada.serie-chamada { display: flex; align-items: center; gap: 16px; margin: 0 0 24px; overflow: hidden; border-bottom: 8px solid #5D437A; border-radius: 14px 14px 6px 6px; background: #1b2233; color: #eeede6; font-family: Inter, system-ui, sans-serif; text-decoration: none; }
+/* no celular a pagina filha poe a ficha entre a abertura e o texto (order, no wiki.css): a chamada sobe junto com a abertura */
+.serie-chamada { order: -2; }
+.serie-rostos { flex: none; display: flex; align-self: stretch; }
+.serie-rostos img { width: 62px; height: auto; min-height: 104px; margin: 0; padding: 0; border: 0; border-radius: 0; object-fit: cover; }
+.serie-texto { flex: 1; min-width: 0; padding: 14px 0; }
+.serie-texto b { display: block; font-family: "Lilita One", system-ui, sans-serif; font-weight: 400; font-size: 1.35rem; line-height: 1.15; color: #cfcd2d; }
+.serie-texto span { display: block; margin-top: 5px; font-size: 1rem; line-height: 1.4; color: #d5dbe8; }
+.serie-chamada > .ico { flex: none; width: 24px; height: 24px; margin-right: 18px; color: #cfcd2d; transition: transform .2s ease-out; }
+.serie-chamada:hover b { text-decoration: underline; text-underline-offset: 4px; }
+.serie-chamada:hover > .ico { transform: translateX(5px); }
+.serie-chamada:focus-visible { outline: 3px solid #cfcd2d; outline-offset: 3px; }
+@media (max-width: 560px) {
+  .serie-chamada.serie-chamada { flex-wrap: wrap; gap: 0; }
+  .serie-rostos { width: 100%; height: 96px; }
+  .serie-rostos img { flex: 1; min-width: 0; width: 0; min-height: 0; height: 100%; }
+  .serie-texto { padding: 14px 10px 16px 16px; }
+}
+@media (prefers-reduced-motion: reduce) { .serie-chamada > .ico { transition: none; } .serie-chamada:hover > .ico { transform: none; } }

@@ -1,0 +1,290 @@
+/* TEMA DO JOGO: Resident Evil 0 (aprovado pelo Bruno em 24/12/2026). Serve de exemplo: o que o tema define esta no FORMATO.md.
+   De onde vem cada coisa: madeira, latao e couro azul do trem; papel datilografado dos arquivos; linha de batimento da tela de status; quadros do inventario. */
+.tema-re0 {
+  --re-noite: #100e0d;
+  --re-madeira: #1d1613;
+  --re-couro: #161b24;
+  --re-latao: #c39a55;
+  --re-latao-escuro: #5d4727;
+  --re-osso: #e9dfca;
+  --re-papel: #d8caa6;
+  --re-tinta: #2a2018;
+  --re-sangue: #a52a1e;
+  --re-bem: #79b56a;
+  --re-titulo: "Bookman Old Style", "Libre Baskerville", "Book Antiqua", Georgia, serif;
+  --re-maquina: "Courier New", Courier, monospace;
+
+  /* as variaveis do site, trocadas: cabecalho, menu e rodape mudam junto */
+  --bg: var(--re-noite);
+  --surface: var(--re-madeira);
+  --surface-2: var(--re-couro);
+  --border: var(--re-latao-escuro);
+  --accent: var(--re-latao);
+  --accent-soft: #dcb876;
+  --accent-2: var(--re-sangue);
+  --on-accent: #17110c;
+  --text: var(--re-osso);
+  --text-soft: #cfc3ab;
+  --text-soft-2: #ddd2bc;
+  --muted: #a99a80;
+  --roxo-fundo: var(--re-latao-escuro);
+  --roxo-meio: #3a2a1c;
+  --footer: #0b0a09;
+  --painel: linear-gradient(180deg, #2a1f18, #161210);
+  --painel-vivo: linear-gradient(180deg, #3a2a1c, #1d1613);
+  --amarelo-fundo: #7d6233;
+  --amarelo-escuro: #5d4727;
+  --font-display: var(--re-titulo);
+  --radius: 3px;
+
+  /* o que o wiki.css deixa para o tema */
+  --foco: 30% 30%;
+  --foco-cel: 27% 0;
+  --vagoes: 1.05fr 1.5fr 1.35fr 1.1fr 1.1fr 1fr 1fr;
+  --w-mon-fundo: #d8caa6;
+  --w-slot-fundo: linear-gradient(180deg, var(--surface-2), rgba(0, 0, 0, .4));
+  --w-sala-escolhida-texto: #eeede6;
+  color: var(--text);
+  background: var(--re-noite);
+}
+.tema-re0::before { display: none; }
+/* o corredor do trem atras do topo de toda pagina */
+.tema-re0::after { content: ""; position: absolute; z-index: 0; top: 0; left: 0; right: 0; height: 760px; pointer-events: none; opacity: .34;
+  background: url(https://img.brubaogg.com.br/wiki/resident-evil-0/vagao-60a395e8.jpg) 50% 30% / cover; -webkit-mask-image: linear-gradient(#000 30%, transparent); mask-image: linear-gradient(#000 30%, transparent); }
+.tema-re0 { position: relative; }
+.tema-re0 .w-tarja { position: relative; z-index: 2; background: #000; color: var(--re-osso); }
+.tema-re0 .tema-botao { border: 1px solid var(--re-latao-escuro); border-radius: 2px; font-family: var(--re-titulo); }
+
+/* cabecalho e rodape do site com a roupa do jogo */
+.tema-re0 .topbar { background: none; }
+.tema-re0 .topbar::before, .tema-re0 .topbar::after { display: none; }
+.tema-re0 .brand { font-family: var(--re-titulo); letter-spacing: .04em; }
+.tema-re0 .search input { border-radius: 2px; border: 1px solid var(--re-latao-escuro); background: rgba(0, 0, 0, .55); box-shadow: none; }
+.tema-re0 .nav-site { border-radius: 2px; border: 1px solid var(--re-latao-escuro); background: rgba(16, 14, 13, .82); box-shadow: none; }
+.tema-re0 .nav-site a { border-radius: 0; font-family: var(--re-titulo); font-weight: 600; letter-spacing: .02em; text-transform: none; }
+.tema-re0 .nav-site a.ativo { background: none; color: var(--re-latao); box-shadow: inset 0 -3px 0 var(--re-latao); }
+.tema-re0 .nav-menu { border-radius: 2px; background: var(--re-madeira); color: var(--re-latao); box-shadow: none; border: 1px solid var(--re-latao-escuro); font-family: var(--re-titulo); }
+.tema-re0 .social-bar a { background: rgba(0, 0, 0, .5); box-shadow: none; border: 1px solid var(--re-latao-escuro); }
+.tema-re0 .footer-faixa { background: var(--re-madeira); box-shadow: none; border-top: 1px solid var(--re-latao); }
+.tema-re0 .site-footer { position: relative; z-index: 1; font-family: var(--font-body); }
+
+/* titulos */
+.tema-re0 h1, .tema-re0 h2, .tema-re0 h3 { font-family: var(--re-titulo); font-weight: 500; letter-spacing: .01em; text-transform: none; }
+.tema-re0 .w-topo h1, .tema-re0 .w-perfil h1 { font-size: clamp(2.1rem, 5vw, 3.6rem); line-height: 1.05; text-shadow: 0 2px 18px #000; }
+.tema-re0 .w-main h2 { font-size: 1.75rem; color: var(--re-latao); }
+
+/* menu do jogo: as abas da tela de status */
+.tema-re0 .w-menu { padding: 0; border-radius: 0; border: 1px solid var(--re-latao-escuro); border-width: 1px 0; background: rgba(16, 14, 13, .96); }
+.tema-re0 .w-menu ul { gap: 0; padding: 0; }
+.tema-re0 .w-menu a { padding: 15px 20px; border-radius: 0; font-size: 1.05rem; color: var(--text-soft); border-right: 1px solid var(--re-latao-escuro); }
+.tema-re0 .w-menu a:hover { background: var(--re-madeira); color: var(--re-osso); }
+.tema-re0 .w-menu a[aria-current] { background: linear-gradient(180deg, #4a1712, #2a0f0c); color: #fff3dd; }
+
+/* molduras retas, como no jogo */
+.tema-re0 .w-capa { border-radius: 0; border: 1px solid var(--re-latao-escuro); background: #000; }
+.tema-re0 .w-capa::after { background: linear-gradient(0deg, rgba(8, 7, 6, .97) 0, rgba(8, 7, 6, .5) 40%, rgba(8, 7, 6, 0) 72%); }
+.tema-re0 :is(.w-foto img, .w-dupla-grade a, .w-convite-mapa img, .w-player, .w-painel-foto, .w-perfil-lado > img) { border-radius: 0; border: 1px solid var(--re-latao-escuro); }
+.tema-re0 .btn.primary { border-radius: 2px; border: 1px solid var(--re-latao); background: linear-gradient(180deg, #5b1c15, #34110d); color: #fff3dd; box-shadow: none; font-family: var(--re-titulo); }
+.tema-re0 .aviso-spoiler { border-radius: 0; background: rgba(74, 23, 18, .55); box-shadow: none; border: 1px solid var(--re-sangue); }
+
+/* ficha: tela de status, com a linha de batimento */
+.tema-re0 .w-ficha, .tema-re0 .w-perfil-lado > dl { border-radius: 0; background: linear-gradient(180deg, var(--re-couro), #0d1016); border: 1px solid var(--re-latao-escuro); box-shadow: inset 0 0 0 4px #0b0d12; padding: 18px 22px 10px; }
+.tema-re0 .w-ficha h2 { margin-bottom: 0; }
+.w-pulso { display: block; width: 100%; height: 46px; margin: 6px 0 4px; }
+.w-pulso path { fill: none; stroke: var(--re-bem); stroke-width: 2; stroke-dasharray: 420; animation: pulso 2.8s linear infinite; }
+@keyframes pulso { from { stroke-dashoffset: 420; } 70%, to { stroke-dashoffset: 0; } }
+
+/* a voz do Bruno: um arquivo achado no chao */
+.tema-re0 .w-opiniao { position: relative; border-radius: 0; color: var(--re-tinta); background: linear-gradient(100deg, rgba(110, 80, 40, .22), transparent 22% 80%, rgba(110, 80, 40, .28)), var(--re-papel); box-shadow: 0 6px 22px rgba(0, 0, 0, .5); padding: 22px 24px; }
+.tema-re0 .w-opiniao b { font-family: var(--re-titulo); font-weight: 600; color: #6d1b12; }
+.tema-re0 .w-main .w-opiniao p, .tema-re0 .w-opiniao p { font-family: var(--re-maquina); font-weight: 600; font-size: 1.08rem; line-height: 1.55; }
+.tema-re0 .w-opiniao img { border-radius: 0; width: 58px; height: 58px; border: 4px solid #f1e8d2; box-shadow: 0 2px 6px rgba(0, 0, 0, .4); }
+.tema-re0 .w-pergunta { border-radius: 0; border-color: var(--re-latao); background: rgba(195, 154, 85, .07); }
+
+/* o caminho do jogo: trilho de latao */
+.tema-re0 .w-linha li::before { height: 4px; top: 11px; }
+.tema-re0 .w-linha b { font-weight: 600; }
+
+/* a dupla e os menores: quadros do inventario */
+.tema-re0 .w-dupla-grade a { background: radial-gradient(circle at 50% 30%, #3b2d22, #14100e 75%); }
+.tema-re0 .w-dupla-grade a:last-child { background: radial-gradient(circle at 50% 30%, #26303f, #0e1117 75%); }
+.tema-re0 .w-dupla-grade a:hover { border-color: var(--re-latao); }
+.tema-re0 .w-dupla-grade a::after { background: linear-gradient(0deg, rgba(8, 7, 6, .96), rgba(8, 7, 6, 0)); }
+.tema-re0 .w-perfil-lado > img { background: radial-gradient(circle at 50% 30%, #3b2d22, #14100e 75%); }
+
+/* mapa: vermelho enquanto falta item, verde quando voce limpou a sala */
+.tema-re0 .w-filtro { border-radius: 2px; border-width: 1px; background: rgba(29, 22, 19, .9); }
+.tema-re0 .w-sala { border-radius: 0; border-width: 1px; border-color: #7a3a2c; background: #2a1512; }
+.tema-re0 .w-sala:not(:has(.w-marca)) { border-color: #4b453c; background: #1b1917; }
+.tema-re0 .w-sala.completa { border-color: #55804a; background: #16241a; }
+.tema-re0 .w-sala:hover { border-color: var(--re-latao); }
+.tema-re0 .w-sala[aria-pressed="true"] { outline: 2px solid var(--re-latao); outline-offset: 1px; background: #55211a; }
+.tema-re0 .w-sala.completa[aria-pressed="true"] { background: #24402b; }
+.tema-re0 .w-sala.completa b::after { color: var(--re-bem); }
+.tema-re0 .w-sala[aria-pressed="true"] .w-marca .ico { color: #f0cf8f; }
+
+/* documentos: curiosidades em papel */
+.tema-re0 .w-curio { columns: auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 26px; margin-top: 26px; }
+.tema-re0 .w-curio section { padding: 26px 28px 30px; border: 0; color: var(--re-tinta); background: linear-gradient(100deg, rgba(110, 80, 40, .2), transparent 20% 82%, rgba(110, 80, 40, .26)), var(--re-papel); box-shadow: 0 6px 22px rgba(0, 0, 0, .5); }
+.tema-re0 .w-main .w-curio h2 { color: #6d1b12; font-size: 1.4rem; }
+.tema-re0 .w-curio p { font-family: var(--re-maquina); font-weight: 600; }
+@media (max-width: 700px) { .tema-re0 .w-curio { grid-template-columns: 1fr; } .tema-re0 .w-menu a { padding: 14px 15px; } }
+@media (prefers-reduced-motion: reduce) { .w-pulso path { animation: none; stroke-dasharray: none; } }
+.tema-re0 .w-main .w-andar h2 { font-size: 1rem; line-height: 1.2; }
+@media (min-width: 821px) { .w-monstros { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* celular: o trilho do caminho desce de parada em parada, e a caixa do final nao encosta na foto */
+@media (max-width: 820px) { .tema-re0 .w-linha li::before { top: 8px; left: 9px; width: 4px; height: auto; } }
+@media (max-width: 960px) { .tema-re0 .w-final { margin-bottom: 24px; } }
+
+/* ==================== as paginas novas, 25/12/2026: a mesma roupa nos pedacos que nao existiam ==================== */
+.tema-re0 {
+  --w-papel: linear-gradient(100deg, rgba(110, 80, 40, .28), transparent 16% 84%, rgba(110, 80, 40, .32)), #d8caa6;
+  --w-aba-fundo: linear-gradient(180deg, #4a1712, #2a0f0c);
+  --w-aba-texto: #fff3dd;
+  --w-carta-frente: radial-gradient(circle at 50% 36%, #2b3444, #10141c 78%);
+  --w-carta-verso: linear-gradient(100deg, rgba(110, 80, 40, .2), transparent 20% 82%, rgba(110, 80, 40, .26)), #d8caa6;
+  --w-carta-texto: #2a2018;
+  --w-carta-titulo: #6d1b12;
+  --w-carta-link: #6d1b12;
+}
+.tema-re0 :is(.w-busca, .w-lista-barra, .w-fileira, .w-gente, .w-cartas, .w-chips, .w-lugar, .w-lado, .w-indice, .w-dica, .w-vizinhos, .w-areas, .w-item-quadro, .w-saiba, .w-leitura .w-final, .w-perfil .w-final, .w-tabela) { --w-raio: 0; }
+.tema-re0 .w-busca input { background: rgba(16, 14, 13, .82); border-color: var(--re-latao-escuro); }
+.tema-re0 .w-carta { border: 1px solid var(--re-latao-escuro); box-shadow: 0 6px 22px rgba(0, 0, 0, .5); }
+.tema-re0 .w-carta-frente { border-color: var(--re-latao-escuro); outline: 1px solid var(--re-latao-escuro); outline-offset: -7px; }
+.tema-re0 .w-carta-verso p { font-family: var(--re-maquina); font-weight: 600; }
+.tema-re0 .w-carta-fala img { border-radius: 0; border: 3px solid #f1e8d2; box-sizing: border-box; }
+.tema-re0 .w-recorte svg .w-pino-fundo { fill: #1d1613; stroke: #6d1b12; }
+.tema-re0 .w-recorte svg .w-pino .w-ico-item { color: #e2ba75; }
+.tema-re0 .w-lado .w-ficha { box-shadow: inset 0 0 0 4px #0b0d12; }
+
+/* ==================== conferido na tela, 25/12/2026: o que sobrava torto nas paginas novas ==================== */
+/* titulo curto de duas linhas quebra no meio, sem deixar uma palavra sozinha */
+.tema-re0 .w-main :is(h3, .w-passos b, .w-dica b, .w-final > summary) { text-wrap: balance; }
+/* na Historia, a caixa do final e os botoes do fim: canto reto e seta inteira, como nas outras paginas */
+.tema-re0 :is(.w-estacoes .w-final, .w-prox) { --w-raio: 0; }
+.tema-re0 .w-estacoes .w-final { border: 1px solid var(--re-latao-escuro); }
+.tema-re0 .w-estacoes .w-final .w-final { margin: 18px 0; }
+/* o retrato do Marcus tem o rosto na metade de baixo */
+.tema-re0 :is(.w-fileira, .w-gente) img[src$="rosto-marcus.jpg"] { object-position: 50% 70%; }
+/* no celular a foto do Marcus tambem mostra o rosto */
+@media (max-width: 700px) { .tema-re0 .w-perfil-personagens > .w-perfil-lado > img[src$="rosto-marcus.jpg"] { object-position: 50% 70%; } }
+/* tela de 320: o papel ocupa tres linhas e encostava no nome */
+@media (max-width: 360px) { .tema-re0 .w-dupla-grade b { bottom: 76px; } }
+
+/* ==================== itens, conferidos na tela, 25/12/2026 ==================== */
+@media (max-width: 700px) {
+  /* a lista: sempre dois por linha, tambem na tela de 320, e mais baixa */
+  .tema-re0 .w-inventario.sem-exame .w-slots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tema-re0 .w-com-link .w-slot { min-height: 104px; }
+  /* anterior e proximo: um embaixo do outro, para nao partir palavra no meio */
+  .tema-re0 .w-vizinhos { grid-template-columns: minmax(0, 1fr); }
+  .tema-re0 .w-vizinhos .depois { grid-column: 1; }
+  .tema-re0 .w-vizinhos b { overflow-wrap: normal; }
+  /* lugares de um item: a sala em cima com a quantidade ao lado, depois a area e o ponto exato */
+  .tema-re0 .w-tabela tr:has(> td[data-r="Sala"]):has(> td[data-r="Quantidade"]) { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; }
+  .tema-re0 .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Sala"] { display: block; order: 1; font-weight: 600; }
+  .tema-re0 .w-tabela tr:has(> td[data-r="Sala"]) > td[data-r="Quantidade"] { display: flex; gap: 6px; order: 2; }
+  .tema-re0 .w-tabela tr:has(> td[data-r="Sala"]) > td[data-r="Quantidade"]::before { content: "Qtd."; }
+  .tema-re0 .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Área"],
+  .tema-re0 .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Onde"] { display: block; grid-column: 1 / -1; padding: 0; }
+  .tema-re0 .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Área"] { order: 3; font-size: .92rem; color: var(--muted); }
+  .tema-re0 .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Onde"] { order: 4; }
+  .tema-re0 .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Sala"]::before,
+  .tema-re0 .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Área"]::before,
+  .tema-re0 .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Onde"]::before { content: none; }
+  /* link dentro da celula corre com a frase, sem pular de linha */
+  .tema-re0 .w-tabela a { display: inline; margin: 0; }
+  /* tabela de duas colunas ou so de numeros cabe inteira: fica tabela mesmo */
+  .tema-re0 .w-tabela:not(:has(th:nth-child(3))),
+  .tema-re0 .w-tabela:has(td[data-r="Easy"]),
+  .tema-re0 .w-tabela:has(td[data-r="Garrafas"]) { display: table; }
+  .tema-re0 .w-tabela:not(:has(th:nth-child(3))) thead,
+  .tema-re0 .w-tabela:has(td[data-r="Easy"]) thead,
+  .tema-re0 .w-tabela:has(td[data-r="Garrafas"]) thead { position: static; width: auto; height: auto; overflow: visible; clip-path: none; }
+  .tema-re0 .w-tabela:not(:has(th:nth-child(3))) tbody,
+  .tema-re0 .w-tabela:has(td[data-r="Easy"]) tbody,
+  .tema-re0 .w-tabela:has(td[data-r="Garrafas"]) tbody { display: table-row-group; }
+  .tema-re0 .w-tabela:not(:has(th:nth-child(3))) tr,
+  .tema-re0 .w-tabela:has(td[data-r="Easy"]) tr,
+  .tema-re0 .w-tabela:has(td[data-r="Garrafas"]) tr { display: table-row; }
+  .tema-re0 .w-tabela:not(:has(th:nth-child(3))) td,
+  .tema-re0 .w-tabela:has(td[data-r="Easy"]) td,
+  .tema-re0 .w-tabela:has(td[data-r="Garrafas"]) td { display: table-cell; padding: 10px 10px 10px 0; border-bottom: 1px solid var(--border); }
+  .tema-re0 .w-tabela:not(:has(th:nth-child(3))) td::before,
+  .tema-re0 .w-tabela:has(td[data-r="Easy"]) td::before,
+  .tema-re0 .w-tabela:has(td[data-r="Garrafas"]) td::before { content: none; }
+}
+/* tela de 320: o nome mais comprido (Submetralhadora) cabe inteiro, e o icone tem a largura da ficha */
+@media (max-width: 350px) {
+  .tema-re0 .w-perfil:has(.w-item-quadro) h1 { font-size: 1.85rem; }
+  .tema-re0 .w-perfil-lado > .w-item-quadro { width: auto; max-width: none; }
+}
+/* olhar de 25/12: inimigo sem imagem oficial ganha o mesmo quadro dos outros, com a caveira do menu, em vez de um buraco na grade */
+.tema-re0 .w-mon { --w-raio: 0; }
+.tema-re0 .w-monstros li.sem-foto { align-self: stretch; padding: 0; border: 0; background: none; }
+.tema-re0 .w-monstros li.sem-foto a::before { content: ""; display: block; box-sizing: border-box; aspect-ratio: 1; border: 1px solid var(--re-latao-escuro); background: url(https://img.brubaogg.com.br/wiki/resident-evil-0/caveira-1379a3f6.png) 50% 50% / 38% no-repeat, radial-gradient(circle at 50% 40%, #2b211b, #14100e 78%); }
+.tema-re0 .w-monstros li.sem-foto b { margin-top: 10px; }
+/* titulo logo no comeco da solucao: sem o vao dobrado */
+.tema-re0 .w-final > summary + h2 { margin-top: 10px; }
+/* o nome do andar fica sempre a vista no mapa */
+.tema-re0 .w-main .tm.predio .tm-andar h2 { top: 0; z-index: 2; padding: 6px 14px; background: rgba(216, 202, 166, .9); pointer-events: none; }
+/* tela de 320: a caixa de ordem nao passa da margem */
+@media (max-width: 350px) { .tema-re0 .w-lista-barra select { max-width: 216px; } }
+
+/* ==================== MODO CLARO, 26/12/2026: o mesmo trem, de dia. Papel, latao e couro no chao claro; o que e foto, capa e botao continua escuro ==================== */
+html[data-modo="claro"] .tema-re0 {
+  color-scheme: light;
+  --re-noite: #ece3cf;
+  --re-madeira: #f7f0e0;
+  --re-couro: #e3ddcf;
+  --re-latao: #74500f;
+  --re-latao-escuro: #a98f63;
+  --re-osso: #2a2018;
+  --re-papel: #fbf5e6;
+  --re-bem: #3f7a31;
+  --accent-soft: #5d3f0a;
+  --on-accent: #fff6e2;
+  --text-soft: #4a3c2c;
+  --text-soft-2: #3a2e22;
+  --muted: #655440;
+  --roxo-meio: #dccba6;
+  --footer: #e2d7be;
+  --painel: linear-gradient(180deg, #f7f0e0, #ece3cf);
+  --painel-vivo: linear-gradient(180deg, #efe3c8, #e3d5b5);
+  --w-mon-fundo: #fbf5e6;
+  --w-slot-fundo: linear-gradient(180deg, #fbf5e6, #e6dbc2);
+  --w-quadro: #2b211b;
+  --w-sala-escolhida: #6a2018;
+  --w-sala-escolhida-texto: #fff3dd;
+  --w-papel: linear-gradient(100deg, rgba(110, 80, 40, .16), transparent 16% 84%, rgba(110, 80, 40, .2)), #f3e9d2;
+  --w-carta-frente: radial-gradient(circle at 50% 36%, #fbf5e6, #e0d3b6 78%);
+  --w-carta-verso: linear-gradient(100deg, rgba(110, 80, 40, .14), transparent 20% 82%, rgba(110, 80, 40, .18)), #fbf5e6;
+}
+/* a foto do trem no alto vira uma marca-d'agua sepia, sem escurecer a letra */
+html[data-modo="claro"] .tema-re0::after { opacity: .16; filter: sepia(.7) brightness(1.5); mix-blend-mode: multiply; }
+html[data-modo="claro"] .tema-re0 .w-tarja { color: #eeede6; }
+html[data-modo="claro"] .tema-re0 .search input { background: rgba(251, 245, 230, .92); }
+html[data-modo="claro"] .tema-re0 .nav-site { background: rgba(247, 240, 224, .94); }
+html[data-modo="claro"] .tema-re0 .social-bar a { background: var(--re-madeira); color: var(--re-latao); }
+html[data-modo="claro"] .tema-re0 :is(.w-topo h1, .w-perfil h1) { text-shadow: none; }
+html[data-modo="claro"] .tema-re0 .w-menu { background: rgba(247, 240, 224, .97); }
+html[data-modo="claro"] .tema-re0 .w-menu a:hover { background: #e6dbc2; }
+html[data-modo="claro"] .tema-re0 .w-menu a[aria-current] { background: linear-gradient(180deg, #7a261d, #571610); color: #fff3dd; }
+html[data-modo="claro"] .tema-re0 .btn.primary { border-color: #571610; background: linear-gradient(180deg, #7a261d, #571610); }
+html[data-modo="claro"] .tema-re0 .aviso-spoiler { background: #f3dcd2; }
+html[data-modo="claro"] .tema-re0 :is(.w-ficha, .w-perfil-lado > dl) { background: linear-gradient(180deg, #f7f1e3, #e9e0cc); box-shadow: inset 0 0 0 4px #fdf9ee; }
+/* papel em cima de papel: a folha se separa do chao pela borda e por uma sombra curta */
+html[data-modo="claro"] .tema-re0 :is(.w-opiniao, .w-curio section, .w-carta, .tm-janela) { border: 1px solid #cdb88d; box-shadow: 0 3px 10px rgba(74, 52, 20, .22); }
+html[data-modo="claro"] .tema-re0 .w-pergunta { background: rgba(116, 80, 15, .06); }
+html[data-modo="claro"] .tema-re0 .w-busca input { background: #fbf5e6; }
+html[data-modo="claro"] .tema-re0 .w-achados { box-shadow: 0 10px 24px rgba(74, 52, 20, .28); }
+html[data-modo="claro"] .tema-re0 .w-filtro:not(.w-lista-barra .w-filtro[aria-pressed="true"]) { background: #fbf5e6; }
+/* mapa em caixas: vermelho claro falta item, verde claro sala limpa */
+html[data-modo="claro"] .tema-re0 .w-sala { border-color: #b0604e; background: #f3d9cd; }
+html[data-modo="claro"] .tema-re0 .w-sala:not(:has(.w-marca)) { border-color: #b9ab8e; background: #ece3cf; }
+html[data-modo="claro"] .tema-re0 .w-sala.completa { border-color: #55804a; background: #d9e6c8; }
+html[data-modo="claro"] .tema-re0 .w-sala[aria-pressed="true"] { background: #6a2018; }
+html[data-modo="claro"] .tema-re0 .w-sala.completa[aria-pressed="true"] { background: #2f5a2a; }
+html[data-modo="claro"] .tema-re0 .w-sala.completa[aria-pressed="true"] b::after { color: #cfe8bf; }
+html[data-modo="claro"] .tema-re0 .w-lado .w-ficha { box-shadow: inset 0 0 0 4px #fdf9ee; }
+html[data-modo="claro"] .tema-re0 .social-tag { background: #74500f; color: #fff6e2; border-color: transparent; }

@@ -159,6 +159,19 @@ export default async function () {
     const nome = w.t.replace(/ \(Wiki\)$/, '').toLowerCase(), topo = api.atalhosPara(atalhos, nome).slice(0, 3).map((x) => x.u);
     if (!topo.includes(w.u)) a.push(achado('medio', T, `digitar "${nome}" nao mostra a Wiki entre os 3 atalhos (${topo.join(', ')}): as paginas de Wiki devem vir primeiro em atalhos.json`, 'assets/data/atalhos.json'));
   }
+  // sugestoes de personagem no campo do topo (com o arquivo de verdade): uma por pessoa, e os nomes pedidos aparecem
+  if (existe('_conteudo/wikis/estante.json')) {
+    const arq = 'assets/data/personagens.json';
+    const gente = existe(arq) ? lerJson(arq) : [];
+    for (const q of ['jill', 'claire', 'nemesis']) if (!api.personagensPara(gente, q).some((p) => p.t.toLowerCase().startsWith(q))) a.push(achado('alto', T, `o campo do topo nao sugere o personagem para "${q}"`, arq));
+    // a mesma pessoa duas vezes = dois nomes iguais, ou o apelido de uma sugestao que e o nome de outra (quem so aparece na pagina de uma equipe pode estar em duas)
+    const donos = new Map(gente.map((p) => [api.chave(p.t), p]));
+    for (const p of gente) {
+      if (donos.get(api.chave(p.t)) !== p) a.push(achado('alto', T, `a mesma pessoa aparece duas vezes nas sugestoes: ${p.t}`, arq));
+      for (const n of p.a || []) { const outro = donos.get(api.chave(n)); if (outro && outro !== p) a.push(achado('alto', T, `a mesma pessoa aparece duas vezes nas sugestoes: ${outro.t} e ${p.t} (apelido "${n}")`, arq)); }
+      if (!api.destinoSeguro(p.u) || !existe(p.u.split(/[?#]/)[0]) || /outros-nomes/.test(p.u)) a.push(achado('alto', T, `sugestao de personagem com destino que nao vale: ${p.t} -> ${p.u}`, arq));
+    }
+  }
   confere('atalhos exato primeiro', api.atalhosPara(sa, 'resident evil 7').map((x) => x.t), ['Resident Evil 7']);
   confere('combinar', api.combinar([{ id: 'a', score: 10 }, { id: 'b', score: 5 }, { id: 'c', score: 1 }], [{ id: 'c' }, { id: 'b' }, { id: 'a' }], 10).map((x) => x.id), ['b', 'a', 'c']);
   confere('caminhoSeguro', ['noticias/x.html', 'javascript:alert(1)', '//evil.com/x', '../x', 'a b', '/x.html'].map(api.caminhoSeguro), [true, false, false, false, false, false]);
@@ -295,6 +308,54 @@ export default async function () {
   else {
     const igual = (x, y) => JSON.stringify(x) === JSON.stringify(y);
     const ok = (nome, obtido, esperado) => { if (!igual(obtido, esperado)) a.push(achado('alto', T, nome + ': esperado ' + JSON.stringify(esperado) + ', veio ' + JSON.stringify(obtido), 'assets/js/secao.js')); };
+    // a busca de /wiki tem de achar as paginas de cada jogo, e nao so materia (com o indice de verdade e a funcao de verdade)
+    if (existe('_conteudo/wikis/estante.json')) {
+      const arq = 'assets/data/secao/wiki-paginas.json';
+      if (!ler('wiki.html').includes(`data-paginas="${arq}"`)) a.push(achado('alto', T, 'a busca da Wiki perdeu o indice das paginas (data-paginas)', 'wiki.html'));
+      const d = existe(arq) ? JSON.parse(ler(arq)) : null;
+      const achar = (q) => sec.filtrarPaginas(d, { q, f: {}, o: 'recentes' });
+      for (const q of ['Claire', 'Jill', 'Nemesis', 'Magnum', 'Resident Evil 0']) if (!achar(q).length) a.push(achado('alto', T, `a busca da Wiki nao traz nenhuma pagina para "${q}"`, arq));
+      // o cartao de biografia: um por pessoa, com um botao por jogo; item e jogo nao ganham cartao; nada se repete embaixo
+      const busca = (q) => sec.resultadosDaWiki(d, { q, f: {}, o: 'recentes' });
+      const jill = busca('jill').pessoas, claire = busca('claire').pessoas, billy = busca('billy').pessoas;
+      if (jill.length !== 1 || jill[0].g.length !== 3 || jill[0].u !== 'wiki/resident-evil/jill-valentine') a.push(achado('alto', T, `"jill" devia dar um cartao so, com tres jogos e a pagina unica: ${JSON.stringify(jill.map((p) => [p.n, p.g.length, p.u]))}`, arq));
+      if (claire.length !== 1 || claire[0].u !== 'wiki/resident-evil/claire-redfield') a.push(achado('alto', T, `"claire" devia dar um cartao, o da pagina unica: ${JSON.stringify(claire.map((p) => [p.n, p.u]))}`, arq));
+      if (billy.length !== 1 || billy[0].s || !/^wiki\/resident-evil-0\/personagens\//.test(billy[0].u)) a.push(achado('alto', T, `"billy" devia dar um cartao, sem pagina unica (so aparece num jogo): ${JSON.stringify(billy.map((p) => [p.n, p.u]))}`, arq));
+      for (const q of ['magnum', 'resident evil 0']) if (busca(q).pessoas.length) a.push(achado('alto', T, `"${q}" nao e personagem e ganhou cartao`, arq));
+      for (const q of ['jill', 'claire', 'birkin', 'redfield', 'nemesis']) {
+        const r = busca(q), urls = r.pessoas.flatMap((p) => [...new Set([p.u, ...p.g.map((g) => g[1])])]).concat(r.paginas.map((i) => i.u));
+        const repetidas = urls.filter((u, i) => urls.indexOf(u) !== i);
+        if (repetidas.length) a.push(achado('alto', T, `"${q}" repete pagina entre o cartao e os resultados: ${repetidas[0]}`, arq));
+      }
+      for (const p of d?.pessoas ?? []) for (const u of [p.u, ...p.g.map((g) => g[1])]) if (!sec.paginaSegura(u) || !existe(u.split('#')[0])) a.push(achado('alto', T, `cartao de ${p.n} leva a pagina que nao existe: ${u}`, arq));
+      const topoJill = existe('assets/data/personagens.json') ? JSON.parse(ler('assets/data/personagens.json')).find((p) => p.t === 'Jill Valentine') : null;
+      if (topoJill?.u !== 'wiki/resident-evil/jill-valentine') a.push(achado('alto', T, `a sugestao do topo para a Jill devia levar a pagina unica e leva a ${topoJill?.u}`, 'assets/data/personagens.json'));
+      const re0 = achar('resident evil 0')[0];
+      if (re0 && (re0.t !== 'Jogo' || re0.u !== 'wiki/resident-evil-0/')) a.push(achado('alto', T, `"resident evil 0" devia trazer a capa do jogo em primeiro e trouxe ${re0.u}`, arq));
+      // defeitos do teste de uso: comeco de palavra, sigla, nome curto do jogo e erro de digitacao (com o indice de verdade)
+      let bus = null;
+      try { bus = rodarScript('busca.js', { doc: documentoVazio() }).janela.BrubaoBusca; } catch { /* o erro de carregar o busca.js ja e acusado adiante */ }
+      if (achar('ada').some((i) => /granada/i.test(i.n))) a.push(achado('alto', T, '"ada" traz Granada: a palavra digitada casou no meio de outra', 'assets/js/secao.js'));
+      for (const q of ['stars', 's.t.a.r.s.', 'rpd']) { const n = achar(q).length; if (!n || n > 100) a.push(achado('alto', T, `"${q}" devia achar as paginas da sigla e achou ${n}`, 'assets/js/secao.js')); }
+      for (const [q, slug] of [['re2', 'resident-evil-2'], ['re 3 remake', 'resident-evil-3-remake'], ['resident evil zero', 'resident-evil-0'], ['re0', 'resident-evil-0']]) {
+        const primeiro = achar(q)[0];
+        if (primeiro?.u !== `wiki/${slug}/`) a.push(achado('alto', T, `"${q}" devia trazer o jogo ${slug} em primeiro e trouxe ${primeiro?.u}`, arq));
+      }
+      // nome junto com o jogo: so as paginas daquele jogo
+      const urlsDe = (q) => { const r = busca(q); return r.pessoas.flatMap((p) => p.g.map((g) => g[1])).concat(r.paginas.map((i) => i.u)); };
+      for (const [q, slug, pista] of [['nemesis re3', 'resident-evil-3', 'nemesis'], ['mapa re3', 'resident-evil-3', 'mapa'], ['jill resident evil 3', 'resident-evil-3', 'jill']]) {
+        const urls = urlsDe(q);
+        if (!urls.some((u) => u.includes(pista)) || urls.some((u) => !u.startsWith(`wiki/${slug}/`))) a.push(achado('alto', T, `"${q}" devia trazer so paginas de ${slug}, com "${pista}": ${urls.slice(0, 4).join(', ') || 'nada'}`, 'assets/js/secao.js'));
+      }
+      if (bus && !bus.temNaWiki(d, 'nemesis re3')) a.push(achado('alto', T, 'o link "Procurar na wiki" nao aparece para "nemesis re3"', 'assets/js/busca.js'));
+      const mapas = achar('mapa'), foraDeAba = mapas.filter((i) => i.t !== 'Aba');
+      if (foraDeAba[0]?.t !== 'Mapa') a.push(achado('alto', T, `em "mapa", depois das abas vem ${foraDeAba[0]?.t}, e devia vir mapa`, 'assets/js/secao.js'));
+      const quis = bus ? sec.quisDizer(d, { q: 'rebeca', f: {}, o: 'recentes' }, bus.parecidos) : [];
+      if (busca('rebeca').paginas.length || !quis.some((t) => /^rebecca/i.test(t))) a.push(achado('alto', T, `"rebeca" devia sugerir Rebecca: ${JSON.stringify(quis)}`, 'assets/js/secao.js'));
+      if (bus && (!bus.temNaWiki(d, 'jill') || !bus.temNaWiki(d, 'mr x') || !bus.temNaWiki(d, 'stars') || bus.temNaWiki(d, 'zzzzq'))) a.push(achado('alto', T, 'o link "Procurar na wiki" nao concorda com a busca da Wiki', 'assets/js/busca.js'));
+      const ruins = (d?.itens ?? []).filter((i) => !sec.paginaSegura(i.u) || !existe(i.u.split('#')[0]));
+      if (ruins.length) a.push(achado('alto', T, `${ruins.length} resultado(s) da busca da Wiki levam a pagina que nao existe ou que o secao.js recusa: ${ruins[0].u}`, arq));
+    }
     const G = ['tag', 'mes', 'rec'];
     ok('lerEstado vazio', sec.lerEstado('', G), { q: '', f: {}, o: 'recentes' });
     ok('lerEstado completo', sec.lerEstado('?q=gta+6&tag=ps5,god-of-war&rec=pule&o=az', G), { q: 'gta 6', f: { tag: ['ps5', 'god-of-war'], rec: ['pule'] }, o: 'az' });

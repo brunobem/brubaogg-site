@@ -3070,8 +3070,8 @@
   "v": 3
  },
  "wiki.html": {
-  "m": "6de613bfef3e",
-  "d": "2026-12-22",
+  "m": "7b6187ebfd1b",
+  "d": "2026-12-27",
   "v": 3
  },
  "wiki/gta.html": {
@@ -3079,9 +3079,4069 @@
   "d": "2026-12-22",
   "v": 3
  },
+ "wiki/resident-evil-0/curiosidades.html": {
+  "m": "69a034aa11f9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/detonado.html": {
+  "m": "ecba65bb1433",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/detonado/centro.html": {
+  "m": "0f15610999dd",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/detonado/estacao.html": {
+  "m": "149870131117",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/detonado/fabrica.html": {
+  "m": "0abc3b554671",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/detonado/laboratorio.html": {
+  "m": "02229caf2bc7",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/detonado/subsolo.html": {
+  "m": "fde296a75406",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/detonado/trem.html": {
+  "m": "c4210b4cadd9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/dicas.html": {
+  "m": "01180be31a31",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/historia.html": {
+  "m": "c1c9bb7d0ab5",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/index.html": {
+  "m": "bf9e8cc026ae",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/inimigos.html": {
+  "m": "f4842dff44de",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/inimigos/aranha-gigante.html": {
+  "m": "d912eb9afa8c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/inimigos/centurion.html": {
+  "m": "1d1b3e7be062",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/inimigos/cerberus.html": {
+  "m": "155cbebd9293",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/inimigos/chefe-final.html": {
+  "m": "13a4d599f5be",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/inimigos/corvo.html": {
+  "m": "fcf23d8bfb3b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/inimigos/eliminator.html": {
+  "m": "10900b17ea89",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/inimigos/homem-de-sanguessugas.html": {
+  "m": "e0bb82654bc3",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/inimigos/hunter.html": {
+  "m": "442318959f8e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/inimigos/infected-bat.html": {
+  "m": "7c9950b19db7",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/inimigos/lurker.html": {
+  "m": "843b39522b04",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/inimigos/morcego.html": {
+  "m": "193e033111df",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/inimigos/plague-crawler.html": {
+  "m": "d7e7285a0021",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/inimigos/proto-tyrant.html": {
+  "m": "e0ac1821efa9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/inimigos/sanguessugas.html": {
+  "m": "89b2c7a9d227",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/inimigos/stinger.html": {
+  "m": "7f1443e7db9e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/inimigos/zumbi.html": {
+  "m": "2e33ecb4b267",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens.html": {
+  "m": "cf8668b711ec",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/abridor-de-painel.html": {
+  "m": "6a095464fabb",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/agente-esterilizante.html": {
+  "m": "18ea2b75cf32",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/amuletos-de-sanguessuga.html": {
+  "m": "9b20437651da",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/bateria-de-alta-potencia.html": {
+  "m": "92bcb72ed2c0",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/bateria.html": {
+  "m": "ae4959c6f35a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/bobinas.html": {
+  "m": "0362a54c9cdc",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/cartao-azul.html": {
+  "m": "59256aad7398",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/cartao-do-incinerador.html": {
+  "m": "49bc057ad738",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/cartao-magnetico.html": {
+  "m": "ad01a14d022d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/chave-da-agua.html": {
+  "m": "17baf86a04e8",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/chave-da-sala-de-criacao.html": {
+  "m": "55964e90404a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/chave-do-armario.html": {
+  "m": "7e41067f9c55",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/chave-do-condutor.html": {
+  "m": "4b7e9e020c76",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/chave-do-fogo.html": {
+  "m": "478ce8d0daa8",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/chave-do-vagao-de-jantar.html": {
+  "m": "bff02c5653e2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/chaves-da-fabrica.html": {
+  "m": "2c47a09a183d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/chaves-do-poco.html": {
+  "m": "5ccc88c61bd9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/coquetel-molotov.html": {
+  "m": "d6aab2febce6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/diario-de-marcus-1.html": {
+  "m": "2d1f329e3201",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/diario-de-marcus-2.html": {
+  "m": "d8d9829a10b7",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/diario-do-aluno.html": {
+  "m": "fbc859383f97",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/diario-do-chefe-da-estacao.html": {
+  "m": "032da86c6c99",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/diario-do-diretor-assistente.html": {
+  "m": "3e8acaffac3a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/diario-do-passageiro.html": {
+  "m": "192bd41831cd",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/disco-da-trava.html": {
+  "m": "e6732a5489e9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/disco-mo.html": {
+  "m": "f2641fc6e813",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/documentos.html": {
+  "m": "6c9b4f10a5b4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/ervas.html": {
+  "m": "e05b4d16d85d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/espingarda-de-caca.html": {
+  "m": "9d754152a03a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/espingarda.html": {
+  "m": "3c4721354595",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/estatuas.html": {
+  "m": "f73840d59d1f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/faca.html": {
+  "m": "1f1ffd8e88a1",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/fita-de-tinta.html": {
+  "m": "44be34f91a3f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/garrafa-e-galao.html": {
+  "m": "a5e4bf45a3c6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/granadas.html": {
+  "m": "a93c3e4df70f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/isqueiro.html": {
+  "m": "492a834f7b56",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/lanca-foguetes.html": {
+  "m": "b53bb3cab1f6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/lanca-gancho.html": {
+  "m": "0309401cca4c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/lanca-granadas.html": {
+  "m": "6db1d72ed347",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/lista-de-internos.html": {
+  "m": "c987b72ef5a7",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/magnum.html": {
+  "m": "5cc0b06a700d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/maleta.html": {
+  "m": "ebf7c7116977",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/manivela.html": {
+  "m": "8a50d36b9814",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/mapas-das-areas.html": {
+  "m": "e7385e8bbfda",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/microfilmes.html": {
+  "m": "c8c075c74d16",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/municao-de-espingarda.html": {
+  "m": "bed2b0f36d51",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/municao-de-magnum.html": {
+  "m": "811ad8047415",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/municao-de-pistola.html": {
+  "m": "60cdc46390df",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/municao.html": {
+  "m": "bd217944ff0d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/notas-da-1a-equipe.html": {
+  "m": "e4ffa8926cdc",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/ordem-de-transporte.html": {
+  "m": "5bd2eeb18395",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/ordens-de-investigacao.html": {
+  "m": "4ba6aa713230",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/papeis-da-estacao.html": {
+  "m": "594fee28ee59",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/papeis-do-centro.html": {
+  "m": "8d22351ab009",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/papeis-do-laboratorio.html": {
+  "m": "01d460f129a5",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/papeis-do-trem.html": {
+  "m": "fbd93e52610c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/picador-de-gelo.html": {
+  "m": "f31ca5ec204e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/pistola-personalizada.html": {
+  "m": "4e3214e82bf9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/pistolas.html": {
+  "m": "ee92bfc354c7",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/placa-mae.html": {
+  "m": "f064d7860084",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/placas.html": {
+  "m": "3b710948398a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/ponteiro-de-ferro.html": {
+  "m": "3f5ae531869a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/quimicos.html": {
+  "m": "f6f3af1ce749",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/registros-de-crescimento.html": {
+  "m": "8859269461ea",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/regras-dos-alunos.html": {
+  "m": "cfee045251b8",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/relatorio-das-armas-biologicas.html": {
+  "m": "40c14e9c680b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/relatorios-do-investigador.html": {
+  "m": "982a73e02261",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/revolver-magnum.html": {
+  "m": "04fa53ab52dc",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/sprays.html": {
+  "m": "fa04f7a3aeb2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/submetralhadora.html": {
+  "m": "8b8b20b56883",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/itens/volante-da-porta.html": {
+  "m": "3ad94d6a749e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/mapa-centro.html": {
+  "m": "ae0993668fb6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/mapa-estacao.html": {
+  "m": "4c0dcfe02d6b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/mapa-fabrica.html": {
+  "m": "bc9e0e085991",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/mapa-laboratorio.html": {
+  "m": "f1eafe05436f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/mapa-subsolo.html": {
+  "m": "b611db654af0",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/mapa-trem.html": {
+  "m": "2d138bf4cfa2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/modos-extras.html": {
+  "m": "7f9c4d2f8810",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/noticias.html": {
+  "m": "55e1e6d15886",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/o-que-e.html": {
+  "m": "3a2679e00d3b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/o-que-tem-de-diferente.html": {
+  "m": "8efbba5beeb6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/perguntas-rapidas.html": {
+  "m": "9b3493c9f43e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/personagens.html": {
+  "m": "76e534d0799f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/personagens/albert-wesker.html": {
+  "m": "2e955fc3e302",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/personagens/billy.html": {
+  "m": "f1d87007d416",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/personagens/edward-dewey.html": {
+  "m": "9f6c922dca0a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/personagens/enrico-marini.html": {
+  "m": "9072edb7b57a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/personagens/equipe-bravo.html": {
+  "m": "49f5dde1c6b4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/personagens/homem-misterioso.html": {
+  "m": "8df66df78ea5",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/personagens/james-marcus.html": {
+  "m": "b206b9eb2d20",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/personagens/rebecca.html": {
+  "m": "de0abae41806",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/personagens/william-birkin.html": {
+  "m": "5afc90798606",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/amuletos-de-sanguessuga.html": {
+  "m": "a1103d3abb39",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/bateria-de-alta-potencia.html": {
+  "m": "554aece4fafc",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/bobinas-do-bondinho.html": {
+  "m": "ea977cd371cb",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/botao-da-capela.html": {
+  "m": "774331b37b75",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/cabeca-de-alce.html": {
+  "m": "a6115607b763",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/caixa-do-patio.html": {
+  "m": "4edd0d16934f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/caixas-do-tanque.html": {
+  "m": "5c8f844d554d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/chaves-do-poco.html": {
+  "m": "bbcd44d03f36",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/elevador-da-biblioteca.html": {
+  "m": "1c861577ef5c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/elevador-de-servico.html": {
+  "m": "5cbf49949026",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/elevadores-da-fabrica.html": {
+  "m": "2a563e28f4b8",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/empilhadeira.html": {
+  "m": "e6dc3ded02eb",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/estatuas-do-saguao.html": {
+  "m": "2c0ea15e4c33",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/freio-do-trem.html": {
+  "m": "1c0f7fec62f4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/gaiola.html": {
+  "m": "8a4565e308a8",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/gondola-e-represa.html": {
+  "m": "71eeb808f7f4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/grades-da-sala-de-treino.html": {
+  "m": "3cccdde544ca",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/lanca-gancho-na-parede.html": {
+  "m": "58ed0068a015",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/livro-do-bem.html": {
+  "m": "177b8ccacf7e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/maleta-de-duraluminio.html": {
+  "m": "623e5b8d2483",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/maleta-do-condutor.html": {
+  "m": "1d6deb92aef4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/painel-de-energia.html": {
+  "m": "6dd8ba1090d0",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/piano.html": {
+  "m": "409e1e600757",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/placas-do-observatorio.html": {
+  "m": "ee0f834dfda0",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/porta-do-bondinho.html": {
+  "m": "08ee1a2ec7c0",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/projetor.html": {
+  "m": "b46608060615",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/regulador-de-energia.html": {
+  "m": "2a58bc282184",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/relogio.html": {
+  "m": "4d8bc3019aa7",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/senha-da-sala-de-aula.html": {
+  "m": "f7f938253302",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/tochas-dos-animais.html": {
+  "m": "8f81603ebee3",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/valvulas-do-teto.html": {
+  "m": "420323913950",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/puzzles/xadrez.html": {
+  "m": "3433790bd998",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-0/versoes.html": {
+  "m": "e7aba930bb28",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/curiosidades.html": {
+  "m": "b73675b6e469",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/detonado.html": {
+  "m": "57113ed8c99a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/detonado/dormitorio.html": {
+  "m": "ae8af3de744b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/detonado/jardins.html": {
+  "m": "5139ef204101",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/detonado/laboratorio.html": {
+  "m": "51b4324b44ff",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/detonado/mansao.html": {
+  "m": "2fceb6e83bfe",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/detonado/tuneis.html": {
+  "m": "2c40f474ae2e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/detonado/volta.html": {
+  "m": "9eaef1835509",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/dicas.html": {
+  "m": "68e4d7f37504",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/historia.html": {
+  "m": "1f81d2da2577",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/index.html": {
+  "m": "3b61fa50d1b4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/inimigos.html": {
+  "m": "7e8bcefffc5d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/inimigos/aranha-gigante.html": {
+  "m": "21f844d6dce7",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/inimigos/black-tiger.html": {
+  "m": "fd4f54b4c464",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/inimigos/cerberus.html": {
+  "m": "8d01c0fbecae",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/inimigos/chefe-final.html": {
+  "m": "f1048d45f72b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/inimigos/chimera.html": {
+  "m": "006690e765bf",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/inimigos/corvo.html": {
+  "m": "07778b94e1bf",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/inimigos/crimson-head.html": {
+  "m": "306667adad8c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/inimigos/hunter.html": {
+  "m": "683a1137f046",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/inimigos/lisa-trevor.html": {
+  "m": "8707d63c8d09",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/inimigos/neptune.html": {
+  "m": "58ebd081e7f4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/inimigos/planta-42.html": {
+  "m": "7669a84691a1",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/inimigos/planta-do-chafariz.html": {
+  "m": "027e17d27de2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/inimigos/vespas.html": {
+  "m": "b366b26dace6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/inimigos/vibora.html": {
+  "m": "c440ef955551",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/inimigos/yawn.html": {
+  "m": "d4a9e91a1ff6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/inimigos/zumbi.html": {
+  "m": "61ecd9271170",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens.html": {
+  "m": "13dd38a4a540",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/abelha-e-brasao-do-vento.html": {
+  "m": "11f04b50fd4a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/apito-coleira-e-chave-falsa.html": {
+  "m": "9a453325d5bf",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/bateria-e-manivelas.html": {
+  "m": "fc50997eae81",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/brasoes-das-lapides.html": {
+  "m": "e7957ce9a7a7",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/caixas-de-joias.html": {
+  "m": "afaf15df36ed",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/capsula-de-combustivel.html": {
+  "m": "c85f237f0bcf",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/carta-do-pesquisador.html": {
+  "m": "3458cc92f820",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/chave-da-armadura.html": {
+  "m": "d9cf34e66ff1",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/chave-da-espada.html": {
+  "m": "fd60f1fa643b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/chave-do-elmo.html": {
+  "m": "49d79d481e64",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/chave-do-escudo.html": {
+  "m": "d534253f729e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/chave-do-guarda-roupa.html": {
+  "m": "cf049423956f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/chaves-do-dormitorio.html": {
+  "m": "012510f48986",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/chaves-do-laboratorio.html": {
+  "m": "7c1e2aa21b65",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/diario-de-trevor.html": {
+  "m": "8a884a235e90",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/diario-do-tratador.html": {
+  "m": "ccabdbe5651e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/disco-mo.html": {
+  "m": "12a192af886b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/documentos.html": {
+  "m": "1a8e1e7f7391",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/eixo-cilindrico.html": {
+  "m": "cf88087dd970",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/emblemas.html": {
+  "m": "e7d8ce040e92",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/ervas.html": {
+  "m": "2ea1b467ebd6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/espingarda-de-assalto.html": {
+  "m": "fbda53d44923",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/espingarda.html": {
+  "m": "3a2ede181ea9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/facas.html": {
+  "m": "41bc20116528",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/fita-de-tinta.html": {
+  "m": "0ff83fda28bf",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/flecha-de-ouro.html": {
+  "m": "3ad92e2d5c52",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/foto-de-familia.html": {
+  "m": "f0a1649837ca",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/foto-do-barry.html": {
+  "m": "b9e5a39b80b7",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/fusivel-e-sinalizadores.html": {
+  "m": "1205cb86d6d4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/gazua-e-chaves-velhas.html": {
+  "m": "7bc2974896f5",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/gemas.html": {
+  "m": "1a5e10481bc4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/granadas.html": {
+  "m": "e445eb1f698d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/herbicida.html": {
+  "m": "c1941f84366e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/inseticida-e-livro-vermelho.html": {
+  "m": "01c5cf3943cf",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/itens-de-defesa.html": {
+  "m": "a4997962048d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/lanca-chamas-quebrado.html": {
+  "m": "509d89842dc8",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/lanca-chamas.html": {
+  "m": "f56f5afeb69a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/lanca-foguetes.html": {
+  "m": "69436415f48d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/lanca-granadas.html": {
+  "m": "1ae9147023cc",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/livros-e-medalhas.html": {
+  "m": "565af99060b3",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/magnum-do-barry.html": {
+  "m": "5c9cbf23a810",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/mapas.html": {
+  "m": "116f33321d70",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/mascaras.html": {
+  "m": "1fdc7f0430bb",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/mensagem-ao-chefe-de-seguranca.html": {
+  "m": "98245aee1f9f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/municao.html": {
+  "m": "61df93d8be8d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/nota-de-observacao.html": {
+  "m": "630e5ebe8cee",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/objeto-de-pedra-e-metal.html": {
+  "m": "c00bed92d062",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/papeis-da-mansao.html": {
+  "m": "ca75d7066a1a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/papeis-do-dormitorio.html": {
+  "m": "1ae081703fad",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/papeis-do-laboratorio.html": {
+  "m": "6299018dfc91",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/partituras.html": {
+  "m": "331a28c5b17b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/pistola-de-autodefesa.html": {
+  "m": "76794f4c3e97",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/pistola.html": {
+  "m": "6a2e96410373",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/querosene.html": {
+  "m": "cfdda1670741",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/radio.html": {
+  "m": "f4615105d17f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/radiografias-e-filtro.html": {
+  "m": "e453fd698c6a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/relatorio-da-planta-42.html": {
+  "m": "c8567c726603",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/relatorio-v-act.html": {
+  "m": "9b9929a036a6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/revolver-magnum.html": {
+  "m": "9435f82c93c6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/samurai-edge.html": {
+  "m": "e50b5f8f4f7c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/sprays-e-soro.html": {
+  "m": "8413953706fc",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/testamento-do-pesquisador.html": {
+  "m": "369b6bd633da",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/itens/v-jolt.html": {
+  "m": "1224407a9579",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/mapa-dormitorio.html": {
+  "m": "65dbfe6ab130",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/mapa-jardins.html": {
+  "m": "919da921ce0c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/mapa-laboratorio.html": {
+  "m": "da27b7b4f8e2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/mapa-mansao.html": {
+  "m": "e8f746e16ac3",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/mapa-tuneis.html": {
+  "m": "4599431189f0",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/modos-extras.html": {
+  "m": "593d5799c705",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/noticias.html": {
+  "m": "fbf6e0706ab2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/o-que-e.html": {
+  "m": "e7751f1908fa",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/o-que-tem-de-diferente.html": {
+  "m": "ac829e4e77ff",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/perguntas-rapidas.html": {
+  "m": "5cb54cc74f62",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/personagens.html": {
+  "m": "ae8376c68fca",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/personagens/albert-wesker.html": {
+  "m": "832298f8b040",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/personagens/barry-burton.html": {
+  "m": "d73f9ae94cf8",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/personagens/brad-vickers.html": {
+  "m": "32f997bda6c2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/personagens/chris.html": {
+  "m": "0c7099745c78",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/personagens/enrico-marini.html": {
+  "m": "edf355cd9c18",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/personagens/equipe-bravo-e-alpha.html": {
+  "m": "f380b234a131",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/personagens/familia-trevor.html": {
+  "m": "232dd951f777",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/personagens/jill.html": {
+  "m": "85d272541cb6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/personagens/lisa-trevor.html": {
+  "m": "15cbdbadf82d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/personagens/oswell-spencer.html": {
+  "m": "c4aa896d6f9a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/personagens/rebecca-chambers.html": {
+  "m": "6230c0808826",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/personagens/richard-aiken.html": {
+  "m": "fbd7215894ea",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/abelhas-e-insetos.html": {
+  "m": "9de1dfa38e00",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/agua-do-aqua-ring.html": {
+  "m": "74212ef0e442",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/aguia-e-gemas.html": {
+  "m": "36ebe6614089",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/apito-e-chave-falsa.html": {
+  "m": "7d29e461c4c3",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/armaduras-e-gas.html": {
+  "m": "7c51b45b1013",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/blocos-do-altar.html": {
+  "m": "02565fc15249",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/brasoes-das-lapides.html": {
+  "m": "c267f1ea4047",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/caixa-de-relevos.html": {
+  "m": "a98ceaa12a90",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/caixote-e-lanca-chamas.html": {
+  "m": "f2c12c4a7619",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/capsula-de-combustivel.html": {
+  "m": "c4cef603cd3b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/cata-ventos.html": {
+  "m": "30f61e1ff893",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/computador-do-laboratorio.html": {
+  "m": "334f989b4a64",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/discos-mo.html": {
+  "m": "3ccdb0824b3a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/eixo-e-elevador.html": {
+  "m": "f6ad4012d8a0",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/emblemas-e-relogio.html": {
+  "m": "0558c4b5bd0a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/espingarda-e-o-teto.html": {
+  "m": "45f73b51e620",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/estatua-do-subsolo.html": {
+  "m": "95937e96d66b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/flecha-de-ouro-e-cripta.html": {
+  "m": "2970c22c5f32",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/gemas-da-estatua-do-tigre.html": {
+  "m": "6827531522d1",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/gerador-do-neptune.html": {
+  "m": "f42762b9899d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/lamparinas-e-bilhar.html": {
+  "m": "fa0d3f28fb4b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/mapas-da-mansao.html": {
+  "m": "648e4159e078",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/medalhas-da-fonte.html": {
+  "m": "4f4d3cb619dd",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/objetos-de-pedra-e-metal.html": {
+  "m": "f94eca78afee",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/paredes-que-fecham.html": {
+  "m": "57fdd15c37c9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/piano-do-bar.html": {
+  "m": "1d3c5432bcea",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/piscina-e-cachoeira.html": {
+  "m": "99ef79ffb3a6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/planta-do-chafariz.html": {
+  "m": "a5aae173329d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/projetor.html": {
+  "m": "b34114149c56",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/quadros-dos-corvos.html": {
+  "m": "13360d7af9f5",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/quatro-mascaras.html": {
+  "m": "452a50f3a6d9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/radiografias.html": {
+  "m": "76e44b4e3812",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/v-jolt.html": {
+  "m": "495abdc4c563",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/puzzles/vespas-e-livro-vermelho.html": {
+  "m": "f0dbc24a94ce",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-1-remake/versoes.html": {
+  "m": "8ee3ae1b644e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/curiosidades.html": {
+  "m": "5ea0c299af66",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/detonado.html": {
+  "m": "21211241cbf8",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/detonado/chegada.html": {
+  "m": "739f3abb8c31",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/detonado/delegacia.html": {
+  "m": "f1bea7f66b3a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/detonado/esgoto.html": {
+  "m": "b1bd00396674",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/detonado/nest.html": {
+  "m": "16207b045da0",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/detonado/orfanato.html": {
+  "m": "c01def2c6f2a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/detonado/rua.html": {
+  "m": "6b39259d5ef9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/detonado/subsolo.html": {
+  "m": "9358056b848c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/detonado/volta.html": {
+  "m": "117ea4ba0959",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/dicas.html": {
+  "m": "8f90ed4a70d0",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/historia.html": {
+  "m": "7068822a4d6b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/index.html": {
+  "m": "f96cd6ed03bf",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/inimigos.html": {
+  "m": "d1124fefb640",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/inimigos/cachorro-zumbi.html": {
+  "m": "d113d6c8aecc",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/inimigos/chefe-final.html": {
+  "m": "1c40b4912c50",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/inimigos/g-adulto.html": {
+  "m": "fece2822e93e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/inimigos/g.html": {
+  "m": "a27273632cd1",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/inimigos/ghost-survivors.html": {
+  "m": "5601d7ebc695",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/inimigos/ivy.html": {
+  "m": "73af9f896983",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/inimigos/jacare-gigante.html": {
+  "m": "cdfbb4fb27ee",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/inimigos/licker.html": {
+  "m": "52b037a6f7b2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/inimigos/tyrant.html": {
+  "m": "07fdf61d355e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/inimigos/zumbi.html": {
+  "m": "db3000ff9201",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens.html": {
+  "m": "97eff8ae2c9c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/bau-e-fita.html": {
+  "m": "71984fbd6d51",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/bolsa-de-cintura.html": {
+  "m": "a026b58f9d7f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/braco-e-joia.html": {
+  "m": "42d20ddf2648",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/caixas-e-chave-do-carro.html": {
+  "m": "c34417c2c77a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/cartucho-de-dispersao.html": {
+  "m": "04bcf703e9b3",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/chaves-de-naipe.html": {
+  "m": "3ebfda129ff4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/chaves-do-posto-e-do-patio.html": {
+  "m": "c363da938b22",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/detonador.html": {
+  "m": "68ab2713002c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/distintivo-stars.html": {
+  "m": "ec5915fa3a20",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/documentos-da-delegacia.html": {
+  "m": "2bad571a04cd",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/documentos-do-esgoto.html": {
+  "m": "f7f7ea4fa4d1",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/documentos-do-laboratorio.html": {
+  "m": "3502fe89866e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/documentos-do-orfanato.html": {
+  "m": "d4ea83f5587c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/engrenagens.html": {
+  "m": "f1a3af52dadb",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/ervas.html": {
+  "m": "79e66a9c2e34",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/espingarda-w-870.html": {
+  "m": "b12d6496c748",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/faca-de-combate.html": {
+  "m": "88c0a6f3c78d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/filmes-e-fotos.html": {
+  "m": "ca38e868019d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/fusiveis.html": {
+  "m": "698924834c88",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/granadas.html": {
+  "m": "88ba1aae266d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/itens-do-esgoto.html": {
+  "m": "a202399ae66d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/itens-do-laboratorio.html": {
+  "m": "f7b57bda4a86",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/itens-do-orfanato.html": {
+  "m": "78e0e4e8059f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/jmb-hp3.html": {
+  "m": "461db54f2c2b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/lanca-chamas.html": {
+  "m": "d6c9e6a45209",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/lanca-foguetes.html": {
+  "m": "bb9cd1b7c37d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/lanca-granadas.html": {
+  "m": "7068eafcc964",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/le-5.html": {
+  "m": "9e48a412612b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/lightning-hawk.html": {
+  "m": "7f1f2aec3366",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/m19.html": {
+  "m": "c6c90f759314",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/manivelas-e-alicate.html": {
+  "m": "abe8760163e3",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/mapas.html": {
+  "m": "6f9afc1b4920",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/matilda.html": {
+  "m": "da00d8b05a52",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/medalhoes.html": {
+  "m": "68ee379a02bc",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/minigun.html": {
+  "m": "d9d1930fd85d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/mq-11.html": {
+  "m": "737291745269",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/mr-raccoon.html": {
+  "m": "6d551c50fd9e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/municao.html": {
+  "m": "d9972f9009df",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/pecas-de-melhoria.html": {
+  "m": "1db8560a80c9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/pecas-do-painel.html": {
+  "m": "c2cce130a3f2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/plugues-de-xadrez.html": {
+  "m": "6bd4218a80c5",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/polvora.html": {
+  "m": "092afce788e0",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/pulseiras-de-acesso.html": {
+  "m": "8c8a35ffcc90",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/quickdraw-army.html": {
+  "m": "c236ed96e470",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/samurai-edge.html": {
+  "m": "d4e4ba850322",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/sls-60.html": {
+  "m": "7f9a09b62709",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/spark-shot.html": {
+  "m": "1ddbc7a141fb",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/spray-de-primeiros-socorros.html": {
+  "m": "702a12ed6e8f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/tabuas-de-madeira.html": {
+  "m": "ffd3916e5dfb",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/itens/teclas-avulsas.html": {
+  "m": "1152361062d7",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/mapa-delegacia.html": {
+  "m": "a3716b0c4382",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/mapa-entrada-esgoto.html": {
+  "m": "646193281dcb",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/mapa-esgoto.html": {
+  "m": "df8a78d09ea2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/mapa-instalacao.html": {
+  "m": "d70cd3c065d9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/mapa-nest.html": {
+  "m": "9c31d2d4a8c9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/mapa-orfanato.html": {
+  "m": "9606031c3099",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/mapa-rua.html": {
+  "m": "849339689657",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/modos-extras.html": {
+  "m": "6c6142b93e7c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/noticias.html": {
+  "m": "a92cd8cd2af0",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/o-que-e.html": {
+  "m": "f78330604309",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/o-que-tem-de-diferente.html": {
+  "m": "eb4d4dd402c3",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/perguntas-rapidas.html": {
+  "m": "498813ed43b2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/personagens.html": {
+  "m": "b1e33e0a37ee",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/personagens/ada.html": {
+  "m": "8cd1685d0904",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/personagens/annette-birkin.html": {
+  "m": "af4d769271b1",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/personagens/ben-bertolucci.html": {
+  "m": "c04e44a42e2c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/personagens/brian-irons.html": {
+  "m": "e93dbf037abe",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/personagens/claire.html": {
+  "m": "13f10a589075",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/personagens/elliot-edward.html": {
+  "m": "498328edbd41",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/personagens/hunk.html": {
+  "m": "f70eda79a91f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/personagens/leon.html": {
+  "m": "7733ec61a8c3",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/personagens/marvin-branagh.html": {
+  "m": "82024d632d3c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/personagens/robert-kendo.html": {
+  "m": "9dc71f2be91b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/personagens/sherry.html": {
+  "m": "20e9480583ac",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/personagens/tofu.html": {
+  "m": "cedbac47fc95",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/personagens/william-birkin.html": {
+  "m": "94e469321083",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/blocos-da-sherry.html": {
+  "m": "6fd28516924c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/caixa-de-joias.html": {
+  "m": "62bf27399dd2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/codigos-da-estufa.html": {
+  "m": "d21b693d4621",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/cofres-e-armarios.html": {
+  "m": "1f75479fe028",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/cofres-portateis.html": {
+  "m": "c2ac75840f90",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/estantes-da-biblioteca.html": {
+  "m": "2e55584907fa",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/estatua-da-deusa.html": {
+  "m": "468ca6e2efaf",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/estatua-da-donzela.html": {
+  "m": "75423636312d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/estatua-da-sala-de-arte.html": {
+  "m": "a7418407716d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/estatua-do-leao.html": {
+  "m": "086455241677",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/estatua-do-unicornio.html": {
+  "m": "4d406daeb7de",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/fusiveis.html": {
+  "m": "b69f940c9478",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/herbicida.html": {
+  "m": "cf54198f8804",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/modulador-de-sinal.html": {
+  "m": "e8a1f7232dff",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/paineis-de-energia.html": {
+  "m": "d4c12922e55c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/plugues-de-xadrez-no-esgoto.html": {
+  "m": "d10d65d5135a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/portoes-de-rei-e-rainha.html": {
+  "m": "b73ee6c22a5a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/sala-de-forca-do-esgoto.html": {
+  "m": "c4f93d607236",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/sala-do-gerador.html": {
+  "m": "c41cbbeea162",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/puzzles/torre-do-relogio.html": {
+  "m": "d05c7c6ed611",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2-remake/versoes.html": {
+  "m": "04299cc8e3f2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/curiosidades.html": {
+  "m": "0e8c1aa36d10",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/detonado.html": {
+  "m": "1ed1a21df259",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/detonado/cidade.html": {
+  "m": "ab37572437f6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/detonado/delegacia.html": {
+  "m": "7df4b20f038e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/detonado/esgotos.html": {
+  "m": "7fef1ae7b806",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/detonado/fabrica.html": {
+  "m": "3c573210c35b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/detonado/laboratorio.html": {
+  "m": "69c4af51dd71",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/detonado/subsolo.html": {
+  "m": "3e50ccb7e719",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/dicas.html": {
+  "m": "804cb43152f6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/historia.html": {
+  "m": "34938f98cdf9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/index.html": {
+  "m": "2b41f3199ae6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos.html": {
+  "m": "cfc2411e5b93",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/aranha-gigante.html": {
+  "m": "53a679a771f8",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/barata-gigante.html": {
+  "m": "e2b0866dade4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/cachorro-zumbi.html": {
+  "m": "cce17020db6c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/chefe-da-plataforma-do-trem.html": {
+  "m": "49607f1441e2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/corvo.html": {
+  "m": "15834344a041",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/g-adulto.html": {
+  "m": "d02d8faa1cd8",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/g-primeira-forma.html": {
+  "m": "8d1863b25855",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/g-quarta-forma.html": {
+  "m": "57abea94d0db",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/g-quinta-forma.html": {
+  "m": "a79da250598c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/g-segunda-forma.html": {
+  "m": "8a508478ed80",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/g-terceira-forma.html": {
+  "m": "b36c1176132b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/ivy.html": {
+  "m": "42a2d8f59d29",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/jacare-gigante.html": {
+  "m": "721c840a7177",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/licker-evoluido.html": {
+  "m": "6d9eb692b3db",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/licker.html": {
+  "m": "38dc32b7ea6d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/mariposa-gigante.html": {
+  "m": "581424714305",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/mr-x.html": {
+  "m": "09d5b1884a95",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/trepadeiras.html": {
+  "m": "653512f55c41",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/zumbi-especial.html": {
+  "m": "4df96c161566",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/inimigos/zumbi.html": {
+  "m": "6479a755d856",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens.html": {
+  "m": "ce06dd323c03",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/armas-secretas.html": {
+  "m": "f049a022f47d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/besta.html": {
+  "m": "5568fd3b1eae",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/bolsa-lateral.html": {
+  "m": "bce2ab3af00a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/bomba-com-detonador.html": {
+  "m": "9ff4a2493def",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/cabo-e-abridor-de-bueiro.html": {
+  "m": "1afa55a3fa26",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/cartoes.html": {
+  "m": "9f5f05bcac51",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/chave-da-caixa-de-armas.html": {
+  "m": "33318cc17554",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/chave-especial.html": {
+  "m": "37413bfaf42f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/chave-pequena-e-gazua.html": {
+  "m": "bd7c0790311a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/chaves-da-plataforma.html": {
+  "m": "6b28f4c6ee82",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/chaves-de-naipe.html": {
+  "m": "ed457f83a061",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/chaves-do-cenario-b.html": {
+  "m": "b9be16b93b15",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/coracao-da-virgem.html": {
+  "m": "754b8bb354f7",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/disco-mo-e-fusivel.html": {
+  "m": "612902a0f457",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/documentos-da-delegacia.html": {
+  "m": "581642a09406",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/documentos-do-laboratorio.html": {
+  "m": "6cdb0eebe3d2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/documentos-dos-esgotos.html": {
+  "m": "3e046e8d7b34",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/ervas.html": {
+  "m": "2e34feef2eb0",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/espingarda.html": {
+  "m": "a9b7f2b325c6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/ex-files.html": {
+  "m": "6586efe58c3a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/filmes.html": {
+  "m": "2337bfddff9c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/fita-de-tinta.html": {
+  "m": "d14cff8cfc0a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/isqueiro.html": {
+  "m": "7a901a30decd",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/lanca-chamas.html": {
+  "m": "8aa8b19c6e34",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/lanca-foguetes.html": {
+  "m": "9e401342888a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/lanca-granadas.html": {
+  "m": "7fbbbb3a521a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/magnum.html": {
+  "m": "ac7d0df1021c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/manivela-da-valvula.html": {
+  "m": "8382a546075c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/manivela-quadrada-e-engrenagem.html": {
+  "m": "fdd8fd57240f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/mapas.html": {
+  "m": "94090a6cf2c5",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/medalha-do-unicornio.html": {
+  "m": "199c76f19236",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/medalhas-do-esgoto.html": {
+  "m": "735f2f3b2c9c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/municao.html": {
+  "m": "2f225aad3a4f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/pecas-de-xadrez.html": {
+  "m": "d5554021c1af",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/pedras-de-animais.html": {
+  "m": "786616b4f582",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/pistola.html": {
+  "m": "96e355c2352b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/spark-shot.html": {
+  "m": "d5645b9fa1f1",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/submetralhadora.html": {
+  "m": "464bc893337e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/itens/vacina.html": {
+  "m": "a51b85aeec28",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/mapa-delegacia.html": {
+  "m": "a1f0e552357f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/mapa-esgotos.html": {
+  "m": "0b7890a51d5a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/mapa-fabrica.html": {
+  "m": "a2954d341285",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/mapa-laboratorio.html": {
+  "m": "8042359c938a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/mapa-rua.html": {
+  "m": "c68ce7fb8e99",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/modos-extras.html": {
+  "m": "b48c5867f012",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/noticias.html": {
+  "m": "fda6feb65b05",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/o-que-e.html": {
+  "m": "b3b7a8ec9f12",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/o-que-tem-de-diferente.html": {
+  "m": "5173818de700",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/perguntas-rapidas.html": {
+  "m": "63401da7dbea",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/personagens.html": {
+  "m": "7617adf28621",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/personagens/ada-wong.html": {
+  "m": "368fc45133ee",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/personagens/annette-birkin.html": {
+  "m": "60aa8a42d70e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/personagens/ben-bertolucci.html": {
+  "m": "24ee4872f389",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/personagens/brian-irons.html": {
+  "m": "86e88edb1b16",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/personagens/claire.html": {
+  "m": "c42c2e32dc9a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/personagens/hunk-e-tofu.html": {
+  "m": "cbbf3eccb77b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/personagens/leon.html": {
+  "m": "6f4328bc52b8",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/personagens/marvin-branagh.html": {
+  "m": "2b56a650eb54",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/personagens/outros-nomes.html": {
+  "m": "29780881c179",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/personagens/robert-kendo.html": {
+  "m": "7a1defc05107",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/personagens/sherry-birkin.html": {
+  "m": "47ef763abffb",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/personagens/william-birkin.html": {
+  "m": "5aa0760f2811",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/cabo-das-venezianas.html": {
+  "m": "658582ab3720",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/cachoeira-das-medalhas.html": {
+  "m": "726e82c26973",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/caixas-na-fossa.html": {
+  "m": "f5d3abf1bf94",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/chaves-de-energia.html": {
+  "m": "4e77346b67ba",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/cofres-e-armarios.html": {
+  "m": "f9593f110abb",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/computador-da-recepcao.html": {
+  "m": "7298f5bfd7cd",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/computador-do-laboratorio.html": {
+  "m": "ffccbc7c72d0",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/estantes-da-biblioteca.html": {
+  "m": "d5635e1a42ea",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/estatua-do-saguao.html": {
+  "m": "9ab88e51e483",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/estatuas-do-deposito.html": {
+  "m": "14cef2e7a779",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/estatuas-do-sol-e-da-lua.html": {
+  "m": "6fe249fbb53e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/explosivo-nos-destrocos.html": {
+  "m": "b152273dee4b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/fusivel-do-laboratorio.html": {
+  "m": "5785284af6f8",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/helicoptero-em-chamas.html": {
+  "m": "0c66aa5c0a57",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/jacare-e-o-botijao.html": {
+  "m": "43fd507d4eb9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/lampadas-da-sala-de-imprensa.html": {
+  "m": "436a81fe8abb",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/lampioes-do-deposito.html": {
+  "m": "6bd66ce1bcbc",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/lareira-da-sala-de-operacoes.html": {
+  "m": "7e9d77fcf05c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/painel-das-pecas-de-xadrez.html": {
+  "m": "408b478d5818",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/passarela-movel.html": {
+  "m": "59871c2d802c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/plataforma-da-fabrica.html": {
+  "m": "2215c740927e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/plugues-do-trem.html": {
+  "m": "8612be7b79ad",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/porta-do-disco-mo.html": {
+  "m": "2703fb6279b6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/registro-da-digital.html": {
+  "m": "89a88faccdf5",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/sala-das-engrenagens.html": {
+  "m": "4a16a2a57981",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/sinalizador-do-bondinho.html": {
+  "m": "a69147b5b24f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/sintese-da-vacina.html": {
+  "m": "abcb99c27dae",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/trepadeiras-e-gas.html": {
+  "m": "4064e4578d49",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/puzzles/tres-pedras.html": {
+  "m": "1bd28fbf28d3",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-2/versoes.html": {
+  "m": "5a53ad7333d6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/curiosidades.html": {
+  "m": "cf8948bb7bad",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/detonado.html": {
+  "m": "e9e8e56905f2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/detonado/centro.html": {
+  "m": "029bc3e9b5b8",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/detonado/delegacia.html": {
+  "m": "34d745e2274b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/detonado/deposito.html": {
+  "m": "0c3949293357",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/detonado/esgotos.html": {
+  "m": "628f503bcb06",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/detonado/hospital.html": {
+  "m": "0e0ccdeadcd5",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/detonado/nest2.html": {
+  "m": "27eeb93f6a05",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/detonado/obra.html": {
+  "m": "c9eefa4be91b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/detonado/subestacao.html": {
+  "m": "b8496e7ad0fa",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/detonado/torre.html": {
+  "m": "8b6c6e036ab9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/dicas.html": {
+  "m": "a4f214c130ca",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/historia.html": {
+  "m": "68689a51bd44",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/index.html": {
+  "m": "5812d8d8b81f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/inimigos.html": {
+  "m": "be26ff40695f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/inimigos/cachorro-zumbi.html": {
+  "m": "cffa87118a01",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/inimigos/chefe-final.html": {
+  "m": "c24653c95f49",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/inimigos/drain-deimos.html": {
+  "m": "dddb7f85db96",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/inimigos/hunter-beta.html": {
+  "m": "f6ddf504878e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/inimigos/hunter-gamma.html": {
+  "m": "bda2eb275097",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/inimigos/licker.html": {
+  "m": "ec7ec662423c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/inimigos/nemesis-segunda-forma.html": {
+  "m": "9d1dcac425de",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/inimigos/nemesis.html": {
+  "m": "59fa75354628",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/inimigos/pale-head.html": {
+  "m": "3c57ba23ef55",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/inimigos/zumbi-com-parasita.html": {
+  "m": "97a0383c20e4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/inimigos/zumbi-especial.html": {
+  "m": "714f8d543e0a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/inimigos/zumbi.html": {
+  "m": "263452a8897c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens.html": {
+  "m": "a0fad2a2964d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/bateria-portatil.html": {
+  "m": "84c8106b7854",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/bau-maquina-de-escrever-e-mapas.html": {
+  "m": "8d4ee2bf8a3c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/bolsa-de-cintura.html": {
+  "m": "8339b377bdbb",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/boneco-charlie.html": {
+  "m": "b6d144e96d6f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/canhao-finger.html": {
+  "m": "0d86f497f2c7",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/cartuchos-de-espingarda.html": {
+  "m": "26cf06ddc502",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/chaves-e-cartoes.html": {
+  "m": "144ad7a8bfc6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/detonador.html": {
+  "m": "94f9382ed2c0",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/documentos-da-delegacia.html": {
+  "m": "b3874b27824d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/documentos-da-praca-da-torre.html": {
+  "m": "db9131e5c5e0",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/documentos-do-apartamento.html": {
+  "m": "5a81a5af2d29",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/documentos-do-centro.html": {
+  "m": "e96245607d10",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/documentos-do-deposito.html": {
+  "m": "4ee4990aa4fd",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/documentos-do-hospital.html": {
+  "m": "7b547fea01a6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/documentos-do-nest-2.html": {
+  "m": "110365cef77c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/documentos-dos-esgotos.html": {
+  "m": "c084da0fd3b1",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/ervas.html": {
+  "m": "2fe88c33ef2c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/espingarda-m3.html": {
+  "m": "7a7d6611bca5",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/explosivos.html": {
+  "m": "eaa1d296db6c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/facas.html": {
+  "m": "c93eb7fa710b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/ferramentas.html": {
+  "m": "57c240e6b61c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/fita-cassete.html": {
+  "m": "32e4223400f2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/fusiveis.html": {
+  "m": "8bf6fdaf9a42",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/fuzil-cqbr.html": {
+  "m": "abadf1f025cd",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/geradores-e-barris.html": {
+  "m": "e50449fe1c92",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/granadas-de-arremesso.html": {
+  "m": "c9f339be754c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/granadas-do-lanca-granadas.html": {
+  "m": "1106496b542c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/joias.html": {
+  "m": "6f45198f677d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/lanca-granadas-mgl.html": {
+  "m": "be5549832d1b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/loja-de-extras.html": {
+  "m": "5068a3c284f2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/magnum.html": {
+  "m": "2dfd02ceaeea",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/municao-de-fuzil.html": {
+  "m": "112411391a5b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/municao-de-magnum.html": {
+  "m": "a3ad6f9e549e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/municao-de-pistola.html": {
+  "m": "ecd47e7ad818",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/pistola-g18-de-rajada.html": {
+  "m": "aebe132afe92",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/pistola-g18.html": {
+  "m": "7430c385c2a3",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/pistola-g19.html": {
+  "m": "272f9fa13854",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/polvora.html": {
+  "m": "f22a0d6f4e4c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/spray-de-primeiros-socorros.html": {
+  "m": "10e0cb6d9158",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/itens/vacina.html": {
+  "m": "aa04b9fad6fa",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/mapa-centro.html": {
+  "m": "1d56ec2442d1",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/mapa-delegacia.html": {
+  "m": "99818c9bb8b8",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/mapa-deposito.html": {
+  "m": "50f0b60b4bcf",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/mapa-esgotos.html": {
+  "m": "0e5061130c8b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/mapa-hospital.html": {
+  "m": "1aa46136323c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/mapa-nest2.html": {
+  "m": "6d493ea7cdbb",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/mapa-obra.html": {
+  "m": "489388c20761",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/mapa-torre.html": {
+  "m": "93de98a0e787",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/modos-extras.html": {
+  "m": "0a4866485b2f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/noticias.html": {
+  "m": "b91d9499338e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/o-que-e.html": {
+  "m": "d426f3cf87b2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/o-que-tem-de-diferente.html": {
+  "m": "d13c7174ce3f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/perguntas-rapidas.html": {
+  "m": "c9d194bc2321",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/personagens.html": {
+  "m": "24a9d849fca2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/personagens/brad-vickers.html": {
+  "m": "bc106147ca1f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/personagens/carlos.html": {
+  "m": "0cdb34bc5847",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/personagens/dario-rosso.html": {
+  "m": "2fde598bd284",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/personagens/jill.html": {
+  "m": "c7e3425f4098",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/personagens/marvin-branagh.html": {
+  "m": "3d17dd7a3a3c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/personagens/mikhail-victor.html": {
+  "m": "bd7af81ac71a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/personagens/murphy-seeker.html": {
+  "m": "f609a7d04aff",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/personagens/nathaniel-bard.html": {
+  "m": "ca23a0afb4c2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/personagens/nikolai-zinoviev.html": {
+  "m": "b9e553be756c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/personagens/outros-nomes.html": {
+  "m": "2912a3181f2e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/personagens/robert-kendo.html": {
+  "m": "3bc7014edf02",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/personagens/tyrell-patrick.html": {
+  "m": "2c668993156b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/puzzles/cofres-e-armarios.html": {
+  "m": "89aad4199ced",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/puzzles/disjuntores-da-subestacao.html": {
+  "m": "e64421ae8f80",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/puzzles/monumento-das-joias.html": {
+  "m": "325a71f48409",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/puzzles/painel-da-sala-dos-cofres.html": {
+  "m": "265508e635e4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/puzzles/rota-do-metro.html": {
+  "m": "46c33045ac2d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/puzzles/sintese-da-vacina.html": {
+  "m": "45aca51aaf94",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/puzzles/tres-fusiveis.html": {
+  "m": "26a0c046cbe3",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3-remake/versoes.html": {
+  "m": "3e23ea9780eb",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/bastidores.html": {
+  "m": "c514028ca273",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/curiosidades.html": {
+  "m": "ce4dcd75ad3b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/detonado.html": {
+  "m": "890e7a19fa70",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/detonado/bondinho.html": {
+  "m": "7869d736f25b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/detonado/delegacia.html": {
+  "m": "d011b5d85778",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/detonado/downtown.html": {
+  "m": "7f789962cb90",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/detonado/fabrica.html": {
+  "m": "2a39dac0d199",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/detonado/hospital.html": {
+  "m": "6da1204a3a93",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/detonado/parque.html": {
+  "m": "c47bc909089e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/detonado/torre.html": {
+  "m": "1f6a79e3a8e2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/detonado/uptown.html": {
+  "m": "0290e9dc502a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/dicas.html": {
+  "m": "a3c8715ec551",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/encontros-com-o-nemesis.html": {
+  "m": "fbe5b948d0a7",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/epilogos.html": {
+  "m": "dfcc47b77dee",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/escolhas-ao-vivo.html": {
+  "m": "d4922c9bbedc",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/historia.html": {
+  "m": "240057988865",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/index.html": {
+  "m": "851dc66f7e0b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/inimigos.html": {
+  "m": "58339c5e4b24",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/inimigos/aranha-gigante.html": {
+  "m": "b3b91dd11cea",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/inimigos/brain-sucker.html": {
+  "m": "55f79c4cf7c4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/inimigos/cachorro-zumbi.html": {
+  "m": "b2a6b2646318",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/inimigos/chefe-final.html": {
+  "m": "d626203dfb8d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/inimigos/corvo.html": {
+  "m": "9f4e500e4cb7",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/inimigos/drain-deimos.html": {
+  "m": "00458893eecb",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/inimigos/grave-digger.html": {
+  "m": "a7c3ac3ea4ff",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/inimigos/hunter-beta.html": {
+  "m": "571cdf500105",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/inimigos/hunter-gamma.html": {
+  "m": "bebadc723c8e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/inimigos/nemesis-primeira-forma.html": {
+  "m": "aa0cac93be59",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/inimigos/nemesis-segunda-forma.html": {
+  "m": "3e6d21bd5e40",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/inimigos/sliding-worm.html": {
+  "m": "bb280fc17236",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/inimigos/zumbi.html": {
+  "m": "1187ff29d829",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens.html": {
+  "m": "4181d20bfa3d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/arquivos-da-delegacia.html": {
+  "m": "231a5f26a514",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/arquivos-da-fabrica.html": {
+  "m": "e95cf227a99e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/arquivos-da-torre.html": {
+  "m": "7b0cc1898e6e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/arquivos-de-downtown.html": {
+  "m": "89d0bc11fe01",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/arquivos-de-uptown.html": {
+  "m": "9846947d1191",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/arquivos-do-hospital.html": {
+  "m": "fc64f5acde1d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/arquivos-do-parque.html": {
+  "m": "89f8149d88b1",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/bau-de-itens.html": {
+  "m": "51e12938ae43",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/bilhete-do-dario.html": {
+  "m": "80dc3326aa6b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/bolsa-lateral.html": {
+  "m": "983d50f74997",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/caixa-de-primeiros-socorros.html": {
+  "m": "1fb610d462e6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/cano-de-ferro.html": {
+  "m": "51f29aa77731",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/cartoes-da-stars.html": {
+  "m": "94a52b52de4a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/chave-da-butique.html": {
+  "m": "9c8c22e675c3",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/chave-da-stars.html": {
+  "m": "636a1d975064",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/chave-dos-fundos.html": {
+  "m": "76c422bee750",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/chave-inglesa-e-mangueira.html": {
+  "m": "ec6700fd7c95",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/chaves-da-torre.html": {
+  "m": "8f08ec57c910",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/chaves-do-parque.html": {
+  "m": "4ae91fec0902",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/diario-da-jill.html": {
+  "m": "2005782e8c2f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/engrenagens-de-cronos.html": {
+  "m": "14ad8d83adbb",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/ervas.html": {
+  "m": "9dc6378f44b9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/esferas-das-deusas.html": {
+  "m": "deba735f73f9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/espingarda-benelli.html": {
+  "m": "ba9455ae02fe",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/espingarda-western-custom.html": {
+  "m": "ead65067dae4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/faca-e-pistola-do-carlos.html": {
+  "m": "42b77c59defa",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/ferramenta-de-recarga.html": {
+  "m": "7377378855f1",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/fita-de-tinta.html": {
+  "m": "4c8f566cba0b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/fuzil-m4a1.html": {
+  "m": "fe630fab4b12",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/gancho-de-incendio.html": {
+  "m": "4303d8dcea36",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/gazua.html": {
+  "m": "7b0c59fec47e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/granadas-acidas.html": {
+  "m": "6b5214f9c055",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/granadas-congelantes.html": {
+  "m": "c9357847d4d7",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/granadas-explosivas.html": {
+  "m": "82a4e13fd2cf",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/granadas-incendiarias.html": {
+  "m": "52b14643a515",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/isqueiro.html": {
+  "m": "1261e916ed1e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/itens-da-fabrica.html": {
+  "m": "a059cfc66c1c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/itens-do-hospital.html": {
+  "m": "f1bcc9507f26",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/lanca-foguetes.html": {
+  "m": "1d06baf01093",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/lanca-granadas.html": {
+  "m": "1acebf714913",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/lanca-minas.html": {
+  "m": "d8b05fb171a2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/livro-bussola-e-bateria.html": {
+  "m": "f36891cf73c5",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/magnum.html": {
+  "m": "a939d5ba82a6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/manivelas.html": {
+  "m": "85c55432b6e5",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/mapas.html": {
+  "m": "391be90d6477",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/metralhadora-giratoria.html": {
+  "m": "213e5f252571",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/municao-de-espingarda.html": {
+  "m": "3e46699f0d5b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/municao-de-lanca-minas.html": {
+  "m": "f42a2d1c559e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/municao-de-magnum.html": {
+  "m": "fbda6bb08e4c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/municao-de-pistola.html": {
+  "m": "8ba167be82f9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/pecas-das-armas.html": {
+  "m": "031099867a88",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/pecas-do-bondinho.html": {
+  "m": "34657855adc4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/pistola-da-jill.html": {
+  "m": "dcea290ed9a3",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/pistola-eagle.html": {
+  "m": "c498b72fc3a3",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/polvora.html": {
+  "m": "9f401cf3f9d2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/safira-e-esmeralda.html": {
+  "m": "44aadce91739",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/itens/spray-de-primeiros-socorros.html": {
+  "m": "5e299fd43006",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/mapa-delegacia.html": {
+  "m": "96795121c256",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/mapa-downtown.html": {
+  "m": "7b48757f9dfe",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/mapa-fabrica.html": {
+  "m": "880b1cf79149",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/mapa-hospital.html": {
+  "m": "fc1c694de61b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/mapa-parque.html": {
+  "m": "4c117265bb90",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/mapa-torre.html": {
+  "m": "01393ddb31d6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/mapa-uptown.html": {
+  "m": "300aeef8e85e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/modos-extras.html": {
+  "m": "91dbb63d430c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/municao-e-recarga.html": {
+  "m": "57d4d4689356",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/noticias.html": {
+  "m": "bd71fbd89aca",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/o-bruno-e-o-re3.html": {
+  "m": "b661f28fd8f6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/o-que-e.html": {
+  "m": "81f073a43d56",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/o-que-tem-de-diferente.html": {
+  "m": "18c8d29074a6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/perguntas-rapidas.html": {
+  "m": "a69fbadd7a68",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/personagens.html": {
+  "m": "fc602c65d136",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/personagens/barry-burton.html": {
+  "m": "a81e446010c1",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/personagens/brad.html": {
+  "m": "68a62aa28b08",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/personagens/carlos.html": {
+  "m": "d8d769e8da65",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/personagens/dario.html": {
+  "m": "ffe7f2b2a5ca",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/personagens/jill.html": {
+  "m": "2111efc59b3a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/personagens/marvin-branagh.html": {
+  "m": "d5680388ebe5",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/personagens/mikhail.html": {
+  "m": "9ac143386625",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/personagens/murphy-e-tyrell.html": {
+  "m": "100d9ab75167",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/personagens/nemesis.html": {
+  "m": "bdd5507dfa5d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/personagens/nicholai.html": {
+  "m": "c202d25a0dd4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/personagens/outros-nomes.html": {
+  "m": "3b6f24d0cece",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/puzzles/caixa-de-musica.html": {
+  "m": "bdcccd088397",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/puzzles/canhao-de-trilhos.html": {
+  "m": "82545e40a12b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/puzzles/cofre-do-quarto-402.html": {
+  "m": "1dad47cc1f7e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/puzzles/cofres-e-armarios.html": {
+  "m": "da8ac9e9d342",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/puzzles/elevador-do-hospital.html": {
+  "m": "3debcdfc0b40",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/puzzles/engrenagens-da-fonte.html": {
+  "m": "a27c868f3d15",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/puzzles/escada-da-redacao.html": {
+  "m": "179753d9c6da",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/puzzles/gemas-do-portao.html": {
+  "m": "53d17e98d643",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/puzzles/lareira-da-cabana.html": {
+  "m": "ef4fe6cb72ce",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/puzzles/livro-e-bussola.html": {
+  "m": "6c63e75f75e4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/puzzles/qualidade-da-agua.html": {
+  "m": "461eb8a3be53",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/puzzles/relogio-das-deusas.html": {
+  "m": "1f42ea8e3f7f",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/puzzles/sala-de-vapor.html": {
+  "m": "c3212a074cb6",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/puzzles/senha-da-sala-de-provas.html": {
+  "m": "a8f0abdceeac",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/puzzles/senha-do-deposito.html": {
+  "m": "abf9aa1b71a7",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/puzzles/sintetizador-da-vacina.html": {
+  "m": "ac28fbf496e8",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/puzzles/subestacao.html": {
+  "m": "df8a3ea36f5c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/puzzles/trava-do-oleo.html": {
+  "m": "61eb9570bb2c",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil-3/versoes.html": {
+  "m": "78d26596f299",
+  "d": "2026-12-27",
+  "v": 3
+ },
  "wiki/resident-evil.html": {
-  "m": "816ff2754f18",
-  "d": "2026-12-22",
+  "m": "9c9761b755b4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/ada-wong.html": {
+  "m": "03c93d517c95",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/albert-wesker.html": {
+  "m": "2611a8431216",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/annette-birkin.html": {
+  "m": "e4dbfcc2049d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/barry-burton.html": {
+  "m": "1dd0e7075119",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/ben-bertolucci.html": {
+  "m": "8c5d3d6d7e5d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/brad-vickers.html": {
+  "m": "0d2110c49771",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/brian-irons.html": {
+  "m": "4cb24f2ec8f2",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/carlos-oliveira.html": {
+  "m": "dcf1ce1535b4",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/claire-redfield.html": {
+  "m": "2f2d7889b317",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/dario-rosso.html": {
+  "m": "5f814e639fe7",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/enrico-marini.html": {
+  "m": "3d41cb2422c7",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/hunk.html": {
+  "m": "3d3e72f22bed",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/jill-valentine.html": {
+  "m": "ab5997900474",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/leon-s-kennedy.html": {
+  "m": "8902f3ede65d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/marvin-branagh.html": {
+  "m": "081c0d5e769b",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/mikhail-victor.html": {
+  "m": "1d8827726d1d",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/murphy-seeker.html": {
+  "m": "57aa72b5ec1a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/nemesis.html": {
+  "m": "92303a63802a",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/nicholai-ginovaef.html": {
+  "m": "f15ff4a76aa5",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/rebecca-chambers.html": {
+  "m": "3e7fa647e2db",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/robert-kendo.html": {
+  "m": "df3e75cd278e",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/sherry-birkin.html": {
+  "m": "82c9d3d1c4cd",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/tofu.html": {
+  "m": "4d029d7392f9",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/tyrell-patrick.html": {
+  "m": "2b24dc180aac",
+  "d": "2026-12-27",
+  "v": 3
+ },
+ "wiki/resident-evil/william-birkin.html": {
+  "m": "5daa090dfd08",
+  "d": "2026-12-27",
   "v": 3
  }
 }

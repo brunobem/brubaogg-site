@@ -39,6 +39,7 @@ export const cartoesPropios = new Map();
 export const paginasComHtml = new Set();
 export const urlDe = (rel) => {
   const i = rel.indexOf('#'), caminho = i < 0 ? rel : rel.slice(0, i), ancora = i < 0 ? '' : rel.slice(i);
+  if (caminho.endsWith('/index.html')) return caminho.slice(0, -'index.html'.length) + ancora; // a capa de um jogo na Wiki: o endereco e a pasta
   return caminho.endsWith('.html') && caminho !== 'index.html' && !paginasComHtml.has(caminho) ? caminho.slice(0, -5) + ancora : rel;
 };
 export const miniatura = (id) => imagensPropias.get(id) ?? cartoesPropios.get(id)?.src ?? `https://i.ytimg.com/vi/${id}/hqdefault.jpg`;

@@ -1,0 +1,1253 @@
+{
+ "paginas": {
+  "wiki/resident-evil-0/personagens/albert-wesker": {
+   "linha": "Vê tudo da sala de vigilância",
+   "dados": [
+    [
+     "Idade",
+     "38 anos"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-0/rosto-wesker-414c6d6e.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-0/personagens/billy": {
+   "linha": "26 anos, ex-fuzileiro naval",
+   "dados": [
+    [
+     "Idade",
+     "26 anos"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-0/billy-6a64424e.png",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-0/personagens/edward-dewey": {
+   "linha": "Copiloto do helicóptero da Bravo",
+   "dados": [
+    [
+     "Idade",
+     "26 anos"
+    ],
+    [
+     "Função",
+     "Piloto e, em terra, atirador de fuzil"
+    ],
+    [
+     "Grupo",
+     "S.T.A.R.S., equipe Bravo"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-0/rosto-dewey-ac0399c8.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-0/personagens/enrico-marini": {
+   "linha": "Líder da equipe Bravo",
+   "dados": [
+    [
+     "Idade",
+     "41 anos"
+    ],
+    [
+     "Grupo",
+     "S.T.A.R.S., equipe Bravo"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-0/enrico-marini-rosto-f0fce170.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-0/personagens/equipe-bravo": {
+   "linha": "Richard, Forest, Kenneth e Kevin",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-0/equipe-bravo-na-floresta-47319a81.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-0/personagens/homem-misterioso": {
+   "linha": "Canta, e as sanguessugas obedecem",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-0/rosto-misterioso-8a37a104.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-0/personagens/james-marcus": {
+   "linha": "Primeiro diretor do centro",
+   "dados": [
+    [
+     "Fundou",
+     "A Umbrella, com Spencer e Ashford"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-0/rosto-marcus-6f86862a.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-0/personagens/rebecca": {
+   "linha": "18 anos, socorrista da equipe Bravo",
+   "dados": [
+    [
+     "Idade",
+     "18 anos"
+    ],
+    [
+     "Função",
+     "Socorrista"
+    ],
+    [
+     "Grupo",
+     "S.T.A.R.S., equipe Bravo"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-0/rebecca-af19b7f4.png",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-0/personagens/william-birkin": {
+   "linha": "Pesquisador da Umbrella",
+   "dados": [
+    [
+     "Idade",
+     "36 anos"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-0/rosto-birkin-95016b18.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-1-remake/personagens/albert-wesker": {
+   "linha": "38 anos, capitão da S.T.A.R.S.",
+   "dados": [
+    [
+     "Idade",
+     "38 anos"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-1-remake/rosto-wesker-ced4cb7b.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-1-remake/personagens/barry-burton": {
+   "linha": "38 anos, cuida das armas da equipe",
+   "dados": [
+    [
+     "Idade",
+     "38 anos"
+    ],
+    [
+     "Função",
+     "Apoio e armas"
+    ],
+    [
+     "Grupo",
+     "S.T.A.R.S., equipe Alpha"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-1-remake/rosto-barry-61ddc577.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-1-remake/personagens/brad-vickers": {
+   "linha": "35 anos, piloto da equipe Alpha",
+   "dados": [
+    [
+     "Idade",
+     "35 anos"
+    ],
+    [
+     "Função",
+     "Piloto do helicóptero"
+    ],
+    [
+     "Grupo",
+     "S.T.A.R.S., equipe Alpha"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-1-remake/brad-helicoptero-5a87da97.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-1-remake/personagens/chris": {
+   "linha": "25 anos, o melhor atirador da unidade",
+   "dados": [
+    [
+     "Idade",
+     "25 anos"
+    ],
+    [
+     "Função",
+     "Linha de frente"
+    ],
+    [
+     "Grupo",
+     "S.T.A.R.S., equipe Alpha"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-1-remake/chris-3bfe3fb6.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-1-remake/personagens/enrico-marini": {
+   "linha": "41 anos, líder da equipe Bravo",
+   "dados": [
+    [
+     "Idade",
+     "41 anos"
+    ],
+    [
+     "Grupo",
+     "S.T.A.R.S., equipe Bravo"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-1-remake/enrico-fb05c62c.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-1-remake/personagens/equipe-bravo-e-alpha": {
+   "linha": "Joseph, Kenneth, Forest e os outros",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-1-remake/trio-saguao-3235b641.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-1-remake/personagens/familia-trevor": {
+   "linha": "O arquiteto da mansão e a esposa",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-1-remake/chris-corredor-dos-quadros-5030841f.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-1-remake/personagens/jill": {
+   "linha": "23 anos, abre portas e desarma bombas",
+   "dados": [
+    [
+     "Idade",
+     "23 anos"
+    ],
+    [
+     "Função",
+     "Retaguarda, bombas e fechaduras"
+    ],
+    [
+     "Grupo",
+     "S.T.A.R.S., equipe Alpha"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-1-remake/jill-d997d79e.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-1-remake/personagens/lisa-trevor": {
+   "linha": "A mulher acorrentada da cabana",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-1-remake/mon-lisa-ef10bd79.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-1-remake/personagens/oswell-spencer": {
+   "linha": "O dono da mansão",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-1-remake/mansao-spencer-c6410d63.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-1-remake/personagens/rebecca-chambers": {
+   "linha": "18 anos, socorrista da equipe Bravo",
+   "dados": [
+    [
+     "Idade",
+     "18 anos"
+    ],
+    [
+     "Função",
+     "Socorrista"
+    ],
+    [
+     "Grupo",
+     "S.T.A.R.S., equipe Bravo"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-1-remake/rosto-rebecca-842a2b1e.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-1-remake/personagens/richard-aiken": {
+   "linha": "23 anos, o homem do rádio da Bravo",
+   "dados": [
+    [
+     "Idade",
+     "23 anos"
+    ],
+    [
+     "Função",
+     "Comunicação"
+    ],
+    [
+     "Grupo",
+     "S.T.A.R.S., equipe Bravo"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-1-remake/richard-perto-05a4df06.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2/personagens/ada-wong": {
+   "linha": "Procura um repórter e um namorado",
+   "dados": [
+    [
+     "Idade",
+     "24 anos, estimada"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2/rosto-ada-6c876753.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2/personagens/annette-birkin": {
+   "linha": "Cientista da Umbrella, mãe da Sherry",
+   "dados": [
+    [
+     "Família",
+     "Esposa de William e mãe de Sherry"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2/rosto-annette-39605968.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2/personagens/ben-bertolucci": {
+   "linha": "Repórter trancado numa cela",
+   "dados": [
+    [
+     "Profissão",
+     "Repórter, por conta própria"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2/rosto-ben-df766d7c.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2/personagens/brian-irons": {
+   "linha": "Chefe da polícia de Raccoon City",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2/rosto-irons-c97c71d1.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2/personagens/claire": {
+   "linha": "19 anos, estudante",
+   "dados": [
+    [
+     "Idade",
+     "19 anos"
+    ],
+    [
+     "Família",
+     "Irmã de Chris Redfield"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2/claire-56680668.png",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2/personagens/hunk-e-tofu": {
+   "linha": "Os dois dos minijogos",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2/rosto-hunk-1ef535a9.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2/personagens/leon": {
+   "linha": "21 anos, policial novato",
+   "dados": [
+    [
+     "Idade",
+     "21 anos"
+    ],
+    [
+     "Grupo",
+     "R.P.D., a polícia de Raccoon City"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2/leon-ee68dcc4.png",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2/personagens/marvin-branagh": {
+   "linha": "Policial ferido no Escritório oeste",
+   "dados": [
+    [
+     "Grupo",
+     "R.P.D., a polícia de Raccoon City"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2/rosto-marvin-22368a84.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2/personagens/outros-nomes": {
+   "linha": "Quem você só conhece pelos papéis",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2/des-outros-nomes-f1300acd.png",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2/personagens/robert-kendo": {
+   "linha": "Dono da loja de armas",
+   "dados": [
+    [
+     "Idade",
+     "40 anos"
+    ],
+    [
+     "Profissão",
+     "Dono da loja de armas"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2/kendo-e-claire-na-loja-rosto-b7c74fe4.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2/personagens/sherry-birkin": {
+   "linha": "12 anos, sozinha na delegacia",
+   "dados": [
+    [
+     "Idade",
+     "12 anos"
+    ],
+    [
+     "Família",
+     "Filha de William e Annette Birkin"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2/rosto-sherry-9114722a.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2/personagens/william-birkin": {
+   "linha": "Cientista da Umbrella",
+   "dados": [
+    [
+     "Idade",
+     "36 anos"
+    ],
+    [
+     "Família",
+     "Marido de Annette e pai de Sherry"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2/des-william-birkin-b48a553f.png",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2-remake/personagens/ada": {
+   "linha": "Diz ser agente do FBI",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/ada-b2c0efad.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2-remake/personagens/annette-birkin": {
+   "linha": "Cientista, mãe da Sherry",
+   "dados": [
+    [
+     "Trabalho",
+     "Cientista da Umbrella"
+    ],
+    [
+     "Família",
+     "William, marido; Sherry, filha"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/rosto-annette-8130b044.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2-remake/personagens/ben-bertolucci": {
+   "linha": "O jornalista e a filha do prefeito",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/rosto-katherine-9af8b1a6.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2-remake/personagens/brian-irons": {
+   "linha": "Chefe da polícia de Raccoon City",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/rosto-irons-0565db38.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2-remake/personagens/claire": {
+   "linha": "19 anos, procura o irmão",
+   "dados": [
+    [
+     "Idade",
+     "19 anos"
+    ],
+    [
+     "Trabalho",
+     "Estudante universitária"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/claire-8ff4ca42.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2-remake/personagens/elliot-edward": {
+   "linha": "Os dois policiais que chegam antes",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/rosto-daniel-cortini-5be87dec.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2-remake/personagens/hunk": {
+   "linha": "Agente da Umbrella, num modo extra",
+   "dados": [
+    [
+     "Função",
+     "Líder do time Alpha"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/rosto-hunk-09ae6090.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2-remake/personagens/leon": {
+   "linha": "21 anos, policial no primeiro dia",
+   "dados": [
+    [
+     "Idade",
+     "21 anos"
+    ],
+    [
+     "Trabalho",
+     "Policial da R.P.D., a polícia de Raccoon City"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/leon-c804ca54.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2-remake/personagens/marvin-branagh": {
+   "linha": "Tenente, ferido, ainda no posto",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/rosto-marvin-af88dfdc.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2-remake/personagens/robert-kendo": {
+   "linha": "Dono da loja de armas",
+   "dados": [
+    [
+     "Trabalho",
+     "Armeiro, dono da loja Kendo"
+    ],
+    [
+     "Família",
+     "A filha, Emma"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/rosto-kendo-9b11f582.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2-remake/personagens/sherry": {
+   "linha": "12 anos, sozinha na delegacia",
+   "dados": [
+    [
+     "Idade",
+     "12 anos"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/sherry-78c8a8c6.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2-remake/personagens/tofu": {
+   "linha": "Um bloco de tofu, num modo extra",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/rosto-tofu-9a0a8aaa.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-2-remake/personagens/william-birkin": {
+   "linha": "Cientista que criou o vírus G",
+   "dados": [
+    [
+     "Idade",
+     "36 anos"
+    ],
+    [
+     "Trabalho",
+     "Diretor do NEST, laboratório da Umbrella"
+    ],
+    [
+     "Família",
+     "Annette, esposa; Sherry, filha"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/rosto-birkin-6cd63361.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3/personagens/barry-burton": {
+   "linha": "Velho amigo da mansão",
+   "dados": [
+    [
+     "Grupo",
+     "S.T.A.R.S., equipe Alfa"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3/rosto-barry-1ac732a5.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3/personagens/brad": {
+   "linha": "Piloto da S.T.A.R.S.",
+   "dados": [
+    [
+     "Idade",
+     "35 ou 38 anos, conforme a ficha"
+    ],
+    [
+     "Função",
+     "Piloto de helicóptero"
+    ],
+    [
+     "Grupo",
+     "S.T.A.R.S., equipe Alfa"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3/rosto-brad-31d036f5.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3/personagens/carlos": {
+   "linha": "21 anos, mercenário da U.B.C.S.",
+   "dados": [
+    [
+     "Idade",
+     "21 anos"
+    ],
+    [
+     "Função",
+     "Armas pesadas e cobertura"
+    ],
+    [
+     "Grupo",
+     "U.B.C.S., pelotão D, esquadrão A"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3/carlos-de-frente-6712cd5e.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3/personagens/dario": {
+   "linha": "O homem do armazém",
+   "dados": [
+    [
+     "Trabalho",
+     "Vendedor"
+    ],
+    [
+     "Família",
+     "Mãe, esposa e a filha, Lucia"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3/rosto-dario-47809c60.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3/personagens/jill": {
+   "linha": "Ex-S.T.A.R.S., especialista em explosivos",
+   "dados": [
+    [
+     "Idade",
+     "23 anos"
+    ],
+    [
+     "Especialidade",
+     "Explosivos e fechaduras"
+    ],
+    [
+     "Grupo",
+     "S.T.A.R.S., equipe Alfa, até pedir para sair"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3/jill-de-frente-8f4586c6.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3/personagens/marvin-branagh": {
+   "linha": "Policial ferido na delegacia",
+   "dados": [
+    [
+     "Grupo",
+     "Polícia de Raccoon City"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3/rosto-marvin-75d657f0.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3/personagens/mikhail": {
+   "linha": "45 anos, comanda o pelotão",
+   "dados": [
+    [
+     "Idade",
+     "45 anos"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3/rosto-mikhail-25be669d.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3/personagens/murphy-e-tyrell": {
+   "linha": "Dois soldados da U.B.C.S.",
+   "dados": [
+    [
+     "Função do Murphy",
+     "Atirador de precisão, ex-fuzileiro naval"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3/rosto-murphy-d88a1912.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3/personagens/nemesis": {
+   "linha": "O perseguidor",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3/nemesis-e0a80055.png",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3/personagens/nicholai": {
+   "linha": "35 anos, sargento da U.B.C.S.",
+   "dados": [
+    [
+     "Idade",
+     "35 anos"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3/rosto-nicholai-de-frente-73e49860.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3/personagens/outros-nomes": {
+   "linha": "Quem você só conhece lendo",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3/hospital-sala-de-dados-3dd7f066.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3-remake/personagens/brad-vickers": {
+   "linha": "Piloto e colega da Jill",
+   "dados": [
+    [
+     "Função",
+     "Piloto de helicóptero"
+    ],
+    [
+     "Grupo",
+     "S.T.A.R.S., equipe Alpha"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3-remake/rosto-brad-973bae55.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3-remake/personagens/carlos": {
+   "linha": "Mercenário da U.B.C.S.",
+   "dados": [
+    [
+     "Grupo",
+     "U.B.C.S., a tropa da Umbrella"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3-remake/carlos-9226044c.png",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3-remake/personagens/dario-rosso": {
+   "linha": "Civil que não quer fugir",
+   "dados": [
+    [
+     "Grupo",
+     "Morador de Raccoon City"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3-remake/rosto-dario-969455ac.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3-remake/personagens/jill": {
+   "linha": "Policial da S.T.A.R.S., suspensa",
+   "dados": [
+    [
+     "Especialidade",
+     "Abrir fechaduras"
+    ],
+    [
+     "Grupo",
+     "S.T.A.R.S., equipe Alpha"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3-remake/jill-ea4a126c.png",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3-remake/personagens/marvin-branagh": {
+   "linha": "Policial de Raccoon City",
+   "dados": [
+    [
+     "Grupo",
+     "R.P.D., a polícia de Raccoon City"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3-remake/rosto-marvin-0c1360eb.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3-remake/personagens/mikhail-victor": {
+   "linha": "Comanda o pelotão da U.B.C.S.",
+   "dados": [
+    [
+     "Grupo",
+     "U.B.C.S., pelotão Delta"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3-remake/rosto-mikhail-56ae5788.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3-remake/personagens/murphy-seeker": {
+   "linha": "Atirador da U.B.C.S.",
+   "dados": [
+    [
+     "Função",
+     "Atirador de elite"
+    ],
+    [
+     "Grupo",
+     "U.B.C.S., pelotão Delta, esquadrão A"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3-remake/rosto-murphy-cb35cbdf.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3-remake/personagens/nathaniel-bard": {
+   "linha": "Cientista da Umbrella",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3-remake/rosto-bard-3322ca4e.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3-remake/personagens/nikolai-zinoviev": {
+   "linha": "Líder de esquadrão da U.B.C.S.",
+   "dados": [
+    [
+     "Grupo",
+     "U.B.C.S., pelotão Delta, esquadrão B"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3-remake/rosto-nikolai-b092727b.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3-remake/personagens/outros-nomes": {
+   "linha": "Quem você só conhece pelos papéis",
+   "dados": [],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3-remake/desenho-papeis-b02202b8.png",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3-remake/personagens/robert-kendo": {
+   "linha": "Dono da loja de armas",
+   "dados": [
+    [
+     "Grupo",
+     "Morador de Raccoon City"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3-remake/rosto-kendo-3a610f07.jpg",
+   "foco": "50% 20%"
+  },
+  "wiki/resident-evil-3-remake/personagens/tyrell-patrick": {
+   "linha": "Soldado e hacker da U.B.C.S.",
+   "dados": [
+    [
+     "Especialidade",
+     "Computadores"
+    ],
+    [
+     "Grupo",
+     "U.B.C.S., pelotão Delta, esquadrão A"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3-remake/rosto-tyrell-f691ca0d.jpg",
+   "foco": "50% 20%"
+  }
+ },
+ "unicas": {
+  "wiki/resident-evil/ada-wong": {
+   "linha": "Ela nunca conta tudo, e esta página também avisa antes de contar.",
+   "dados": [
+    [
+     "Idade",
+     "Não se sabe; 24 anos em 1998 é estimativa"
+    ],
+    [
+     "Primeiro jogo",
+     "Resident Evil 2, de 1998"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/rosto-ada-0e13c340.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/albert-wesker": {
+   "linha": "O capitão que não tira os óculos escuros.",
+   "dados": [
+    [
+     "Idade em 1998",
+     "38 anos"
+    ],
+    [
+     "Primeiro jogo",
+     "Resident Evil, de 1996"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-1-remake/rosto-wesker-ced4cb7b.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/annette-birkin": {
+   "linha": "Ela atira antes de perguntar.",
+   "dados": [
+    [
+     "Trabalho",
+     "Pesquisadora da Umbrella"
+    ],
+    [
+     "Família",
+     "William, marido; Sherry, filha"
+    ],
+    [
+     "Primeiro jogo",
+     "Resident Evil 2, de 1998"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/rosto-annette-8130b044.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/barry-burton": {
+   "linha": "Enquanto Chris e Jill têm vinte e poucos anos, ele tem mulher e duas filhas em casa.",
+   "dados": [
+    [
+     "Idade em 1998",
+     "38 anos"
+    ],
+    [
+     "Especialidade",
+     "Armas de fogo"
+    ],
+    [
+     "Família",
+     "A esposa, Kathy, e as filhas, Moira e Polly"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-1-remake/rosto-barry-61ddc577.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/ben-bertolucci": {
+   "linha": "Ele tem a maior notícia da cidade e está preso numa cela.",
+   "dados": [
+    [
+     "Profissão",
+     "Jornalista"
+    ],
+    [
+     "Primeiro jogo",
+     "Resident Evil 2, de 1998"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/celas-d7154711.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/brad-vickers": {
+   "linha": "O piloto que fugiu uma vez e nunca mais se livrou disso.",
+   "dados": [
+    [
+     "Idade em 1998",
+     "35 anos nos livros do primeiro jogo"
+    ],
+    [
+     "Trabalho",
+     "Piloto da S.T.A.R.S., equipe Alpha"
+    ],
+    [
+     "Primeiro jogo",
+     "Resident Evil, de 1996"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3/rosto-brad-31d036f5.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/brian-irons": {
+   "linha": "O homem que devia proteger a cidade.",
+   "dados": [
+    [
+     "Primeiro jogo",
+     "Resident Evil 2, de 1998"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/rosto-irons-0565db38.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/carlos-oliveira": {
+   "linha": "Veio com o uniforme da Umbrella para salvar gente.",
+   "dados": [
+    [
+     "Idade em 1998",
+     "21 anos"
+    ],
+    [
+     "Especialidade",
+     "Armas pesadas"
+    ],
+    [
+     "Grupo",
+     "U.B.C.S., a tropa da Umbrella"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3-remake/rosto-carlos-96010517.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/claire-redfield": {
+   "linha": "Não é policial, nem soldado.",
+   "dados": [
+    [
+     "Idade em 1998",
+     "19 anos"
+    ],
+    [
+     "Trabalho depois",
+     "TerraSave, de ajuda a vítimas"
+    ],
+    [
+     "Família",
+     "Irmã mais nova de Chris Redfield"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2/rosto-claire-70e9966b.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/dario-rosso": {
+   "linha": "A Jill oferece ajuda, e ele fecha a porta.",
+   "dados": [
+    [
+     "Trabalho",
+     "Vendedor"
+    ],
+    [
+     "Família no jogo de 1999",
+     "Mãe, esposa e a filha, Lucia"
+    ],
+    [
+     "Primeiro jogo",
+     "Resident Evil 3, de 1999"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3/rosto-dario-47809c60.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/enrico-marini": {
+   "linha": "O chefe da equipe que sumiu.",
+   "dados": [
+    [
+     "Idade em 1998",
+     "41 anos"
+    ],
+    [
+     "Primeiro jogo",
+     "Resident Evil, de 1996"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-1-remake/enrico-fb05c62c.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/hunk": {
+   "linha": "A equipe não volta, e ele volta.",
+   "dados": [
+    [
+     "Primeiro jogo",
+     "Resident Evil 2, de 1998"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/rosto-hunk-09ae6090.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/jill-valentine": {
+   "linha": "Ela abre fechadura e desarma bomba.",
+   "dados": [
+    [
+     "Idade em 1998",
+     "23 anos"
+    ],
+    [
+     "Especialidade",
+     "Fechaduras e explosivos"
+    ],
+    [
+     "Primeiro jogo",
+     "Resident Evil, de 1996"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3-remake/rosto-jill-c7ff1583.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/leon-s-kennedy": {
+   "linha": "Foi policial por uma noite só.",
+   "dados": [
+    [
+     "Idade em 1998",
+     "21 anos"
+    ],
+    [
+     "Trabalho em 1998",
+     "Policial da R.P.D., no primeiro dia"
+    ],
+    [
+     "Primeiro jogo",
+     "Resident Evil 2, de 1998"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/leon-c804ca54.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/marvin-branagh": {
+   "linha": "É sempre o mesmo policial, na mesma delegacia, visto por gente diferente.",
+   "dados": [
+    [
+     "Trabalho",
+     "Policial da R.P.D."
+    ],
+    [
+     "Primeiro jogo",
+     "Resident Evil 2, de 1998"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/rosto-marvin-af88dfdc.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/mikhail-victor": {
+   "linha": "Comanda uma tropa que quase não existe mais.",
+   "dados": [
+    [
+     "Idade em 1998",
+     "45 anos"
+    ],
+    [
+     "Grupo",
+     "U.B.C.S., pelotão D, ou Delta"
+    ],
+    [
+     "Primeiro jogo",
+     "Resident Evil 3: Nemesis, de 1999"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3-remake/rosto-mikhail-56ae5788.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/murphy-seeker": {
+   "linha": "Tem uma cena só em cada jogo.",
+   "dados": [
+    [
+     "Idade em 1998",
+     "27 anos"
+    ],
+    [
+     "Especialidade",
+     "Tiro de precisão"
+    ],
+    [
+     "Grupo",
+     "U.B.C.S., esquadrão A"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3-remake/rosto-murphy-cb35cbdf.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/nemesis": {
+   "linha": "Ele só tem uma ordem e uma palavra.",
+   "dados": [
+    [
+     "Primeiro jogo",
+     "Resident Evil 3: Nemesis, de 1999"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3/mon-nemesis-54ae7ae5.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/nicholai-ginovaef": {
+   "linha": "Quando a unidade inteira cai, ele volta.",
+   "dados": [
+    [
+     "Idade em 1998",
+     "35 anos"
+    ],
+    [
+     "Especialidade",
+     "Armadilhas e combate corpo a corpo"
+    ],
+    [
+     "Grupo",
+     "U.B.C.S., esquadrão B do pelotão D"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3-remake/nikolai-e-carlos-31a6a0be.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/rebecca-chambers": {
+   "linha": "A química de 18 anos que cuida dos feridos.",
+   "dados": [
+    [
+     "Idade em 1998",
+     "18 anos"
+    ],
+    [
+     "Especialidade",
+     "Química e primeiros socorros"
+    ],
+    [
+     "Primeiro jogo",
+     "Resident Evil, de 1996"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-1-remake/rosto-rebecca-842a2b1e.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/robert-kendo": {
+   "linha": "A loja dele fica no caminho de todo mundo.",
+   "dados": [
+    [
+     "Idade no jogo de 1998",
+     "40 anos"
+    ],
+    [
+     "Trabalho",
+     "Armeiro, dono da loja Kendo"
+    ],
+    [
+     "Família no remake",
+     "A filha, Emma"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/rosto-kendo-9b11f582.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/sherry-birkin": {
+   "linha": "Tinha 12 anos na pior noite da cidade.",
+   "dados": [
+    [
+     "Idade em 1998",
+     "12 anos"
+    ],
+    [
+     "Trabalho depois",
+     "Agente do governo dos Estados Unidos"
+    ],
+    [
+     "Primeiro jogo",
+     "Resident Evil 2, de 1998"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2/rosto-sherry-9114722a.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/tofu": {
+   "linha": "Um bloco de queijo de soja, de boina e faca.",
+   "dados": [
+    [
+     "Primeiro jogo",
+     "Resident Evil 2, de 1998"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/rosto-tofu-9a0a8aaa.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/tyrell-patrick": {
+   "linha": "Em 1999, quase ninguém o via.",
+   "dados": [
+    [
+     "Idade em 1998",
+     "32 anos"
+    ],
+    [
+     "Grupo",
+     "U.B.C.S."
+    ],
+    [
+     "Primeiro jogo",
+     "Resident Evil 3: Nemesis, de 1999"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-3-remake/rosto-tyrell-f691ca0d.jpg",
+   "foco": "50% 30%"
+  },
+  "wiki/resident-evil/william-birkin": {
+   "linha": "Aos 16 anos ele já chefiava um laboratório secreto.",
+   "dados": [
+    [
+     "Idade em 1998",
+     "36 anos"
+    ],
+    [
+     "Trabalho",
+     "Pesquisador da Umbrella"
+    ],
+    [
+     "Família",
+     "Annette, esposa; Sherry, filha"
+    ]
+   ],
+   "foto": "https://img.brubaogg.com.br/wiki/resident-evil-2-remake/rosto-birkin-6cd63361.jpg",
+   "foco": "50% 30%"
+  }
+ }
+}

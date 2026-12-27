@@ -2,6 +2,7 @@
 // materias e listas de categoria, paginas de tag, Wiki, feed da home, 404, busca (pagina e listas por mes) e atalhos da busca.
 import { ADS_ATIVOS, ADS_NAS_LISTAS, AO_VIVO, AUTOR, AUTOR_FOTO, BUSCA_DA_SECAO, CARROSSEL, COBERTURA, DOMINIO, ENDERECOS_QUE_MUDARAM, PALAVRAS_POR_MINUTO, PLAYER_DIRETO, CAPA_SOB_O_PLAYER, PLAYERS, RECOMENDACOES, SOCIAIS, TAG_MIN_MATERIAS_INDEXAVEL, VIDEOS_POR_PLAYER, WIKI, abas, categorias, lorem, paginasFixasNaBusca, resumosLorem } from './config.mjs';
 import { caminhoAntigo } from './enderecos.mjs';
+import { INDICE_DAS_PAGINAS, estanteDaWiki, portasDaWiki } from './wiki-jogos.mjs';
 import { posicoesDasImagens, fonteDaImagem } from './imagens.mjs';
 import { redeDoLink, SIZES_CARROSSEL, SIZES_CARTAO, SIZES_CARTAO_GRANDE, SIZES_CARTAO_PEQUENO, SIZES_CARTAO_WIKI, capaDoYouTube, cortar, dataCurta, dataLonga, duracaoIso, esc, imagemDoCartao, limparTitulo, mesDe, miniatura, miniaturaGrande, slugify, urlDe } from './util.mjs';
 
@@ -113,7 +114,7 @@ ${menu.opcoes.map(opcao).join('\n')}
               </select>
             </label>` : '';
   // `hero` (o titulo e a frase da secao): entra DENTRO da busca, na caixa .secao-topo, para dividir a linha com o campo em tela larga (visual novo, D2)
-  return `      <section class="secao-busca" data-secao="${id}" data-src="assets/data/secao/${id}.json" data-um="${esc(cfg.um)}" data-varios="${esc(cfg.varios)}">${hero ? `\n        <div class="secao-topo">\n        <div class="cat-hero">${hero}</div>` : ''}
+  return `      <section class="secao-busca" data-secao="${id}" data-src="assets/data/secao/${id}.json" data-um="${esc(cfg.um)}" data-varios="${esc(cfg.varios)}"${id === 'wiki' && estanteDaWiki(ctx) ? ` data-paginas="${INDICE_DAS_PAGINAS}"` : ''}>${hero ? `\n        <div class="secao-topo">\n        <div class="cat-hero">${hero}</div>` : ''}
         <form class="secao-form" role="search" aria-label="Buscar em ${esc(cfg.varios)}" novalidate hidden>
           <div class="secao-linha">
             <div class="secao-campo">
@@ -981,6 +982,12 @@ function cartaoWiki(ctx, g, grande) {
 }
 // a pagina wiki.html: grade com todos os jogos
 export function wikiHtml(ctx) {
+  // com wiki de jogo (gerador/wiki-jogos.mjs), a pagina Wiki mostra as portas das series no lugar dos cartoes de jogo
+  const wikis = estanteDaWiki(ctx);
+  if (wikis && ctx.buscaDaWiki) {
+    const gta = familiaDoJogo(ctx, WIKI.jogos.find((j) => j.tag === 'gta')).todos.length;
+    return `${htmlDaSecao(ctx, ctx.buscaDaWiki, `${portasDaWiki(ctx, wikis, gta)}${seriesDaWikiHtml(ctx)}`)}\n${adsHtml('wiki-fim')}`;
+  }
   const cards = jogosDaWiki(ctx).map((g) => cartaoWiki(ctx, g, false));
   const jogos = cards.length ? `        <div class="news-grid">\n${cards.join('\n')}\n        </div>` : '        <p class="lead">Os primeiros jogos chegam em breve.</p>';
   const estatico = `${jogos}${seriesDaWikiHtml(ctx)}`;
@@ -1190,8 +1197,9 @@ export function construirWiki(ctx) {
     const da = (pasta) => todos.filter((x) => (pasta === 'noticias' ? NOTICIAS.has(x.cat.pasta) : x.cat.pasta === pasta)); // "noticias" = as duas categorias de noticia (noticias e gta6-novidades), como no menu
     const caminho = arquivoDaWiki(ctx, j);
     const url = `${DOMINIO}/${urlDe(caminho)}`;
-    const titulo = `${j.nome}: wiki com histórias, reviews e notícias`;
-    const desc = j.descricao ?? `A wiki de ${j.nome} no BRUBAOGG: a história de cada jogo, os reviews e as notícias do canal, num lugar só.`;
+    const comEstante = estanteDaWiki(ctx)?.serie === j.tag; // a pagina vira a estante (wiki-jogos.mjs): o titulo e a descricao falam do que ela mostra
+    const titulo = comEstante ? `${j.nome}: os jogos em ordem e a wiki de cada um` : `${j.nome}: wiki com histórias, reviews e notícias`;
+    const desc = comEstante ? `Os jogos de ${j.nome} na ordem da história ou de lançamento, com a wiki dos que já estão prontos e as notícias mais novas do canal.` : j.descricao ?? `A wiki de ${j.nome} no BRUBAOGG: a história de cada jogo, os reviews e as notícias do canal, num lugar só.`;
 
     // G3 (22/12/2026): a LISTA COMPLETA das materias de uma tag que mora nesta pagina (hoje "gta-6", que em _conteudo/tags.json aponta para wiki/gta.html). A pagina /gta6
     // listava as materias de GTA 6 com "Ver mais"; quando ela virou a Wiki de GTA, a lista sumiu e a tag passou a apontar para uma pagina que mostrava 5 noticias.

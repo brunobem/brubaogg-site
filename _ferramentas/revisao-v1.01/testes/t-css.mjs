@@ -1,5 +1,6 @@
 // Higiene do CSS (assets/css/style.css): camadas repetidas, valores mortos, seletores sem uso, cores soltas, foco e movimento.
 // A analise esta em css-analise.mjs (roda tambem sozinha: node css-analise.mjs --detalhes).
+import { ehPaginaDeJogo } from '../../gerador/wiki-jogos.mjs';
 import { achado, arquivosPublicados, existeExato, ler, paginasHtml } from './lib.mjs';
 import { analisar, lerCss } from './css-analise.mjs';
 
@@ -57,6 +58,7 @@ function tipografia(css) {
   // nenhum outro lugar escreve fonte: pagina, JS
   const fora = [];
   for (const p of paginasHtml()) {
+    if (ehPaginaDeJogo(p)) continue; // pagina de jogo da Wiki: tem a letra e o CSS daquele jogo (excecao ao CSS unico)
     const h = ler(p);
     if (/\bstyle="[^"]*\bfont(-family)?\s*:/i.test(h) || /<style\b[^>]*>[^<]*\bfont(-family)?\s*:/i.test(h) || /<font\b/i.test(h)) fora.push(p);
   }

@@ -22,6 +22,7 @@ import { criarModelos } from './gerador/modelos.mjs';
 import { criarTags } from './gerador/tags.mjs';
 import { carregarDados } from './gerador/dados.mjs';
 import { construirArquivo, construirFixas, construirMaterias, construirRedirecionamentos, construirTags, construirWiki } from './gerador/paginas.mjs';
+import { construirWikiDosJogos } from './gerador/wiki-jogos.mjs';
 import { gravarTudo } from './gerador/saida.mjs';
 import { ErroDeDados } from './gerador/util.mjs';
 
@@ -55,6 +56,7 @@ try {
   construirMaterias(ctx);                   // materias e listas de categoria
   construirTags(ctx);                       // paginas de tag
   construirWiki(ctx);                       // wiki/<jogo>.html (depois das tags: usa as tags "filhas" de cada jogo)
+  construirWikiDosJogos(ctx);                // wiki/<jogo>/: as paginas de cada jogo e a estante da serie (depois da wiki: parte da pagina dela)
   construirArquivo(ctx);                    // arquivo por mes (links estaticos para todas as materias)
   construirFixas(ctx);                      // 404, busca e indice da busca
   construirRedirecionamentos(ctx);          // enderecos antigos levam para o atual

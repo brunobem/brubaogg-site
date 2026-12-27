@@ -1,0 +1,211 @@
+{
+ "serie": "resident-evil",
+ "nome": "Resident Evil",
+ "frase": "Do trem do Zero à chuva do Requiem. Pegue um da estante.",
+ "topo": "https://img.brubaogg.com.br/wiki/arte/serie-re-cad20dd0.jpg",
+ "ordens": [
+  [
+   "historia",
+   "Ordem da história"
+  ],
+  [
+   "lancamento",
+   "Ordem de lançamento"
+  ]
+ ],
+ "manter": [
+  "noticias"
+ ],
+ "colunas": null,
+ "jogos": [
+  {
+   "nome": "Resident Evil 0",
+   "chave": "re0",
+   "url": "/wiki/resident-evil-0/",
+   "tem": "Wiki do jogo",
+   "pronta": true,
+   "passa": "julho de 1998",
+   "ordem": 1,
+   "lancamento": "2002",
+   "sai": "2002",
+   "capa": "https://img.brubaogg.com.br/wiki/arte/capa-re0-ca59b621.jpg"
+  },
+  {
+   "nome": "Resident Evil 1 Remake",
+   "chave": "re1-remake",
+   "url": "/wiki/resident-evil-1-remake/",
+   "tem": "Wiki do jogo",
+   "pronta": true,
+   "passa": "julho de 1998",
+   "ordem": 2,
+   "lancamento": "1996",
+   "sai": "1996, remake em 2002",
+   "capa": "https://img.brubaogg.com.br/wiki/arte/capa-re1-remake-2f4de8b3.jpg"
+  },
+  {
+   "nome": "Resident Evil 3",
+   "chave": "re3",
+   "url": "/wiki/resident-evil-3/",
+   "tem": "Wiki do jogo",
+   "pronta": true,
+   "passa": "setembro e outubro de 1998",
+   "ordem": 3,
+   "lancamento": "1999",
+   "sai": "1999",
+   "capa": "https://img.brubaogg.com.br/wiki/arte/capa-re3-09893581.jpg"
+  },
+  {
+   "nome": "Resident Evil 3 Remake",
+   "chave": "re3-remake",
+   "url": "/wiki/resident-evil-3-remake/",
+   "tem": "Wiki do jogo",
+   "pronta": true,
+   "passa": "setembro e outubro de 1998",
+   "ordem": 4,
+   "lancamento": "2020",
+   "sai": "2020",
+   "capa": "https://img.brubaogg.com.br/wiki/arte/capa-re3-remake-881e8888.jpg"
+  },
+  {
+   "nome": "Resident Evil 2",
+   "chave": "re2",
+   "url": "/wiki/resident-evil-2/",
+   "tem": "Wiki do jogo",
+   "pronta": true,
+   "passa": "setembro de 1998",
+   "ordem": 5,
+   "lancamento": "1998",
+   "sai": "1998",
+   "capa": "https://img.brubaogg.com.br/wiki/arte/capa-re2-dd89c878.jpg"
+  },
+  {
+   "nome": "Resident Evil 2 Remake",
+   "chave": "re2-remake",
+   "url": "/wiki/resident-evil-2-remake/",
+   "tem": "Wiki do jogo",
+   "pronta": true,
+   "passa": "setembro de 1998",
+   "ordem": 6,
+   "lancamento": "2019",
+   "sai": "2019",
+   "capa": "https://img.brubaogg.com.br/wiki/arte/capa-re2-remake-da6979b9.jpg"
+  },
+  {
+   "nome": "Resident Evil Veronica",
+   "chave": "veronica",
+   "url": "/tag/resident-evil-veronica",
+   "tem": "2 notícias",
+   "pronta": false,
+   "passa": "dezembro de 1998",
+   "ordem": 7,
+   "lancamento": "2027",
+   "sai": "sai em 2027",
+   "capa": "https://img.brubaogg.com.br/wiki/arte/capa-veronica-ef913c24.jpg"
+  },
+  {
+   "nome": "Resident Evil 4",
+   "chave": "re4",
+   "url": "/series/resident-evil-4-a-historia-e-o-misterio-dos-las-plagas",
+   "tem": "História",
+   "pronta": false,
+   "passa": "2004",
+   "ordem": 8,
+   "lancamento": "2005",
+   "sai": "2005",
+   "capa": "https://img.brubaogg.com.br/wiki/arte/capa-re4-7a816cf3.jpg"
+  },
+  {
+   "nome": "Resident Evil 4 Remake",
+   "chave": "re4-remake",
+   "url": "/series/resident-evil-4-remake-vs-classico-o-que-mudou",
+   "tem": "História",
+   "pronta": false,
+   "passa": "2004",
+   "ordem": 9,
+   "lancamento": "2023",
+   "sai": "2023",
+   "capa": "https://img.brubaogg.com.br/wiki/arte/capa-re4-remake-116f6041.jpg"
+  },
+  {
+   "nome": "Resident Evil 5",
+   "chave": "re5",
+   "url": "/series/resident-evil-5-a-lore-o-progenitor-e-a-ia-da-sheva",
+   "tem": "História",
+   "pronta": false,
+   "passa": "2009",
+   "ordem": 10,
+   "lancamento": "2009",
+   "sai": "2009",
+   "capa": "https://img.brubaogg.com.br/wiki/arte/capa-re5-9a3448b5.jpg"
+  },
+  {
+   "nome": "Resident Evil 6",
+   "chave": "re6",
+   "url": "/tag/resident-evil-6",
+   "tem": "4 histórias",
+   "pronta": false,
+   "passa": "2012 e 2013",
+   "ordem": 11,
+   "lancamento": "2012",
+   "sai": "2012",
+   "capa": "https://img.brubaogg.com.br/wiki/arte/capa-re6-ff12ca05.jpg"
+  },
+  {
+   "nome": "Resident Evil 7",
+   "chave": "re7",
+   "url": "/series/resident-evil-7-a-volta-do-terror-em-primeira-pessoa",
+   "tem": "História",
+   "pronta": false,
+   "passa": "2017",
+   "ordem": 12,
+   "lancamento": "2017",
+   "sai": "2017",
+   "capa": "https://img.brubaogg.com.br/wiki/arte/capa-re7-44585bc4.jpg"
+  },
+  {
+   "nome": "Resident Evil Village",
+   "chave": "village",
+   "url": "/series/resident-evil-village-ethan-e-a-opiniao-do-brubao",
+   "tem": "História",
+   "pronta": false,
+   "passa": "2021",
+   "ordem": 13,
+   "lancamento": "2021",
+   "sai": "2021",
+   "capa": "https://img.brubaogg.com.br/wiki/arte/capa-village-c079c450.jpg"
+  },
+  {
+   "nome": "Resident Evil Requiem",
+   "chave": "requiem",
+   "url": "/tag/resident-evil-requiem",
+   "tem": "6 notícias",
+   "pronta": false,
+   "passa": "outubro de 2026",
+   "ordem": 14,
+   "lancamento": "2026",
+   "sai": "2026",
+   "capa": "https://img.brubaogg.com.br/wiki/arte/capa-requiem-c0a03ee2.jpg"
+  }
+ ],
+ "destaque": {
+  "slug": "resident-evil-0",
+  "nome": "Resident Evil 0",
+  "abas": "<li><a href=\"/wiki/resident-evil-0/historia\">História</a></li><li><a href=\"/wiki/resident-evil-0/personagens\">Personagens</a></li><li><a href=\"/wiki/resident-evil-0/mapa-trem\">Mapas</a></li><li><a href=\"/wiki/resident-evil-0/itens\">Itens</a></li>",
+  "logo": "https://img.brubaogg.com.br/wiki/resident-evil-0/logo-re0-06ea98b4.png",
+  "fundo": "https://img.brubaogg.com.br/wiki/arte/re0-fundo-af39411f.jpg"
+ },
+ "portas": [
+  {
+   "serie": "resident-evil",
+   "nome": "Resident Evil",
+   "texto": "14 jogos, contando os remakes, do Zero ao Requiem",
+   "img": "https://img.brubaogg.com.br/wiki/arte/porta-re-b6e66a28.jpg"
+  },
+  {
+   "serie": "gta",
+   "nome": "GTA",
+   "texto": "15 jogos, do primeiro ao VI",
+   "img": "https://img.brubaogg.com.br/wiki/arte/porta-gta2-35a52b71.jpg"
+  }
+ ]
+}

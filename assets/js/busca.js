@@ -12,6 +12,7 @@
   const MAX_Q = 200;
   const MAX_SUGESTOES = 5;
   const MAX_ATALHOS = 3;
+  const MAX_PERSONAGENS = 3; // entram a mais: nao tiram o lugar das sugestoes de jogo, tag e materia
 
   /* ---------------- funcoes puras ---------------- */
   // sem acento, minusculo
@@ -19,8 +20,9 @@
     return String(s == null ? '' : s).normalize('NFD').replace(/[̀-ͯ]/g, '').toLowerCase();
   }
   // texto comparavel: sem acento, sem pontuacao, espacos unicos ("gta-6" e "GTA 6" viram "gta 6")
+  // a sigla vira uma palavra so ("S.T.A.R.S." = "stars"): sem isto, os pontos a partem em letras soltas
   function chave(s) {
-    return norm(s).replace(/[\s!-/:-@[-`{-~]+/g, ' ').trim();
+    return norm(s).replace(/(^|[^a-z0-9])((?:[a-z]\.){2,}[a-z]?)(?![a-z0-9])/g, (m, antes, sigla) => antes + sigla.replace(/\./g, '')).replace(/[\s!-/:-@[-`{-~]+/g, ' ').trim();
   }
   // formas de escrever a mesma coisa: "gta6" tambem vale "gta 6", "ps5" vale "ps 5". A primeira e a que a pessoa digitou.
   function variantes(q) {
@@ -116,15 +118,43 @@
       // P2: nome igual ao digitado primeiro; depois a Wiki do jogo (a pagina que junta tudo); depois o nome mais curto
       .sort((a, b) => (chave(b.t) === exato) - (chave(a.t) === exato) || (b.c === 'Wiki') - (a.c === 'Wiki') || chave(a.t).split(' ').length - chave(b.t).split(' ').length);
   }
+  // personagens da wiki (assets/data/personagens.json, um por pessoa): casa pelo nome ou por um apelido; o nome exato primeiro, depois quem esta em mais jogos
+  function personagensPara(lista, q) {
+    const vs = variantes(q), exato = chave(q);
+    if (!consultaValida(q)) return [];
+    const nomes = (p) => [p.t].concat(p.a || []);
+    const e = (p) => nomes(p).some((n) => chave(n) === exato);
+    return lista.filter((p) => nomes(p).some((n) => vs.some((v) => casaAtalho({ t: n }, v))))
+      .sort((a, b) => e(b) - e(a) || b.n - a.n || chave(a.t).localeCompare(chave(b.t), 'pt-BR'));
+  }
+  // a busca de /wiki tem resultado para o digitado? Mesma regra do secao.js: cada palavra e o comeco de uma palavra do nome ou de um apelido
+  function temNaWiki(d, q) {
+    if (!d || !consultaValida(q)) return false;
+    const nomesDe = (i) => [i.n].concat(i.a ? i.a.split(' | ') : []);
+    const tem = (texto, jogo) => {
+      const palavras = texto.split(' ');
+      const casa = (nomes) => { const t = ' ' + nomes.map(chave).join(' | '); return palavras.every((w) => t.indexOf(' ' + w) >= 0); };
+      return (d.itens || []).some((i) => (jogo === undefined || i.j === jogo) && casa(nomesDe(i))) || (d.pessoas || []).some((p) => (jogo === undefined || p.g.some((g) => g[0] === jogo)) && [p.n].concat(p.a || []).some((n) => casa([n])));
+    };
+    const texto = chave(q);
+    if (tem(texto)) return true;
+    // como no secao.js: o nome de um jogo junto ("nemesis re3") vale o resto dentro daquele jogo
+    const nomes = [].concat(...(d.itens || []).filter((i) => i.t === 'Jogo').map((i) => nomesDe(i).map((n) => ({ n: ' ' + chave(n) + ' ', j: i.j })))).sort((a, b) => b.n.length - a.n.length);
+    const achado = nomes.find((x) => (' ' + texto + ' ').indexOf(x.n) >= 0);
+    const resto = achado ? (' ' + texto + ' ').replace(achado.n, ' ').trim() : '';
+    return consultaValida(resto) && tem(resto, achado.j);
+  }
   function fmtData(iso) {
     const d = new Date(iso);
     return isNaN(d) ? '' : d.toLocaleDateString('pt-BR', { day: '2-digit', month: 'short', year: 'numeric', timeZone: 'America/Sao_Paulo' });
   }
   // so caminhos do proprio site (letras, numeros, - _ . /, sem comecar por barra) e imagens https
   const caminhoSeguro = (u) => typeof u === 'string' && /^[\w-][\w\-./]*(?:#[\w-]+)?$/.test(u) && u.indexOf('..') < 0; // pode terminar numa ancora (#gta-6: a lista da tag dentro da Wiki) // nunca comeca com / (// e outro site)
+  // destino de uma sugestao: um caminho do site, ou a busca da Wiki ja com o nome (quem esta em mais de um jogo)
+  const destinoSeguro = (u) => caminhoSeguro(u) || (typeof u === 'string' && /^wiki\?q=[\w%.\-]+$/.test(u));
   const imagemSegura = (u) => typeof u === 'string' && (/^https:\/\/[\w.\-]+\/[\w\-./]+$/.test(u) || /^\/assets\/img\/(?:m\/[a-z0-9_-]+\/)?[\w\-.]+$/.test(u)); // https ou uma imagem do proprio site (capa da Wiki, imagem propria de uma materia em /assets/img/m/<id>/); nunca //outro-site
 
-  const api = { PASSO: PASSO, norm: norm, chave: chave, variantes: variantes, consultaValida: consultaValida, combinar: combinar, estadoDaUrl: estadoDaUrl, urlDoEstado: urlDoEstado, atalhosPara: atalhosPara, casaAtalho: casaAtalho, casaDeVerdade: casaDeVerdade, tituloTemTudo: tituloTemTudo, parecidos: parecidos, mesmaPalavra: mesmaPalavra, palavrasQueFaltam: palavrasQueFaltam, fmtData: fmtData, caminhoSeguro: caminhoSeguro, imagemSegura: imagemSegura };
+  const api = { temNaWiki: temNaWiki, personagensPara: personagensPara,destinoSeguro: destinoSeguro, PASSO: PASSO, norm: norm, chave: chave, variantes: variantes, consultaValida: consultaValida, combinar: combinar, estadoDaUrl: estadoDaUrl, urlDoEstado: urlDoEstado, atalhosPara: atalhosPara, casaAtalho: casaAtalho, casaDeVerdade: casaDeVerdade, tituloTemTudo: tituloTemTudo, parecidos: parecidos, mesmaPalavra: mesmaPalavra, palavrasQueFaltam: palavrasQueFaltam, fmtData: fmtData, caminhoSeguro: caminhoSeguro, imagemSegura: imagemSegura };
   // o navegador de verdade importa modulos assim; os testes trocam esta funcao por uma de mentira
   api.importar = (url) => import(url);
   window.BrubaoBusca = api;
@@ -148,7 +178,12 @@
   }
   const lerJson = (rel) => fetch(url(rel), { cache: 'default' }).then((r) => { if (!r.ok) throw new Error(rel + ': ' + r.status); return r.json(); });
   const carregarAtalhos = umaVez(() => lerJson('assets/data/atalhos.json'));
-  const carregarManifesto = umaVez(() => lerJson('assets/data/lista/manifesto.json'));
+  const carregarPersonagens = umaVez(() => lerJson('assets/data/personagens.json'));
+  const carregarWiki = umaVez(() => lerJson('assets/data/secao/wiki-paginas.json'));
+  // o caminho para a busca da Wiki, quando ela tem o que mostrar (a busca do site so le materias)
+  const wikiTem = (q) => carregarWiki().then((d) => temNaWiki(d, q), () => false);
+  const paginaDaWiki = (q) => base + 'wiki?q=' + encodeURIComponent(q.trim());
+  const carregarManifesto =umaVez(() => lerJson('assets/data/lista/manifesto.json'));
   const carregarPagefind = umaVez(() => api.importar(url('pagefind/pagefind.js')).then((pf) => Promise.resolve(pf.options ? pf.options({ excerptLength: 22 }) : null).then(() => pf)));
 
   // busca no Pagefind: devolve { lista: [{ id, score, data }], totais: { categoria: n } }.
@@ -255,7 +290,7 @@
 
   // linha da lista de sugestoes (miniatura, titulo e "Categoria · data")
   function linhaSugestao(it, indice) {
-    if (!caminhoSeguro(it.u)) return null;
+    if (!destinoSeguro(it.u)) return null;
     const a = el('a', { href: base + it.u, id: 'sug-' + indice, tabIndex: -1 });
     a.setAttribute('role', 'option');
     if (imagemSegura(it.i)) a.appendChild(el('img', { src: it.i, alt: '', loading: 'lazy' }));
@@ -303,22 +338,35 @@
     sug.itens = []; sug.q = valor;
     if (!consultaValida(valor)) { box.classList.remove('carregando'); box.textContent = ''; abrir(false); anunciar(''); sug.pronta = Promise.resolve(); return sug.pronta; }
     box.classList.add('carregando'); // P4: as sugestoes da busca anterior ficam apagadas ate as novas chegarem
-    sug.pronta = Promise.all([carregarAtalhos().catch(() => []), pesquisar(valor, '')]).then((r) => {
+    const naWiki = wikiTem(valor);
+    // o ultimo item da caixa, quando a Wiki tem resultado; chega depois das sugestoes, sem atrasa-las
+    const linkDaWiki = () => naWiki.then((tem) => {
+      if (!tem || minha !== sug.seq) return;
+      const a = el('a', { href: paginaDaWiki(valor), className: 'sr-all', id: 'sug-wiki', tabIndex: -1, textContent: 'Procurar na wiki' });
+      a.setAttribute('role', 'option');
+      box.appendChild(a);
+    });
+    sug.pronta = Promise.all([carregarAtalhos().catch(() => []), pesquisar(valor, ''), carregarPersonagens().catch(() => [])]).then((r) => {
       if (minha !== sug.seq) return;
       box.classList.remove('carregando');
       const atalhos = atalhosPara(r[0], valor).slice(0, MAX_ATALHOS).map((a) => ({ t: a.t, u: a.u, c: a.c, i: '', dt: '' }));
+      const pessoas = personagensPara(r[2], valor).slice(0, MAX_PERSONAGENS).map((p) => ({ t: p.t, u: p.u, c: p.c, i: '', dt: '' }));
       return Promise.all(r[1].lista.slice(0, Math.max(2, MAX_SUGESTOES - atalhos.length)).map((x) => x.data())).then((dados) => {
         if (minha !== sug.seq) return;
-        sug.itens = atalhos.concat(dados.map(itemDoPagefind)).slice(0, MAX_SUGESTOES);
+        // o atalho de nome igual ao digitado continua em 1o; depois as pessoas; depois o resto, na ordem de sempre
+        const vs = variantes(valor), iguais = atalhos.filter((a) => vs.indexOf(chave(a.t.replace(/ \(Wiki\)$/, ''))) >= 0);
+        const outros = atalhos.filter((a) => iguais.indexOf(a) < 0).concat(dados.map(itemDoPagefind)).slice(0, MAX_SUGESTOES - iguais.length);
+        sug.itens = iguais.concat(pessoas, outros);
         box.textContent = '';
         sug.ativo = -1;
-        if (!sug.itens.length) { mensagemNaCaixa('Nenhum resultado para "' + valor.trim() + '".'); anunciar('Nenhum resultado'); return; }
+        if (!sug.itens.length) { mensagemNaCaixa('Nenhum resultado para "' + valor.trim() + '".'); anunciar('Nenhum resultado'); return linkDaWiki(); }
         sug.itens.forEach((it, i) => { const l = linhaSugestao(it, i); if (l) box.appendChild(l); });
         const todos = el('a', { href: paginaDeResultados(valor.trim()), className: 'sr-all', id: 'sug-todos', tabIndex: -1, textContent: 'Ver todos os resultados para "' + valor.trim() + '"' });
         todos.setAttribute('role', 'option');
         box.appendChild(todos);
         abrir(true);
         anunciar(sug.itens.length + (sug.itens.length === 1 ? ' sugestão' : ' sugestões') + '. Use as setas para cima e para baixo e Enter.');
+        return linkDaWiki();
       });
     }).catch(() => {
       if (minha !== sug.seq) return;
@@ -339,7 +387,7 @@
     (sug.q === input.value ? sug.pronta : sugerir(input.value)).catch(() => {}).then(() => {
       const vs = variantes(q);
       const exato = sug.itens.filter((it) => vs.indexOf(chave(it.t)) >= 0)[0];
-      window.location.href = exato && caminhoSeguro(exato.u) ? base + exato.u : paginaDeResultados(q);
+      window.location.href = exato && destinoSeguro(exato.u) ? base + exato.u : paginaDeResultados(q);
     });
   }
 
@@ -542,6 +590,13 @@
             quis.forEach((t) => atalhosEl.appendChild(el('a', { href: paginaDeResultados(t), className: 'busca-atalho', textContent: t })));
           }
           atalhosEl.hidden = !tags.length && !quis.length;
+          const q1 = estadoBusca.q;
+          wikiTem(q1).then((tem) => {
+            if (!tem || minha !== sequencia || atalhosEl.querySelector('.busca-wiki')) return;
+            if (atalhosEl.firstChild) atalhosEl.appendChild(document.createTextNode(' '));
+            atalhosEl.appendChild(el('a', { href: paginaDaWiki(q1), className: 'busca-atalho busca-wiki', textContent: 'Procurar na wiki' }));
+            atalhosEl.hidden = false;
+          });
           const antes = adicionar(dados.map(itemDoPagefind));
           const total = resultados.length;
           if (!total) dizer('Nenhum resultado ' + (estadoBusca.cat ? 'em ' + estadoBusca.cat + ' ' : '') + 'para "' + estadoBusca.q.trim() + '". ' + (estadoBusca.cat ? 'Escolha outra categoria ou tente outra palavra.' : 'Tente outra palavra.'));

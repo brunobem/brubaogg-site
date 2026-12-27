@@ -620,6 +620,38 @@ body:has(.menu-painel[open]) { overflow: hidden; }
 .secao-ver { margin: 0 0 var(--space-2); font-family: var(--font-display); }
 .secao-form .busca-status:empty { min-height: 0; margin: 0; }
 .secao-resultados[hidden] { display: none; }
+/* busca da Wiki: o bloco das paginas de cada jogo (nome, tipo e jogo) vem antes do das materias */
+.secao-bloco[hidden], .secao-bloco-titulo[hidden] { display: none; }
+.secao-bloco { margin: 0 0 var(--space-3); }
+.secao-bloco-titulo { margin: 0 0 var(--space-2); font-size: 1.25rem; }
+.secao-paginas { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 240px), 1fr)); gap: var(--space-1); margin: 0; padding: 0; list-style: none; }
+.secao-paginas a { display: flex; align-items: center; gap: var(--space-2); height: 100%; min-height: 72px; padding: 8px 16px 8px 8px; border: 1px solid var(--border); border-radius: 12px; background: var(--surface); color: var(--text); text-decoration: none; overflow-wrap: anywhere; }
+.secao-paginas a:hover, .secao-paginas a:focus-visible { border-color: var(--accent); }
+.secao-paginas b { font-family: var(--font-display); font-weight: 400; }
+.secao-paginas img { flex: none; width: 56px; height: 56px; border-radius: 8px; object-fit: cover; object-position: 50% 20%; }
+.secao-pagina-texto { display: grid; min-width: 0; }
+.secao-pagina-texto span { color: var(--text-soft); font-size: .85rem; }
+.secao-pagina-texto:first-child { padding-left: 8px; }
+/* o cartao de biografia: um por pessoa, com um botao por jogo. O link da pagina dela cobre o cartao; os botoes ficam por cima */
+.secao-bios { display: grid; grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr)); gap: var(--space-2); margin: 0; padding: 0; list-style: none; }
+.secao-bios > li { display: grid; }
+.secao-bio { position: relative; display: grid; grid-template-columns: auto minmax(0, 1fr); grid-template-rows: 1fr auto; gap: var(--space-1) var(--space-2); padding: var(--space-2); border: 1px solid var(--border); border-bottom: 4px solid var(--roxo-meio); border-radius: 16px; background: var(--surface); }
+.secao-bio:hover { border-color: var(--accent); }
+.secao-bio > img { width: 72px; height: 96px; border-radius: 12px; object-fit: cover; }
+.secao-bio-texto { grid-column: 2; min-width: 0; overflow-wrap: anywhere; }
+.secao-bio-texto:first-child { grid-column: 1 / -1; }
+.secao-bio-nome { margin: 0; font-size: 1.25rem; line-height: 1.2; }
+.secao-bio-texto p { margin: var(--space-1) 0; font-size: .9rem; line-height: 1.4; }
+.secao-bio dl { margin: 0; font-size: .8rem; line-height: 1.4; color: var(--text-soft); }
+.secao-bio dl div { display: flex; flex-wrap: wrap; gap: 0 var(--space-1); }
+.secao-bio dt { color: var(--muted); }
+.secao-bio dt::after { content: ':'; }
+.secao-bio dd { margin: 0; }
+.secao-bio-link { position: absolute; inset: 0; border-radius: 16px; }
+.secao-bio-link:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.secao-bio-jogos { position: relative; grid-column: 1 / -1; display: flex; flex-wrap: wrap; gap: var(--space-1); margin: 0; padding: 0; list-style: none; }
+.secao-bio-jogos a { display: inline-flex; align-items: center; min-height: 40px; padding: var(--space-1) var(--space-2); border: 1px solid var(--border); border-radius: 12px; background: var(--surface-2); color: var(--text); font-size: .85rem; text-decoration: none; }
+.secao-bio-jogos a:hover, .secao-bio-jogos a:focus-visible { border-color: var(--accent); }
 @media (max-width: 700px) {
   .secao-layout.com-menu { grid-template-columns: minmax(0, 1fr); gap: var(--space-2); margin-top: var(--space-2); }
   .secao-menu:not([hidden]) { display: flex; flex-wrap: wrap; align-items: center; }

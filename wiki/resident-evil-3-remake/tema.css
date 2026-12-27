@@ -1,0 +1,429 @@
+/* TEMA DO JOGO: Resident Evil 3 Remake.
+   De onde vem cada coisa: o ceu em chamas da arte da capa; o asfalto molhado das ruas; a placa preta do metro com as bolinhas das linhas (estacao Redstone Street);
+   a fita amarela de isolamento, que tambem segura a roupa do Nemesis; o mural da Jill, com papel, alfinete e fio vermelho; e o mapa do jogo, vermelho com item e azul quando esta limpo. */
+.tema-resident-evil-3-remake {
+  --r3-asfalto: #120d0f;
+  --r3-calcada: #1f181a;
+  --r3-ferro: #2a2023;
+  --r3-junta: #5a3f3d;
+  --r3-alerta: #ff6a4d;
+  --r3-linha: #d8262c;
+  --r3-sol: #ffb45a;
+  --r3-fita: #f4c430;
+  --r3-placa: #0a0809;
+  --r3-branco: #f8f0ea;
+  --r3-papel: #efe2c6;
+  --r3-tinta: #2b1a16;
+  --r3-titulo: Bahnschrift, "DIN Alternate", "Arial Narrow", "Franklin Gothic Medium", Arial, sans-serif;
+  --r3-mao: "Segoe Print", "Bradley Hand", Georgia, serif;
+
+  /* as variaveis do site */
+  --bg: #120d0f;
+  --surface: #1f181a;
+  --surface-2: #2a2023;
+  --border: #5a3f3d;
+  --accent: #ff6a4d;
+  --accent-soft: #ff9478;
+  --accent-2: #a31a1e;
+  --on-accent: #1a0705;
+  --text: #f8f0ea;
+  --text-soft: #dccbc4;
+  --text-soft-2: #e8dad3;
+  --muted: #bda59e;
+  --roxo-fundo: #5a1d1b;
+  --roxo-meio: #3a1517;
+  --footer: #0a0809;
+  --painel: linear-gradient(180deg, #2a2023, #161012);
+  --painel-vivo: linear-gradient(180deg, #4a1a1a, #1f181a);
+  --amarelo-fundo: #8a3a22;
+  --amarelo-escuro: #5a2416;
+  --font-display: var(--r3-titulo);
+  --radius: 4px;
+
+  /* o que o molde deixa para o tema */
+  --foco: 50% 12%;
+  --foco-cel: 64% 0;
+  --w-raio: 4px;
+  --w-titulo: #f8f0ea;
+  --w-voz-fundo: #efe2c6;
+  --w-voz-texto: #2b1a16;
+  --w-voz-titulo: #9c1712;
+  --w-aba-fundo: #a31a1e;
+  --w-aba-texto: #ffffff;
+  --w-botao-fundo: #a31a1e;
+  --w-botao-texto: #ffffff;
+  --w-quadro: linear-gradient(180deg, #1a1d2a 0%, #4a1f22 52%, #7a3018 80%, #1a0d0c 100%);
+  --w-veu: 14, 8, 9;
+  --w-slot-fundo: linear-gradient(180deg, #2a2325, #171113);
+  /* as cores do mapa do proprio jogo: vermelho ainda tem item, azul esta limpo */
+  --w-sala-falta-fundo: #46161a;
+  --w-sala-falta-borda: #c4444a;
+  --w-sala-vazia-fundo: #1b1719;
+  --w-sala-vazia-borda: #5b5154;
+  --w-sala-completa-fundo: #15304a;
+  --w-sala-completa-borda: #4f94c9;
+  --w-sala-escolhida: #8a1a20;
+  --w-sala-escolhida-texto: #ffffff;
+
+  color: var(--text);
+  /* o fim de tarde queimando em cima, o asfalto embaixo */
+  background:
+    linear-gradient(180deg, #14161f 0, #2b1a24 170px, #4d2020 380px, #3a1716 520px, rgba(18, 13, 15, 0) 900px),
+    repeating-linear-gradient(118deg, rgba(255, 255, 255, .014) 0 2px, transparent 2px 7px),
+    repeating-linear-gradient(27deg, rgba(0, 0, 0, .22) 0 1px, transparent 1px 5px),
+    #120d0f;
+}
+
+/* a rua molhada, com os carros batidos, atras do topo */
+.tema-resident-evil-3-remake::after { background-image: url(https://img.brubaogg.com.br/wiki/resident-evil-3-remake/rua-9f5c06d4.jpg); background-position: 50% 100%; opacity: .5; }
+/* as brasas no ar */
+.tema-resident-evil-3-remake::before { content: ""; display: block; position: absolute; z-index: 0; top: 0; left: 0; right: 0; height: 700px; pointer-events: none; opacity: .75;
+  background-image:
+    radial-gradient(circle, #ffb45a 0 1.5px, transparent 2.5px), radial-gradient(circle, #ff6a4d 0 1px, transparent 2px),
+    radial-gradient(circle, #ff8a4d 0 2px, transparent 3.5px), radial-gradient(circle, #ffd08a 0 1px, transparent 2px);
+  background-size: 310px 350px, 190px 230px, 470px 420px, 260px 290px;
+  background-position: 40px 60px, 120px 20px, 260px 180px, 10px 140px;
+  -webkit-mask-image: linear-gradient(transparent, #000 25%, transparent); mask-image: linear-gradient(transparent, #000 25%, transparent);
+  animation: r3-brasas 26s linear infinite; }
+@keyframes r3-brasas { to { background-position: 80px -290px, 150px -210px, 220px -240px, 50px -150px; } }
+
+/* cabecalho e rodape do site */
+.tema-resident-evil-3-remake .brand { letter-spacing: .03em; }
+.tema-resident-evil-3-remake .search input { background: rgba(10, 8, 9, .72); }
+.tema-resident-evil-3-remake .nav-site { background: rgba(10, 8, 9, .86); }
+.tema-resident-evil-3-remake .social-bar a { background: rgba(10, 8, 9, .7); }
+.tema-resident-evil-3-remake .footer-faixa { border-top: 10px solid transparent; border-image: repeating-linear-gradient(135deg, #f4c430 0 18px, #14100f 18px 36px) 10; background: #0a0809; }
+
+/* titulos: letra de placa de rua */
+.tema-resident-evil-3-remake :is(h1, h2, h3) { font-weight: 700; font-stretch: 78%; letter-spacing: .015em; }
+.tema-resident-evil-3-remake .w-topo h1, .tema-resident-evil-3-remake .w-perfil h1 { text-transform: uppercase; color: #ffffff; text-shadow: 0 2px 16px #000, 0 0 2px #000; }
+.tema-resident-evil-3-remake .w-topo .lead { text-shadow: 0 1px 8px #000; }
+.tema-resident-evil-3-remake .w-trilha { color: var(--text-soft); }
+.tema-resident-evil-3-remake .w-main h2 { font-size: 1.85rem; }
+/* cada titulo leva a bolinha da linha do metro */
+.tema-resident-evil-3-remake :is(.w-texto, .w-linha-sec, .w-dupla, .w-convite-mapa > div, .w-video, .w-main) > h2::before { content: ""; display: inline-block; width: .58em; height: .58em; margin-right: .42em; border-radius: 50%; background: var(--r3-linha); box-shadow: 0 0 0 3px #120d0f, 0 0 0 5px #f8f0ea; vertical-align: .04em; }
+
+/* menu do jogo: a placa preta do metro, com o filete branco */
+.tema-resident-evil-3-remake .w-menu { border: 0; border-top: 3px solid #f8f0ea; background: var(--r3-placa); box-shadow: 0 8px 22px rgba(0, 0, 0, .55); }
+.tema-resident-evil-3-remake .w-menu a { border-right: 0; color: #f8f0ea; font-weight: 600; font-stretch: 85%; font-size: 1.1rem; }
+.tema-resident-evil-3-remake .w-menu a:hover { background: #2a2023; }
+.tema-resident-evil-3-remake .w-menu a[aria-current] { box-shadow: inset 0 -4px 0 var(--r3-sol); }
+
+/* capa: a arte inteira, com a faixa de isolamento embaixo */
+.tema-resident-evil-3-remake .w-capa { border: 0; box-shadow: 0 0 0 1px #5a3f3d, 0 18px 50px rgba(0, 0, 0, .6); }
+.tema-resident-evil-3-remake .w-capa::before { content: ""; position: absolute; z-index: 2; left: 0; right: 0; bottom: 0; height: 9px; background: repeating-linear-gradient(135deg, #f4c430 0 16px, #14100f 16px 32px); }
+.tema-resident-evil-3-remake .w-capa h1 img { width: min(430px, 82%); filter: drop-shadow(0 3px 12px rgba(0, 0, 0, .8)); }
+
+/* fotos e botoes */
+.tema-resident-evil-3-remake .w-foto img { box-shadow: 0 10px 26px rgba(0, 0, 0, .45); }
+.tema-resident-evil-3-remake .btn.primary { font-weight: 700; font-stretch: 85%; border: 2px solid #f8f0ea; border-radius: 4px; }
+.tema-resident-evil-3-remake .w-play { background: #a31a1e; border-radius: 4px; }
+.tema-resident-evil-3-remake .w-play::after { border-left-color: #ffffff; }
+.tema-resident-evil-3-remake .aviso-spoiler { border: 0; border-left: 14px solid transparent; border-image: repeating-linear-gradient(135deg, #f4c430 0 12px, #14100f 12px 24px) 14; border-radius: 0; background: #2a2023; }
+.tema-resident-evil-3-remake .aviso-spoiler b { color: var(--r3-fita); font-weight: 700; }
+
+/* ficha: placa da plataforma, com as bolinhas das linhas */
+.tema-resident-evil-3-remake .w-ficha, .tema-resident-evil-3-remake .w-perfil-lado > dl { border: 1px solid #4a4043; border-top: 5px solid #f8f0ea; border-radius: 4px; background: linear-gradient(180deg, #0a0809, #171214); box-shadow: 0 14px 30px rgba(0, 0, 0, .5); }
+.tema-resident-evil-3-remake .w-ficha h2 { margin-bottom: 8px; }
+.tema-resident-evil-3-remake .w-ficha dt, .tema-resident-evil-3-remake .w-perfil-lado dt { color: var(--r3-sol); }
+.tema-resident-evil-3-remake .re3-bolas { display: block; width: 100%; height: 38px; margin: 2px 0 8px; }
+.tema-resident-evil-3-remake .re3-bolas path { fill: none; stroke: var(--r3-linha); stroke-width: 5; }
+.tema-resident-evil-3-remake .re3-bolas circle { fill: var(--r3-linha); stroke: #0a0809; stroke-width: 3; }
+.tema-resident-evil-3-remake .re3-bolas circle.s { fill: #6d6468; }
+.tema-resident-evil-3-remake .re3-bolas text { fill: #ffffff; font: 700 15px Bahnschrift, Arial, sans-serif; text-anchor: middle; }
+
+/* a voz do Bruno: um papel no mural da Jill, com alfinete e fio vermelho */
+.tema-resident-evil-3-remake .w-opiniao { position: relative; padding: 28px 24px 22px; border-radius: 2px 2px 22px 2px;
+  background: linear-gradient(315deg, rgba(120, 84, 48, .5) 0 16px, transparent 17px), linear-gradient(180deg, rgba(255, 255, 255, .35), transparent 30%), repeating-linear-gradient(180deg, transparent 0 27px, rgba(120, 84, 48, .13) 27px 28px), #efe2c6;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, .55); }
+.tema-resident-evil-3-remake .w-opiniao::before { content: ""; position: absolute; z-index: 1; top: -9px; left: 50%; width: 20px; height: 20px; margin-left: -10px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #ff9a8a, #d8262c 45%, #7d0f12); box-shadow: 2px 6px 5px rgba(0, 0, 0, .45); }
+.tema-resident-evil-3-remake .w-opiniao::after { content: ""; position: absolute; top: 0; left: 50%; right: 0; height: 2px; background: #b3171b; transform: rotate(-3deg); transform-origin: 0 50%; pointer-events: none; }
+.tema-resident-evil-3-remake .w-opiniao b { display: inline-block; padding: 2px 10px; background: #f4c430; color: #2b1a16; font-weight: 700; font-stretch: 85%; box-shadow: 0 1px 3px rgba(0, 0, 0, .3); }
+.tema-resident-evil-3-remake .w-opiniao p { font-family: var(--r3-mao); font-weight: 600; font-size: 1.08rem; line-height: 1.6; color: #2b1a16; }
+.tema-resident-evil-3-remake .w-opiniao img { width: 58px; height: 58px; border-radius: 0; border: 4px solid #fffaf0; border-bottom-width: 11px; box-sizing: content-box; box-shadow: 0 3px 8px rgba(0, 0, 0, .4); }
+.tema-resident-evil-3-remake .w-pergunta { border: 2px dashed #f4c430; border-radius: 4px; background: rgba(18, 13, 15, .82); }
+.tema-resident-evil-3-remake .w-pergunta b { color: var(--r3-fita); font-weight: 700; }
+
+/* o caminho e a historia: linha do metro, com a parada branca */
+.tema-resident-evil-3-remake .w-linha li::before { background: var(--r3-linha); }
+.tema-resident-evil-3-remake .w-linha li::after, .tema-resident-evil-3-remake .w-estacoes > li::before { border-color: var(--r3-linha); background: #f8f0ea; }
+.tema-resident-evil-3-remake .w-linha b { font-weight: 700; font-stretch: 85%; }
+.tema-resident-evil-3-remake .w-estacoes::before { background: var(--r3-linha); }
+.tema-resident-evil-3-remake .w-estacoes h2 { display: inline-block; padding: 7px 16px 6px; border-top: 3px solid #f8f0ea; background: var(--r3-placa); color: #ffffff; }
+.tema-resident-evil-3-remake .w-final { border: 1px solid #5a3f3d; }
+.tema-resident-evil-3-remake .w-final summary { font-weight: 700; }
+.tema-resident-evil-3-remake .w-prox a { font-weight: 600; }
+
+/* personagens: contra o ceu de fim de tarde */
+.tema-resident-evil-3-remake .w-dupla-grade a { border-bottom: 5px solid var(--r3-linha); }
+.tema-resident-evil-3-remake .w-dupla-grade b { font-weight: 700; font-stretch: 80%; text-transform: uppercase; }
+.tema-resident-evil-3-remake .w-menores img { border: 1px solid #5a3f3d; border-bottom: 4px solid var(--r3-linha); border-radius: 4px 4px 0 0; }
+.tema-resident-evil-3-remake .w-mon.w-mon-foto { border-bottom: 4px solid var(--r3-fita); }
+.tema-resident-evil-3-remake .w-monstros li.sem-foto { border-left: 4px solid var(--r3-fita); }
+
+/* curiosidades: cavaletes de rua, com a faixa amarela e preta */
+.tema-resident-evil-3-remake .w-curio { columns: auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 24px; margin-top: 26px; }
+.tema-resident-evil-3-remake .w-curio section { position: relative; padding: 36px 24px 24px; border: 1px solid #5a3f3d; border-radius: 4px; background: linear-gradient(180deg, #2a2023, #1a1416); box-shadow: 0 10px 24px rgba(0, 0, 0, .4); }
+.tema-resident-evil-3-remake .w-curio section::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 14px; border-radius: 3px 3px 0 0; background: repeating-linear-gradient(135deg, #f4c430 0 16px, #14100f 16px 32px); }
+.tema-resident-evil-3-remake .w-main .w-curio h2 { color: var(--r3-sol); font-size: 1.45rem; }
+.tema-resident-evil-3-remake .w-curio p { color: var(--text-soft-2); }
+
+/* itens: a grade do inventario */
+.tema-resident-evil-3-remake .w-slots { padding: 8px; border: 1px solid #5a3f3d; border-radius: 4px; background: rgba(10, 8, 9, .8); }
+.tema-resident-evil-3-remake .w-slot { border-color: #54474a; border-radius: 2px; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .04), inset 0 14px 22px rgba(255, 255, 255, .03); }
+.tema-resident-evil-3-remake .w-slot .ico { color: var(--r3-sol); }
+.tema-resident-evil-3-remake .w-slot[aria-pressed="true"] { outline: 2px solid #f8f0ea; background: linear-gradient(180deg, #8a1a20, #46161a); }
+.tema-resident-evil-3-remake .w-slot[aria-pressed="true"] .ico { color: #ffffff; }
+.tema-resident-evil-3-remake .w-exame { border: 1px solid #5a3f3d; border-top: 5px solid var(--r3-linha); border-radius: 4px; background: linear-gradient(180deg, #171214, #0a0809); }
+.tema-resident-evil-3-remake .w-exame-ico .ico { color: var(--r3-sol); }
+
+/* mapa: tres linhas, cada sala e uma parada */
+.tema-resident-evil-3-remake .w-filtro { border-width: 1px; }
+.tema-resident-evil-3-remake .w-sala { border-width: 1px; }
+.tema-resident-evil-3-remake .w-marca .ico { color: var(--r3-sol); }
+.tema-resident-evil-3-remake .w-sala.completa b::after { color: #a9d6f7; }
+.tema-resident-evil-3-remake .w-desenho { padding: 4px; }
+.tema-resident-evil-3-remake .re3-rede { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 1fr); gap: 26px 34px; }
+.tema-resident-evil-3-remake .re3-linha { --cor: #d8262c; --sinal: #ffffff; }
+.tema-resident-evil-3-remake .re3-l1 { grid-column: 1 / -1; }
+.tema-resident-evil-3-remake .re3-l2 { --cor: #f29a3a; --sinal: #1a0d05; }
+.tema-resident-evil-3-remake .re3-l3 { --cor: #6fb98a; --sinal: #0b1a10; }
+.tema-resident-evil-3-remake .re3-placa { display: flex; align-items: center; gap: 10px; margin: 0 0 14px; padding: 7px 12px; border-top: 3px solid #f8f0ea; background: #0a0809; color: #ffffff; font-family: var(--r3-titulo); font-weight: 600; font-size: 1.1rem; line-height: 1.2; }
+.tema-resident-evil-3-remake .re3-placa b { display: grid; place-items: center; flex: none; width: 28px; height: 28px; border-radius: 50%; background: var(--cor); color: var(--sinal); font-size: 1rem; }
+.tema-resident-evil-3-remake .re3-trilho { display: grid; gap: 22px 0; }
+.tema-resident-evil-3-remake .re3-l1 .re3-trilho { grid-template-columns: repeat(7, minmax(0, 1fr)); }
+.tema-resident-evil-3-remake .re3-l2 .re3-trilho { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.tema-resident-evil-3-remake .re3-ponto, .tema-resident-evil-3-remake .re3-solta { position: relative; display: flex; flex-direction: column; padding: 32px 8px 0 0; }
+.tema-resident-evil-3-remake .re3-ponto > .w-sala, .tema-resident-evil-3-remake .re3-solta > .w-sala { position: relative; z-index: 1; width: 100%; }
+.tema-resident-evil-3-remake .re3-ponto::before { content: ""; position: absolute; top: 9px; left: 8px; right: -8px; height: 8px; background: var(--cor); }
+.tema-resident-evil-3-remake .re3-ponto.re3-fim::before { display: none; }
+.tema-resident-evil-3-remake .re3-ponto::after { content: ""; position: absolute; z-index: 1; top: 2px; left: 0; width: 22px; height: 22px; box-sizing: border-box; border: 5px solid var(--cor); border-radius: 50%; background: #f8f0ea; }
+.tema-resident-evil-3-remake .re3-leste { grid-column: 6; grid-row: 2; }
+.tema-resident-evil-3-remake .re3-deposito { grid-column: 7; grid-row: 2; }
+.tema-resident-evil-3-remake .re3-solta { grid-column: 1 / 3; grid-row: 2; }
+/* a descida da entrada das plataformas para a passagem leste */
+.tema-resident-evil-3-remake .re3-leste > .w-sala::after { content: ""; position: absolute; left: 6px; top: -57px; width: 8px; height: 38px; background: var(--cor); pointer-events: none; }
+@media (max-width: 980px) {
+  .tema-resident-evil-3-remake .re3-rede { grid-template-columns: minmax(0, 1fr); }
+  .tema-resident-evil-3-remake .re3-l1 .re3-trilho, .tema-resident-evil-3-remake .re3-l2 .re3-trilho { grid-template-columns: minmax(0, 1fr); }
+  .tema-resident-evil-3-remake .re3-trilho { gap: 10px; }
+  .tema-resident-evil-3-remake .re3-ponto, .tema-resident-evil-3-remake .re3-solta { grid-column: 1; grid-row: auto; padding: 0 0 0 36px; }
+  .tema-resident-evil-3-remake .re3-ponto::before { top: 26px; bottom: -34px; left: 7px; right: auto; width: 8px; height: auto; }
+  .tema-resident-evil-3-remake .re3-ponto::after { top: 18px; }
+  /* os ramais entram para a direita, cada um com o seu trecho de linha */
+  .tema-resident-evil-3-remake .re3-oeste, .tema-resident-evil-3-remake .re3-leste { margin-left: 36px; }
+  .tema-resident-evil-3-remake .re3-deposito { margin-left: 72px; }
+  .tema-resident-evil-3-remake .re3-oeste::before, .tema-resident-evil-3-remake .re3-leste::before, .tema-resident-evil-3-remake .re3-deposito.re3-fim::before, .tema-resident-evil-3-remake .re3-oeste.re3-fim::before { display: block; top: 25px; bottom: auto; left: -29px; width: 34px; height: 8px; }
+  .tema-resident-evil-3-remake .re3-leste > .w-sala::after { left: -30px; top: 28px; width: 8px; height: auto; bottom: -40px; }
+  .tema-resident-evil-3-remake .re3-oeste > .w-sala::before { content: ""; position: absolute; left: -66px; top: -12px; bottom: -40px; width: 8px; background: var(--cor); pointer-events: none; }
+}
+@media (max-width: 700px) {
+  .tema-resident-evil-3-remake .w-curio { grid-template-columns: minmax(0, 1fr); }
+  .tema-resident-evil-3-remake .w-opiniao { padding: 26px 16px 18px; }
+  .tema-resident-evil-3-remake .w-main h2 { font-size: 1.6rem; }
+}
+@media (min-width: 821px) { .tema-resident-evil-3-remake .w-monstros { grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+/* no celular, foge dos letreiros de neon, que ficavam atras do titulo */
+@media (max-width: 820px) { .tema-resident-evil-3-remake::after { background-position: 100% 100%; } }
+
+/* ==================== as paginas novas, 25/12/2026: a mesma roupa nos pedacos que nao existiam (o que ja estava aprovado, acima, nao mudou) ==================== */
+.tema-resident-evil-3-remake {
+  --w-papel: repeating-linear-gradient(0deg, rgba(120, 84, 48, .09) 0 1px, transparent 1px 24px), repeating-linear-gradient(90deg, rgba(120, 84, 48, .09) 0 1px, transparent 1px 24px), #efe2c6;
+  --w-carta-frente: radial-gradient(circle at 50% 36%, #4a1f22, #171113 78%);
+  --w-carta-verso: repeating-linear-gradient(180deg, transparent 0 31px, rgba(120, 84, 48, .14) 31px 32px), #efe2c6;
+  --w-carta-texto: #2b1a16;
+  --w-carta-titulo: #9c1712;
+  --w-carta-link: #8a1512;
+}
+.tema-resident-evil-3-remake .w-busca input { background: rgba(10, 8, 9, .85); border-color: #5a3f3d; }
+.tema-resident-evil-3-remake .w-carta { border: 1px solid #5a3f3d; box-shadow: 0 0 0 5px #120d0f, 0 0 0 6px #4a4043, 0 10px 24px rgba(0, 0, 0, .5); }
+.tema-resident-evil-3-remake .w-cartas { gap: 26px; padding: 6px; }
+.tema-resident-evil-3-remake .w-carta-frente { border-color: #8a6a5c; border-top: 6px solid var(--r3-fita); }
+.tema-resident-evil-3-remake .w-carta-frente .w-ico-item { color: #f8f0ea; }
+.tema-resident-evil-3-remake .w-carta-fala img { border-radius: 0; border: 3px solid #fffaf0; box-sizing: border-box; }
+.tema-resident-evil-3-remake .w-recorte svg .w-pino-fundo { fill: #171113; stroke: #ff6a4d; }
+.tema-resident-evil-3-remake .w-recorte svg .w-pino .w-ico-item { color: #f8f0ea; }
+.tema-resident-evil-3-remake .w-main :is(h3, .w-passos b, .w-dica b, .w-final > summary) { text-wrap: balance; }
+.tema-resident-evil-3-remake .w-final > summary + h2 { margin-top: 10px; }
+/* oito mapas: quatro por fileira */
+@media (min-width: 821px) { .tema-resident-evil-3-remake .w-mapas { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); } .tema-resident-evil-3-remake .w-mapas a { width: auto; } }
+@media (max-width: 820px) { .tema-resident-evil-3-remake .w-mapas li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+/* inimigo com pagina propria; o que nao tem imagem ganha a mesma moldura dos outros, com a fita de isolamento */
+@media (min-width: 821px) { .tema-resident-evil-3-remake .w-monstros.w-com-link { gap: 26px 22px; } }
+.tema-resident-evil-3-remake .w-monstros li.sem-foto { align-self: stretch; padding: 0; border: 0; background: none; }
+.tema-resident-evil-3-remake .w-monstros li.sem-foto::before, .tema-resident-evil-3-remake .w-monstros li.sem-foto:has(a) a::before { content: ""; display: block; box-sizing: border-box; aspect-ratio: 1; border: 1px solid #5a3f3d; border-bottom: 4px solid var(--r3-fita); background: repeating-linear-gradient(-45deg, var(--r3-fita) 0 16px, #14100f 16px 32px) 0 50% / 100% 26px no-repeat, radial-gradient(circle at 50% 40%, #4a1f22, #0a0809 78%); }
+.tema-resident-evil-3-remake .w-monstros li.sem-foto:has(a)::before { content: none; }
+.tema-resident-evil-3-remake .w-monstros li.sem-foto b { margin-top: 10px; }
+/* a figura do item: placa da estacao, como a ficha */
+.tema-resident-evil-3-remake .w-item-quadro { border: 1px solid #4a4043; border-top: 5px solid #f8f0ea; }
+@media (min-width: 821px) { .tema-resident-evil-3-remake .w-inventario .w-slot { padding-inline: 8px; } .tema-resident-evil-3-remake .w-inventario .w-slot b { font-size: .84rem; } }
+/* no papel do mapa, o nome do andar fica a vista */
+.tema-resident-evil-3-remake .w-main .tm.predio .tm-andar h2 { top: 0; z-index: 2; padding: 6px 14px; background: rgba(239, 226, 198, .92); pointer-events: none; }
+@media (max-width: 350px) { .tema-resident-evil-3-remake .w-lista-barra select { max-width: 216px; } }
+
+/* ==================== itens, conferidos na tela, 25/12/2026 ==================== */
+@media (max-width: 700px) {
+  /* a lista: sempre dois por linha, tambem na tela de 320, e mais baixa */
+  .tema-resident-evil-3-remake .w-inventario .w-slots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tema-resident-evil-3-remake .w-com-link .w-slot { min-height: 104px; }
+  /* anterior e proximo: um embaixo do outro, para nao partir palavra no meio */
+  .tema-resident-evil-3-remake .w-vizinhos { grid-template-columns: minmax(0, 1fr); }
+  .tema-resident-evil-3-remake .w-vizinhos .depois { grid-column: 1; }
+  .tema-resident-evil-3-remake .w-vizinhos b { overflow-wrap: normal; }
+  /* lugares de um item: a sala em cima com a quantidade ao lado, depois a area e o ponto exato */
+  .tema-resident-evil-3-remake .w-tabela tr:has(> td[data-r="Sala"]):has(> td[data-r="Quantidade"]) { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; }
+  .tema-resident-evil-3-remake .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Sala"] { display: block; order: 1; font-weight: 600; }
+  .tema-resident-evil-3-remake .w-tabela tr:has(> td[data-r="Sala"]) > td[data-r="Quantidade"] { display: flex; gap: 6px; order: 2; }
+  .tema-resident-evil-3-remake .w-tabela tr:has(> td[data-r="Sala"]) > td[data-r="Quantidade"]::before { content: "Qtd."; }
+  .tema-resident-evil-3-remake .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Área"],
+  .tema-resident-evil-3-remake .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Onde"] { display: block; grid-column: 1 / -1; padding: 0; }
+  .tema-resident-evil-3-remake .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Área"] { order: 3; font-size: .92rem; color: var(--muted); }
+  .tema-resident-evil-3-remake .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Onde"] { order: 4; }
+  .tema-resident-evil-3-remake .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Sala"]::before,
+  .tema-resident-evil-3-remake .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Área"]::before,
+  .tema-resident-evil-3-remake .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Onde"]::before { content: none; }
+  /* link dentro da celula corre com a frase, sem pular de linha */
+  .tema-resident-evil-3-remake .w-tabela a { display: inline; margin: 0; }
+  /* tabela de duas colunas ou so de numeros cabe inteira: fica tabela mesmo */
+  .tema-resident-evil-3-remake .w-tabela:not(:has(th:nth-child(3))),
+  .tema-resident-evil-3-remake .w-tabela:has(td[data-r="Padrão"]),
+  .tema-resident-evil-3-remake .w-tabela:has(td[data-r="Inferno"]) { display: table; }
+  .tema-resident-evil-3-remake .w-tabela:not(:has(th:nth-child(3))) thead,
+  .tema-resident-evil-3-remake .w-tabela:has(td[data-r="Padrão"]) thead,
+  .tema-resident-evil-3-remake .w-tabela:has(td[data-r="Inferno"]) thead { position: static; width: auto; height: auto; overflow: visible; clip-path: none; }
+  .tema-resident-evil-3-remake .w-tabela:not(:has(th:nth-child(3))) tbody,
+  .tema-resident-evil-3-remake .w-tabela:has(td[data-r="Padrão"]) tbody,
+  .tema-resident-evil-3-remake .w-tabela:has(td[data-r="Inferno"]) tbody { display: table-row-group; }
+  .tema-resident-evil-3-remake .w-tabela:not(:has(th:nth-child(3))) tr,
+  .tema-resident-evil-3-remake .w-tabela:has(td[data-r="Padrão"]) tr,
+  .tema-resident-evil-3-remake .w-tabela:has(td[data-r="Inferno"]) tr { display: table-row; }
+  .tema-resident-evil-3-remake .w-tabela:not(:has(th:nth-child(3))) td,
+  .tema-resident-evil-3-remake .w-tabela:has(td[data-r="Padrão"]) td,
+  .tema-resident-evil-3-remake .w-tabela:has(td[data-r="Inferno"]) td { display: table-cell; padding: 10px 10px 10px 0; border-bottom: 1px solid var(--border); }
+  .tema-resident-evil-3-remake .w-tabela:not(:has(th:nth-child(3))) td::before,
+  .tema-resident-evil-3-remake .w-tabela:has(td[data-r="Padrão"]) td::before,
+  .tema-resident-evil-3-remake .w-tabela:has(td[data-r="Inferno"]) td::before { content: none; }
+}
+/* tela de 320: nome comprido cabe inteiro, e o icone tem a largura da ficha */
+@media (max-width: 350px) {
+  .tema-resident-evil-3-remake .w-perfil:has(.w-item-quadro) h1 { font-size: 1.85rem; }
+  .tema-resident-evil-3-remake .w-perfil-lado > .w-item-quadro { width: auto; max-width: none; }
+}
+
+/* dupla: nome e papel no fluxo do cartao, no celular e no tablet o papel em 2 linhas ou mais cobria o nome */
+@media (max-width: 900px) {
+  .tema-resident-evil-3-remake .w-dupla-grade:not(.w-varios) a:not(.sem-foto) { display: flex; flex-direction: column; }
+  .tema-resident-evil-3-remake .w-dupla-grade:not(.w-varios) a:not(.sem-foto) b { position: relative; z-index: 1; left: auto; right: auto; bottom: auto; margin: -64px 12px 0; }
+  .tema-resident-evil-3-remake .w-dupla-grade:not(.w-varios) a:not(.sem-foto) span { position: relative; left: auto; right: auto; bottom: auto; margin: 6px 12px 14px; }
+}
+
+/* fotos escuras demais na escolha de mapa */
+.tema-resident-evil-3-remake .w-mapas :is(a[href="mapa-esgotos"], a[href="mapa-delegacia"], a[href="mapa-deposito"], a[href="mapa-obra"], a[href="mapa-centro"], a[href="mapa-torre"]) img { filter: brightness(1.6); }
+
+/* letra grega no nome: em caixa alta o beta virava B, o alfa virava A e o gama virava outra letra */
+.tema-resident-evil-3-remake .w-perfil:has(img:is([src$="/mon-hunter-beta.jpg"], [src$="/mon-hunter-gamma.jpg"], [src$="/mon-parasita.jpg"])) h1 { text-transform: none; }
+
+/* fotos escuras demais dentro das paginas */
+.tema-resident-evil-3-remake :is(figure, .w-perfil-lado) img:is([src$="/subestacao.jpg"], [src$="/painel-do-elevador.jpg"], [src$="/recepcao.jpg"], [src$="/tyrell-de-perto.jpg"]) { filter: brightness(1.6); }
+
+/* pagina sem ficha: nao deixa a caixa vazia */
+.tema-resident-evil-3-remake .w-perfil-lado > dl:empty { display: none; }
+
+/* ==================== MODO CLARO, 26/12/2026: Raccoon City de manha. O concreto claro da rua, o azulejo branco da estacao e o ceu cor de brasa la no alto; placa do metro, foto, capa e botao continuam escuros ==================== */
+html[data-modo="claro"] .tema-resident-evil-3-remake {
+  color-scheme: light;
+  --r3-asfalto: #ebe7e4;
+  --r3-calcada: #faf7f4;
+  --r3-ferro: #ddd5d0;
+  --r3-junta: #b8a59e;
+  --r3-alerta: #ab2018;
+  --r3-sol: #8a4306;
+  --bg: #ebe7e4;
+  --surface: #faf7f4;
+  --surface-2: #ddd5d0;
+  --border: #b8a59e;
+  --accent: #ab2018;
+  --accent-soft: #86170f;
+  --on-accent: #ffffff;
+  --text: #241a1b;
+  --text-soft: #4b3b3a;
+  --text-soft-2: #3a2c2c;
+  --muted: #655250;
+  --roxo-fundo: #e8c3b6;
+  --roxo-meio: #dccac3;
+  --footer: #dcd6d2;
+  --painel: linear-gradient(180deg, #faf7f4, #e9e2de);
+  --painel-vivo: linear-gradient(180deg, #f6d9ce, #ecdcd5);
+  --w-titulo: #241a1b;
+  --w-slot-fundo: linear-gradient(180deg, #fdfbf9, #e6deda);
+  --w-sala-falta-fundo: #f5d2cd;
+  --w-sala-falta-borda: #c4444a;
+  --w-sala-vazia-fundo: #e2dcd8;
+  --w-sala-vazia-borda: #a5989a;
+  --w-sala-completa-fundo: #cde1f0;
+  --w-sala-completa-borda: #3f7fb2;
+  --w-carta-frente: radial-gradient(circle at 50% 36%, #ffffff, #eedbd3 78%);
+  /* o mesmo ceu queimando, agora de manha, e o concreto embaixo */
+  background:
+    linear-gradient(180deg, #f3cdb4 0, #f6d8c4 170px, #f1ddd1 380px, rgba(235, 231, 228, 0) 860px) no-repeat,
+    repeating-linear-gradient(118deg, rgba(90, 63, 61, .035) 0 2px, transparent 2px 7px),
+    repeating-linear-gradient(27deg, rgba(255, 255, 255, .5) 0 1px, transparent 1px 5px),
+    #ebe7e4;
+}
+/* a rua no alto vira marca-d'agua, e as brasas ficam mais escuras que o ceu */
+html[data-modo="claro"] .tema-resident-evil-3-remake::after { opacity: .2; filter: grayscale(.6) brightness(1.7); mix-blend-mode: multiply; }
+html[data-modo="claro"] .tema-resident-evil-3-remake::before { opacity: .55; filter: saturate(1.4) brightness(.86); }
+html[data-modo="claro"] .tema-resident-evil-3-remake :is(.search input, .nav-site) { background: rgba(255, 252, 250, .93); }
+html[data-modo="claro"] .tema-resident-evil-3-remake .social-bar a { background: #fffcfa; color: #4b3b3a; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .social-tag { border-color: transparent; background: #a31a1e; color: #ffffff; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .footer-faixa { background: #faf7f4; }
+html[data-modo="claro"] .tema-resident-evil-3-remake :is(.w-topo, .w-perfil) h1 { color: #241a1b; text-shadow: none; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-topo .lead { text-shadow: none; }
+html[data-modo="claro"] .tema-resident-evil-3-remake :is(.w-texto, .w-linha-sec, .w-dupla, .w-convite-mapa > div, .w-video, .w-main) > h2::before { box-shadow: 0 0 0 3px #ffffff, 0 0 0 5px #241a1b; }
+/* a placa preta do metro continua preta, com o filete branco solto do ceu claro */
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-menu { box-shadow: 0 6px 16px rgba(70, 38, 30, .28); }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-capa { box-shadow: 0 0 0 1px #8d7670, 0 12px 30px rgba(70, 38, 30, .3); }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-foto img { box-shadow: 0 6px 16px rgba(70, 38, 30, .24); }
+html[data-modo="claro"] .tema-resident-evil-3-remake .btn.primary { border-color: #6f0f12; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .aviso-spoiler { background: #fbeccb; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .aviso-spoiler b { color: #7a1512; }
+/* a ficha: placa de esmalte branco */
+html[data-modo="claro"] .tema-resident-evil-3-remake :is(.w-ficha, .w-perfil-lado > dl) { border-color: #b8a59e; border-top-color: #241a1b; background: linear-gradient(180deg, #ffffff, #f3eeea); box-shadow: 0 8px 20px rgba(70, 38, 30, .16); }
+html[data-modo="claro"] .tema-resident-evil-3-remake .re3-bolas circle { stroke: #ffffff; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-opiniao { box-shadow: 0 0 0 1px #d3bd92, 0 6px 16px rgba(70, 38, 30, .26); }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-pergunta { border-color: #b88a00; background: #fff8e2; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-pergunta b { color: #7a1512; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-linha li::after, html[data-modo="claro"] .tema-resident-evil-3-remake .w-estacoes > li::before { background: #ffffff; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-final { border-color: #b8a59e; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-menores img { border-color: #b8a59e; border-bottom-color: var(--r3-linha); }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-mon.w-mon-foto { border-bottom-color: var(--r3-fita); }
+/* cavalete branco com a faixa amarela e preta */
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-curio section { border-color: #b8a59e; background: linear-gradient(180deg, #ffffff, #f3eeea); box-shadow: 0 6px 16px rgba(70, 38, 30, .16); }
+/* o inventario: bandeja de concreto, quadros claros */
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-slots { border-color: #b8a59e; background: #d3cac5; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-slot { border-color: #b3a39d; box-shadow: inset 0 0 0 1px rgba(255, 255, 255, .7); }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-slot[aria-pressed="true"] { outline-color: #241a1b; background: linear-gradient(180deg, #a3262c, #74141a); color: #ffffff; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-exame { border-color: #b8a59e; border-top-color: var(--r3-linha); background: linear-gradient(180deg, #ffffff, #f3eeea); }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-item-quadro { border-color: #b8a59e; border-top-color: #241a1b; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-filtro:not(.w-lista-barra .w-filtro[aria-pressed="true"]) { background: #fffcfa; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-sala.completa b::after { color: #1d5682; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-sala.completa[aria-pressed="true"] { background: #1f4f75; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-sala.completa[aria-pressed="true"] b::after { color: #cfe6f7; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-sala[aria-pressed="true"] .w-marca .ico { color: #ffffff; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-busca input { border-color: #b8a59e; background: #fffcfa; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-achados { box-shadow: 0 10px 24px rgba(70, 38, 30, .28); }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-carta { border-color: #b8a59e; box-shadow: 0 0 0 5px #f6f1ed, 0 0 0 6px #c2b1aa, 0 6px 16px rgba(70, 38, 30, .24); }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-carta-frente { border-color: #b98f80; border-top-color: var(--r3-fita); }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-carta-frente .w-ico-item { color: #8f1a16; }
+html[data-modo="claro"] .tema-resident-evil-3-remake .tm-janela { border-color: #c4ab7c; box-shadow: 0 5px 16px rgba(70, 38, 30, .26); }
+/* andar escolhido no mapa: o vermelho da aba aberta */
+html[data-modo="claro"] .tema-resident-evil-3-remake .tm-barra :checked + span { border-color: #7a1317; background: #a31a1e; color: #ffffff; }
+/* o rotulo do botao de modo ficava com o chao da pagina atras, por comecar com tema- */
+html[data-modo="claro"] .tema-resident-evil-3-remake .tema-rotulo { background: none; }
+/* mapa escolhido: moldura que aparece em cima da foto escura */
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-mapas a[aria-current] { outline: 3px solid #f4c430; outline-offset: -3px; box-shadow: 0 0 0 2px #14100f; }
+/* placa do metro: um fio preto em cima do filete branco, senao ele some no chao claro; e a aba aberta guarda o risco laranja */
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-menu { --r3-sol: #ffb45a; box-shadow: 0 -3px 0 #0a0809, 0 6px 16px rgba(70, 38, 30, .28); }
+html[data-modo="claro"] .tema-resident-evil-3-remake .w-estacoes h2 { border-top-color: #0a0809; box-shadow: inset 0 3px 0 #f8f0ea; }
+/* legenda do mapa: o filete creme dos sinais sumia no chao claro; um fio em volta o traz de volta */
+html[data-modo="claro"] .tema-resident-evil-3-remake .tm-legendas i { box-shadow: 0 0 0 1px #8d7670; }

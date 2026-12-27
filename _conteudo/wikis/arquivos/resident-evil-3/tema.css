@@ -1,0 +1,412 @@
+/* TEMA DO JOGO: Resident Evil 3: Nemesis, de 1999.
+   De onde vem cada coisa: a rua em chamas atras do topo; o tentaculo roxo do Nemesis (na ficha, no caminho e na historia); as letras largas e prateadas do logo;
+   a tela de status do PS1 (moldura de aco, espacos azul-marinho); a escolha ao vivo, em negativo, nas perguntas; o fax da Umbrella na opiniao;
+   os dois manuais do inventario, o azul e o vermelho, nas curiosidades; o verde e o vermelho do mapa do jogo. */
+.tema-resident-evil-3 {
+  --r3-aco: #8f8c98;
+  --r3-aco-claro: #c4c1cc;
+  --r3-aco-escuro: #45434d;
+  --r3-marinho: #14145a;
+  --r3-tentaculo: #9a55a8;
+  --r3-tentaculo-escuro: #5a2a66;
+  --r3-brasa: #f08a3c;
+  --r3-larga: "Arial Black", "Segoe UI Black", Inter, "Helvetica Neue", Arial, sans-serif;
+  --r3-maquina: "Courier New", Courier, monospace;
+
+  --bg: #0d0a0b;
+  --surface: #1c1413;
+  --surface-2: #2b1a20;
+  --border: #5f3826;
+  --accent: #f08a3c;
+  --accent-soft: #ffb377;
+  --accent-2: #9a55a8;
+  --on-accent: #170b04;
+  --text: #f2e8e0;
+  --text-soft: #d5c5ba;
+  --text-soft-2: #e2d5cb;
+  --muted: #b29e93;
+  --roxo-fundo: #5a2a66;
+  --roxo-meio: #321a3a;
+  --footer: #080607;
+  --painel: linear-gradient(180deg, #2a1a16, #140e0d);
+  --painel-vivo: linear-gradient(180deg, #42231a, #1c1413);
+  --amarelo-fundo: #8a4516;
+  --amarelo-escuro: #5f2f10;
+  --font-display: var(--r3-larga);
+  --radius: 0;
+
+  --w-raio: 0;
+  --w-titulo: #ffb377;
+  --w-voz-fundo: #dcddd4;
+  --w-voz-texto: #1b1c21;
+  --w-voz-titulo: #8c2f06;
+  --w-aba-fundo: #b3400f;
+  --w-aba-texto: #ffffff;
+  --w-botao-fundo: #b3400f;
+  --w-botao-texto: #ffffff;
+  --w-quadro: radial-gradient(circle at 50% 28%, #4a2350, #120c10 75%);
+  --w-veu: 10, 6, 6;
+  --w-sala-falta-fundo: #3a1f12;
+  --w-sala-falta-borda: #c06a2c;
+  --w-sala-vazia-fundo: #17131a;
+  --w-sala-vazia-borda: #5b5563;
+  --w-sala-completa-fundo: #0f3315;
+  --w-sala-completa-borda: #3f9a4c;
+  --w-sala-escolhida: #8a1414;
+  --w-sala-escolhida-texto: #ffffff;
+  --w-slot-fundo: linear-gradient(180deg, #1c1c70, #0d0d3e);
+  --w-mon-fundo: #1c1413;
+  --foco: 50% 22%;
+  --foco-cel: 82% 0;
+  /* brasa que sobe do pe da pagina e as linhas de varredura da TV de tubo */
+  background: repeating-linear-gradient(180deg, rgba(0, 0, 0, .2) 0 1px, transparent 1px 3px), radial-gradient(130% 900px at 50% 100%, rgba(196, 74, 14, .26), transparent 70%), #0d0a0b;
+}
+
+/* a rua em chamas atras do topo de toda pagina */
+.tema-resident-evil-3::after { background-image: url(https://img.brubaogg.com.br/wiki/resident-evil-3/rua-em-chamas-f40af09e.jpg); background-position: 50% 78%; opacity: .36; }
+
+/* titulos: as letras largas e prateadas do logo */
+.tema-resident-evil-3 h1, .tema-resident-evil-3 h2, .tema-resident-evil-3 h3 { font-weight: 400; text-transform: uppercase; letter-spacing: .03em; overflow-wrap: anywhere; }
+.tema-resident-evil-3 .w-topo h1, .tema-resident-evil-3 .w-perfil h1 { font-size: clamp(1.55rem, 4.2vw, 2.9rem); line-height: 1.12; letter-spacing: .05em; color: #e6e3ee; text-shadow: 0 0 14px rgba(214, 208, 255, .55), 0 2px 3px #000; }
+.tema-resident-evil-3 .w-main h2 { font-size: 1.3rem; line-height: 1.25; }
+.tema-resident-evil-3 .w-main h3 { font-size: 1.02rem; }
+.tema-resident-evil-3 .w-topo .lead { text-shadow: 0 1px 4px #000, 0 0 14px #000; }
+
+/* cabecalho e menus: letra comum, que cabe */
+.tema-resident-evil-3 .nav-site a, .tema-resident-evil-3 .nav-menu, .tema-resident-evil-3 .w-menu a { font-family: Inter, "Segoe UI", Arial, sans-serif; font-weight: 700; }
+.tema-resident-evil-3 .nav-site { background: rgba(20, 14, 13, .9); }
+.tema-resident-evil-3 .search input { background: rgba(0, 0, 0, .6); }
+.tema-resident-evil-3 .w-menu { background: #120d0d; border-color: #5a2a66; }
+.tema-resident-evil-3 .w-menu a { font-size: 1rem; border-right-color: #3a2230; }
+.tema-resident-evil-3 .w-menu a:hover { background: #321a3a; }
+.tema-resident-evil-3 .w-menu a[aria-current] { background: linear-gradient(180deg, #b3400f, #7d2407); box-shadow: inset 0 -4px 0 #9a55a8; }
+.tema-resident-evil-3 .footer-faixa { border-top-color: #9a55a8; }
+
+/* molduras de aco, retas, com o chanfro da tela de status */
+.tema-resident-evil-3 :is(.w-capa, .w-foto img, .w-dupla-grade a, .w-convite-mapa img, .w-player, .w-painel-foto, .w-perfil-lado > img) { border: 3px solid; border-color: #c4c1cc #6d6a76 #45434d #9a97a3; }
+.tema-resident-evil-3 .w-dupla-grade a:hover { border-color: #ffb377 #f08a3c #b3400f #f08a3c; }
+.tema-resident-evil-3 .btn.primary { border: 2px solid; border-color: #ffb377 #b3400f #5f2f10 #f08a3c; background: linear-gradient(180deg, #b3400f, #7d2407); font-family: Inter, "Segoe UI", Arial, sans-serif; font-weight: 700; }
+.tema-resident-evil-3 .aviso-spoiler { background: #35120b; border: 2px solid #f08a3c; }
+
+/* ficha: a tela de status, com o tentaculo no lugar do batimento */
+.tema-resident-evil-3 .w-ficha, .tema-resident-evil-3 .w-perfil-lado > dl { border: 5px solid; border-color: #b9b6c2 #6d6a76 #45434d #8f8c98; background: repeating-linear-gradient(180deg, rgba(255, 255, 255, .025) 0 1px, transparent 1px 4px), linear-gradient(180deg, #141428, #0b0a14); box-shadow: inset 0 0 0 2px #000, 0 8px 26px rgba(0, 0, 0, .5); }
+.tema-resident-evil-3 .w-ficha h2 { margin-bottom: 0; color: #e6e3ee; }
+.tema-resident-evil-3 .re3-tentaculo { display: block; width: 100%; height: 38px; margin: 4px 0 6px; }
+.tema-resident-evil-3 .re3-tentaculo path { fill: none; stroke-linecap: round; }
+.tema-resident-evil-3 .re3-tentaculo .re3-t1 { stroke: #5a2a66; stroke-width: 11; }
+.tema-resident-evil-3 .re3-tentaculo .re3-t2 { stroke: #b672c4; stroke-width: 6; stroke-dasharray: 5 4; stroke-linecap: butt; animation: re3-rasteja 5s linear infinite; }
+@keyframes re3-rasteja { to { stroke-dashoffset: -36; } }
+
+/* a voz do Bruno: um fax que ficou na maquina */
+.tema-resident-evil-3 .w-opiniao { position: relative; padding: 50px 38px 24px; color: #1b1c21; border: 0; box-shadow: 0 8px 24px rgba(0, 0, 0, .55);
+  background: radial-gradient(circle at 11px 11px, #0d0a0b 0 4px, transparent 4.6px) 0 0 / 22px 22px repeat-y, radial-gradient(circle at 11px 11px, #0d0a0b 0 4px, transparent 4.6px) 100% 0 / 22px 22px repeat-y, repeating-linear-gradient(180deg, rgba(0, 0, 0, .045) 0 1px, transparent 1px 5px), linear-gradient(90deg, #c8c9bf, #dcddd4 26px calc(100% - 26px), #c8c9bf); }
+.tema-resident-evil-3 .w-opiniao::before { content: "FAX  /  RACCOON CITY"; position: absolute; top: 12px; left: 38px; right: 38px; padding-bottom: 6px; border-bottom: 2px dashed #55565c; color: #45464d; font: 700 .82rem/1.2 var(--r3-maquina); letter-spacing: .08em; white-space: pre; overflow: hidden; }
+.tema-resident-evil-3 .w-opiniao b { font-size: 1rem; color: #8c2f06; }
+.tema-resident-evil-3 .w-main .w-opiniao p, .tema-resident-evil-3 .w-opiniao p { color: #1b1c21; font-family: var(--r3-maquina); font-weight: 700; line-height: 1.5; }
+.tema-resident-evil-3 .w-opiniao img { border-radius: 0; border: 2px solid #1b1c21; filter: grayscale(1) contrast(1.25); }
+
+/* onde falta a opiniao: a escolha ao vivo, com a tela em negativo */
+.tema-resident-evil-3 .w-pergunta { border: 0; color: #17141f; background: repeating-linear-gradient(180deg, rgba(60, 40, 90, .07) 0 1px, transparent 1px 3px), linear-gradient(120deg, #d6d1e4, #c3d3dc 55%, #dccfd9); box-shadow: inset 0 0 0 3px #17141f, 0 0 20px rgba(214, 208, 255, .22); }
+.tema-resident-evil-3 .w-pergunta b { color: #431a6b; }
+.tema-resident-evil-3 .w-main .w-pergunta p, .tema-resident-evil-3 .w-pergunta p { margin-top: 10px; padding: 8px 12px; border: 3px solid #2433b8; color: #17141f; font-family: var(--r3-maquina); font-weight: 700; }
+
+/* o caminho e a historia: o tentaculo do Nemesis vai de uma parada a outra */
+.tema-resident-evil-3 .w-linha li::before { background: repeating-linear-gradient(90deg, #9a55a8 0 9px, #5a2a66 9px 12px); }
+.tema-resident-evil-3 .w-linha b { font-size: .92rem; text-transform: uppercase; }
+.tema-resident-evil-3 .w-estacoes::before { background: repeating-linear-gradient(180deg, #9a55a8 0 9px, #5a2a66 9px 12px); }
+.tema-resident-evil-3 .w-linha li::after, .tema-resident-evil-3 .w-estacoes > li::before { border-radius: 0; border-color: #f08a3c; }
+.tema-resident-evil-3 .w-final { border: 2px solid #9a55a8; background: #1d1022; }
+.tema-resident-evil-3 .w-final summary { font-size: 1rem; }
+@media (max-width: 820px) { .tema-resident-evil-3 .w-linha li::before { background: repeating-linear-gradient(180deg, #9a55a8 0 9px, #5a2a66 9px 12px); } }
+
+/* quem e quem */
+.tema-resident-evil-3 .w-dupla-grade b { font-size: clamp(1rem, 1.7vw, 1.35rem); text-shadow: 0 2px 4px #000; }
+.tema-resident-evil-3 .w-menores b { font-size: .86rem; line-height: 1.3; }
+.tema-resident-evil-3 .w-menores img { border: 2px solid #6d6a76; }
+.tema-resident-evil-3 .w-monstros b { font-size: .98rem; }
+.tema-resident-evil-3 :is(.w-monstros, .w-menores) li.sem-foto { border: 2px solid #45434d; border-left: 6px solid #9a55a8; }
+
+/* inventario: moldura de aco e espacos azul-marinho */
+.tema-resident-evil-3 .w-slots { padding: 8px; border: 4px solid; border-color: #b9b6c2 #6d6a76 #45434d #8f8c98; background: #2b2933; }
+.tema-resident-evil-3 .w-slot { border: 2px solid; border-color: #0a0a2c #3a3a90 #3a3a90 #0a0a2c; }
+.tema-resident-evil-3 .w-slot:hover { border-color: #f08a3c; }
+.tema-resident-evil-3 .w-slot[aria-pressed="true"] { border-color: #4fd05c; outline: 2px solid #4fd05c; background: linear-gradient(180deg, #26268a, #14145a); }
+.tema-resident-evil-3 .w-filtro { border-width: 2px; }
+
+/* mapa: o quarteirao de Uptown. As cores sao as do mapa do jogo: verde o que voce limpou, vermelho onde voce esta */
+.tema-resident-evil-3 .re3-mapa { display: grid; min-width: 980px; grid-template-columns: minmax(0, 1fr) 22px minmax(0, 1fr) 22px minmax(0, 1fr) 22px minmax(0, 1fr) 22px minmax(0, 1fr) 22px minmax(0, 1fr); grid-template-rows: repeat(6, minmax(66px, auto) 22px) minmax(66px, auto); padding: 14px; border: 4px solid; border-color: #b9b6c2 #6d6a76 #45434d #8f8c98; background: repeating-linear-gradient(0deg, rgba(79, 208, 92, .06) 0 1px, transparent 1px 22px), repeating-linear-gradient(90deg, rgba(79, 208, 92, .06) 0 1px, transparent 1px 22px), #070b08; }
+.tema-resident-evil-3 .re3-area { display: flex; min-width: 0; }
+.tema-resident-evil-3 .re3-area .w-sala { width: 100%; }
+.tema-resident-evil-3 .re3-area .w-sala b { font-size: .88rem; }
+.tema-resident-evil-3 .re3-porta { position: relative; background: #f08a3c; }
+.tema-resident-evil-3 .re3-h { height: 8px; align-self: center; }
+.tema-resident-evil-3 .re3-v { width: 8px; justify-self: center; }
+.tema-resident-evil-3 .re3-porta b { position: absolute; top: 50%; left: 50%; z-index: 1; width: 24px; height: 24px; margin: -12px 0 0 -12px; background: #ffd23e; color: #17100a; font: 800 .92rem/24px Inter, Arial, sans-serif; text-align: center; }
+.tema-resident-evil-3 .re3-saida { align-self: center; margin: 0; padding: 0 0 0 8px; font-weight: 700; font-size: .95rem; line-height: 1.3; color: #ffb377; }
+.tema-resident-evil-3 .re3-legenda { align-self: end; padding: 14px 16px; border: 2px solid #45434d; background: rgba(0, 0, 0, .55); }
+.tema-resident-evil-3 .re3-legenda p { margin: 0 0 8px; font-size: .95rem; line-height: 1.4; color: #d5c5ba; }
+.tema-resident-evil-3 .re3-legenda ol { margin: 0; padding: 0 0 0 1.5em; font-size: .95rem; line-height: 1.65; color: #f2e8e0; }
+.tema-resident-evil-3 .re3-legenda li::marker { color: #ffd23e; font-weight: 800; }
+
+/* curiosidades: os dois manuais do inventario, o azul e o vermelho */
+.tema-resident-evil-3 .w-curio { columns: auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 22px; margin-top: 26px; }
+.tema-resident-evil-3 .w-curio section { padding: 24px 26px 26px 30px; border: 0; border-left: 14px solid #0b0f38; background: linear-gradient(90deg, rgba(0, 0, 0, .45), transparent 14px), linear-gradient(160deg, #24307c, #161c52); box-shadow: inset -2px -2px 0 rgba(0, 0, 0, .5), inset 0 2px 0 rgba(255, 255, 255, .14), 0 8px 22px rgba(0, 0, 0, .5); }
+.tema-resident-evil-3 .w-curio section:nth-child(4n + 2), .tema-resident-evil-3 .w-curio section:nth-child(4n + 3) { border-left-color: #320606; background: linear-gradient(90deg, rgba(0, 0, 0, .45), transparent 14px), linear-gradient(160deg, #7c1c1a, #4e0f10); }
+.tema-resident-evil-3 .w-main .w-curio h2 { font-size: 1.08rem; color: #ffe0c4; }
+.tema-resident-evil-3 .w-curio p { color: #f2e8e0; line-height: 1.55; }
+
+@media (max-width: 700px) {
+  .tema-resident-evil-3 .w-curio { grid-template-columns: minmax(0, 1fr); }
+  .tema-resident-evil-3 .w-curio section:nth-child(n) { border-left-color: #0b0f38; background: linear-gradient(90deg, rgba(0, 0, 0, .45), transparent 14px), linear-gradient(160deg, #24307c, #161c52); }
+  .tema-resident-evil-3 .w-curio section:nth-child(even) { border-left-color: #320606; background: linear-gradient(90deg, rgba(0, 0, 0, .45), transparent 14px), linear-gradient(160deg, #7c1c1a, #4e0f10); }
+  .tema-resident-evil-3 .w-opiniao { padding: 48px 28px 20px; gap: 12px; }
+  .tema-resident-evil-3 .w-opiniao::before { left: 28px; right: 28px; }
+}
+
+/* noticias: letra comum nos titulos compridos */
+.tema-resident-evil-3 .w-noticias b { font-family: Inter, "Segoe UI", Arial, sans-serif; font-weight: 800; }
+.tema-resident-evil-3 .w-noticias img { border: 2px solid #6d6a76; }
+@media (max-width: 820px) { .tema-resident-evil-3 .w-slot { padding: 10px 7px; } .tema-resident-evil-3 .w-slot b { font-size: .84rem; } }
+
+/* fotos quadradas: a tela do inventario inteira, e o portao com o letreiro R.P.D. e a Jill */
+.tema-resident-evil-3 .w-foto img[src$="/inventario.jpg"] { aspect-ratio: 137 / 105; }
+.tema-resident-evil-3 .w-foto img[src$="delegacia.jpg"]:not([src*="nemesis"]) { aspect-ratio: 4 / 3; object-position: 50% 55%; }
+
+/* ==================== as paginas novas, 25/12/2026: a mesma roupa nos pedacos que nao existiam (o que ja estava aprovado, acima, nao mudou) ==================== */
+.tema-resident-evil-3 {
+  --w-papel: repeating-linear-gradient(0deg, rgba(20, 20, 90, .07) 0 1px, transparent 1px 24px), repeating-linear-gradient(90deg, rgba(20, 20, 90, .07) 0 1px, transparent 1px 24px), #dcddd4;
+  --w-carta-frente: radial-gradient(circle at 50% 36%, #4a2350, #120c10 78%);
+  --w-carta-verso: repeating-linear-gradient(180deg, rgba(0, 0, 0, .045) 0 1px, transparent 1px 5px), #dcddd4;
+  --w-carta-texto: #1b1c21;
+  --w-carta-titulo: #8c2f06;
+  --w-carta-link: #7d2407;
+}
+.tema-resident-evil-3 .w-busca input { background: rgba(10, 6, 6, .85); border-color: #6d6a76; }
+/* a carta: moldura de aco, com o tentaculo no alto */
+.tema-resident-evil-3 .w-carta { border: 0; box-shadow: 0 0 0 3px #8f8c98, 0 0 0 5px #45434d, 0 10px 24px rgba(0, 0, 0, .5); }
+.tema-resident-evil-3 .w-cartas { gap: 26px; padding: 6px; }
+.tema-resident-evil-3 .w-carta-frente { border-color: #6d6a76; border-top: 6px solid #9a55a8; }
+.tema-resident-evil-3 .w-carta-frente .w-ico-item { color: #e6e3ee; }
+.tema-resident-evil-3 .w-carta-fala img { border-radius: 0; border: 2px solid #1b1c21; box-sizing: border-box; }
+.tema-resident-evil-3 .w-recorte svg .w-pino-fundo { fill: #14145a; stroke: #f08a3c; }
+.tema-resident-evil-3 .w-recorte svg .w-pino .w-ico-item { color: #f2e8e0; }
+.tema-resident-evil-3 .w-main :is(h3, .w-passos b, .w-dica b, .w-final > summary) { text-wrap: balance; }
+.tema-resident-evil-3 .w-final > summary + h2 { margin-top: 10px; }
+@media (max-width: 820px) { .tema-resident-evil-3 .w-mapas li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+/* inimigo com pagina propria; o que nao tem imagem ganha a mesma moldura dos outros, com o tentaculo no meio */
+@media (min-width: 821px) { .tema-resident-evil-3 .w-monstros.w-com-link { gap: 26px 22px; } }
+.tema-resident-evil-3 .w-monstros li.sem-foto { align-self: stretch; padding: 0; border: 0; background: none; }
+.tema-resident-evil-3 .w-monstros li.sem-foto::before, .tema-resident-evil-3 .w-monstros li.sem-foto:has(a) a::before { content: ""; display: block; box-sizing: border-box; aspect-ratio: 1; border: 2px solid #45434d; border-bottom: 4px solid #9a55a8; background: repeating-linear-gradient(90deg, #9a55a8 0 14px, #5a2a66 14px 19px) 0 50% / 100% 16px no-repeat, radial-gradient(circle at 50% 40%, #4a2350, #120c10 78%); }
+.tema-resident-evil-3 .w-monstros li.sem-foto:has(a)::before { content: none; }
+.tema-resident-evil-3 .w-monstros li.sem-foto b { margin-top: 10px; }
+/* a figura do item: o fundo azul-marinho da tela do jogo */
+.tema-resident-evil-3 .w-item-quadro { border: 4px solid; border-color: #b9b6c2 #6d6a76 #45434d #8f8c98; background: linear-gradient(180deg, #1c1c70, #0d0d3e); }
+@media (min-width: 821px) { .tema-resident-evil-3 .w-inventario .w-slot { padding-inline: 8px; } .tema-resident-evil-3 .w-inventario .w-slot b { font-size: .84rem; } }
+/* no papel do mapa, o nome do andar fica a vista */
+.tema-resident-evil-3 .w-main .tm.predio .tm-andar h2 { top: 0; z-index: 2; padding: 6px 14px; background: rgba(220, 221, 212, .92); pointer-events: none; }
+@media (max-width: 350px) { .tema-resident-evil-3 .w-lista-barra select { max-width: 216px; } }
+
+/* ==================== itens, conferidos na tela, 25/12/2026 ==================== */
+@media (max-width: 700px) {
+  /* a lista: sempre dois por linha, tambem na tela de 320, e mais baixa */
+  .tema-resident-evil-3 .w-inventario .w-slots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tema-resident-evil-3 .w-com-link .w-slot { min-height: 104px; }
+  /* anterior e proximo: um embaixo do outro, para nao partir palavra no meio */
+  .tema-resident-evil-3 .w-vizinhos { grid-template-columns: minmax(0, 1fr); }
+  .tema-resident-evil-3 .w-vizinhos .depois { grid-column: 1; }
+  .tema-resident-evil-3 .w-vizinhos b { overflow-wrap: normal; }
+  /* lugares de um item: a sala em cima com a quantidade ao lado, depois a area e o ponto exato */
+  .tema-resident-evil-3 .w-tabela tr:has(> td[data-r="Sala"]):has(> td[data-r="Quantidade"]) { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; }
+  .tema-resident-evil-3 .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Sala"] { display: block; order: 1; font-weight: 600; }
+  .tema-resident-evil-3 .w-tabela tr:has(> td[data-r="Sala"]) > td[data-r="Quantidade"] { display: flex; gap: 6px; order: 2; }
+  .tema-resident-evil-3 .w-tabela tr:has(> td[data-r="Sala"]) > td[data-r="Quantidade"]::before { content: "Qtd."; }
+  .tema-resident-evil-3 .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Área"],
+  .tema-resident-evil-3 .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Onde"] { display: block; grid-column: 1 / -1; padding: 0; }
+  .tema-resident-evil-3 .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Área"] { order: 3; font-size: .92rem; color: var(--muted); }
+  .tema-resident-evil-3 .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Onde"] { order: 4; }
+  .tema-resident-evil-3 .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Sala"]::before,
+  .tema-resident-evil-3 .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Área"]::before,
+  .tema-resident-evil-3 .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Onde"]::before { content: none; }
+  /* link dentro da celula corre com a frase, sem pular de linha */
+  .tema-resident-evil-3 .w-tabela a { display: inline; margin: 0; }
+  /* tabela de duas colunas ou so de numeros cabe inteira: fica tabela mesmo */
+  .tema-resident-evil-3 .w-tabela:not(:has(th:nth-child(3))),
+  .tema-resident-evil-3 .w-tabela:has(td[data-r="Easy"]),
+  .tema-resident-evil-3 .w-tabela:has(td[data-r="Dobro"]) { display: table; }
+  .tema-resident-evil-3 .w-tabela:not(:has(th:nth-child(3))) thead,
+  .tema-resident-evil-3 .w-tabela:has(td[data-r="Easy"]) thead,
+  .tema-resident-evil-3 .w-tabela:has(td[data-r="Dobro"]) thead { position: static; width: auto; height: auto; overflow: visible; clip-path: none; }
+  .tema-resident-evil-3 .w-tabela:not(:has(th:nth-child(3))) tbody,
+  .tema-resident-evil-3 .w-tabela:has(td[data-r="Easy"]) tbody,
+  .tema-resident-evil-3 .w-tabela:has(td[data-r="Dobro"]) tbody { display: table-row-group; }
+  .tema-resident-evil-3 .w-tabela:not(:has(th:nth-child(3))) tr,
+  .tema-resident-evil-3 .w-tabela:has(td[data-r="Easy"]) tr,
+  .tema-resident-evil-3 .w-tabela:has(td[data-r="Dobro"]) tr { display: table-row; }
+  .tema-resident-evil-3 .w-tabela:not(:has(th:nth-child(3))) td,
+  .tema-resident-evil-3 .w-tabela:has(td[data-r="Easy"]) td,
+  .tema-resident-evil-3 .w-tabela:has(td[data-r="Dobro"]) td { display: table-cell; padding: 10px 10px 10px 0; border-bottom: 1px solid var(--border); }
+  .tema-resident-evil-3 .w-tabela:not(:has(th:nth-child(3))) td::before,
+  .tema-resident-evil-3 .w-tabela:has(td[data-r="Easy"]) td::before,
+  .tema-resident-evil-3 .w-tabela:has(td[data-r="Dobro"]) td::before { content: none; }
+}
+/* tela de 320: nome comprido cabe inteiro, e o icone tem a largura da ficha */
+@media (max-width: 350px) {
+  .tema-resident-evil-3 .w-perfil:has(.w-item-quadro) h1 { font-size: 1.85rem; }
+  .tema-resident-evil-3 .w-perfil-lado > .w-item-quadro { width: auto; max-width: none; }
+}
+
+/* dupla: nome e papel no fluxo do cartao, no celular e no tablet o papel em 2 linhas ou mais cobria o nome */
+@media (max-width: 900px) {
+  .tema-resident-evil-3 .w-dupla-grade:not(.w-varios) a:not(.sem-foto) { display: flex; flex-direction: column; }
+  .tema-resident-evil-3 .w-dupla-grade:not(.w-varios) a:not(.sem-foto) b { position: relative; z-index: 1; left: auto; right: auto; bottom: auto; margin: -64px 12px 0; }
+  .tema-resident-evil-3 .w-dupla-grade:not(.w-varios) a:not(.sem-foto) span { position: relative; left: auto; right: auto; bottom: auto; margin: 6px 12px 14px; }
+}
+
+/* fotos escuras demais na escolha de mapa */
+.tema-resident-evil-3 .w-mapas :is(a[href="mapa-delegacia"], a[href="mapa-parque"], a[href="mapa-hospital"], a[href="mapa-fabrica"], a[href="mapa-downtown"], a[href="mapa-torre"]) img { filter: brightness(1.5); }
+
+/* a foto do PlayStation e mais alta que a moldura: aqui, onde ela corta, para nao perder cabeca nem frase */
+.tema-resident-evil-3 .w-main :is(img[src$="/criatura-de-perto.jpg"], img[src$="/nicholai-de-perto.jpg"], img[src$="/mikhail-no-bondinho.jpg"], img[src$="/nemesis-no-telhado.jpg"], img[src$="/torre-nemesis.jpg"], img[src$="/resposta-computador-da-delegacia.jpg"], img[src$="/criatura-com-tentaculo.jpg"]) { object-position: 50% 0%; }
+.tema-resident-evil-3 .w-main :is(img[src$="/carlos-e-jill.jpg"], img[src$="/jill-e-nicholai.jpg"], img[src$="/jill-na-fabrica.jpg"], img[src$="/nemesis-no-patio.jpg"], img[src$="/nemesis-no-vagao.jpg"], img[src$="/sala-de-vapor.jpg"], img[src$="/estatua-do-prefeito.jpg"], img[src$="/puzzle-fonte-painel-e-aviso.jpg"], img[src$="/resposta-quadro-com-esfera.jpg"], img[src$="/zumbi-no-beco.jpg"], img[src$="/jill-no-bondinho.jpg"]) { object-position: 50% 8%; }
+.tema-resident-evil-3 .w-main :is(img[src$="/ponte-do-parque.jpg"], img[src$="/cemiterio-de-cima.jpg"], img[src$="/cozinha-do-restaurante.jpg"], img[src$="/hunter-beta-no-elevador.jpg"], img[src$="/cabana-com-mesa.jpg"], img[src$="/cabana-por-dentro.jpg"], img[src$="/carlos-no-elevador.jpg"], img[src$="/hospital-laboratorio.jpg"], img[src$="/capela-porta.jpg"], img[src$="/portao-da-prefeitura.jpg"], img[src$="/terminal-de-senha.jpg"], img[src$="/nicholai-na-cabana.jpg"], img[src$="/nicholai-e-carlos.jpg"]) { object-position: 50% 22%; }
+.tema-resident-evil-3 .w-main :is(img[src$="/inimigo-nemesis-no-beco-estreito.jpg"], img[src$="/inimigo-nemesis-caido.jpg"], img[src$="/resposta-painel-de-voltagem.jpg"], img[src$="/tela-de-resultado.jpg"], img[src$="/armazem.jpg"], img[src$="/nemesis-entra-no-bondinho.jpg"], img[src$="/mon-massa.jpg"], img[src$="/carlos-na-sala-de-descanso.jpg"]) { object-position: 50% 30%; }
+.tema-resident-evil-3 .w-main :is(img[src$="/cachorro-na-rua.jpg"], img[src$="/corvos-no-patio.jpg"], img[src$="/nemesis-de-costas.jpg"], img[src$="/pers-marvin-desacordado.jpg"]) { object-position: 50% 64%; }
+.tema-resident-evil-3 .w-main :is(img[src$="/beco-com-caixotes.jpg"], img[src$="/subestacao-fachada.jpg"]) { object-position: 50% 80%; }
+/* a letra grega em maiuscula vira outra: o Hunter β nao e "Hunter B" */
+head:has(link[rel="canonical"]:is([href$="/hunter-beta"], [href$="/hunter-gamma"])) + .tema-resident-evil-3 h1 { text-transform: none; }
+.tema-resident-evil-3 .w-foto img[src$="/puzzle-qualidade-da-agua-graficos.jpg"] { aspect-ratio: 1138 / 864; }
+/* a tela do inventario inteira, sem a borda preta da captura */
+.tema-resident-evil-3 .w-foto :is(img[src$="/gazua-no-inventario.jpg"], img[src$="/item-oleo-de-maquina.jpg"], img[src$="/item-chave-da-instalacao.jpg"], img[src$="/item-disco-de-sistema.jpg"], img[src$="/arma-faca-no-bau.jpg"], img[src$="/arma-magnum-no-bau.jpg"], img[src$="/item-amostra-de-agua.jpg"], img[src$="/item-chave-do-portao-do-parque.jpg"], img[src$="/item-polvora-b.jpg"], img[src$="/item-spray.jpg"]) { aspect-ratio: 15 / 7; }
+
+/* ==================== MODO CLARO, 26/12/2026: Raccoon City ao amanhecer. O chao vira o aco claro da tela de status, com a fumaca e o resto da brasa no pe da pagina;
+   o tentaculo roxo, a laranja e as molduras de aco ficam. O inventario azul-marinho e tela do PS1: continua escuro, como foto, capa e botao ==================== */
+html[data-modo="claro"] .tema-resident-evil-3 {
+  color-scheme: light;
+  --bg: #e4e2e9;
+  --surface: #f5f4f8;
+  --surface-2: #d6d2de;
+  --border: #aaa4b5;
+  --accent: #9c3508;
+  --accent-soft: #7d2a06;
+  --accent-2: #7d3a8c;
+  --on-accent: #ffffff;
+  --text: #1d1921;
+  --text-soft: #423c49;
+  --text-soft-2: #332e39;
+  --muted: #5d5666;
+  --roxo-fundo: #c9a9d2;
+  --roxo-meio: #dccbe2;
+  --footer: #d3cfdb;
+  --painel: linear-gradient(180deg, #f5f4f8, #dedae5);
+  --painel-vivo: linear-gradient(180deg, #f6dccb, #ead2dc);
+  --w-titulo: #86300a;
+  --w-sala-falta-fundo: #f6d9c4;
+  --w-sala-falta-borda: #b85c1f;
+  --w-sala-vazia-fundo: #dcd9e2;
+  --w-sala-vazia-borda: #98929f;
+  --w-sala-completa-fundo: #cfe8d0;
+  --w-sala-completa-borda: #3a8746;
+  --w-slot-fundo: linear-gradient(180deg, #eef0fb, #cfd3ec);
+  --w-mon-fundo: #f5f4f8;
+  --w-carta-frente: radial-gradient(circle at 50% 36%, #fbf7fd, #dccbe3 78%);
+  /* a brasa que sobrou no pe da pagina e as linhas de varredura, agora claras */
+  background: repeating-linear-gradient(180deg, rgba(60, 50, 80, .045) 0 1px, transparent 1px 3px), radial-gradient(130% 900px at 50% 100%, rgba(240, 138, 60, .34), transparent 70%), #e4e2e9;
+}
+/* a rua em chamas vira fumaca de manha */
+html[data-modo="claro"] .tema-resident-evil-3::after { opacity: .15; filter: grayscale(.45) brightness(1.9) contrast(.8); mix-blend-mode: multiply; }
+html[data-modo="claro"] .tema-resident-evil-3 :is(.search input, .nav-site) { background: rgba(250, 249, 252, .93); }
+html[data-modo="claro"] .tema-resident-evil-3 .social-bar a { background: #f5f4f8; color: #423c49; }
+html[data-modo="claro"] .tema-resident-evil-3 .social-tag { border-color: transparent; background: #5a2a66; color: #ffffff; }
+/* o prateado do logo, agora aco escuro com filete de luz */
+html[data-modo="claro"] .tema-resident-evil-3 :is(.w-topo h1, .w-perfil h1) { color: #2e2a38; text-shadow: 0 1px 0 #ffffff, 0 3px 6px rgba(90, 42, 102, .22); }
+html[data-modo="claro"] .tema-resident-evil-3 .w-topo .lead { text-shadow: none; }
+html[data-modo="claro"] .tema-resident-evil-3 .w-menu { background: #f5f4f8; border-color: #9a55a8; }
+html[data-modo="claro"] .tema-resident-evil-3 .w-menu a { border-right-color: #c6c1cf; }
+html[data-modo="claro"] .tema-resident-evil-3 .w-menu a:hover { background: #e4d3ea; }
+html[data-modo="claro"] .tema-resident-evil-3 .w-menu a[aria-current] { color: #ffffff; }
+html[data-modo="claro"] .tema-resident-evil-3 :is(.w-capa, .w-foto img, .w-convite-mapa img, .w-player, .w-painel-foto, .w-perfil-lado > img, .w-dupla-grade a) { box-shadow: 0 0 0 1px #6d6a76, 0 6px 16px rgba(46, 42, 56, .26); }
+html[data-modo="claro"] .tema-resident-evil-3 .aviso-spoiler { border-color: #b3400f; background: #fbe2d0; }
+/* ficha: a mesma tela de status, com o vidro claro */
+html[data-modo="claro"] .tema-resident-evil-3 :is(.w-ficha, .w-perfil-lado > dl) { background: repeating-linear-gradient(180deg, rgba(20, 20, 90, .03) 0 1px, transparent 1px 4px), linear-gradient(180deg, #f3f4fb, #dfe1ef); box-shadow: inset 0 0 0 2px #ffffff, 0 0 0 1px #6d6a76, 0 6px 16px rgba(46, 42, 56, .22); }
+html[data-modo="claro"] .tema-resident-evil-3 .w-ficha h2 { color: #2e2a38; }
+/* o fax: os furos do papel mostram o chao claro */
+html[data-modo="claro"] .tema-resident-evil-3 .w-opiniao { border: 1px solid #a5a69c; box-shadow: 0 4px 12px rgba(46, 42, 56, .24);
+  background: radial-gradient(circle at 11px 11px, #8f8c98 0 4px, transparent 4.6px) 0 0 / 22px 22px repeat-y, radial-gradient(circle at 11px 11px, #8f8c98 0 4px, transparent 4.6px) 100% 0 / 22px 22px repeat-y, repeating-linear-gradient(180deg, rgba(0, 0, 0, .035) 0 1px, transparent 1px 5px), linear-gradient(90deg, #dcddd4, #f1f2ea 26px calc(100% - 26px), #dcddd4); }
+html[data-modo="claro"] .tema-resident-evil-3 .w-pergunta { box-shadow: inset 0 0 0 3px #17141f; }
+html[data-modo="claro"] .tema-resident-evil-3 .w-final { background: #f1e6f5; }
+/* inventario: a tela azul-marinho do PS1, com a letra clara dela */
+html[data-modo="claro"] .tema-resident-evil-3 :is(.w-slots, .w-item-quadro) { --text: #f2e8e0; --text-soft: #d5c5ba; --accent: #f08a3c; --surface: #26268a; --w-slot-fundo: linear-gradient(180deg, #1c1c70, #0d0d3e); color: #f2e8e0; box-shadow: 0 0 0 1px #6d6a76, 0 6px 16px rgba(46, 42, 56, .26); }
+html[data-modo="claro"] .tema-resident-evil-3 .w-chip { border-color: #8d93bd; }
+/* cartas: a moldura de aco com o tentaculo no alto, e o fundo lilas */
+html[data-modo="claro"] .tema-resident-evil-3 .w-carta { box-shadow: 0 0 0 3px #c4c1cc, 0 0 0 5px #6d6a76, 0 8px 18px rgba(46, 42, 56, .26); }
+html[data-modo="claro"] .tema-resident-evil-3 .w-carta-frente .w-ico-item { color: #4a3358; }
+html[data-modo="claro"] .tema-resident-evil-3 .w-busca input { background: #fbfafd; border-color: #8f8c98; }
+html[data-modo="claro"] .tema-resident-evil-3 .w-achados { box-shadow: 0 10px 24px rgba(46, 42, 56, .3); }
+html[data-modo="claro"] .tema-resident-evil-3 .tm-janela { border-color: #a89a72; box-shadow: 0 4px 14px rgba(46, 42, 56, .28); }
+html[data-modo="claro"] .tema-resident-evil-3 .tm-cartao { box-shadow: 0 8px 22px rgba(46, 42, 56, .34); }
+html[data-modo="claro"] .tema-resident-evil-3 .tm-barra :checked + span { border-color: #7d2407; background: #9c3508; color: #ffffff; }
+/* o caminho em cima da foto do alto: letra mais firme */
+html[data-modo="claro"] .tema-resident-evil-3 .w-trilha:not(.w-capa .w-trilha) { color: var(--text-soft); }
+/* o rotulo do botao de modo ficava com o chao da pagina atras, por comecar com tema- */
+html[data-modo="claro"] .tema-resident-evil-3 .tema-rotulo { background: none; }
+/* mapa escolhido: moldura que aparece em cima da foto escura */
+html[data-modo="claro"] .tema-resident-evil-3 .w-mapas a[aria-current] { outline: 3px solid #f08a3c; outline-offset: -3px; box-shadow: 0 0 0 2px #7d2407; }
+/* legenda do mapa: o filete creme dos sinais sumia no chao claro; um fio em volta o traz de volta */
+html[data-modo="claro"] .tema-resident-evil-3 .tm-legendas i { box-shadow: 0 0 0 1px #6d6a76; }
+
+/* ROUPA DO TROFEU no Resident Evil 3 de 1999. Entra no fim do tema.css quando o jogo.json tem o campo "trofeu".
+   Uma vitrine de aco com luz de cima, a brasa no chao e o tentaculo na borda; a TV de tubo com a tela de titulo da live; os numeros nos espacos azuis do inventario. */
+.tema-resident-evil-3 .w-trofeu { position: relative; border: 7px solid; border-color: #c4c1cc #6d6a76 #45434d #9a97a3; padding-top: clamp(30px, 4vw, 52px);
+  background: linear-gradient(180deg, rgba(255, 214, 170, .16), transparent 34%), radial-gradient(46% 78% at 27% 0, rgba(255, 196, 138, .3), transparent 72%), radial-gradient(80% 60% at 74% 112%, rgba(154, 85, 168, .4), transparent 70%), radial-gradient(70% 46% at 24% 108%, rgba(240, 106, 30, .34), transparent 72%), #120c10;
+  box-shadow: 0 0 0 2px #17131a, 0 14px 34px rgba(0, 0, 0, .6), inset 0 0 0 2px #17131a, inset 0 0 46px rgba(0, 0, 0, .8); }
+.tema-resident-evil-3 .w-trofeu::before { content: ""; position: absolute; top: 0; left: 0; right: 0; height: 8px; background: repeating-linear-gradient(90deg, #9a55a8 0 9px, #5a2a66 9px 12px); }
+.tema-resident-evil-3 .w-trofeu-tela { border: clamp(10px, 1.6vw, 18px) solid #2b2933; border-radius: 16px; box-shadow: 0 0 0 2px #6d6a76, inset 0 0 0 2px #0a0a0d, 0 22px 26px -12px #000, 0 0 44px rgba(255, 190, 130, .2); background: #000; }
+.tema-resident-evil-3 .w-trofeu-tela img { border-radius: 8px; }
+.tema-resident-evil-3 .w-trofeu-tela::after { content: ""; position: absolute; inset: 0; border-radius: 8px; background: repeating-linear-gradient(180deg, rgba(0, 0, 0, .22) 0 1px, transparent 1px 3px), linear-gradient(125deg, rgba(255, 255, 255, .13), transparent 32%), radial-gradient(circle, transparent 58%, rgba(0, 0, 0, .5)); }
+.tema-resident-evil-3 .w-trofeu-caixa figcaption { width: fit-content; max-width: 100%; box-sizing: border-box; margin: 18px auto 0; padding: 7px 18px; border: 2px solid; border-color: #e6e3ee #6d6a76 #45434d #c4c1cc; background: linear-gradient(180deg, #c4c1cc, #8f8c98); color: #17131a; font-weight: 600; }
+.tema-resident-evil-3 .w-main .w-trofeu h2, .tema-resident-evil-3 .w-trofeu h2 { font-size: clamp(1.45rem, 3.4vw, 2.5rem); line-height: 1.14; color: #e6e3ee; text-shadow: 0 0 14px rgba(214, 208, 255, .55), 0 2px 3px #000; }
+.tema-resident-evil-3 .w-trofeu blockquote { padding: 4px 0 4px 18px; border-left: 6px solid #9a55a8; }
+.tema-resident-evil-3 .w-trofeu blockquote p { color: #ffd9b8; font-family: var(--r3-maquina); font-weight: 700; }
+.tema-resident-evil-3 .w-trofeu-numeros .w-nota { color: #d5c5ba; }
+
+/* os numeros: os espacos do inventario do PS1 */
+.tema-resident-evil-3 .w-numeros { gap: 8px; padding: 8px; border: 4px solid; border-color: #b9b6c2 #6d6a76 #45434d #8f8c98; background: #2b2933; }
+.tema-resident-evil-3 .w-numeros li { border: 2px solid; border-color: #0a0a2c #3a3a90 #3a3a90 #0a0a2c; background: linear-gradient(180deg, #1c1c70, #0d0d3e); }
+.tema-resident-evil-3 .w-numeros .w-ico-item { color: #e6e3ee; }
+.tema-resident-evil-3 .w-numeros b { color: #ffd9b8; }
+.tema-resident-evil-3 .w-numeros li > span { color: #e2e0f0; }
+
+/* a vitrine das paginas: moldura de aco, tentaculo embaixo da foto */
+.tema-resident-evil-3 .w-vitrine a { border: 3px solid; border-color: #c4c1cc #6d6a76 #45434d #9a97a3; background: linear-gradient(180deg, #1d1022, #1c1413); }
+.tema-resident-evil-3 .w-vitrine a:hover { border-color: #ffb377 #f08a3c #b3400f #f08a3c; }
+.tema-resident-evil-3 .w-vitrine img { box-sizing: border-box; border-bottom: 6px solid #9a55a8; }
+.tema-resident-evil-3 .w-vitrine b { font-size: 1rem; text-transform: uppercase; letter-spacing: .03em; color: #ffb377; }
+@media (max-width: 520px) { .tema-resident-evil-3 .w-vitrine img { border-bottom: 0; border-right: 5px solid #9a55a8; } .tema-resident-evil-3 .w-vitrine b { font-size: .9rem; } }
+
+/* a jornada: o tentaculo liga as areas; a frase e a caixa de texto do jogo */
+.tema-resident-evil-3 .w-jornada > section::before { background: repeating-linear-gradient(180deg, #9a55a8 0 9px, #5a2a66 9px 12px); }
+.tema-resident-evil-3 .w-jornada > section::after { border-radius: 0; border-color: #f08a3c; }
+.tema-resident-evil-3 .w-main .w-jornada h3, .tema-resident-evil-3 .w-jornada h3 { color: #e6e3ee; font-size: 1.2rem; }
+.tema-resident-evil-3 .w-momento h4 { color: #ffb377; font-size: 1rem; text-transform: uppercase; letter-spacing: .02em; }
+.tema-resident-evil-3 .w-momento h4 .w-ico-item { color: #c4c1cc; }
+.tema-resident-evil-3 .w-momento figure img { filter: brightness(1.25); border: 3px solid; border-color: #c4c1cc #6d6a76 #45434d #9a97a3; }
+.tema-resident-evil-3 .w-fala { border: 2px solid #6d6a76; border-left: 6px solid #9a55a8; background: repeating-linear-gradient(180deg, rgba(255, 255, 255, .03) 0 1px, transparent 1px 4px), #08080c; }
+.tema-resident-evil-3 .w-fala p { color: #f2f0f7; font-family: var(--r3-maquina); font-weight: 700; }
+.tema-resident-evil-3 .w-fala img { border-radius: 0; box-sizing: border-box; border: 2px solid #6d6a76; }
+.tema-resident-evil-3 .w-jornada .w-final summary { font-size: .95rem; }
+
+/* ==================== MODO CLARO, 26/12/2026: a vitrine com a luz do dia. A TV e os espacos do inventario continuam escuros ==================== */
+html[data-modo="claro"] .tema-resident-evil-3 .w-trofeu { background: linear-gradient(180deg, rgba(255, 255, 255, .75), transparent 34%), radial-gradient(46% 78% at 27% 0, rgba(255, 214, 170, .75), transparent 72%), radial-gradient(80% 60% at 74% 112%, rgba(154, 85, 168, .34), transparent 70%), radial-gradient(70% 46% at 24% 108%, rgba(240, 138, 60, .38), transparent 72%), #efedf3;
+  box-shadow: 0 0 0 2px #6d6a76, 0 10px 24px rgba(46, 42, 56, .3), inset 0 0 0 2px #ffffff; }
+html[data-modo="claro"] .tema-resident-evil-3 .w-trofeu-tela { box-shadow: 0 0 0 2px #6d6a76, inset 0 0 0 2px #0a0a0d, 0 18px 22px -12px rgba(46, 42, 56, .7); }
+html[data-modo="claro"] .tema-resident-evil-3 .w-main .w-trofeu h2, html[data-modo="claro"] .tema-resident-evil-3 .w-trofeu h2 { color: #2e2a38; text-shadow: 0 1px 0 #ffffff, 0 3px 6px rgba(90, 42, 102, .22); }
+html[data-modo="claro"] .tema-resident-evil-3 .w-trofeu blockquote p { color: #7a2a06; }
+html[data-modo="claro"] .tema-resident-evil-3 .w-trofeu-numeros .w-nota { color: #423c49; }
+html[data-modo="claro"] .tema-resident-evil-3 .w-numeros { box-shadow: 0 0 0 1px #6d6a76, 0 6px 16px rgba(46, 42, 56, .26); }
+html[data-modo="claro"] .tema-resident-evil-3 .w-vitrine a { background: linear-gradient(180deg, #ffffff, #ebe4ef); box-shadow: 0 0 0 1px #6d6a76, 0 6px 14px rgba(46, 42, 56, .2); }
+html[data-modo="claro"] .tema-resident-evil-3 .w-vitrine b { color: #86300a; }
+html[data-modo="claro"] .tema-resident-evil-3 .w-main .w-jornada h3, html[data-modo="claro"] .tema-resident-evil-3 .w-jornada h3 { color: #2e2a38; }
+html[data-modo="claro"] .tema-resident-evil-3 .w-momento h4 { color: #86300a; }
+html[data-modo="claro"] .tema-resident-evil-3 .w-momento h4 .w-ico-item { color: #55505f; }
+html[data-modo="claro"] .tema-resident-evil-3 .w-fala { border-color: #a9a5b3; border-left-color: #9a55a8; background: repeating-linear-gradient(180deg, rgba(20, 20, 90, .03) 0 1px, transparent 1px 4px), #faf9fc; }
+html[data-modo="claro"] .tema-resident-evil-3 .w-fala p { color: #1d1921; }

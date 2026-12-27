@@ -1,0 +1,378 @@
+/* TEMA DO JOGO: Resident Evil 1 Remake.
+   De onde vem cada coisa: o tapete vinho do saguao (menu, abas e a linha da historia), o papel de parede dos corredores (fundo),
+   a madeira escura dos corrimaos (fichas), a luz das velas (paradas), o cobre do logo (destaque), os quadros da galeria (curiosidades),
+   o bau de itens (inventario) e o bilhete pregado na parede (a voz do Bruno). As quatro chaves da ficha: espada, armadura, escudo e elmo. */
+.tema-resident-evil-1-remake {
+  --rm-breu: #130a09;
+  --rm-vinho: #5e1218;
+  --rm-vinho-fundo: #2a1012;
+  --rm-madeira: #2b1710;
+  --rm-madeira-clara: #4a2a1b;
+  --rm-cobre: #dfa67a;
+  --rm-fio: #7d5038;
+  --rm-vela: #ffd08a;
+  --rm-marfim: #f1e4cd;
+  --rm-bilhete: #e9dcbc;
+  --rm-tinta: #2b1b14;
+  --rm-titulo: "Palatino Linotype", "Book Antiqua", Palatino, Georgia, serif;
+  --rm-mao: "Segoe Print", "Bradley Hand", Georgia, serif;
+
+  /* as variaveis do site: cabecalho, menu e rodape mudam junto */
+  --bg: #130a09;
+  --surface: #2a1012;
+  --surface-2: #3a171a;
+  --border: #6a3f2e;
+  --accent: #dfa67a;
+  --accent-soft: #efc39f;
+  --accent-2: #a3252b;
+  --on-accent: #1a0c08;
+  --text: #f1e4cd;
+  --text-soft: #dccab2;
+  --text-soft-2: #e6d7c0;
+  --muted: #bca189;
+  --roxo-fundo: #5e1218;
+  --roxo-meio: #3f0f13;
+  --footer: #0d0706;
+  --painel: linear-gradient(180deg, #3a171a, #1d0c0c);
+  --painel-vivo: linear-gradient(180deg, #5e1218, #2a1012);
+  --amarelo-fundo: #7d5038;
+  --amarelo-escuro: #5a3828;
+  --font-display: var(--rm-titulo);
+  --radius: 2px;
+
+  /* o que o molde deixa para o tema */
+  --w-raio: 2px;
+  --w-titulo: #f1d9b4;
+  --w-voz-fundo: #e9dcbc;
+  --w-voz-texto: #2b1b14;
+  --w-voz-titulo: #7a1319;
+  --w-aba-fundo: #7a1a20;
+  --w-aba-texto: #fff0d8;
+  --w-botao-fundo: #7a1a20;
+  --w-botao-texto: #fff0d8;
+  --w-quadro: #1c100c;
+  --w-veu: 14, 6, 5;
+  --w-sala-falta-fundo: #451418;
+  --w-sala-falta-borda: #a14a45;
+  --w-sala-vazia-fundo: #1f1512;
+  --w-sala-vazia-borda: #5b463a;
+  --w-sala-completa-fundo: #18291f;
+  --w-sala-completa-borda: #5f8f6e;
+  --w-sala-escolhida: #7a1a20;
+  --w-sala-escolhida-texto: #fff0d8;
+  --w-slot-fundo: linear-gradient(180deg, #3a171a, #210c0d);
+  --foco: 50% 58%;
+  --foco-cel: 62% 50%;
+  color: var(--text);
+}
+
+/* o fundo: papel de parede dos corredores, em losangos arredondados, com o rodape de madeira escurecendo as beiradas */
+.tema-resident-evil-1-remake {
+  background-color: #130a09;
+  background-image:
+    linear-gradient(90deg, rgba(8, 4, 3, .85), rgba(8, 4, 3, 0) 14% 86%, rgba(8, 4, 3, .85)),
+    radial-gradient(ellipse 21px 33px at 50% 50%, rgba(223, 166, 122, 0) 86%, rgba(223, 166, 122, .085) 89% 95%, rgba(223, 166, 122, 0) 98%),
+    radial-gradient(ellipse 21px 33px at 50% 50%, rgba(223, 166, 122, 0) 86%, rgba(223, 166, 122, .085) 89% 95%, rgba(223, 166, 122, 0) 98%),
+    radial-gradient(ellipse 4px 8px at 50% 50%, rgba(190, 50, 50, .16) 60%, rgba(190, 50, 50, 0));
+  background-size: 100% 100%, 42px 66px, 42px 66px, 42px 66px;
+  background-position: 0 0, 0 0, 21px 33px, 0 0;
+}
+.tema-resident-evil-1-remake::before { display: none; }
+/* o saguao atras do topo de toda pagina */
+.tema-resident-evil-1-remake::after { background-image: url(https://img.brubaogg.com.br/wiki/resident-evil-1-remake/saguao-fundo-2bae7de9.jpg); background-position: 50% 20%; }
+
+/* cabecalho e rodape do site com a roupa do jogo */
+.tema-resident-evil-1-remake .topbar { background: none; }
+.tema-resident-evil-1-remake .topbar::before, .tema-resident-evil-1-remake .topbar::after { display: none; }
+.tema-resident-evil-1-remake .search input { border: 1px solid var(--rm-fio); border-radius: 2px; background: rgba(13, 7, 6, .8); box-shadow: none; }
+.tema-resident-evil-1-remake .nav-site { border: 1px solid var(--rm-fio); border-radius: 2px; background: rgba(19, 10, 9, .9); box-shadow: none; }
+.tema-resident-evil-1-remake .nav-site a { border-radius: 0; font-family: var(--rm-titulo); font-weight: 700; text-transform: none; }
+.tema-resident-evil-1-remake .nav-site a.ativo { background: #5e1218; color: #fff0d8; }
+.tema-resident-evil-1-remake .nav-menu { border: 1px solid var(--rm-fio); border-radius: 2px; background: #2a1012; color: var(--rm-cobre); box-shadow: none; font-family: var(--rm-titulo); }
+.tema-resident-evil-1-remake .social-bar a { border: 1px solid var(--rm-fio); background: rgba(13, 7, 6, .7); box-shadow: none; }
+.tema-resident-evil-1-remake .footer-faixa { border-top: 3px double var(--rm-cobre); background: #3f0f13; box-shadow: none; }
+.tema-resident-evil-1-remake .w-tarja { background: #0d0706; color: var(--rm-marfim); }
+
+/* titulos: placa antiga, com um fio de cobre embaixo */
+.tema-resident-evil-1-remake :is(h1, h2, h3) { font-family: var(--rm-titulo); font-weight: 700; letter-spacing: .015em; text-transform: none; }
+.tema-resident-evil-1-remake :is(.w-topo, .w-perfil) h1 { color: #f1d9b4; font-size: clamp(2.1rem, 5vw, 3.5rem); line-height: 1.08; text-shadow: 0 2px 20px #000, 0 0 44px rgba(255, 190, 110, .28); }
+.tema-resident-evil-1-remake .w-main > h2, .tema-resident-evil-1-remake .w-texto > h2 { padding-bottom: 10px; background: linear-gradient(90deg, #dfa67a, rgba(223, 166, 122, 0)) 0 100% / 100% 1px no-repeat; }
+
+/* menu: o tapete do saguao */
+.tema-resident-evil-1-remake .w-menu { border-radius: 0; border: solid #1c0608; border-width: 1px 0; background: linear-gradient(180deg, #c08a5e 0 2px, #3f0c11 2px 6px, #c08a5e 6px 7px, #5e1218 7px calc(100% - 7px), #c08a5e calc(100% - 7px) calc(100% - 6px), #3f0c11 calc(100% - 6px) calc(100% - 2px), #c08a5e calc(100% - 2px)); box-shadow: 0 10px 24px rgba(0, 0, 0, .55); }
+.tema-resident-evil-1-remake .w-menu a { color: #f6e3c8; font-family: var(--rm-titulo); font-weight: 700; border-radius: 0; }
+.tema-resident-evil-1-remake .w-menu a:hover { background: rgba(0, 0, 0, .32); color: #fff0d8; }
+.tema-resident-evil-1-remake .w-menu a[aria-current] { background: #1a0907; color: var(--rm-vela); box-shadow: inset 0 0 0 1px #c08a5e; }
+
+/* molduras de quadro: madeira, filete de cobre, madeira */
+.tema-resident-evil-1-remake :is(.w-capa, .w-player, .w-painel-foto, .w-dupla-grade a:not(.sem-foto), .w-perfil-lado > img, .w-foto img, .w-convite-mapa img) { border: 1px solid #120806; box-shadow: 0 0 0 5px #35190f, 0 0 0 6px #b57d54, 0 0 0 9px #1c0d08, 0 14px 30px rgba(0, 0, 0, .6); }
+.tema-resident-evil-1-remake .w-foto { margin: 38px 9px; }
+.tema-resident-evil-1-remake .w-fotos .w-foto { margin: 9px 9px 36px; }
+.tema-resident-evil-1-remake .w-foto figcaption { margin-top: 18px; }
+.tema-resident-evil-1-remake .w-capa { margin: 25px 9px 0; }
+.tema-resident-evil-1-remake .w-dupla-grade { gap: 34px; padding: 9px; }
+.tema-resident-evil-1-remake .w-dupla-grade a:hover { box-shadow: 0 0 0 5px #35190f, 0 0 0 6px #ffd08a, 0 0 0 9px #1c0d08, 0 0 40px rgba(255, 190, 110, .35); }
+.tema-resident-evil-1-remake .w-perfil-lado > img { margin: 9px 0 24px; }
+.tema-resident-evil-1-remake .btn.primary { border: 1px solid #c08a5e; border-radius: 2px; background: linear-gradient(180deg, #7a1a20, #4a0f14); color: #fff0d8; box-shadow: none; font-family: var(--rm-titulo); }
+.tema-resident-evil-1-remake .aviso-spoiler { border: 1px solid #c4484b; border-radius: 2px; background: #3f0c11; box-shadow: none; }
+
+/* ficha: painel de madeira com almofada, como as portas da mansao */
+.tema-resident-evil-1-remake :is(.w-ficha, .w-perfil-lado > dl) { padding: 24px 26px 14px; border: 1px solid #120806; background: repeating-linear-gradient(91deg, rgba(0, 0, 0, .16) 0 2px, rgba(0, 0, 0, 0) 2px 7px, rgba(255, 190, 130, .025) 7px 8px), linear-gradient(180deg, #38201a, #24130e); box-shadow: inset 0 0 0 7px #2b1710, inset 0 0 0 8px #7d5038, inset 0 0 26px rgba(0, 0, 0, .55), 0 12px 26px rgba(0, 0, 0, .5); }
+.tema-resident-evil-1-remake .w-main dl div + div { border-top-color: #5c3828; }
+.tema-resident-evil-1-remake .w-main dt { color: #cbab8f; }
+.tema-resident-evil-1-remake .w-chaves { display: block; width: 100%; height: 44px; margin: 6px 0 8px; }
+.tema-resident-evil-1-remake .w-chaves path { fill: none; stroke: #dfa67a; stroke-width: 1.8; stroke-linejoin: round; stroke-linecap: round; }
+
+/* a voz do Bruno: o bilhete pregado na parede */
+.tema-resident-evil-1-remake .w-opiniao { position: relative; margin: 40px 0; padding: 30px 26px 24px; border-radius: 0; background: linear-gradient(176deg, rgba(255, 255, 255, .28), rgba(255, 255, 255, 0) 30%), radial-gradient(circle at 88% 84%, rgba(120, 70, 30, .2), rgba(120, 70, 30, 0) 26%), #e9dcbc; box-shadow: 0 1px 0 #fff6de inset, 0 14px 26px rgba(0, 0, 0, .6); transform: rotate(-.6deg); }
+.tema-resident-evil-1-remake .w-opiniao::before { content: ""; position: absolute; top: 9px; left: 50%; width: 13px; height: 13px; margin-left: -6px; border-radius: 50%; background: radial-gradient(circle at 35% 30%, #f3c79f, #8b4a2a 55%, #3b1a0d); box-shadow: 1px 4px 4px rgba(0, 0, 0, .45); }
+.tema-resident-evil-1-remake .w-opiniao b { font-family: var(--rm-titulo); font-weight: 700; letter-spacing: .02em; }
+.tema-resident-evil-1-remake .w-main .w-opiniao p, .tema-resident-evil-1-remake .w-opiniao p { color: #2b1b14; font-family: var(--rm-mao); font-size: 1.02rem; line-height: 1.75; }
+.tema-resident-evil-1-remake .w-opiniao img { border: 3px solid #fbf3df; border-radius: 0; box-shadow: 0 2px 6px rgba(0, 0, 0, .4); }
+.tema-resident-evil-1-remake .w-pergunta { border: 1px dashed #dfa67a; border-radius: 0; background: rgba(42, 16, 18, .9); }
+
+/* o caminho e a historia: tapete, com uma vela acesa em cada parada */
+.tema-resident-evil-1-remake .w-linha li::before { background: linear-gradient(180deg, #c08a5e 0 1px, #7a1a20 1px 5px, #c08a5e 5px); }
+.tema-resident-evil-1-remake .w-estacoes::before { background: linear-gradient(90deg, #c08a5e 0 1px, #7a1a20 1px 5px, #c08a5e 5px); border-radius: 0; }
+.tema-resident-evil-1-remake .w-linha li::after, .tema-resident-evil-1-remake .w-estacoes > li::before { border-color: #c08a5e; background: radial-gradient(circle, #fff3d0 0 22%, #ffb85c 48%, #8a3a1a 100%); box-shadow: 0 0 18px 4px rgba(255, 180, 90, .45); }
+.tema-resident-evil-1-remake .w-linha b { font-weight: 700; }
+.tema-resident-evil-1-remake .w-final { border: 1px solid #a14a45; background: #3a1013; }
+
+/* quem e quem e criaturas: retratos na parede */
+.tema-resident-evil-1-remake .w-menores img, .tema-resident-evil-1-remake .w-mon.w-mon-foto { border: 4px solid #35190f; outline: 1px solid #b57d54; outline-offset: -4px; box-shadow: 0 8px 18px rgba(0, 0, 0, .55); }
+.tema-resident-evil-1-remake .w-noticias img { border-color: #7d5038; }
+
+/* curiosidades: os quadros da galeria */
+.tema-resident-evil-1-remake .w-curio { columns: auto; display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 40px 38px; padding: 9px; }
+.tema-resident-evil-1-remake .w-curio section { padding: 28px 28px 30px; border: 1px solid #120806; background: radial-gradient(circle at 50% 0, rgba(255, 190, 110, .16), rgba(255, 190, 110, 0) 60%), #2a1012; box-shadow: 0 0 0 7px #3b1d12, 0 0 0 8px #c08a5e, 0 0 0 11px #1c0d08, 0 16px 30px rgba(0, 0, 0, .6); }
+.tema-resident-evil-1-remake .w-curio p { color: var(--text-soft); }
+
+/* mapa */
+.tema-resident-evil-1-remake .w-filtro { border-width: 1px; }
+.tema-resident-evil-1-remake .w-sala { border-width: 1px; box-shadow: inset 0 0 0 3px rgba(0, 0, 0, .22); }
+.tema-resident-evil-1-remake .w-sala[aria-pressed="true"] { outline: 2px solid #ffd08a; outline-offset: 1px; }
+
+/* inventario: o bau de itens, com forro de veludo e tampa de madeira */
+.tema-resident-evil-1-remake .w-slots { gap: 8px; padding: 12px; border: 1px solid #120806; background: repeating-linear-gradient(90deg, rgba(0, 0, 0, .18) 0 3px, rgba(0, 0, 0, 0) 3px 11px), #35190f; box-shadow: inset 0 0 0 1px #7d5038, 0 10px 24px rgba(0, 0, 0, .5); }
+.tema-resident-evil-1-remake .w-slot { border: 1px solid #120806; box-shadow: inset 0 3px 12px rgba(0, 0, 0, .6), inset 0 0 0 1px rgba(223, 166, 122, .18); }
+.tema-resident-evil-1-remake .w-slot[aria-pressed="true"] { outline: 2px solid #ffd08a; background: #5e1218; }
+.tema-resident-evil-1-remake .w-exame { border: 1px solid #120806; background: #24130e; box-shadow: inset 0 0 0 5px #35190f, inset 0 0 0 6px #7d5038, 0 12px 26px rgba(0, 0, 0, .5); }
+
+@media (max-width: 700px) {
+  .tema-resident-evil-1-remake .w-curio { grid-template-columns: minmax(0, 1fr); }
+  .tema-resident-evil-1-remake .w-dupla-grade { gap: 26px; }
+  .tema-resident-evil-1-remake .w-opiniao { transform: none; }
+}
+/* logo de letra escura: clareia e ganha luz em volta, para nao sumir na foto */
+.tema-resident-evil-1-remake .w-capa h1 img { filter: brightness(1.75) drop-shadow(0 0 1px rgba(255, 208, 138, .7)) drop-shadow(0 0 14px rgba(255, 176, 96, .5)); }
+.tema-resident-evil-1-remake :is(h1, .w-curio h2) { text-wrap: balance; }
+.tema-resident-evil-1-remake .lead { text-wrap: pretty; }
+/* a moldura tem 9px para fora: o espaco dela entra na conta, e nada passa da margem da pagina */
+.tema-resident-evil-1-remake .w-player { margin: 9px; }
+@media (min-width: 961px) {
+  .tema-resident-evil-1-remake .w-convite-mapa { padding-right: 9px; }
+  .tema-resident-evil-1-remake .w-painel:has(.w-painel-foto) { padding-left: 9px; }
+  .tema-resident-evil-1-remake .w-painel-foto { margin-top: 9px; }
+  .tema-resident-evil-1-remake .w-perfil-lado { padding: 0 9px; }
+}
+@media (max-width: 960px) { .tema-resident-evil-1-remake .w-final { margin-bottom: 30px; } }
+@media (max-width: 960px) {
+  .tema-resident-evil-1-remake :is(.w-convite-mapa img, .w-painel-foto) { transform: scale(.94); }
+  .tema-resident-evil-1-remake .w-perfil-lado > img { margin-top: 0; transform: scale(.87); }
+}
+@media (max-width: 820px) { .tema-resident-evil-1-remake .w-linha li::before { background: linear-gradient(90deg, #c08a5e 0 1px, #7a1a20 1px 5px, #c08a5e 5px); } }
+/* seis criaturas: uma fileira so, sem sobrar uma embaixo */
+@media (min-width: 821px) { .tema-resident-evil-1-remake .w-monstros { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
+@media (min-width: 1100px) { .tema-resident-evil-1-remake .w-monstros { grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 18px; } }
+
+/* ==================== as paginas novas, 25/12/2026: a mesma roupa nos pedacos que nao existiam (o que ja estava aprovado, acima, nao mudou) ==================== */
+.tema-resident-evil-1-remake {
+  --w-papel: radial-gradient(circle at 86% 88%, rgba(120, 70, 30, .24), transparent 30%), linear-gradient(100deg, rgba(120, 74, 36, .26), transparent 16% 84%, rgba(120, 74, 36, .3)), #e3d4b0;
+  --w-carta-frente: radial-gradient(circle at 50% 36%, #5e1218, #2a0b0e 78%);
+  --w-carta-verso: linear-gradient(176deg, rgba(255, 255, 255, .24), rgba(255, 255, 255, 0) 30%), radial-gradient(circle at 88% 84%, rgba(120, 70, 30, .2), rgba(120, 70, 30, 0) 26%), #e9dcbc;
+  --w-carta-texto: #2b1b14;
+  --w-carta-titulo: #7a1319;
+  --w-carta-link: #7a1319;
+}
+.tema-resident-evil-1-remake .w-busca input { background: rgba(19, 10, 9, .85); border-color: var(--rm-fio); }
+.tema-resident-evil-1-remake .w-carta { border: 1px solid #120806; box-shadow: 0 0 0 4px #35190f, 0 0 0 5px #b57d54, 0 10px 24px rgba(0, 0, 0, .55); }
+.tema-resident-evil-1-remake .w-cartas { gap: 26px; padding: 5px; }
+.tema-resident-evil-1-remake .w-carta-frente { border-color: #c08a5e; outline: 1px solid rgba(192, 138, 94, .55); outline-offset: -7px; }
+.tema-resident-evil-1-remake .w-carta-frente .w-ico-item { color: var(--rm-vela); }
+.tema-resident-evil-1-remake .w-carta-fala img { border-radius: 0; border: 3px solid #fbf3df; box-sizing: border-box; }
+.tema-resident-evil-1-remake .w-recorte svg .w-pino-fundo { fill: #2a1012; stroke: #a3252b; }
+.tema-resident-evil-1-remake .w-recorte svg .w-pino .w-ico-item { color: var(--rm-vela); }
+.tema-resident-evil-1-remake .w-main :is(h3, .w-passos b, .w-dica b, .w-final > summary) { text-wrap: balance; }
+.tema-resident-evil-1-remake .w-final > summary + h2 { margin-top: 10px; }
+/* cinco mapas: uma fileira so */
+@media (min-width: 821px) { .tema-resident-evil-1-remake .w-mapas { display: grid; grid-template-columns: repeat(5, minmax(0, 1fr)); } .tema-resident-evil-1-remake .w-mapas a { width: auto; } }
+@media (max-width: 820px) { .tema-resident-evil-1-remake .w-mapas li:last-child:nth-child(odd) { grid-column: 1 / -1; } }
+/* inimigo com pagina propria: quatro por fileira; o que nao tem imagem ganha a mesma moldura dos outros, com uma mascara */
+@media (min-width: 821px) { .tema-resident-evil-1-remake .w-monstros.w-com-link { grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 26px 22px; } }
+.tema-resident-evil-1-remake .w-monstros li.sem-foto { align-self: stretch; padding: 0; border: 0; background: none; }
+.tema-resident-evil-1-remake .w-monstros li.sem-foto a::before { content: ""; display: block; box-sizing: border-box; aspect-ratio: 1; border: 4px solid #35190f; outline: 1px solid #b57d54; outline-offset: -4px; background: url(https://img.brubaogg.com.br/wiki/resident-evil-1-remake/mascara-de-linha-58e00a78.png) 50% 50% / 42% no-repeat, radial-gradient(circle at 50% 40%, #3a171a, #150a09 78%); }
+.tema-resident-evil-1-remake .w-monstros li.sem-foto b { margin-top: 10px; }
+/* a figura do item e o resumo ao lado: moldura de madeira, como a ficha */
+.tema-resident-evil-1-remake .w-item-quadro { border: 1px solid #120806; box-shadow: 0 0 0 5px #35190f, 0 0 0 6px #b57d54; }
+/* no papel do mapa, o nome do andar fica a vista */
+.tema-resident-evil-1-remake .w-main .tm.predio .tm-andar h2 { top: 0; z-index: 2; padding: 6px 14px; background: rgba(227, 212, 176, .92); pointer-events: none; }
+/* tela de 320: a caixa de ordem nao passa da margem */
+@media (max-width: 350px) { .tema-resident-evil-1-remake .w-lista-barra select { max-width: 216px; } }
+
+/* ==================== itens, conferidos na tela, 25/12/2026 ==================== */
+@media (max-width: 700px) {
+  /* a lista: sempre dois por linha, tambem na tela de 320, e mais baixa */
+  .tema-resident-evil-1-remake .w-inventario .w-slots { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .tema-resident-evil-1-remake .w-com-link .w-slot { min-height: 104px; }
+  /* anterior e proximo: um embaixo do outro, para nao partir palavra no meio */
+  .tema-resident-evil-1-remake .w-vizinhos { grid-template-columns: minmax(0, 1fr); }
+  .tema-resident-evil-1-remake .w-vizinhos .depois { grid-column: 1; }
+  .tema-resident-evil-1-remake .w-vizinhos b { overflow-wrap: normal; }
+  /* lugares de um item: a sala em cima com a quantidade ao lado, depois a area e o ponto exato */
+  .tema-resident-evil-1-remake .w-tabela tr:has(> td[data-r="Sala"]):has(> td[data-r="Quantidade"]) { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: 2px 14px; }
+  .tema-resident-evil-1-remake .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Sala"] { display: block; order: 1; font-weight: 600; }
+  .tema-resident-evil-1-remake .w-tabela tr:has(> td[data-r="Sala"]) > td[data-r="Quantidade"] { display: flex; gap: 6px; order: 2; }
+  .tema-resident-evil-1-remake .w-tabela tr:has(> td[data-r="Sala"]) > td[data-r="Quantidade"]::before { content: "Qtd."; }
+  .tema-resident-evil-1-remake .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Área"],
+  .tema-resident-evil-1-remake .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Onde"] { display: block; grid-column: 1 / -1; padding: 0; }
+  .tema-resident-evil-1-remake .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Área"] { order: 3; font-size: .92rem; color: var(--muted); }
+  .tema-resident-evil-1-remake .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Onde"] { order: 4; }
+  .tema-resident-evil-1-remake .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Sala"]::before,
+  .tema-resident-evil-1-remake .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Área"]::before,
+  .tema-resident-evil-1-remake .w-tabela tr:has(> td[data-r="Quantidade"]) > td[data-r="Onde"]::before { content: none; }
+  /* link dentro da celula corre com a frase, sem pular de linha */
+  .tema-resident-evil-1-remake .w-tabela a { display: inline; margin: 0; }
+  /* tabela de duas colunas ou so de numeros cabe inteira: fica tabela mesmo */
+  .tema-resident-evil-1-remake .w-tabela:not(:has(th:nth-child(3))),
+  .tema-resident-evil-1-remake .w-tabela:has(td[data-r="Easy"]),
+  .tema-resident-evil-1-remake .w-tabela:has(td[data-r="Garrafas"]) { display: table; }
+  .tema-resident-evil-1-remake .w-tabela:not(:has(th:nth-child(3))) thead,
+  .tema-resident-evil-1-remake .w-tabela:has(td[data-r="Easy"]) thead,
+  .tema-resident-evil-1-remake .w-tabela:has(td[data-r="Garrafas"]) thead { position: static; width: auto; height: auto; overflow: visible; clip-path: none; }
+  .tema-resident-evil-1-remake .w-tabela:not(:has(th:nth-child(3))) tbody,
+  .tema-resident-evil-1-remake .w-tabela:has(td[data-r="Easy"]) tbody,
+  .tema-resident-evil-1-remake .w-tabela:has(td[data-r="Garrafas"]) tbody { display: table-row-group; }
+  .tema-resident-evil-1-remake .w-tabela:not(:has(th:nth-child(3))) tr,
+  .tema-resident-evil-1-remake .w-tabela:has(td[data-r="Easy"]) tr,
+  .tema-resident-evil-1-remake .w-tabela:has(td[data-r="Garrafas"]) tr { display: table-row; }
+  .tema-resident-evil-1-remake .w-tabela:not(:has(th:nth-child(3))) td,
+  .tema-resident-evil-1-remake .w-tabela:has(td[data-r="Easy"]) td,
+  .tema-resident-evil-1-remake .w-tabela:has(td[data-r="Garrafas"]) td { display: table-cell; padding: 10px 10px 10px 0; border-bottom: 1px solid var(--border); }
+  .tema-resident-evil-1-remake .w-tabela:not(:has(th:nth-child(3))) td::before,
+  .tema-resident-evil-1-remake .w-tabela:has(td[data-r="Easy"]) td::before,
+  .tema-resident-evil-1-remake .w-tabela:has(td[data-r="Garrafas"]) td::before { content: none; }
+}
+/* tela de 320: nome comprido cabe inteiro, e o icone tem a largura da ficha */
+@media (max-width: 350px) {
+  .tema-resident-evil-1-remake .w-perfil:has(.w-item-quadro) h1 { font-size: 1.85rem; }
+  .tema-resident-evil-1-remake .w-perfil-lado > .w-item-quadro { width: auto; max-width: none; }
+}
+
+/* dupla: nome e papel no fluxo do cartao, no celular e no tablet o papel em 2 linhas ou mais cobria o nome */
+@media (max-width: 900px) {
+  .tema-resident-evil-1-remake .w-dupla-grade:not(.w-varios) a:not(.sem-foto) { display: flex; flex-direction: column; }
+  .tema-resident-evil-1-remake .w-dupla-grade:not(.w-varios) a:not(.sem-foto) b { position: relative; z-index: 1; left: auto; right: auto; bottom: auto; margin: -64px 12px 0; }
+  .tema-resident-evil-1-remake .w-dupla-grade:not(.w-varios) a:not(.sem-foto) span { position: relative; left: auto; right: auto; bottom: auto; margin: 6px 12px 14px; }
+}
+
+/* fotos escuras demais na escolha de mapa */
+.tema-resident-evil-1-remake .w-mapas a[href="mapa-jardins"] img,
+.tema-resident-evil-1-remake .w-mapas a[href="mapa-tuneis"] img { filter: brightness(2.2); }
+.tema-resident-evil-1-remake .w-mapas a[href="mapa-mansao"] img,
+.tema-resident-evil-1-remake .w-mapas a[href="mapa-dormitorio"] img { filter: brightness(1.4); }
+
+/* ==================== MODO CLARO, 26/12/2026: a mansao de manha, com as cortinas abertas. O papel de parede de damasco vinho no marfim rosado, a madeira encerada com a luz em cima,
+   e o que e vinho por natureza (tapete do menu, veludo das cartas, moldura dos quadros) continua vinho ==================== */
+html[data-modo="claro"] .tema-resident-evil-1-remake {
+  color-scheme: light;
+  --rm-fio: #a87457;
+  --rm-cobre: #8b1c24;
+  --bg: #f3e4d9;
+  --surface: #fcf3ea;
+  --surface-2: #ecd6c8;
+  --border: #c39c86;
+  --accent: #8b1c24;
+  --accent-soft: #6d1219;
+  --on-accent: #fff0d8;
+  --text: #2c1512;
+  --text-soft: #52302a;
+  --text-soft-2: #42251f;
+  --muted: #6e483d;
+  --roxo-fundo: #b57d54;
+  --roxo-meio: #e2c4b2;
+  --footer: #e6cfc0;
+  --painel: linear-gradient(180deg, #fcf3ea, #f0dccf);
+  --painel-vivo: linear-gradient(180deg, #f3dcd0, #e6c8b8);
+  --w-titulo: #6d1219;
+  --w-voz-fundo: #fff8e6;
+  --w-sala-falta-fundo: #f0cdc4;
+  --w-sala-falta-borda: #a14a45;
+  --w-sala-vazia-fundo: #eadacb;
+  --w-sala-vazia-borda: #a98b77;
+  --w-sala-completa-fundo: #d3e3cd;
+  --w-sala-completa-borda: #5f8f6e;
+  --w-slot-fundo: linear-gradient(180deg, #fff8ee, #f3dfd0);
+  --w-papel: radial-gradient(circle at 86% 88%, rgba(120, 70, 30, .14), transparent 30%), linear-gradient(100deg, rgba(120, 74, 36, .16), transparent 16% 84%, rgba(120, 74, 36, .2)), #f1e4c6;
+  background-color: #f3e4d9;
+  background-image:
+    linear-gradient(90deg, rgba(139, 78, 52, .3), rgba(139, 78, 52, 0) 13% 87%, rgba(139, 78, 52, .3)),
+    radial-gradient(ellipse 21px 33px at 50% 50%, rgba(139, 28, 36, 0) 86%, rgba(139, 28, 36, .055) 89% 95%, rgba(139, 28, 36, 0) 98%),
+    radial-gradient(ellipse 21px 33px at 50% 50%, rgba(139, 28, 36, 0) 86%, rgba(139, 28, 36, .055) 89% 95%, rgba(139, 28, 36, 0) 98%),
+    radial-gradient(ellipse 4px 8px at 50% 50%, rgba(181, 125, 84, .22) 60%, rgba(181, 125, 84, 0));
+}
+/* o saguao do alto vira gravura no papel, sem sujar a letra */
+html[data-modo="claro"] .tema-resident-evil-1-remake::after { opacity: .09; filter: grayscale(.5) sepia(.5) brightness(2.4); mix-blend-mode: multiply; }
+html[data-modo="claro"] .tema-resident-evil-1-remake .search input { background: rgba(252, 243, 234, .95); }
+html[data-modo="claro"] .tema-resident-evil-1-remake .nav-site { background: rgba(252, 243, 234, .95); }
+html[data-modo="claro"] .tema-resident-evil-1-remake .nav-menu { background: #fcf3ea; }
+html[data-modo="claro"] .tema-resident-evil-1-remake .social-bar a { background: #fcf3ea; color: #8b1c24; }
+html[data-modo="claro"] .tema-resident-evil-1-remake .social-tag { border-color: transparent; background: #8b1c24; color: #fff0d8; }
+/* a faixa do rodape e o mesmo tapete do menu */
+html[data-modo="claro"] .tema-resident-evil-1-remake .footer-faixa { border-top-color: #c08a5e; background: #5e1218; }
+html[data-modo="claro"] .tema-resident-evil-1-remake .footer-marca { color: #fff0d8; text-shadow: none; }
+html[data-modo="claro"] .tema-resident-evil-1-remake :is(.w-topo, .w-perfil) h1 { color: #6d1219; text-shadow: none; }
+html[data-modo="claro"] .tema-resident-evil-1-remake :is(.w-main > h2, .w-texto > h2) { background-image: linear-gradient(90deg, #a8623c, rgba(168, 98, 60, 0)); }
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-menu { box-shadow: 0 6px 14px rgba(84, 40, 24, .28); }
+/* molduras: a mesma madeira e o mesmo filete, com sombra de dia */
+html[data-modo="claro"] .tema-resident-evil-1-remake :is(.w-capa, .w-player, .w-painel-foto, .w-dupla-grade a:not(.sem-foto), .w-perfil-lado > img, .w-foto img, .w-convite-mapa img) { box-shadow: 0 0 0 5px #5a2f1d, 0 0 0 6px #d6a276, 0 0 0 9px #43200f, 0 10px 20px rgba(84, 40, 24, .34); }
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-dupla-grade a:hover { box-shadow: 0 0 0 5px #5a2f1d, 0 0 0 6px #ffd08a, 0 0 0 9px #8b1c24, 0 10px 24px rgba(84, 40, 24, .4); }
+html[data-modo="claro"] .tema-resident-evil-1-remake :is(.w-menores img, .w-mon.w-mon-foto) { border-color: #5a2f1d; outline-color: #d6a276; box-shadow: 0 5px 12px rgba(84, 40, 24, .3); }
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-monstros li.sem-foto a::before { border-color: #5a2f1d; outline-color: #d6a276; }
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-item-quadro { border-color: #43200f; box-shadow: 0 0 0 5px #5a2f1d, 0 0 0 6px #d6a276, 0 8px 16px rgba(84, 40, 24, .26); }
+html[data-modo="claro"] .tema-resident-evil-1-remake .aviso-spoiler { border-color: #a14a45; background: #f8dcd4; }
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-final { border-color: #c98a80; background: #f9e3da; }
+/* ficha: a porta de madeira clara, com a almofada e o filete de cobre */
+html[data-modo="claro"] .tema-resident-evil-1-remake :is(.w-ficha, .w-perfil-lado > dl) { border-color: #7d5038; background: repeating-linear-gradient(91deg, rgba(120, 66, 34, .07) 0 2px, rgba(120, 66, 34, 0) 2px 7px, rgba(255, 250, 240, .25) 7px 8px), linear-gradient(180deg, #f3dcc3, #e8c9aa); box-shadow: inset 0 0 0 7px #dcb48f, inset 0 0 0 8px #a8623c, 0 8px 18px rgba(84, 40, 24, .24); }
+html[data-modo="claro"] .tema-resident-evil-1-remake :is(.w-ficha, .w-perfil-lado) dl div + div, html[data-modo="claro"] .tema-resident-evil-1-remake .w-perfil-lado > dl div + div { border-top-color: #c4966f; }
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-main dt { color: #6b4028; }
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-chaves path { stroke: #8b1c24; }
+/* o bilhete: papel mais claro que a parede, com sombra curta */
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-opiniao { background: linear-gradient(176deg, rgba(255, 255, 255, .5), rgba(255, 255, 255, 0) 30%), radial-gradient(circle at 88% 84%, rgba(150, 96, 44, .14), rgba(150, 96, 44, 0) 26%), #fff8e6; box-shadow: 0 0 0 1px #dcc4a0, 0 8px 16px rgba(84, 40, 24, .28); }
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-pergunta { border-color: #8b1c24; background: rgba(252, 243, 234, .92); }
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-linha li::after, html[data-modo="claro"] .tema-resident-evil-1-remake .w-estacoes > li::before { border-color: #8a4a24; box-shadow: 0 0 12px 3px rgba(255, 176, 80, .55); }
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-curio section { background: radial-gradient(circle at 50% 0, rgba(255, 214, 160, .5), rgba(255, 214, 160, 0) 60%), #fcf3ea; box-shadow: 0 0 0 7px #5a2f1d, 0 0 0 8px #d6a276, 0 0 0 11px #43200f, 0 10px 20px rgba(84, 40, 24, .32); }
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-noticias img { border-color: #a87457; }
+/* cartas: a frente continua no veludo vinho, com letra de marfim */
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-carta { --w-carta-frente: radial-gradient(circle at 50% 36%, #7d1a21, #4a0f14 78%); --w-carta-verso: linear-gradient(176deg, rgba(255, 255, 255, .5), rgba(255, 255, 255, 0) 30%), radial-gradient(circle at 88% 84%, rgba(150, 96, 44, .14), rgba(150, 96, 44, 0) 26%), #fff8e6; box-shadow: 0 0 0 4px #5a2f1d, 0 0 0 5px #d6a276, 0 8px 18px rgba(84, 40, 24, .32); }
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-carta-frente b { color: #fff0d8; }
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-carta-frente i { color: #f3c79f; }
+/* busca, filtros e mapa */
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-busca input { background: #fffaf3; }
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-achados { box-shadow: 0 10px 24px rgba(84, 40, 24, .3); }
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-sala { box-shadow: inset 0 0 0 3px rgba(255, 255, 255, .3); }
+html[data-modo="claro"] .tema-resident-evil-1-remake :is(.w-sala, .w-slot)[aria-pressed="true"] { outline-color: #8b1c24; }
+html[data-modo="claro"] .tema-resident-evil-1-remake .tm-janela { border-color: #a87457; box-shadow: 0 6px 16px rgba(84, 40, 24, .28); }
+html[data-modo="claro"] .tema-resident-evil-1-remake .tm-barra :checked + span { background: #7a1a20; }
+/* inventario: a madeira do bau encerada e o forro claro */
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-slots { border-color: #5a2f1d; background: repeating-linear-gradient(90deg, rgba(60, 26, 10, .14) 0 3px, rgba(60, 26, 10, 0) 3px 11px), #a46c49; box-shadow: inset 0 0 0 1px #d6a276, 0 6px 16px rgba(84, 40, 24, .28); }
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-slot { border-color: #6b3a24; box-shadow: inset 0 2px 7px rgba(120, 66, 34, .26); }
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-slot[aria-pressed="true"] { background: #f6cfc4; }
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-exame { border-color: #7d5038; background: #fcf3ea; box-shadow: inset 0 0 0 5px #dcb48f, inset 0 0 0 6px #a8623c, 0 8px 18px rgba(84, 40, 24, .24); }
+/* o caminho em cima da foto do alto: letra mais firme */
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-trilha:not(.w-capa .w-trilha) { color: var(--text-soft); }
+/* o rotulo do botao de modo ficava com o chao da pagina atras, por comecar com tema- */
+html[data-modo="claro"] .tema-resident-evil-1-remake .tema-rotulo { background: none; }
+/* mapa escolhido: moldura que aparece em cima da foto escura */
+html[data-modo="claro"] .tema-resident-evil-1-remake .w-mapas a[aria-current] { outline: 3px solid #ffd08a; outline-offset: -3px; box-shadow: 0 0 0 2px #7a1a20; }
+/* legenda do mapa: o filete creme dos sinais sumia no chao claro; um fio em volta o traz de volta */
+html[data-modo="claro"] .tema-resident-evil-1-remake .tm-legendas i { box-shadow: 0 0 0 1px #7d5038; }

@@ -1,5 +1,5 @@
 // Estrutura de cada pagina publicada: idioma, titulo, descricao, canonical, h1, ids, imagens, links externos, tags balanceadas.
-import { achado, DOMINIO, urlPublica, ler, limparHtml, paginasHtml, tags, atributos, decodificar, textoVisivel } from './lib.mjs';
+import { existe, achado, DOMINIO, urlPublica, ler, limparHtml, paginasHtml, tags, atributos, decodificar, textoVisivel } from './lib.mjs';
 import { GTA6 } from '../../gerador/config.mjs';
 
 const T = 'html';
@@ -143,7 +143,10 @@ export default async function () {
   }
 
   // cartoes da Wiki (home e wiki.html): cada jogo precisa mostrar texto abaixo do titulo (os jogos da serie), nunca um cartao so com titulo
-  for (const rel of ['index.html', 'wiki.html']) {
+  // (com wiki de jogo, wiki.html mostra as portas das series no lugar dos cartoes)
+  const comPortas = existe('_conteudo/wikis/estante.json');
+  for (const p of comPortas ? JSON.parse(ler('_conteudo/wikis/estante.json')).portas : []) if (!ler('wiki.html').includes(`class="p-porta" href="/wiki/${p.serie}"`)) a.push(achado('alto', T, `a Wiki perdeu a porta da serie ${p.nome}`, 'wiki.html'));
+  for (const rel of comPortas ? ['index.html'] : ['index.html', 'wiki.html']) {
     const cartoes = [...limparHtml(ler(rel)).matchAll(/<a class="news-card wiki-card[^"]*"[^>]*>([\s\S]*?)<\/a>/g)];
     if (!cartoes.length) a.push(achado('alto', T, 'nenhum cartao da Wiki encontrado (o teste procura <a class="news-card wiki-card">)', rel));
     for (const [, corpo] of cartoes) {

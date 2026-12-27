@@ -10,6 +10,7 @@
 // O que precisa de navegador (contraste e tela nos dois modos, o texto da busca cabendo de 360 px para cima) esta no layout.js / layout.html, que roda os dois modos.
 import vm from 'node:vm';
 import { achado, existe, ler, paginasHtml } from './lib.mjs';
+import { ehPaginaDeJogo } from '../../gerador/wiki-jogos.mjs';
 import { lerCss } from './css-analise.mjs';
 
 const T = 'tema';
@@ -53,6 +54,13 @@ export default async function () {
   // ---------- 1. as paginas ----------
   let comCabecalho = 0, linhaDoTopo = '';
   for (const pagina of paginasHtml()) {
+    if (ehPaginaDeJogo(pagina)) { // a pagina de um jogo da Wiki tem as cores do jogo nos dois modos: quem troca e o wiki/comum/modo.js, com a mesma escolha guardada
+      const j = ler(pagina), iModo = j.indexOf('setAttribute("data-modo","claro")');
+      if (/<!--site:tema-->|assets\/js\/tema\.js/.test(j)) ach('alto', 'pagina de jogo da Wiki com o tema.js do site: ela usa o wiki/comum/modo.js', pagina);
+      if (iModo < 0 || iModo > j.search(/<link rel="stylesheet"/)) ach('alto', 'pagina de jogo da Wiki sem a linha do modo claro antes do CSS', pagina);
+      if (!/comum\/modo\.js" defer/.test(j) || !/class="tema-botao"/.test(j) || /<body class="[^"]*w-um-modo/.test(j)) ach('alto', 'pagina de jogo da Wiki sem o botao de modo ligado (falta o modo claro no tema.css do jogo?)', pagina);
+      continue;
+    }
     const h = ler(pagina), n = (re) => (h.match(re) ?? []).length;
     const botoes = n(/<button class="tema-botao"/g), temLinha = n(/<!--site:tema-->/g), temScript = n(/assets\/js\/tema\.js" defer><\/script>/g);
     if (!/<header class="topbar">/.test(h)) { if (botoes || temLinha || temScript) ach('alto', 'pagina sem cabecalho (redirecionamento) nao leva botao de modo, linha do topo nem tema.js', pagina); continue; }

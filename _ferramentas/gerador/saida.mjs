@@ -18,6 +18,7 @@ import { ADS_ATIVOS, ADS_BLOCO, ADS_CLIENTE, DOMINIO, SOCIAIS, categorias } from
 import { EH_ADS_TXT_GERADO, linhaDoAdsTxt, metaDeVerificacao, porAnuncios, scriptsDoAnuncio, situacaoDosAds, tirarAnuncios } from './anuncio.mjs';
 import { ENDERECO_DAS_IMAGENS, PASTA_NO_R2 } from './imagens.mjs';
 import { carrosselHtml, coberturaHtml, feedHtml, playersHtml, wikiHtml } from './paginas.mjs';
+import { ehPaginaDeJogo } from './wiki-jogos.mjs';
 import { ErroDeDados, desescapar, esc, hojeEmSaoPaulo, lerJson, urlDe } from './util.mjs';
 
 // pastas que nao sao paginas do site (nao entram na varredura de .html nem no sitemap)
@@ -52,7 +53,12 @@ function orfaos(ctx) {
   for (const pasta of [...categorias.map((c) => c.pasta), 'tag', 'arquivo', 'wiki']) {
     const abs = path.join(site, pasta);
     if (!fs.existsSync(abs)) continue;
-    for (const f of fs.readdirSync(abs)) if (!saidas.has(`${pasta}/${f}`)) lista.push(`${pasta}/${f}`);
+    // a Wiki tem pastas dentro (uma por jogo): olha arquivo por arquivo. As outras sao planas
+    for (const e of fs.readdirSync(abs, { withFileTypes: true, recursive: pasta === 'wiki' })) {
+      if (pasta === 'wiki' && e.isDirectory()) continue;
+      const r = path.relative(site, path.join(e.parentPath ?? e.path ?? abs, e.name)).split(path.sep).join('/');
+      if (!saidas.has(r)) lista.push(r);
+    }
   }
   for (const rel of [...categorias.map((c) => `${c.pasta}.html`), 'tags.html', 'arquivo.html', 'assets/data/busca.json']) { // busca.json: indice antigo da busca (v1.0), trocado pelo Pagefind
     if (!saidas.has(rel) && fs.existsSync(path.join(site, rel))) lista.push(rel);
@@ -71,8 +77,12 @@ function apagarOrfaos(ctx, lista) {
   if (fs.existsSync(colecoes)) for (const d of fs.readdirSync(colecoes)) { const abs = path.join(colecoes, d); if (fs.statSync(abs).isDirectory() && !fs.readdirSync(abs).length) fs.rmSync(abs, { recursive: true, force: true }); }
   for (const pasta of [...categorias.map((c) => c.pasta), 'tag', 'arquivo', 'wiki']) {
     const abs = path.join(ctx.site, pasta);
-    if (fs.existsSync(abs) && !fs.readdirSync(abs).length) fs.rmSync(abs, { recursive: true, force: true });
+    if (fs.existsSync(abs)) apagarPastasVazias(abs);
   }
+}
+function apagarPastasVazias(dir) {
+  for (const e of fs.readdirSync(dir, { withFileTypes: true })) if (e.isDirectory()) apagarPastasVazias(path.join(dir, e.name));
+  if (!fs.readdirSync(dir).length) fs.rmdirSync(dir);
 }
 
 // todas as paginas .html do site: as geradas + as escritas a mao (menos as que serao apagadas)
@@ -178,6 +188,10 @@ function montarPagina(ctx, r, original, problemas) {
   }
   // 5b) o menu lateral/gaveta (bloco <!--site:menu--> logo depois de <body>) NAO existe mais: a faixa de secoes mora no cabecalho. Paginas feitas antes dele sair
   //     ainda trazem o bloco; ele e apagado aqui (nao precisa mexer na mao).
+  // pagina de jogo da Wiki: tem a roupa do jogo nos dois modos. Quem troca e o wiki/comum/modo.js (data-modo, mesma escolha guardada "bgg-tema"), no lugar do tema.js
+  if (ehPaginaDeJogo(r)) html = html.replace(/\s*<script src="[^"]*assets\/js\/tema\.js" defer><\/script>/g, '');
+  // ...e a busca do cabecalho com sugestoes, como no resto do site
+  if (ehPaginaDeJogo(r) && !html.includes('assets/js/busca.js')) html = html.replace('</body>', () => `<script src="${base}assets/js/busca.js" defer></script>\n</body>`);
   html = html.replace(/<!--site:menu-->[\s\S]*?<!--\/site:menu-->\n?/, '');
   // 6) recursos que o navegador deve buscar ANTES de precisar: a fonte dos titulos (sem isso o texto de abertura pinta com a fonte errada e "pula" quando
   //    ela chega) e as conexoes com o YouTube (miniaturas nos cartoes, player nas materias). Bloco gerenciado: refeito a cada geracao, em toda pagina.
@@ -199,7 +213,7 @@ function montarPagina(ctx, r, original, problemas) {
     // VISUAL NOVO (22/12/2026): ate 820 px o cabecalho e uma linha (marca, busca e o
     // botao Menu), e o botao so abre com o nav.js: sem JavaScript, o <noscript> devolve a faixa de secoes que rola, para o menu nunca ficar sem caminho.
     linhas.push('<noscript><style>.tema-botao, .topbar .tema-botao { display: none; } @media (max-width: 820px) { .topbar { padding-right: 0; } .nav-site { position: static; margin: 0 0 12px; overflow: hidden; } .nav-site-links { display: flex; } .nav-menu, .nav-menu[hidden] { display: none; } }</style></noscript>');
-    return `${LINHA_DO_TEMA}\n${link}\n<!--site:recursos-->\n${linhas.join('\n')}\n<!--/site:recursos-->`;
+    return `${ehPaginaDeJogo(r) ? '' : `${LINHA_DO_TEMA}\n`}${link}\n<!--site:recursos-->\n${linhas.join('\n')}\n<!--/site:recursos-->`;
   });
   // 7) espacos de ADS: ligados ou escondidos por ADS_ATIVOS (config.mjs), em toda pagina (os marcadores escritos a mao tambem). Escondido = atributo hidden; o codigo fica.
   //    Com a conta do AdSense preenchida e os anuncios ligados (ADS.anuncios), o marcador da lugar ao bloco de anuncio (anuncio.mjs); o caminho tem volta.

@@ -28,6 +28,9 @@ export const ENDERECO_DAS_IMAGENS = 'https://img.brubaogg.com.br';
 export const PASTA_NO_R2 = 'm';
 export const PASTA_DE_ENVIO = '_r2';
 export const ARQUIVO_DE_ENVIADAS = '_conteudo/imagens-enviadas.json';
+export const ARQUIVO_DA_WIKI = '_conteudo/imagens-wiki.json'; // chaves "wiki/<jogo>/<nome>-<assinatura>.<ext>" (gravado pelo exportar.py da maquete)
+export function lerImagensDaWiki(site) { try { return JSON.parse(fs.readFileSync(path.join(site, ARQUIVO_DA_WIKI), 'utf8')); } catch { return []; } }
+export const tipoDaImagem = (chave) => ({ '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg', '.png': 'image/png', '.gif': 'image/gif', '.svg': 'image/svg+xml' })[path.extname(chave).toLowerCase()] ?? 'image/webp';
 export const registroPeloGit = () => process.env.IMAGENS_DO_REGISTRO === '1' || process.env.GITHUB_ACTIONS === 'true';
 /** as imagens que ja estao no R2 (lista de chaves "m/<id>/<nome>-<largura>.webp", gravada pelo enviar-imagens.mjs) */
 export function lerEnviadas(site) { try { return new Set(JSON.parse(fs.readFileSync(path.join(site, ARQUIVO_DE_ENVIADAS), 'utf8'))); } catch { return new Set(); } }

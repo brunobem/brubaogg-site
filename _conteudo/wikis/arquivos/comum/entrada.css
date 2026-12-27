@@ -1,0 +1,9 @@
+/* A passagem do site para o jogo: apaga a luz e a porta abre no meio. Dentro do jogo, troca rapida. */
+@view-transition { navigation: auto; }
+::view-transition { background: #000; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .18s; }
+html:active-view-transition-type(entrar)::view-transition-old(root) { animation: apagar .45s ease-in both; }
+html:active-view-transition-type(entrar)::view-transition-new(root) { animation: porta 1.1s cubic-bezier(.7, 0, .2, 1) .5s both; mix-blend-mode: normal; }
+@keyframes apagar { to { opacity: 0; filter: brightness(.2); } }
+@keyframes porta { from { clip-path: inset(0 50%); transform: scale(1.08); } to { clip-path: inset(0 0); transform: none; } }
+@media (prefers-reduced-motion: reduce) { @view-transition { navigation: none; } }
