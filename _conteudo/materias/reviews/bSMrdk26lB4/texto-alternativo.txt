@@ -1,4 +1,4 @@
-Card.png: Bruno de camiseta preta, olhando de lado, desconfiado; à esquerda, Kyle Crane com um facão e, atrás, uma picape verde num campo de capim alto; logo "Dying Light The Beast" e o selo BGG
+Card.png: Versão vertical da capa: Kyle Crane com um facão diante de uma picape verde num campo de capim alto e, embaixo, Bruno de camiseta preta, olhando de lado, desconfiado; logo "Dying Light The Beast" e o selo BGG
 Thumb.png: Bruno de camiseta preta, olhando de lado, desconfiado; à esquerda, Kyle Crane com um facão e, atrás, uma picape verde num campo de capim alto; logo "Dying Light The Beast" e o selo BGG
 img-1_brubaogg.com.br.png: Vista do alto de uma torre de tijolos em Castor Woods, de dia: floresta com cores de outono e montanhas com neve ao fundo, com a interface do jogo na tela
 img-2_playstation.com.jpg: À noite, numa floresta escura, a lanterna ilumina um zumbi de jaqueta clara junto a uma árvore, com outros vultos em volta e um facão na mão do jogador
