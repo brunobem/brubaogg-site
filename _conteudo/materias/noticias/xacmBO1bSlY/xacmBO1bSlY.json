@@ -1,0 +1,92 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-27",
+  "publicar_em": "2026-12-30T15:00:00-03:00",
+  "titulo": "Warcraft vira série e Halo vira filme, anuncia a Xbox",
+  "resumo": "A série de Warcraft terá a equipe de Fallout na produção. Para mim, o formato faz muito mais sentido do que tentar contar tudo em um filme.",
+  "tags": [
+    "World of Warcraft",
+    "Xbox"
+  ],
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/movies-tv/the-halo-show-and-warcraft-movie-went-nowhere-so-xbox-announces-a-halo-movie-and-warcraft-show-instead/"
+    },
+    {
+      "nome": "Xbox Wire",
+      "url": "https://news.xbox.com/en-us/2026/12/18/expanding-the-worlds-of-halo-and-warcraft-with-skydance/"
+    },
+    {
+      "nome": "The Numbers",
+      "url": "https://www.the-numbers.com/movie/Warcraft"
+    },
+    {
+      "nome": "SlashFilm",
+      "url": "https://www.slashfilm.com/544583/warcraft-deleted-scenes/"
+    },
+    {
+      "nome": "SlashFilm",
+      "url": "https://www.slashfilm.com/551651/warcraft-2/"
+    },
+    {
+      "nome": "NextTV",
+      "url": "https://www.nexttv.com/news/amazon-fallout-is-prime-videos-2nd-biggest-title-ever-behind-lord-of-the-rings"
+    },
+    {
+      "nome": "Engadget",
+      "url": "https://www.engadget.com/2014-01-28-world-of-warcraft-breaks-out-a-decade-in-azeroth-by-the-numbers.html"
+    },
+    {
+      "nome": "GamingBolt",
+      "url": "https://gamingbolt.com/world-of-warcraft-dev-wont-report-subscriber-numbers-in-future"
+    },
+    {
+      "nome": "TheWrap",
+      "url": "https://www.thewrap.com/halo-canceled-paramount-plus"
+    },
+    {
+      "nome": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Warcraft_(film)"
+    },
+    {
+      "nome": "Legendary",
+      "url": "https://www.legendary.com/film/warcraft/"
+    },
+    {
+      "nome": "World of Warcraft",
+      "url": "https://worldofwarcraft.blizzard.com/en-us/news"
+    }
+  ],
+  "corpo": [
+    "O antigo filme do Warcraft correu demais com a história, e agora a franquia vai ganhar outra chance em um formato diferente. Em 18 de dezembro de 2026, a Xbox anunciou que vai ampliar a parceria com a Skydance: Warcraft vira série de TV, enquanto Halo ganha um filme para o cinema, o primeiro da parceria.",
+    "A série terá produção executiva de Jonathan Nolan, Lisa Joy e Athena Wickham, da Kilter Films, a mesma produtora de Fallout. É um projeto em desenvolvimento: ainda não há plataforma, data, elenco, diretor nem roteirista anunciados. A Xbox diz que a ideia é levar esses mundos a mais gente e criar novos fãs, sem deixar de lado quem já os conhece.",
+    "Lançado em 2016 e dirigido por Duncan Jones, o longa arrecadou cerca de US$ 439 milhões no mundo. Mais de US$ 220 milhões vieram da China, o que dá metade da bilheteria. Mesmo assim, a continuação não saiu, e as estimativas da época indicam que o resultado não bastou para dar lucro.",
+    "Aqui no Brasil, pelo menos na minha bolha, muita gente concorda que o filme puxou demais a história. O próprio Jones contou que cortou uns 40 minutos do primeiro corte, e que um ou dois elementos ficaram menos explicados. Ele tinha planejado uma trilogia em torno do Thrall, que parou no primeiro capítulo.",
+    "Vale lembrar que o filme já começava pelo princípio, com a chegada dos orcs a Azeroth. O problema, para mim, está no tempo: em um filme você tem uma duração definida e precisa escolher o que fica de fora.",
+    "A comparação mais direta é com Fallout. Segundo a Amazon, a primeira temporada teve 65 milhões de espectadores em 16 dias. A base de Warcraft também é grande: a Blizzard contava mais de 100 milhões de contas criadas até 2014, incluindo as de teste.",
+    "Só que conta criada não é pessoa jogando hoje. O último número oficial de assinantes de World of Warcraft é de 2015, com 5,5 milhões, e desde então a empresa não divulga. A própria série de Halo mostra que ter fãs não garante nada: ela bateu recorde de estreia na Paramount+ e foi cancelada em 2024, depois de duas temporadas.",
+    "Para mim, uma série faz muito mais sentido, porque dá para se aprofundar muito mais na lore do Warcraft, que é bem maior do que as expansões recentes do World of Warcraft. Se eles tiverem paciência de contar desde o começo, sem pular direto para o que a galera mais gosta, como o Lich King ou a treta entre orcs e humanos, e mostrarem o Thrall e a relação dele com os humanos, não vejo por que não dar certo.",
+    "E tem uma conta que, para mim, é básica: se só a galera que curte Warcraft assistir à série, já é um sucesso."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que foi anunciado"
+    },
+    {
+      "antes": 3,
+      "texto": "Por que o filme ficou no primeiro"
+    },
+    {
+      "antes": 6,
+      "texto": "O tamanho do público"
+    },
+    {
+      "antes": 8,
+      "texto": "O que eu espero da série"
+    }
+  ]
+}

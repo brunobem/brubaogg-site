@@ -1,0 +1,5 @@
+Card.png: Personagens de League of Legends diante de um exército ao entardecer, numa tela de criação de personagem de Noxus, com o logo do jogo e o texto 6 ANOS SEM NADA e BRUBAOGG
+Thumb.png: Darius, de League of Legends, com o machado no ombro diante de um exército, com o logo do jogo e o texto 6 ANOS SEM NADA e BRUBAOGG
+img-1_leagueoflegends.com.png: Arte oficial de League of Legends: rostos de vários campeões em faixas verticais. Sem texto na arte.
+img-2_2xko.riotgames.com.jpg: Captura oficial do 2XKO: a tela de confronto entre duas duplas, Yasuo e Darius contra Ahri e Illaoi.
+img-3_leagueoflegends.com.png: Arte oficial de League of Legends: uma campeã de asas roxas dentro de uma catedral com vitrais. Sem texto na arte.

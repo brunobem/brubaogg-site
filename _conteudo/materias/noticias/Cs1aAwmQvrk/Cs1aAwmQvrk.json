@@ -1,0 +1,75 @@
+{
+  "formato": "short",
+  "titulo": "Palfarm: o que é o jogo de fazenda do mundo de Palworld",
+  "resumo": "A Pocketpair mostrou o primeiro diário de desenvolvimento. Para mim, é Palworld sem pressa de sobreviver, ainda sem data nem preço.",
+  "categoria": "noticias",
+  "publicado": "2026-12-27",
+  "publicar_em": "2026-12-27T15:00:00-03:00",
+  "tags": [
+    "Palworld"
+  ],
+  "spoiler": false,
+  "corpo": [
+    "O Palworld vai ganhar um jogo de fazenda chamado Palfarm. Ele é da mesma Pocketpair, mas feito por uma equipe nova dentro da empresa. Em 16 de dezembro de 2026, saiu o primeiro diário de desenvolvimento, um vídeo com a equipe e imagens do jogo ainda em produção.",
+    "A ideia é simples: você se muda para uma ilha cheia de Pals, planta, cozinha, constrói e cuida da fazenda ao lado deles. Cada Pal ajuda com a sua habilidade, como semear, regar e colher. Há estações do ano, uma feira para comprar e vender e até um mercado negro escondido do outro lado da ilha.",
+    "Não é só tranquilidade. Vai ser preciso defender a fazenda de Pals hostis. Dá para jogar sozinho ou em cooperativo online. Para mim, é um Palworld sem muita pressa de sobreviver, para quem só quer descansar no meio dos Pals.",
+    "O diário trouxe novidades. A conversa com os Pals aparece como ideia central, você vai poder decorar o quarto com móveis inspirados nos seus favoritos, e a Zoe e outros rostos conhecidos do Palworld voltam, ao lado de um elenco novo. A Pocketpair também falou em encontrar alguém com quem casar entre os moradores.",
+    "Quem viu o vídeo destacou ainda Pals com papel na ilha, como uma Cattiva que está pagando dívidas e uma Petallia que cuida de uma floricultura, além de um primeiro vislumbre de construção ao ar livre e de um modo foto. O humor do Palworld também continua: a página da loja avisa que comer os próprios Pals está fora de questão.",
+    "Eu acho que a Pocketpair acertou. A comunidade queria mais Pals, e um jogo de fazenda entrega isso de um jeito diferente. O próprio estúdio conta que a ideia surgiu de pedidos por uma aventura mais relaxante e aconchegante, logo depois do lançamento do Palworld.",
+    "Agora, calma na expectativa. O Palfarm foi anunciado em 22 de setembro de 2025 e ainda não tem data, janela de lançamento nem preço. Por enquanto, só está confirmado para PC, na Steam. A página da loja lista português do Brasil entre os idiomas. Não há demo, beta nem acesso antecipado anunciados.",
+    "Como não saiu, ele não tem jogadores, mas o interesse dá para medir. O trailer de anúncio passava de 3,4 milhões de visualizações em 20 de dezembro, e o jogo aparecia em 81º entre os mais desejados da Steam na loja brasileira. O Palworld, de onde ele vem, já passou de 40 milhões de jogadores.",
+    "A comparação com Pokémon Pokopia, outro jogo de criaturas com construção e vida tranquila, é inevitável: o Palfarm foi anunciado poucos dias depois dele. A diferença é o mundo dos Pals. Se vier com a personalidade do Palworld, tem tudo para agradar quem gosta de uma fazendinha."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Como é a fazenda"
+    },
+    {
+      "antes": 4,
+      "texto": "O que o diário mostrou"
+    },
+    {
+      "antes": 7,
+      "texto": "Sem data e só no PC"
+    },
+    {
+      "antes": 9,
+      "texto": "A comparação inevitável"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Flow Games",
+      "url": "https://flowgames.gg/palfarm-novo-trailer-fazenda-palworld/"
+    },
+    {
+      "nome": "Post oficial de Palworld",
+      "url": "https://x.com/Palworld_EN/status/2133185378127409532"
+    },
+    {
+      "nome": "Palfarm na Steam",
+      "url": "https://store.steampowered.com/app/4031890/Palworld_Palfarm/"
+    },
+    {
+      "nome": "Pocketpair",
+      "url": "https://www.pocketpair.jp/en/games-en/palfarm-en/"
+    },
+    {
+      "nome": "YouTube: trailer do Palfarm",
+      "url": "https://www.youtube.com/watch?v=AmurGwwjvGM"
+    },
+    {
+      "nome": "Game Informer",
+      "url": "https://gameinformer.com/2025/09/23/palworld-farming-spin-off-palfarm-announced"
+    },
+    {
+      "nome": "GamingOnLinux",
+      "url": "https://www.gamingonlinux.com/2025/09/pocketpair-announced-farming-life-sim-spin-off-palworld-palfarm/"
+    },
+    {
+      "nome": "Comunicados do Palworld na Steam",
+      "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=1623730&count=300&maxlength=0&feeds=steam_community_announcements"
+    }
+  ]
+}

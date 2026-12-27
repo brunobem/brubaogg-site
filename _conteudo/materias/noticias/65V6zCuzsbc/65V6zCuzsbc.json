@@ -1,0 +1,84 @@
+{
+  "formato": "short",
+  "titulo": "The Witcher 4: precisa jogar o 3? O que rever antes",
+  "resumo": "A conta oficial disse que sim, os diretores falam em porta de entrada. Para mim é recomendação, e há momentos da Ciri que valem rever.",
+  "categoria": "noticias",
+  "publicado": "2026-12-27",
+  "publicar_em": "2026-12-27T01:20:00-03:00",
+  "tags": [
+    "The Witcher 4",
+    "The Witcher 3"
+  ],
+  "spoiler": true,
+  "corpo": [
+    "Precisa jogar os outros para entender The Witcher 4? Uma fã perguntou isso na noite de 10 de dezembro de 2026, depois do trailer no The Game Awards. Na madrugada do dia 11, a conta oficial da série respondeu: “Vc tem que jogar o 3 pra entender a evolução da Ciri como personagem, confia amiga.”",
+    "Para mim, isso vale como recomendação. Foi uma resposta a um post, em tom de conversa, e não um comunicado. Os diretores do jogo vêm dizendo há anos que o 4 também serve como porta de entrada. Philipp Weber, diretor de narrativa, repetiu isso em novembro de 2026.",
+    "Muitos jogos numerados tentam não exigir o anterior para trazer mais gente. O God of War de 2018 até tirou o número do nome por isso. No caso de The Witcher 4, quem nunca jogou deve conseguir entrar, mas quem jogou o 3 vai entender muito mais, já que a CD Projekt Red promete honrar todos os finais.",
+    "Muita gente nem chegou ao fim do terceiro jogo. Nas conquistas da Steam, consultadas em 20 de dezembro de 2026, só 22% tinham terminado a história. É um número só do PC, mas ajuda a entender por que o estúdio não pode falar apenas com quem viu os créditos. Ainda não anunciaram se o 4 vai importar o save ou fazer perguntas sobre as suas escolhas.",
+    "Se você for rever, atenção: daqui para a frente há spoiler do 3. A base é a relação de pai e filha entre Geralt e Ciri, e o Sangue Antigo, a linhagem que dá a ela poder sobre espaço e tempo e faz a Caçada Selvagem persegui-la.",
+    "Depois vem a Batalha de Kaer Morhen, com a morte do Vesemir, e as conversas que decidem o destino da Ciri: a guerra de bolas de neve, a escolha de levá-la ou não ao imperador, a reunião das feiticeiras, o laboratório destruído e a visita ao túmulo do Skjall. Feche com o confronto com a Geada Branca e com o Geralt na vinícola em Toussaint, na expansão Blood and Wine.",
+    "A resposta da conta também lembrou que vem expansão do 3 antes do 4. É a Songs of the Past, que sai em 2027 e se passa na terra do Jaskier. Para mim, ela pode ser a despedida do Geralt antes de passar o bastão para a Ciri. O co-CEO Michał Nowakowski disse que é um prólogo de certa forma, mas não literalmente.",
+    "No trailer novo, o Geralt entrega para a Ciri um medalhão do Lince e diz: “É isso que você escolheu fazer. Agora dê a isso o seu próprio sentido.” Achei bem simbólico, como se ele passasse o bastão adiante e deixasse ela seguir o próprio caminho.",
+    "Para rever sem gastar muito tempo, o The Witcher 3 Remastered, lançado em 29 de setembro de 2026, saiu de graça para quem já tinha o jogo, com as expansões, e tem a dificuldade Só a História. The Witcher 4 só sai em 2028, ainda sem dia marcado, então tempo não falta."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "Os diretores falam em porta de entrada"
+    },
+    {
+      "antes": 5,
+      "texto": "Os momentos da Ciri para rever"
+    },
+    {
+      "antes": 7,
+      "texto": "A expansão e o bastão do Geralt"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Flow Games",
+      "url": "https://flowgames.gg/jogar-the-witcher-3-antes-4-cd-projekt-red-responde/"
+    },
+    {
+      "nome": "Post da conta oficial de The Witcher",
+      "url": "https://x.com/thewitcher/status/2131281946583928867"
+    },
+    {
+      "nome": "Inven Global",
+      "url": "https://www.invenglobal.com/articles/28929/the-witcher-4-a-new-protagonist-but-the-essential-witcher-identity-remains"
+    },
+    {
+      "nome": "Impulse Gamer",
+      "url": "https://www.impulsegamer.com/god-of-war-interview/god04-2/"
+    },
+    {
+      "nome": "iXBT: finais do The Witcher 3",
+      "url": "https://ixbt.games/en/news/2026/12/15/the-witcher-3-has-no-canon-ending-the-creators-of-the-witcher-4-will-consider-all-possibilities.html"
+    },
+    {
+      "nome": "Wikipedia: The Witcher 3",
+      "url": "https://en.wikipedia.org/wiki/The_Witcher_3:_Wild_Hunt"
+    },
+    {
+      "nome": "Shacknews",
+      "url": "https://shacknews.com/article/116329/ciris-fate-and-best-ending-the-witcher-3"
+    },
+    {
+      "nome": "CD Projekt Red",
+      "url": "https://press.cdprojektred.com/news/1839/the-witcher-3-wild-hunt-remastered-announced-songs-of-the-past-gets-first-look"
+    },
+    {
+      "nome": "GamingBolt",
+      "url": "https://gamingbolt.com/the-witcher-3-songs-of-the-past-isnt-a-witcher-4-prologue-guided-demo-possible-for-gamescom"
+    },
+    {
+      "nome": "Console Pulse",
+      "url": "https://consolepulse.com/multiplatform/the-witcher/guides/the-witcher-4-world-on-the-brink-trailer-analysis"
+    },
+    {
+      "nome": "Steam (The Witcher 4)",
+      "url": "https://store.steampowered.com/app/5660540"
+    }
+  ]
+}

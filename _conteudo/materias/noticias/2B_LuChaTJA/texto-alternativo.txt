@@ -1,0 +1,5 @@
+Card.png: Geralt e Ciri de costas um para o outro em um vale com pinheiros e montanhas nevadas, com o logo The Witcher 3: Wild Hunt, o selo BGG e os textos BUSCA E ENTREGA? e BRUBAOGG.
+Thumb.png: Geralt e Ciri de costas um para o outro, com montanhas ao fundo, o logo The Witcher 3: Wild Hunt, o selo BGG e os textos BUSCA E ENTREGA? e BRUBAOGG.
+img-1_steampowered.com.jpg: Captura oficial de The Witcher 4: a Ciri lança fogo contra um monstro numa floresta. Sem texto na arte.
+img-2_steampowered.com.jpg: Captura oficial de The Witcher 3: Geralt a cavalo entrando numa cidade de casas de madeira. Sem texto na arte.
+img-3_steampowered.com.jpg: Captura oficial de The Witcher 3: um barco a vela no mar, com uma montanha alta ao fundo. Sem texto na arte.

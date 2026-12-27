@@ -1,0 +1,5 @@
+Card.png: Pessoa jogando de controle na sala diante de uma TV com a Steam, com o logo da Steam e o texto NEXT FEST CANCELADO e BRUBAOGG
+Thumb.png: TV mostrando um jogo e a lista de jogos da Steam, com o logo da Steam e o texto NEXT FEST CANCELADO e BRUBAOGG
+img-1_comicbook.com.jpg: Arte oficial do Steam Next Fest. Texto na arte: Next Fest, A celebration of upcoming games.
+img-2_partner.steamgames.com.png: Página oficial da Valve com o título Steam Vem Aí: fevereiro de 2027, cancelado, e o aviso de que a edição não vai acontecer.
+img-3_steampowered.com.png: Página inicial da Steam em 27 de dezembro de 2026, com a Promoção de Fim de Ano.

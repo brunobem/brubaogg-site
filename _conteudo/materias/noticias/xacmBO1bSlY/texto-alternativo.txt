@@ -1,0 +1,5 @@
+Card.png: Arte do filme Warcraft com o orc Durotan no meio de uma floresta com ruínas, o logo Warcraft, o selo BGG e os textos FILME OU SÉRIE? e BRUBAOGG.
+Thumb.png: O orc Durotan em destaque, com o logo Warcraft, o selo BGG e os textos FILME OU SÉRIE? e BRUBAOGG.
+img-1_news.xbox.com.jpg: Imagem oficial do anúncio da parceria: os logos do Xbox e da Skydance em branco sobre fundo preto.
+img-2_legendary.com.jpg: Cena do filme Warcraft, de 2016: a cidade de Ventobravo vista de cima, à beira-mar. Sem texto na arte.
+img-3_worldofwarcraft.blizzard.com.jpg: Imagem oficial de World of Warcraft: orcs em volta de uma fogueira num acampamento, ao pôr do sol. Sem texto na arte.

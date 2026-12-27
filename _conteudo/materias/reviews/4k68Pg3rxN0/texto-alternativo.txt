@@ -1,0 +1,7 @@
+Card.png: Bruno de camiseta preta, olhando de lado, desconfiado; à esquerda, dois Spartans de capacete e armadura, um azul e um verde com amarelo, e uma nave ao fundo num céu nublado. Texto na arte: "HALO REACH", com o selo BGG
+Thumb.png: Bruno de camiseta preta, olhando de lado, desconfiado; à esquerda, dois Spartans de capacete e armadura, um azul e um verde com amarelo, e uma nave ao fundo num céu nublado. Texto na arte: "HALO REACH", com o selo BGG
+img-1_news.xbox.com.jpg: Captura oficial de Halo: Reach: um jipe Warthog numa estrada de terra entre árvores e rochas. Texto na arte: Halo: Reach.
+img-2_steampowered.com.jpg: Captura oficial de Halo: Reach em primeira pessoa: tiroteio num vale escuro diante de uma base, com munição e radar na tela.
+img-3_steampowered.com.jpg: Captura oficial de Halo: Reach: soldados de armadura vermelha num veículo militar, com uma explosão ao fundo. Sem texto na arte.
+img-4_steampowered.com.jpg: Captura oficial de Halo: Reach: um veículo roxo do Covenant avança pelas pedras, com uma explosão ao lado. Sem texto na arte.
+img-5_news.xbox.com.jpg: Arte oficial de Halo: Reach com a Noble Team reunida diante de um céu em chamas. Texto na arte: Halo: Reach.

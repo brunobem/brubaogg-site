@@ -1,0 +1,5 @@
+Card.png: Personagem de Palworld de costas sob uma cerejeira, olhando para a Árvore do Mundo, com o logo Palworld, o selo BGG e os textos DÁ PRA PULAR? e BRUBAOGG.
+Thumb.png: Personagem de Palworld de costas junto ao tronco de uma cerejeira, de frente para o mar, com o logo Palworld, o selo BGG e os textos DÁ PRA PULAR? e BRUBAOGG.
+img-1_steampowered.com.png: Arte oficial da atualização 1.1 do Palworld com os chefes das torres lado a lado e os seus Pals atrás. Texto na arte: Palworld, Side by Side.
+img-2_steampowered.com.png: Imagem oficial do Palworld: duas personagens de costas uma para a outra, armadas, com uniformes iguais em azul-escuro e rosa. Sem texto na arte.
+img-3_steampowered.com.jpg: Captura oficial do Palworld: uma base cheia de Pals trabalhando em esteiras e bancadas. Sem texto na arte.

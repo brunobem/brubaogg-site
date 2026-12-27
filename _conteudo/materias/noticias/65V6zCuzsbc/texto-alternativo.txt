@@ -1,0 +1,5 @@
+Card.png: O Geralt de The Witcher 4 olhando para a Ciri à luz de uma fogueira, com o logo The Witcher IV, o selo BGG e os textos DÁ PRA PULAR? e BRUBAOGG.
+Thumb.png: Close do rosto do Geralt, com cicatriz sobre o olho, o logo The Witcher IV, o selo BGG e os textos DÁ PRA PULAR? e BRUBAOGG.
+img-1_steampowered.com.jpg: Captura oficial de The Witcher 4: o rosto da Ciri em close, iluminado pelo fogo, com a cicatriz e as espadas nas costas. Sem texto na arte.
+img-2_steampowered.com.jpg: Captura oficial de The Witcher 3: a Ciri entre raízes grossas, à luz do fogo. Sem texto na arte.
+img-3_steampowered.com.jpg: Captura oficial de Songs of the Past, expansão de The Witcher 3: Geralt de espada na mão dentro de um escudo de fogo, diante de uma criatura. Sem texto na arte.

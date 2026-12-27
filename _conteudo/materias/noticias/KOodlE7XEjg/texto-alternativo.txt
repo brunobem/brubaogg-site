@@ -1,0 +1,5 @@
+Card.png: Dois sobreviventes de Raft enfrentam um tubarão em uma jangada quebrada, com o texto EXPANSÃO EM 2027, BRUBAOGG
+Thumb.png: Arte vertical de um sobrevivente de Raft atacando um tubarão na jangada, com o texto EXPANSÃO EM 2027, BRUBAOGG
+img-1_steampowered.com.jpg: Imagem oficial de Raft: The Deep: dois personagens olham pela janela redonda de um sino de mergulho. Sem texto na arte.
+img-2_steampowered.com.jpg: Captura oficial de Raft: uma jangada grande, com dois andares, plantas e motores, em alto-mar. Sem texto na arte.
+img-3_steampowered.com.jpg: Captura oficial de Raft: vários personagens reunidos no convés da jangada. Sem texto na arte.

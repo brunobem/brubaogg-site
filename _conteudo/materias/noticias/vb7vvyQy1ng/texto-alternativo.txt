@@ -1,0 +1,5 @@
+Card.png: Arte de Helldivers 2 com soldados fincando a bandeira da Super Terra sobre destroços, naves no céu vermelho, o logo do jogo, o selo BGG e os textos DEMOROU DEMAIS? e BRUBAOGG.
+Thumb.png: Helldivers lutando sobre os destroços com a bandeira da Super Terra, o logo Helldivers II, o selo BGG e os textos DEMOROU DEMAIS? e BRUBAOGG.
+img-1_steampowered.com.jpg: Captura oficial de Helldivers 2: o esquadrão na neve, com explosões e feixes de luz descendo do céu sobre os inimigos.
+img-2_games.gg.webp: Imagem de Helldivers 2: um veículo atira numa nave inimiga sobre uma cidade em ruínas, à noite. Sem texto na arte.
+img-3_steampowered.com.png: Imagem oficial de Helldivers 2: o interior da nave dos jogadores, com escadas, bandeiras e telas. Sem texto na arte.

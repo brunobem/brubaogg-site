@@ -1,0 +1,88 @@
+{
+  "formato": "short",
+  "titulo": "Legolas promete ser fiel a Tolkien. E o fantasma do Gollum?",
+  "resumo": "A Crystal Dynamics promete respeitar a obra numa história nova do elfo. Eu quero um jogo bom, mas acho que tem muito para dar errado.",
+  "categoria": "noticias",
+  "publicado": "2026-12-27",
+  "publicar_em": "2026-12-27T01:20:00-03:00",
+  "tags": [
+    "O Senhor dos Anéis"
+  ],
+  "assunto": "senhor-dos-aneis-legolas",
+  "spoiler": false,
+  "corpo": [
+    "O Gollum também prometia respeito a Tolkien, e saiu como o pior jogo de 2023 no Metacritic, na versão de PS5. Agora é o chefe da Crystal Dynamics que promete um Legolas fiel à obra. Dá um medo? Dá! Eu queria muito ver um jogo muito bom do elfo, mas uma frase em comunicado ainda não garante nada.",
+    "A promessa veio junto com o anúncio de The Lord of the Rings: Legolas, no The Game Awards, em 10 de dezembro de 2026. Scot Amos, chefe do estúdio, disse que vão contar a origem do personagem em parceria com os “mestres do cânone” da Terra-média, fiéis às obras de Tolkien e aos fãs. O comunicado não diz quem são esses mestres.",
+    "O único parceiro nomeado é a Middle-earth Enterprises, que tem os direitos de jogos de O Hobbit e de O Senhor dos Anéis. Ela e a Crystal Dynamics pertencem ao mesmo grupo, a Embracer. Ou seja, quem aprova também tem interesse em ver o jogo vender. O Tolkien Estate, que cuida do restante da obra, não aparece no anúncio.",
+    "Também vale entender o que foi prometido. O próprio subtítulo fala em uma história de origem não contada, muito antes da Sociedade do Anel. Não existe um livro para adaptar. Tolkien deixou pouco sobre esse passado: Legolas é filho de Thranduil, o rei dos elfos da Floresta das Trevas, e quase nada se sabe dele antes do Conselho de Elrond.",
+    "Fiel, então, só pode querer dizer inventar sem contradizer o que está escrito. E a aprovação da dona dos direitos não é garantia disso. Em 2017, a Monolith dizia passar tudo pela Middle-earth Enterprises. Shadow of War saiu com a aranha Laracna virando mulher, e o diretor do jogo admitiu que ele era uma adaptação que se desviava um pouco do cânone.",
+    "Já o Gollum, da Daedalic, se passava justamente na Floresta das Trevas, a casa do pai do Legolas. Depois do fracasso, o estúdio fechou o desenvolvimento. Por outro lado, The Lord of the Rings Online trabalha com a mesma licença desde 2007, conta histórias novas nas brechas dos livros e é elogiado pela fidelidade. Então dá para fazer.",
+    "A Crystal Dynamics chega a esse jogo depois de várias rodadas de demissões e de Marvel's Avengers, que foi uma decepção comercial e como jogo. Muita gente já está falando em medo de outro Gollum, e eu entendo. O estúdio chamou a responsabilidade para si, agora tem que bancar.",
+    "O que eu queria é um jogo de ação com acrobacias e muita movimentação, bem na linha de Phantom Blade Zero e Black Myth: Wukong. Para o Legolas, isso combinaria demais. Só que ainda não mostraram gameplay de verdade para avaliar, nem anunciaram data ou plataformas.",
+    "Para mim, tudo indica que pode ser muito ruim, e eu torço para estar errado. O problema nunca foi prometer, foi o estúdio conseguir entregar."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a Crystal Dynamics prometeu"
+    },
+    {
+      "antes": 4,
+      "texto": "Fiel a quê?"
+    },
+    {
+      "antes": 7,
+      "texto": "O estúdio tem que bancar"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "Flow Games",
+      "url": "https://flowgames.gg/lord-of-the-rings-legolas-historia-original-elfo/"
+    },
+    {
+      "nome": "LOTR.com",
+      "url": "https://www.lotr.com/chronicle/crystal-dynamics-middle-earth-enterprises-reveal-the-lord-of-the-rings"
+    },
+    {
+      "nome": "Wikipedia: Legolas",
+      "url": "https://en.wikipedia.org/wiki/Legolas"
+    },
+    {
+      "nome": "Wccftech: Laracna",
+      "url": "https://wccftech.com/monolith-shelob-woman-shadow-of-war/"
+    },
+    {
+      "nome": "Wccftech: adaptação",
+      "url": "https://wccftech.com/shadow-of-war-dev-adaptation-movies/"
+    },
+    {
+      "nome": "Wikipedia: Gollum",
+      "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings:_Gollum"
+    },
+    {
+      "nome": "Wikipedia: The Lord of the Rings Online",
+      "url": "https://en.wikipedia.org/wiki/The_Lord_of_the_Rings_Online"
+    },
+    {
+      "nome": "Wikipedia: Crystal Dynamics",
+      "url": "https://en.wikipedia.org/wiki/Crystal_Dynamics"
+    },
+    {
+      "nome": "Wikipedia: Marvel's Avengers",
+      "url": "https://en.wikipedia.org/wiki/Marvel%27s_Avengers_(video_game)"
+    },
+    {
+      "nome": "LevelUp",
+      "url": "https://www.levelup.com/en/news/the-lord-of-the-rings-will-get-a-game-starring-legolas-but-fans-fear-it-could-be-as-bad-as-gollum/"
+    },
+    {
+      "nome": "tbreak",
+      "url": "https://tbreak.com/lord-of-the-rings-legolas-game/"
+    },
+    {
+      "nome": "Steam (Gollum)",
+      "url": "https://store.steampowered.com/app/1265780"
+    }
+  ]
+}

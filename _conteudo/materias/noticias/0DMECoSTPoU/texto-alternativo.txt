@@ -1,0 +1,5 @@
+Card.png: Mapa de League of Legends visto de cima, com uma rota, torres, cerejeiras e cachoeiras, um emblema azul de moldura dourada no centro, o selo BGG e os textos QUASE METADE e BRUBAOGG.
+Thumb.png: Mapa de League of Legends visto de cima, com um emblema azul de moldura dourada, o selo BGG e os textos QUASE METADE e BRUBAOGG.
+img-1_leagueoflegends.com.jpg: Captura oficial do Abismo Uivante, o mapa da ARAM, com a ponte de gelo vista de cima.
+img-2_invenglobal.com.jpg: Tela de aumentos da ARAM Desordem, com três cartas de poderes para escolher; os textos estão em coreano.
+img-3_leagueoflegends.com.jpg: Arte oficial de League of Legends: um grupo de campeões em posição de combate numa floresta. Sem texto na arte.

@@ -1,0 +1,90 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-27",
+  "publicar_em": "2026-12-28T21:00:00-03:00",
+  "titulo": "GTA 6 com IA em poucos meses? A aposta do diretor da Epic",
+  "resumo": "O diretor de operações da Epic aposta que um time pequeno com IA faria um jogo desse porte em meses. Para mim, só porque o GTA 6 já existe.",
+  "tags": [
+    "GTA 6",
+    "IA",
+    "Epic Games"
+  ],
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/software/ai/epic-games-exec-doubles-down-on-an-ai-generated-gta-6-tier-game-taking-only-a-few-months-to-make-by-early-2027-you-want-a-small-ai-pilled-core-team-of-people/"
+    },
+    {
+      "nome": "X (Daniel Vogel)",
+      "url": "https://x.com/EpicVogel/status/2133658694986657957"
+    },
+    {
+      "nome": "X (Tim Sweeney)",
+      "url": "https://x.com/TimSweeneyEpic/status/2132650536424059234"
+    },
+    {
+      "nome": "Microsoft Research (Muse)",
+      "url": "https://www.microsoft.com/en-us/research/blog/introducing-muse-our-first-generative-ai-model-designed-for-gameplay-ideation/"
+    },
+    {
+      "nome": "Microsoft Research (WHAMM)",
+      "url": "https://microsoft.com/en-us/research/articles/whamm-real-time-world-modelling-of-interactive-environments"
+    },
+    {
+      "nome": "PCGamesN",
+      "url": "https://www.pcgamesn.com/grand-theft-auto-vi/strauss-zelnick-generative-ai-no-creativity"
+    },
+    {
+      "nome": "TheGamer (OpenCritic)",
+      "url": "https://opencritic.com/news/14556/take-two-ceo-says-ai-games-arent-a-threat-as-theyre-backward-looking-"
+    },
+    {
+      "nome": "Futurism",
+      "url": "https://futurism.com/artificial-intelligence/epic-games-suddenly-anti-ai-hurt"
+    },
+    {
+      "nome": "Engadget",
+      "url": "https://www.engadget.com/2246918/video-games-rival-gta-6-budget/"
+    },
+    {
+      "nome": "80 Level",
+      "url": "https://80.lv/articles/epic-coo-says-ai-could-build-a-game-like-gta-6-game-in-months"
+    },
+    {
+      "nome": "Rockstar Games",
+      "url": "https://www.rockstargames.com/VI/media/screenshots"
+    }
+  ],
+  "corpo": [
+    "Para mim, fazer outro GTA 6 com inteligência artificial só é possível porque o GTA 6 existe. A discussão voltou porque Daniel Vogel, diretor de operações da Epic, apostou que um time pequeno com IA conseguiria fazer um jogo desse porte em poucos meses.",
+    "A conversa começou no X, quando alguém perguntou quanto tempo levaria um jogo do tamanho de GTA 6 com um modelo novo da OpenAI. Vogel respondeu que meses bastariam e chamou o GTA de obra-prima feita de partes separáveis, nenhuma fora do alcance da IA. Tim Sweeney, presidente da Epic, apoiou.",
+    "Em 17 de dezembro de 2026, Vogel detalhou a ideia. A partir de março de 2027, um time pequeno de especialistas, com o projeto já definido, a estrutura funcionando e gente para testar, lançaria um jogo grande de mundo aberto para um jogador em três a quatro meses. Ele falou na conta pessoal, não em comunicado da empresa.",
+    "Vale ser justo com ele: a proposta não é copiar o GTA. Ele divide o jogo em tarefas como modelar carros, animar, simular física e dublar, e admite que o gosto e a diversão continuam precisando de gente. Mesmo assim, não mostrou nenhum jogo feito dessa forma.",
+    "O momento pesa. GTA 6 saiu em 19 de novembro de 2026, depois de cerca de uma década de desenvolvimento, e a fala caiu mal. O desenvolvedor David Goldfarb argumentou que as peças até podem estar ao alcance da IA, mas juntar tudo numa obra-prima coerente não está.",
+    "A IA já consegue ressuscitar jogo antigo e reestruturar o que já existe. O Muse, da Microsoft, aprendeu com o equivalente a mais de sete anos de partidas de Bleeding Edge. Já o WHAMM, outro modelo da empresa, recriou só um pedaço de uma fase de Quake II, com inimigos borrados e memória curtíssima.",
+    "Quem ganha com isso, para mim, é quem vende a ferramenta, não quem faz os jogos, porque muitas vezes o resultado sai faltando coisa. E a Epic não é uma observadora neutra: vende a Unreal Engine e já anunciou que vai acelerar o uso de IA.",
+    "O próprio dono do GTA pensa parecido comigo nesse ponto. Strauss Zelnick, presidente da Take-Two, já disse que a IA é feita de dados que já existem e por isso olha para trás, enquanto os grandes sucessos olham para frente. Ele também disse que um GTA feito por IA sairia muito derivado.",
+    "Então, quando escuto um executivo da Epic dizendo que é fácil fazer um GTA, a resposta é óbvia: o GTA já existe, é copiar. Só que os arquivos do GTA 6 são da Rockstar e não estão públicos. Quem tentasse teria vídeos e imagens, o que ainda está muito longe de um jogo completo.",
+    "Talvez eu nem discorde tanto de que a IA vai acelerar partes do trabalho. O que ninguém mostrou é ela inventando um jogo desse tamanho do zero, e a diferença entre as duas coisas é justamente a criatividade de quem está no comando."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "A aposta de Vogel"
+    },
+    {
+      "antes": 6,
+      "texto": "O que a IA já fez com jogos"
+    },
+    {
+      "antes": 8,
+      "texto": "O dono do GTA pensa parecido"
+    },
+    {
+      "antes": 10,
+      "texto": "Onde eu concordo"
+    }
+  ]
+}

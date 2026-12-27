@@ -1,0 +1,5 @@
+Card.png: Biblioteca da Steam no computador, com a lista de jogos e os recentes, o selo BGG, o logo da Steam e os textos VEJA O SEU ANO e BRUBAOGG.
+Thumb.png: Recorte da biblioteca da Steam com a lista de jogos e o tempo de Counter-Strike 2, o selo BGG, o logo da Steam e os textos VEJA O SEU ANO e BRUBAOGG.
+img-1_dexerto.com.jpg: Arte oficial do Replay Steam 2026: o símbolo da Steam em fundo verde. Texto na arte: Steam Replay 2026, Review your year on Steam.
+img-2_beebom.com.jpg: Tela de compartilhar o Replay Steam 2026, com jogos jogados, conquistas, sessões e os jogos mais jogados; o nome da conta está coberto.
+img-3_steampowered.com.png: Tela da Steam com as conquistas de Forza Horizon 5 separadas em conjuntos, um para o jogo base e um para cada expansão.

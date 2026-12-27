@@ -1,0 +1,89 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-27",
+  "publicar_em": "2026-12-28T15:00:00-03:00",
+  "titulo": "Steam Next Fest cancelado: o que muda para os indies",
+  "resumo": "A Valve cancelou o Next Fest de fevereiro de 2027 e barrou eventos de demos de terceiros. Para mim, ela acertou: é jogo demais na fila.",
+  "tags": [
+    "Steam"
+  ],
+  "assunto": "steam-clones-e-ia",
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/software/platforms/steam-wont-allow-third-party-events-to-fill-in-for-the-cancelled-next-fest-because-of-the-same-build-review-process-and-backlog-that-caused-the-next-fest-to-be-cancelled-in-the-first-place/"
+    },
+    {
+      "nome": "Steamworks (eventos de terceiros)",
+      "url": "https://steamcommunity.com/groups/steamworks/announcements/detail/689776572217952830"
+    },
+    {
+      "nome": "Steamworks (Next Fest de fevereiro)",
+      "url": "https://steamcommunity.com/groups/steamworks/announcements/detail/696530069632320392"
+    },
+    {
+      "nome": "Steamworks (revisão de jogos)",
+      "url": "https://steamcommunity.com/groups/steamworks/announcements/detail/696528162820984746"
+    },
+    {
+      "nome": "Steamworks (Next Fest)",
+      "url": "https://partner.steamgames.com/doc/marketing/upcoming_events/nextfest"
+    },
+    {
+      "nome": "iTech Post",
+      "url": "https://www.itechpost.com/articles/237974/20261207/steam-next-fest-cancellation-leaves-indie-game-developers-facing-financial-uncertainty.htm"
+    },
+    {
+      "nome": "GamingOnLinux",
+      "url": "https://www.gamingonlinux.com/2026/12/after-steam-next-fest-cancellation-indie-store-itch-io-is-going-to-run-their-own/"
+    },
+    {
+      "nome": "Games Press",
+      "url": "https://gamespress.com/PLAYERGG-LUCY-JAMES-THE-MIX-ANNOUNCE-DISCOVERY-DAYS-GAMES-WEEK-IN-PART"
+    },
+    {
+      "nome": "How To Market A Game",
+      "url": "https://howtomarketagame.com/2025/03/26/benchmarks-how-many-wishlists-can-i-get-from-steam-next-fest/"
+    },
+    {
+      "nome": "ComicBook",
+      "url": "https://comicbook.com/gaming/feature/valve-steam-next-fest-2027-indie-games/"
+    },
+    {
+      "nome": "Steam",
+      "url": "https://store.steampowered.com/"
+    }
+  ],
+  "corpo": [
+    "A Steam recebeu quase 35 mil jogos lançados em 2026, contra cerca de 21 mil em 2025, segundo dados do SteamDB citados pela PC Gamer. É esse o pano de fundo do cancelamento do Next Fest, o festival de demos grátis da loja.",
+    "O Next Fest acontece três vezes por ano, em fevereiro, junho e outubro, e dura uma semana. Os jogos que ainda não saíram publicam uma demo, o público testa e marca na lista de desejos. Cada jogo só pode participar uma vez, por isso muito estúdio pequeno planeja o lançamento inteiro em volta dessa data.",
+    "A lista de desejos é o que importa ali: quem marca o jogo é avisado no lançamento e nas promoções. Num levantamento de Chris Zukowski com desenvolvedores, a mediana foi de 806 listas de desejos ganhas por jogo na edição de fevereiro de 2026, e quem já chegava com mais interessados saía ainda mais na frente.",
+    "Em 30 de novembro de 2026, a Valve cancelou a edição de fevereiro de 2027. Os motivos: o aumento de jogos, demos e conteúdos extras travou a fila de revisão, o festival cresceu tanto que precisa ser refeito e os cadastros de novos desenvolvedores estão demorando. Semanas antes, a empresa já tinha admitido que essa revisão, que costuma levar de três a cinco dias úteis, chegava a 12.",
+    "Não vai haver substituto. A próxima edição está prevista para 14 a 21 de junho de 2027. Quem estava inscrito pode se inscrever de novo, mas quem lançar o jogo antes disso perde o direito de participar.",
+    "A Valve pediu desculpas e prometeu facilitar o envio para o estúdio corrigir erros sozinho, contratar mais gente para a revisão e montar um festival mais personalizado desde o primeiro dia, com um pouco de sorteio para dar chance aos jogos novos.",
+    "Em 18 de dezembro veio a segunda decisão: a Valve não vai aceitar eventos de terceiros voltados a demos para ocupar esse espaço, porque eles cairiam na mesma fila. Demos continuam permitidas dentro de eventos com tema definido, e vitrines seguem sendo avaliadas.",
+    "Desenvolvedores pequenos reclamaram. Um estúdio lituano de quatro pessoas contou ter gasto o fim da verba de divulgação mirando fevereiro, e outros dizem que não têm caixa para empurrar o lançamento. Fora da Steam, surgiram alternativas na mesma época, como um festival do itch.io e o Discovery Days.",
+    "Parte da imprensa liga o problema aos jogos feitos com inteligência artificial, mas a Valve não fala nisso em nenhum dos três comunicados. Eu também acredito que o vibe coding, aquele jeito de programar pedindo para a IA, aumentou bastante a quantidade de jogos. São uns 14 mil a mais que no ano passado. É muito jogo.",
+    "Para mim, a Valve acertou. Com tanta coisa chegando, a loja precisava frear antes de piorar, mesmo que o preço caia em cima de quem é menor e está esperando na fila com o jogo pronto. O que fica em aberto é se essa quantidade está sendo acompanhada por qualidade, e isso o número de lançamentos sozinho não responde."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que é o Next Fest"
+    },
+    {
+      "antes": 4,
+      "texto": "O que a Valve cancelou"
+    },
+    {
+      "antes": 7,
+      "texto": "Eventos de terceiros também barrados"
+    },
+    {
+      "antes": 9,
+      "texto": "A IA e a minha opinião"
+    }
+  ]
+}

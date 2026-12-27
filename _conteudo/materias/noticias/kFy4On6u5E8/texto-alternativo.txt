@@ -1,0 +1,5 @@
+Card.png: Tidus e Yuna de Final Fantasy X em um fundo de água azul, com o logo do jogo e o texto CADÊ O REMAKE?, BRUBAOGG
+Thumb.png: Arte vertical de Tidus e Yuna com o logo de Final Fantasy X e o texto CADÊ O REMAKE?, BRUBAOGG
+img-1_steampowered.com.jpg: Captura oficial de Final Fantasy X HD Remaster: Tidus de costas olhando as ruínas de Zanarkand ao pôr do sol. Sem texto na arte.
+img-2_playstation.com.webp: Cena de Final Fantasy X: Yuna em primeiro plano, com Wakka e outros personagens perto de um templo. Sem texto na arte.
+img-3_playstation.com.webp: Batalha por turnos de Final Fantasy X debaixo d'água, com Tidus e Wakka contra um chefe e o menu de comandos na tela.

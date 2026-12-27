@@ -1,0 +1,55 @@
+{
+  "formato": "short",
+  "titulo": "Palworld 1.1: chefes viram companheiros e a base melhora",
+  "resumo": "A atualização Side by Side é grátis e deixa recrutar os chefes. Para mim, eles e as melhorias de base pesam igual.",
+  "categoria": "noticias",
+  "publicado": "2026-12-27",
+  "publicar_em": "2026-12-27T01:20:00-03:00",
+  "tags": [
+    "Palworld"
+  ],
+  "spoiler": false,
+  "corpo": [
+    "Todos os chefes de torre do Palworld agora podem ser seus companheiros. É o destaque da versão 1.1, chamada Side by Side, lançada pela Pocketpair em 15 de dezembro de 2026. A atualização é grátis para quem tem o jogo, não tem DLC paga junto e não aumenta o nível máximo.",
+    "Até aqui, só a Zoe podia ser recrutada. Agora cada chefe derrotado abre uma cadeia de missões secundárias com a história dele, e no fim você pode levá-lo para o seu lado. Para mim, é basicamente um New Game Plus, um motivo para continuar jogando. Só que o chefe que vem como companheiro chega nerfado.",
+    "Quem alcança a Árvore do Mundo ganha outra leva de missões para recrutar versões bem mais fortes. Achei isso bem legal, porque dá para continuar desafiando o mundo sem precisar zerar só uma vez. Há também roupas de cada chefe, só visuais, e os Pals que eles usam agora podem nascer de ovos.",
+    "Na base, entrou a fila de produção: dá para encomendar itens mesmo sem ter todo o material, e a fabricação continua sozinha quando ele chega. Também dá para salvar grupos de Pals de trabalho e trocar todos de uma vez, filtrar o que cada baú aceita e construir cercas diagonais.",
+    "O dia a dia ficou mais leve. Nadar normalmente não gasta mais estamina, consertar equipamento pede muito menos material e o Wing Pack deixa planar mesmo sem energia. Para o fim de jogo, há a dificuldade Extreme para dois chefes e a chance de obter o Astralym como Pal. São 22 visuais novos para os Pals.",
+    "A empresa já tinha avisado que não seria uma atualização gigante, e quem esperava uma região nova ou um monte de Pals inéditos não vai encontrar isso. A proposta foi atender pedidos da comunidade e melhorar coisas que a gente faz todo dia no jogo.",
+    "Mesmo assim, o movimento subiu. Na Steam, o pico foi de 65 mil jogadores ao mesmo tempo no dia do lançamento e passou de 81 mil em 20 de dezembro. Antes do anúncio, ficava na casa de 30 mil. Vale lembrar que houve fim de semana grátis e promoção no mesmo período, então não dá para colocar tudo na conta da 1.1.",
+    "Entre os jogadores, a recepção foi boa: em 20 de dezembro, 98% das avaliações recentes na Steam eram positivas. Há quem reclame que cada atualização deixa o jogo mais fácil, ou que o Astralym ficou forte demais. A versão também trouxe uma lista longa de correções, incluindo um travamento ao devolver para o Palbox um Pal incapacitado.",
+    "Para mim, o que pesa são as duas coisas: os chefes de torre e a base. Os chefes dão um objetivo novo, e a fila de produção resolve um incômodo de todo dia. Cada atualização do Palworld me faz querer voltar a pegar mais Pals, e com essa não foi diferente."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Como recrutar os chefes"
+    },
+    {
+      "antes": 4,
+      "texto": "Base e dia a dia"
+    },
+    {
+      "antes": 6,
+      "texto": "Vale voltar?"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/survival-crafting/palworld-1-1-brings-better-base-management-and-lets-you-recruit-every-tower-boss-as-a-companion-weve-focused-on-adding-things-youve-been-asking-us-for/"
+    },
+    {
+      "nome": "Pocketpair na Steam",
+      "url": "https://store.steampowered.com/news/app/1623730/view/674013973523203753"
+    },
+    {
+      "nome": "Steamcharts",
+      "url": "https://steamcharts.com/app/1623730"
+    },
+    {
+      "nome": "Página do Palworld na Steam",
+      "url": "https://store.steampowered.com/app/1623730/Palworld/"
+    }
+  ]
+}

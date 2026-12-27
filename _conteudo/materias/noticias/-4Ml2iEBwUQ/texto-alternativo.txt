@@ -1,0 +1,5 @@
+Card.png: Logo da Steam à esquerda e logo da Epic Games Store rachado à direita, com raios entre os dois e o texto SUMIU DA LOJA, BRUBAOGG
+Thumb.png: Arte vertical com os logos da Steam e da Epic Games Store se chocando em raios e o texto SUMIU DA LOJA, BRUBAOGG
+img-1_tbreak.com.jpg: Arte de divulgação do Palworld na Epic Games Store, com vários Pals. Texto na arte: Epic Games Store, Palworld, Available Dec. 15.
+img-2_beebom.com.jpg: Divulgação da roupa do Depresso no Fortnite. Texto na arte, em inglês: compre o Palworld na Epic Games Store e ganhe a roupa do Depresso.
+img-3_steampowered.com.png: Imagem oficial do Palworld: o Depresso, Pal azul de cara fechada, segurando uma picareta. Sem texto na arte.

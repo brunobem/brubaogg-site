@@ -1,0 +1,5 @@
+Card.png: Lua vermelha com um rosto pintado sobre o logo de Clair Obscur: Expedition 33 e o texto JOGO NOVO?, BRUBAOGG
+Thumb.png: Arte vertical da lua vermelha pintada com o logo de Clair Obscur: Expedition 33 e o texto JOGO NOVO?, BRUBAOGG
+img-1_gamerant.com.jpg: Arte de divulgação do show final de Clair Obscur: Expedition 33, com um maestro mascarado diante da lua. Texto na arte: Grand Finale Concert, A Painted Symphony.
+img-2_steampowered.com.jpg: Captura oficial de Clair Obscur: Expedition 33: o grupo num campo florido, sob um céu com um brilho azul. Sem texto na arte.
+img-3_steampowered.com.jpg: Captura oficial de Clair Obscur: Expedition 33: uma personagem lança magia de gelo contra um inimigo. Sem texto na arte.

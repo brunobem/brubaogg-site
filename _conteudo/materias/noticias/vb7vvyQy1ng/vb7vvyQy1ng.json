@@ -1,0 +1,86 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-27",
+  "publicar_em": "2026-12-31T07:00:00-03:00",
+  "titulo": "Helldivers 2 vai consertar estratagema que quica e hellpod",
+  "resumo": "A correção está prevista para fevereiro de 2027. É bom ver o jogo melhorando, mas, na minha opinião, demorou demais.",
+  "tags": [
+    "Helldivers 2"
+  ],
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/third-person-shooter/arrowhead-games-is-finally-addressing-helldivers-2s-most-annoying-pair-of-problems-these-systems-were-starting-to-crumble-under-their-own-weight/"
+    },
+    {
+      "nome": "Arrowhead (blog de dezembro)",
+      "url": "https://store.steampowered.com/news/app/553850/view/1852363463733773"
+    },
+    {
+      "nome": "Arrowhead (nota de março de 2024)",
+      "url": "https://store.steampowered.com/news/app/553850/view/5686430301713851678"
+    },
+    {
+      "nome": "Arrowhead (nota de setembro de 2024)",
+      "url": "https://store.steampowered.com/news/app/553850/view/6250522009530732352"
+    },
+    {
+      "nome": "Arrowhead (junho de 2026)",
+      "url": "https://store.steampowered.com/news/app/553850/view/1834602721187299"
+    },
+    {
+      "nome": "Arrowhead (maio de 2026)",
+      "url": "https://store.steampowered.com/news/app/553850/view/1832065502814889"
+    },
+    {
+      "nome": "Arrowhead (anti-cheat)",
+      "url": "https://store.steampowered.com/news/app/553850/view/1846651706693839"
+    },
+    {
+      "nome": "Arrowhead (Super Credits)",
+      "url": "https://store.steampowered.com/news/app/553850/view/1836506165583161"
+    },
+    {
+      "nome": "FRVR",
+      "url": "https://frvr.com/blog/news/helldivers-2-gets-hit-by-yet-another-review-bomb-as-easy-anti-cheat-breaks-the-games-most-ambitious-mods/"
+    },
+    {
+      "nome": "GAMES.GG",
+      "url": "https://games.gg/news/helldivers-2-plans-stratagem-bouncing-and-hellpod-steering-changes/"
+    }
+  ],
+  "corpo": [
+    "O Helldivers 2 vai consertar dois problemas que irritam muita gente: o estratagema que quica e rola para longe do alvo, e o hellpod que trava na descida e não deixa você dirigir. A Arrowhead confirmou a mudança no blog de desenvolvimento de 17 de dezembro de 2026, com atualização prevista para fevereiro de 2027, ainda sem data exata.",
+    "Os dois sistemas eram proteções colocadas de propósito, para o hellpod não tampar um terminal, o equipamento não ficar preso em lugar inalcançável e o jogador não acampar no alto. Com mapas mais densos, como megacidades e megafábricas, as áreas proibidas se sobrepuseram e viraram barreiras invisíveis. Para a empresa, eles começaram a desmoronar sob o próprio peso.",
+    "A bola do estratagema vai quicar 60% menos e abrir onde foi jogada, desde que o lugar seja válido. Se não for, ela falha, avisa o motivo e devolve a recarga. O hellpod vai poder ser guiado até o chão, e o destróier vai se reposicionar em no máximo 2,5 segundos, contra mais de 15 antes. A escalada também fica mais livre, e quem se esconder muito tempo no alto pode receber reforço aéreo inimigo.",
+    "O jogo saiu em fevereiro de 2024, e a direção do hellpod já aparecia como problema conhecido em março daquele ano. O quique também estava nas listas oficiais em 2024. A Arrowhead fez ajustes parciais, montou uma força-tarefa em junho de 2026 e prometeu resolver até o fim do ano. Não deu.",
+    "Em maio, a empresa disse que um grande foco da equipe era melhorar a progressão e a Guerra Galáctica. No blog de dezembro, a explicação é técnica: desligar as travas quebrava o comportamento dos inimigos, a navegação e as armas, e foi preciso revisar cada objeto, um por um.",
+    "Em outubro, o Helldivers 2 trocou o GameGuard pelo Easy Anti-Cheat, que também mira quem farma Super Credits, a moeda paga. A Arrowhead disse que o motivo é reduzir trapaceiros nas missões e proteger a Guerra Galáctica. Nessa troca, o Custom Galactic War, um mod de fãs que refazia essa guerra, parou de funcionar e, segundo o FRVR, saiu do ar sem previsão.",
+    "Legal que a empresa está atualizando e melhorando a gameplay. Mas só agora, quase três anos depois do lançamento? Parece meio que uma corrida atrás do rabo: a empresa se preocupa com o que o live service consegue monetizar melhor para ela, e as correções do jogo que é pago ficam para depois.",
+    "Acho estranho um mod de fãs cair por causa de anti-cheat enquanto o estratagema continua quicando. Isso é a minha leitura, já que a empresa apresenta a demora como um problema técnico. De qualquer forma, antes tarde do que nunca, desde que o prazo de fevereiro seja cumprido."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Por que os dois problemas existem"
+    },
+    {
+      "antes": 3,
+      "texto": "O que muda em fevereiro"
+    },
+    {
+      "antes": 4,
+      "texto": "Uma reclamação antiga"
+    },
+    {
+      "antes": 6,
+      "texto": "O anti-cheat e o mod de fãs"
+    },
+    {
+      "antes": 7,
+      "texto": "A minha opinião"
+    }
+  ]
+}

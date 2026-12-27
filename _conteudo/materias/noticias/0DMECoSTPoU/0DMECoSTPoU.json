@@ -1,0 +1,75 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-27",
+  "publicar_em": "2026-12-31T15:00:00-03:00",
+  "titulo": "LoL: ARAM já soma quase metade das partidas do ano",
+  "resumo": "Levantamento de fãs mostra a ARAM Desordem bem à frente da ranqueada solo. Para mim, o tempo de partida ajuda a explicar.",
+  "tags": [
+    "League of Legends"
+  ],
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/moba/dang-league-of-legends-players-sure-do-love-aram-mayehm/"
+    },
+    {
+      "nome": "YearIn.LoL",
+      "url": "https://yearin.lol/statistics"
+    },
+    {
+      "nome": "YearIn.LoL (perguntas frequentes)",
+      "url": "https://yearin.lol/about/faq"
+    },
+    {
+      "nome": "Riot Games",
+      "url": "https://www.leagueoflegends.com/en-gb/news/dev/dev-bringing-mayhem-to-aram/"
+    },
+    {
+      "nome": "Suporte da Riot",
+      "url": "https://support.riotgames.com/en-us/league-of-legends/events/league-of-legends-aram-mayhem-game-mode"
+    },
+    {
+      "nome": "Strafe",
+      "url": "https://www.strafe.com/news/read/league-of-legends-classic-to-shut-down-in-2027-as-player-interest-declines/"
+    },
+    {
+      "nome": "dotacoach.gg",
+      "url": "https://dotacoach.gg/en/game-length"
+    },
+    {
+      "nome": "GosuGamers",
+      "url": "https://www.gosugamers.net/dota2/news/79508-dota-2-patch-7-42-makes-games-faster-adds-new-item-potency-mechanic-and-seven-new-items"
+    },
+    {
+      "nome": "Inven Global",
+      "url": "https://www.invenglobal.com/articles/20050/riots-aram-mayhem-mode-delivers-big-fun-but-players-are-asking-for-a-permanent-release"
+    }
+  ],
+  "corpo": [
+    "Quase metade de todas as partidas de League of Legends registradas em um ano foi de ARAM, o modo em que todo mundo recebe um campeão sorteado e luta em uma rota só. O levantamento é do YearIn.LoL, um site feito por fãs, com mais de 1,1 bilhão de partidas entre 5 de novembro de 2025 e 3 de novembro de 2026.",
+    "A ARAM Desordem teve 496 milhões de partidas, contra 306 milhões da ranqueada solo/duo. Somando o ARAM comum, os dois modos passam de 545 milhões, quase metade do total. A conta não inclui os servidores da China, e os números não são oficiais: a Riot ajudou o site a acessar dados, mas não publicou nem confirmou o resultado.",
+    "A Desordem é o ARAM com aumentos, poderes que você escolhe durante a partida, numa baguncinha um pouco mais rápida. Eu nunca joguei. A Riot anunciou o modo em outubro de 2025 como temporário, mas ele ficou e hoje segue sem data para acabar.",
+    "Pelos dados do site, uma partida de Desordem dura em média uns 18 minutos, e uma ranqueada solo/duo, uns 29. No Dota 2, que tem um ritmo bem mais cadenciado, o dotacoach.gg aponta cerca de 40 minutos nas partidas normais e ranqueadas.",
+    "Não é igual no mundo todo. Na Coreia, a Desordem teve 140 milhões de partidas, contra 58 milhões da ranqueada solo/duo, e na América do Norte foram 58 milhões contra 30 milhões. No próprio Dota, a atualização 7.42, de novembro de 2026, foi feita para acelerar as partidas, segundo o GosuGamers.",
+    "Só que partida curta aparece mais vezes na conta. Medindo pelo tempo jogado, a ranqueada solo/duo empata com a Desordem, e o mapa clássico somado fica na frente. No Brasil, a ranqueada solo/duo também ganha em número de partidas: são 23,3 milhões contra 22,5 milhões da Desordem. Então o clássico continua gigante.",
+    "Também vale separar partidas de jogadores: o levantamento não diz quantas pessoas preferem cada modo. E o ARAM já era grande antes, o que mostra que a Desordem deu mais força a um gosto que existia. Já o LoL Classic, outra novidade de 2026, ficou com 0,3% das partidas, e a Riot já avisou que vai fechá-lo em janeiro de 2027.",
+    "Quando alguém fala que joga LoL, muita gente já imagina um MOBA rápido e corrido, e tem até quem o chame de TikTok dos MOBAs. Mesmo assim, dentro dele, uma parte enorme das partidas vai para um modo ainda mais rápido.",
+    "Para mim, talvez o tempo explique boa parte disso: você perde muito menos tempo. Perder uma partida de 30 minutos deixa você tiltado de um jeito diferente de perder uma de 15. Ainda assim, por horas jogadas o mapa clássico continua firme, e acho que dá para ter espaço para os dois."
+  ],
+  "subtitulos": [
+    {
+      "antes": 3,
+      "texto": "Como é a ARAM Desordem"
+    },
+    {
+      "antes": 5,
+      "texto": "Onde o clássico ainda ganha"
+    },
+    {
+      "antes": 8,
+      "texto": "Por que o modo rápido atrai"
+    }
+  ]
+}

@@ -1,0 +1,79 @@
+{
+  "formato": "short",
+  "titulo": "Steam Replay 2026: como ver e compartilhar o seu ano",
+  "resumo": "Os jogos que mais joguei, horas e conquistas: o Replay já está no ar. Acho bem legal, mas vale olhar a privacidade antes de postar.",
+  "categoria": "noticias",
+  "publicado": "2026-12-27",
+  "publicar_em": "2026-12-27T07:00:00-03:00",
+  "tags": [
+    "Steam"
+  ],
+  "spoiler": false,
+  "corpo": [
+    "Quer ver o seu ano na Steam? O Replay 2026 está no ar desde 15 de dezembro de 2026. É a retrospectiva da plataforma, que a Valve chama em português de Replay Steam, e eu acho bem legal olhar para onde o meu tempo foi e comparar com os amigos.",
+    "No navegador, abra store.steampowered.com/replay e entre com a conta que você usou durante o ano. No programa da Steam para computador, vá na aba Loja e clique no banner do Replay. No celular, o mesmo endereço funciona no navegador.",
+    "Lá aparecem os jogos que você mais jogou, quantos jogos abriu, a maior sequência de dias, a divisão do tempo por mês e a comparação entre controle e teclado e mouse. Há ainda um gráfico com os gêneros e temas que mais passaram pela sua tela, além da comparação com anos anteriores.",
+    "A novidade que a Valve destaca neste ano são os conjuntos de conquistas concluídos. Eles separam, por exemplo, as conquistas do jogo base das de expansões, e você ganha o conjunto completo mesmo sem ter fechado o resto. O recurso chegou a todos na Steam em 11 de novembro de 2026, e só aparece em jogos que o adotaram.",
+    "Boa parte disso não é nova. O Replay existe desde 2022, já com os jogos mais jogados e o compartilhamento. A comparação com a comunidade veio em 2023, e a sequência de dias e os gráficos de tipos de jogo, em 2024. Abrir a página neste ano também rende a insígnia Steam Replay 2026 no perfil.",
+    "Para mostrar aos outros, o Replay tem um botão de compartilhar, que já existia em anos anteriores. Dá para mandar aos amigos e às redes sociais, seja como imagem de resumo ou pelo link da página. Também é possível colocá-lo como vitrine no seu perfil.",
+    "Antes de postar, olhe a privacidade. O Replay começa privado, e você escolhe se amigos ou qualquer pessoa podem ver a página. Para mim, esse cuidado vale. E um detalhe: pelo que a imprensa levantou, adultos da mesma Família Steam podem ver o Replay uns dos outros mesmo quando ele está privado.",
+    "Nem tudo entra na conta. Segundo sites que acompanharam o lançamento, o Replay considera de 1º de janeiro a 14 de dezembro de 2026 e deixa de fora o tempo jogado offline, jogos marcados como privados e programas que não são jogos. Se sentir falta de algum título, confira isso primeiro.",
+    "A página também traz números gerais da comunidade. Só 10% do tempo jogado na Steam em 2026 foi em jogos lançados neste ano, contra 14% em 2025. Já os jogos com oito anos ou mais ficaram com 46%. O jogador mediano abriu 4 jogos e desbloqueou 10 conquistas no período."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Como acessar"
+    },
+    {
+      "antes": 3,
+      "texto": "O que aparece e o que há de novo"
+    },
+    {
+      "antes": 6,
+      "texto": "Compartilhar e privacidade"
+    },
+    {
+      "antes": 9,
+      "texto": "Os números de todo mundo"
+    }
+  ],
+  "fontes": [
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/software/platforms/steam-replay-returns-to-shame-us-with-the-number-of-hours-we-spent-in-idle-and-incremental-games/"
+    },
+    {
+      "nome": "Valve na Steam",
+      "url": "https://steamcommunity.com/ogg/593110/announcements/detail/685272339021037993"
+    },
+    {
+      "nome": "Valve: conjuntos de conquistas",
+      "url": "https://steamcommunity.com/ogg/593110/announcements/detail/685269908095762672"
+    },
+    {
+      "nome": "Shacknews",
+      "url": "https://shacknews.com/article/151693/how-view-steam-replay-2026"
+    },
+    {
+      "nome": "Beebom",
+      "url": "https://beebom.com/how-to-get-steam-replay-2026/"
+    },
+    {
+      "nome": "Dexerto",
+      "url": "https://dexerto.com/gaming/how-to-get-your-2026-steam-replay-3437091"
+    },
+    {
+      "nome": "GGRecon",
+      "url": "https://www.ggrecon.com/articles/steam-replay-2026-new-games-playtime/"
+    },
+    {
+      "nome": "Valve: Steam Replay 2022",
+      "url": "https://steamcommunity.com/ogg/593110/announcements/detail/3646257819398517213"
+    },
+    {
+      "nome": "Steam",
+      "url": "https://store.steampowered.com/news/group/593110"
+    }
+  ]
+}

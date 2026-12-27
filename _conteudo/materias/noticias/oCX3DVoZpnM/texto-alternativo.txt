@@ -1,0 +1,5 @@
+Card.png: Ilustração de um robô de terno mexendo em painéis holográficos com gráficos e mapa, com o texto IA NA MARRA? e BRUBAOGG
+Thumb.png: Ilustração de um robô de terno diante de painéis com gráficos e globo, com o texto IA NA MARRA? e BRUBAOGG
+img-1_steampowered.com.jpg: Arte oficial de Silk & Silver, expansão de Crusader Kings 3: nobres e mercadores lado a lado num palácio. Sem texto na arte.
+img-2_steampowered.com.jpg: Captura oficial de Europa Universalis 5: o mapa do Japão no jogo, com uma tempestade no mar ao lado.
+img-3_krafton.com.jpg: Arte oficial de PUBG: Battlegrounds, jogo da Krafton: um esquadrão armado avança por uma rua. Texto na arte: PUBG: Battlegrounds.

@@ -1,0 +1,80 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-27",
+  "publicar_em": "2026-12-28T07:00:00-03:00",
+  "titulo": "MMO de League of Legends: será que a Riot ainda lança?",
+  "resumo": "Um VP da Riot nem pode confirmar o MMO, seis anos após o anúncio. Para mim, o risco de cancelar é grande, mas acho que sai nesta década.",
+  "tags": [
+    "League of Legends",
+    "Riot Games"
+  ],
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Flow Games",
+      "url": "https://flowgames.gg/riot-games-trabalha-em-3-ou-4-jogos-novos/"
+    },
+    {
+      "nome": "Wccftech",
+      "url": "https://wccftech.com/riot-vp-hasan-colakoglu-3-4-games-mmo-furiously/"
+    },
+    {
+      "nome": "Game Developer",
+      "url": "https://gamedeveloper.com/business/riot-has-reset-development-on-league-of-legends-mmo"
+    },
+    {
+      "nome": "Inven Global",
+      "url": "https://www.invenglobal.com/articles/25633/riot-co-founder-marc-merrill-calls-league-of-legends-mmo-the-grail"
+    },
+    {
+      "nome": "Riot Games",
+      "url": "https://www.riotgames.com/en/news/an-update-on-2xko"
+    },
+    {
+      "nome": "Wccftech",
+      "url": "https://wccftech.com/riot-games-2xko-active-development-ends-refunds-purchases/"
+    },
+    {
+      "nome": "Den of Geek",
+      "url": "https://www.denofgeek.com/games/blizzard-world-of-warcraft-successor-titan-cancelled/"
+    },
+    {
+      "nome": "Engadget",
+      "url": "https://www.engadget.com/amazon-is-winding-down-its-still-popular-new-world-mmo-amid-mass-layoffs-150500426.html"
+    },
+    {
+      "nome": "League of Legends",
+      "url": "https://www.leagueoflegends.com/en-us/"
+    }
+  ],
+  "corpo": [
+    "O MMORPG de League of Legends completa seis anos de anúncio sem nome, imagem ou data, e para mim ele está caindo no esquecimento. Agora um vice-presidente da Riot, Hasan Çolakoğlu, disse que não pode nem confirmar que o jogo existe.",
+    "A fala veio numa entrevista em turco a criadores de conteúdo, durante a Convergence Fest, evento da Riot em Las Vegas entre 11 e 13 de dezembro de 2026. Segundo a tradução da Wccftech, ele disse que o projeto ainda tem um caminho pela frente, que é impossível dar uma data e que o time está trabalhando furiosamente nele. Não é anúncio oficial da empresa.",
+    "O MMO foi confirmado em dezembro de 2020 por Greg Street, ex-designer de World of Warcraft, que saiu da Riot em 2023. Em março de 2024, o cofundador Marc Merrill contou que o projeto tinha sido reiniciado, porque a primeira visão não era diferente o bastante do que já existe no gênero. Ele avisou que o time ficaria em silêncio por vários anos.",
+    "Merrill continua falando do jogo. Em setembro de 2026, disse que a equipe chama o projeto de o Graal e que vários cavaleiros vão morrer na busca. No mês seguinte, reconheceu que MMOs são insanos. Em junho, um veterano de World of Warcraft também anunciou que é o designer principal do projeto.",
+    "Na mesma entrevista, Çolakoğlu disse que a Riot trabalha em três ou quatro jogos, que nem todos vão necessariamente sair e que a empresa está mais cuidadosa para não repetir o que aconteceu com o 2XKO. A Riot não revelou quais são os outros projetos.",
+    "O 2XKO, jogo de luta com personagens de League of Legends, chegou à versão completa em janeiro de 2026. Menos de três semanas depois, a Riot cortou cerca de metade do time, e em agosto anunciou o fim do desenvolvimento ativo em dezembro. O jogo segue online e de graça, mas sem novas temporadas.",
+    "Reiniciar um jogo e passar tanto tempo sem mostrar nada é roteiro para ele morrer. Se a Riot encerrou o desenvolvimento de um jogo de luta por falta de retorno, para mim a chance de parar o MMO é muito grande: é um projeto pesado, que demora para dar dinheiro.",
+    "E não seria a primeira vez no mercado. A Blizzard cancelou o Titan depois de cerca de sete anos de desenvolvimento, e o MMO de O Senhor dos Anéis da Amazon, pelo que se relata, também foi cancelado em 2025. A própria Amazon parou de lançar conteúdo novo para o New World.",
+    "Mesmo assim, eu acho que o MMO da Riot sai nesta década. A empresa tem uma comunidade enorme, um universo que já passou por jogos e pela série Arcane, e muitos fãs esperando exatamente por esse jogo. Se for para sair, tem que ser logo, antes que essa expectativa esfrie de vez."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "Seis anos de projeto"
+    },
+    {
+      "antes": 4,
+      "texto": "Três ou quatro jogos e o 2XKO"
+    },
+    {
+      "antes": 6,
+      "texto": "O risco de cancelamento"
+    },
+    {
+      "antes": 8,
+      "texto": "Minha aposta"
+    }
+  ]
+}

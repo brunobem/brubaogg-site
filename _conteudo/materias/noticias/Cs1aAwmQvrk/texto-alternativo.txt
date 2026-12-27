@@ -1,0 +1,5 @@
+Card.png: Vários personagens humanos de Palworld posando juntos para a foto, com o logo Palworld, o selo BGG e os textos PALS NA ROÇA e BRUBAOGG.
+Thumb.png: Personagens de Palworld em close, com o logo Palworld, o selo BGG e os textos PALS NA ROÇA e BRUBAOGG.
+img-1_steampowered.com.jpg: Captura oficial do Palfarm: o personagem de chapéu de palha numa praça florida, com Pals em volta. Sem texto na arte.
+img-2_steampowered.com.jpg: Imagem oficial do Palfarm: um quarto decorado com cama de orelhas de gato, guarda-roupa rosa e tapete em forma de pata. Sem texto na arte.
+img-3_steampowered.com.jpg: Imagem oficial do Palfarm: a rua da vila, com lojas, barracas e bandeirinhas, e Pals pelo caminho.

@@ -1,0 +1,85 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-27",
+  "publicar_em": "2026-12-27T21:00:00-03:00",
+  "titulo": "Crusader Kings: Paradox torna o uso de IA obrigatório",
+  "resumo": "A Paradox mandou todos usarem IA no trabalho. Para mim, o problema não é a ferramenta, é impor e comunicar desse jeito em meio a corte de custos.",
+  "tags": [
+    "Crusader Kings",
+    "IA"
+  ],
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/software/ai/paradox-employees-told-to-embrace-ai-or-else-be-ready-to-show-where-ai-is-part-of-your-work-and-to-explain-where-it-is-not/"
+    },
+    {
+      "nome": "Vertical Slice",
+      "url": "https://www.verticalslice.news/using-ai-is-mandatory-refusing-has-consequences-exasperated-employees-speak-out-after-paradox-finally-shows-its-hand/"
+    },
+    {
+      "nome": "Aftermath",
+      "url": "https://aftermath.site/paradox-grand-strategy-ai"
+    },
+    {
+      "nome": "GamingOnLinux",
+      "url": "https://www.gamingonlinux.com/2026/12/trouble-in-paradox-land-as-ai-slop-text-makes-its-way-into-crusader-kings-iii-silk-silver/"
+    },
+    {
+      "nome": "Inderes",
+      "url": "https://www.inderes.se/en/releases/paradox-interactive-ab-publ-will-offer-a-voluntary-severance-program-in-sweden"
+    },
+    {
+      "nome": "Entrepreneur",
+      "url": "https://www.entrepreneur.com/business-news/microsoft-staff-told-to-use-ai-more-at-work-report/493955"
+    },
+    {
+      "nome": "80.lv",
+      "url": "https://80.lv/articles/employees-are-reportedly-fed-up-with-ea-forcing-ai-on-them"
+    },
+    {
+      "nome": "Engadget",
+      "url": "https://www.engadget.com/ai/subnautica-publisher-transforms-into-ai-first-company-and-introduces-voluntary-resignation-policy-181042212.html"
+    },
+    {
+      "nome": "Steam (Silk & Silver)",
+      "url": "https://store.steampowered.com/app/4232910"
+    },
+    {
+      "nome": "Krafton",
+      "url": "https://www.krafton.com/en/"
+    }
+  ],
+  "corpo": [
+    "A Paradox, dona de Crusader Kings, avisou os funcionários de que usar inteligência artificial deixou de ser escolha pessoal. A ordem saiu numa reunião geral em 17 de dezembro de 2026, com um recado claro: ninguém vai ficar de fora. Para mim, ela não é a primeira nem vai ser a última empresa a fazer isso.",
+    "Segundo o site Vertical Slice, que viu o slide apresentado, cada pessoa precisa aprender IA para a sua função e usar onde ela acrescenta alguma coisa. Só ter testado não basta: é preciso mostrar onde a ferramenta entra no trabalho e explicar onde não entra. O vice-presidente de dados e IA ainda escreveu no chat interno que essas expectativas têm consequências.",
+    "Funcionários ouvidos sem se identificar temem que a regra pese na hora de promoção e aumento, e contam que tem gente pedindo coisas inúteis para a IA só para o uso ficar registrado. É relato anônimo, não fato confirmado, mas mostra o clima.",
+    "Em nota, a Paradox reconheceu que parte da apresentação foi agressiva sem necessidade e disse que as equipes têm liberdade para decidir como usar. Só que não recuou da obrigação: a empresa continua querendo que todos usem e tenham um plano para isso.",
+    "O assunto já estava quente por causa da expansão Silk & Silver, de Crusader Kings 3. O diretor do jogo admitiu que usou IA para ter ideias e sugestões de frases em eventos que ele mesmo escreveu, e o texto passou sem uma segunda revisão. Vieram as avaliações negativas na Steam e a promessa de reescrever o conteúdo.",
+    "Tem também o contexto de dinheiro. Em 1º de dezembro, a Paradox abriu um programa de demissão voluntária na Suécia como parte de uma revisão de custos. A empresa não disse que os cortes têm a ver com IA, e nada do que saiu até agora liga uma coisa à outra.",
+    "Esse movimento vem de antes. Em 2025, a Microsoft disse que usar IA não era mais opcional e que o uso podia entrar na avaliação de desempenho. A EA passou a pedir IA para quase tudo. A Krafton, de PUBG, se declarou uma empresa com a IA em primeiro lugar e abriu demissão voluntária.",
+    "A diferença, para mim, está em como a empresa se posiciona e comunica. A Krafton, pelo menos, foi mais honesta sobre o que queria. No meu trabalho com projetos de sistemas, que não tem nada a ver com jogo, já ouvi de diretores que quem não se adapta à IA não está adaptado para trabalhar com projeto. Em certo ponto eu concordo.",
+    "Não dá para usar IA como muleta, mas fingir que ela não existe também é um problema. Se for adaptação de processo, é normal. Se for executivo querendo cortar custo o mais rápido possível, aí não dá para passar pano. Pelo que vi, a Paradox tem um pouco dos dois: o conteúdo é de processo, mas a forma é de pressão.",
+    "E duvido que os estúdios pequenos consigam fugir disso. Se as grandes estão apostando tudo nessa direção, acabam empurrando as menores junto."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que a empresa exige"
+    },
+    {
+      "antes": 4,
+      "texto": "O tom e a polêmica do Crusader Kings 3"
+    },
+    {
+      "antes": 6,
+      "texto": "Corte de custos no mesmo mês"
+    },
+    {
+      "antes": 8,
+      "texto": "Onde eu fico nessa"
+    }
+  ]
+}

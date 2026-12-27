@@ -1,0 +1,74 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-27",
+  "publicar_em": "2026-12-30T07:00:00-03:00",
+  "titulo": "Raft ganha a primeira expansão, The Deep, em 2027",
+  "resumo": "Mergulho até ruínas no fundo do mar, ainda sem preço. Para mim a ideia é muito boa com amigos, e o jogo em si já vale a compra.",
+  "tags": [
+    "Raft"
+  ],
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "PC Gamer",
+      "url": "https://www.pcgamer.com/games/survival-crafting/four-years-since-it-left-early-access-popular-survival-sim-raft-is-getting-its-first-expansion/"
+    },
+    {
+      "nome": "Redbeet na Steam",
+      "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=648800&maxlength=0"
+    },
+    {
+      "nome": "Trailer oficial",
+      "url": "https://www.youtube.com/watch?v=v_J1i9PC65k"
+    },
+    {
+      "nome": "Steam",
+      "url": "https://store.steampowered.com/app/648800/Raft/"
+    },
+    {
+      "nome": "Wikipedia",
+      "url": "https://en.wikipedia.org/wiki/Raft_(video_game)"
+    },
+    {
+      "nome": "SteamCharts",
+      "url": "https://steamcharts.com/app/648800"
+    },
+    {
+      "nome": "Wikipedia (Subnautica)",
+      "url": "https://en.wikipedia.org/wiki/Subnautica"
+    },
+    {
+      "nome": "GamingBolt",
+      "url": "https://gamingbolt.com/subnautica-2-sells-over-5-million-copies-krafton-wants-to-make-it-a-franchise-ip"
+    }
+  ],
+  "corpo": [
+    "Raft vai ganhar a primeira expansão no começo de 2027. A Redbeet Interactive anunciou The Deep em 18 de dezembro de 2026, com um trailer em que um grupo desce em um sino de mergulho para explorar ruínas no fundo do mar, com quebra-cabeças e histórias novas.",
+    "Até agora, o jogo se passa na superfície, com mergulhos curtos. The Deep é o primeiro conteúdo novo de história desde a versão 1.0, de junho de 2022. O dia do lançamento não foi divulgado, nem o preço, e o estúdio também não disse se a expansão é paga ou grátis. O trailer mostra Steam, PlayStation 5 e Xbox Series X/S.",
+    "A sensação que eu tinha é de que Raft deu uma parada no tempo. Em conteúdo, foi isso mesmo: depois da 1.0 vieram correções, a chegada ao PlayStation 5 e ao Xbox em dezembro de 2024 e, em março de 2026, o jogo entre plataformas e o chat de voz. A 1.0 até se chamava The Final Chapter, então a história tinha sido fechada de propósito. A Redbeet é um estúdio muito pequeno, sueco, com menos de dez pessoas.",
+    "Perto de Subnautica, a diferença de presença é grande. A série da Unknown Worlds, hoje da Krafton, teve três jogos, e o Subnautica 2 vendeu 5 milhões de cópias em 22 dias de acesso antecipado, em 2026. Na minha bolha, ele é bem mais conhecido. E não é por ser mais novo: o primeiro Subnautica entrou em acesso antecipado em 2014, antes de Raft, que chegou assim em 2018. O que mantém a série em evidência é lançar jogo novo.",
+    "Só que Raft não sumiu. Em novembro de 2026, a média foi de cerca de 6 mil jogadores ao mesmo tempo na Steam, contra uns 2,6 mil em cada um dos dois Subnautica, segundo o SteamCharts. Essa conta vale só para a Steam.",
+    "Em 20 de dezembro de 2026, Raft estava com 33% de desconto na Steam, saindo por R$ 45,55 em vez de R$ 67,99, em uma promoção que vai até 4 de janeiro de 2027. Preço de loja pode mudar. O jogo também levou o prêmio de melhor para jogar com amigos no Steam Awards de 2022.",
+    "Quando chamo um grupo de amigos para jogo de sobrevivência, Raft é uma das primeiras coisas que a galera traz. É um jogo bem antigão, com uma estrutura bem legal, e a ideia de explorar ruínas no fundo do mar com os amigos me parece muito boa.",
+    "Por isso, acho que vale comprar não só pela expansão, mas pelo próprio jogo, que dá para jogar com amigos em cooperativo online. É uma boa hora para chamar a galera antes de The Deep chegar. Falta só a Redbeet dizer o preço e se a expansão vai ser paga."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O que já se sabe"
+    },
+    {
+      "antes": 3,
+      "texto": "Parado no tempo?"
+    },
+    {
+      "antes": 6,
+      "texto": "Vale comprar agora?"
+    },
+    {
+      "antes": 7,
+      "texto": "O que eu acho"
+    }
+  ]
+}

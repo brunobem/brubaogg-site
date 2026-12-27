@@ -1,0 +1,76 @@
+{
+  "formato": "short",
+  "categoria": "noticias",
+  "publicado": "2026-12-27",
+  "publicar_em": "2026-12-29T07:00:00-03:00",
+  "titulo": "Epic tira o Palworld da loja e falha no brinde do Fortnite",
+  "resumo": "A Epic admitiu um erro, devolveu o dinheiro e deu o jogo, sem explicar o que houve. Para mim, é irônico para quem vive alfinetando a Steam.",
+  "tags": [
+    "Palworld",
+    "Epic Games",
+    "Steam"
+  ],
+  "spoiler": false,
+  "fontes": [
+    {
+      "nome": "Epic Games no X",
+      "url": "https://x.com/EpicGames/status/2133745452545876327"
+    },
+    {
+      "nome": "Dexerto",
+      "url": "https://www.dexerto.com/fortnite/epic-refunds-palworld-players-after-fortnite-depresso-skin-is-canceled-3438083/"
+    },
+    {
+      "nome": "Inven Global",
+      "url": "https://www.invenglobal.com/articles/30194/epic-games-refunds-and-gifts-palworld-for-free-after-fortnite-depresso-outfit-mix-up"
+    },
+    {
+      "nome": "Beebom",
+      "url": "https://beebom.com/fortnite-palworld-collab-canceled/"
+    },
+    {
+      "nome": "Steam",
+      "url": "https://api.steampowered.com/ISteamNews/GetNewsForApp/v2/?appid=1623730&count=8&maxlength=0"
+    },
+    {
+      "nome": "GamingOnLinux",
+      "url": "https://www.gamingonlinux.com/2026/05/epic-games-ceo-tim-sweeney-throws-shade-at-valve-gabe-newell-for-steam-deck-pricing/"
+    },
+    {
+      "nome": "FRVR",
+      "url": "https://frvr.com/blog/features/tim-sweeneys-tirade-against-steams-ai-policies-continues-which-begs-the-question-if-ai-is-so-good-why-hide-it/"
+    },
+    {
+      "nome": "tbreak",
+      "url": "https://tbreak.com/"
+    }
+  ],
+  "corpo": [
+    "A Epic vive alfinetando a Steam, mas desta vez quem errou foi ela. Em 17 de dezembro de 2026, a empresa tirou o Palworld da Epic Games Store, apenas dois dias depois da chegada do jogo, porque não conseguiu entregar o brinde de Fortnite que vinha junto com a compra.",
+    "O Palworld entrou na loja em 15 de dezembro, no mesmo dia da atualização gratuita 1.1. Quem comprasse ali ganharia a roupa do Depresso e um gesto no Fortnite, liberados em 17 de dezembro, às 21h de Brasília. Seria a primeira vez de um personagem de Palworld no jogo da Epic, e o brinde só valia para compras feitas na loja dela.",
+    "A hora da entrega passou e nada apareceu. Perto das 23h, a página do Palworld saiu do ar e uma correção rápida no Fortnite desligou a roupa e o gesto. Às 23h05, a conta oficial da Epic escreveu no X que estragou algo do lado dela e que não conseguiria entregar o prometido.",
+    "Quem comprou enquanto o jogo estava à venda recebe o dinheiro de volta e ainda fica com o Palworld de presente, sem a roupa. Para quem joga na Steam ou nos consoles, nada muda. A Epic afirma que o jogo volta à loja em breve, mas não deu data, e também não disse qual foi o erro nem se a skin ainda vai sair. Na Steam, a Pocketpair anunciou o Palworld com 30% de desconto até 4 de janeiro de 2027, um preço que pode mudar.",
+    "A Pocketpair, dona do Palworld, não publicou comunicado próprio: a conta japonesa do jogo apenas repostou a mensagem da Epic. Teorias que ligam o caso a uma briga sobre inteligência artificial ou ao processo da Nintendo circulam entre fãs, sem nenhuma fonte que as sustente.",
+    "A Epic é concorrente direta da Steam, e o CEO dela, Tim Sweeney, criticou a Valve várias vezes em 2026. Em maio, fez piada depois que o Steam Deck ficou mais caro. Em outubro, chamou de abominável a regra da Steam que obriga jogos a avisar na página que usam IA, um aviso que a própria Epic Games Store não exige. Ele reclama de preço, regra e modelo de negócio, não de falha técnica, e não encontrei nenhuma declaração dele sobre o caso do Palworld.",
+    "Para mim é engraçado, porque quando a Valve muda certas coisas, e nem chega a errar tanto, aparece alguém da Epic com uma declaração alfinetando. Agora o tropeço foi dentro de casa.",
+    "É justo reconhecer que a resposta veio rápido: a empresa assumiu a culpa por escrito em cerca de duas horas, devolveu o dinheiro e deu o jogo. Quem comprou saiu no lucro. Só que continuou sem saber o que aconteceu de fato, e essa explicação fez falta. Antes da próxima alfinetada na Valve, acho que a Epic podia olhar um pouco para o próprio umbigo."
+  ],
+  "subtitulos": [
+    {
+      "antes": 2,
+      "texto": "O brinde que não chegou"
+    },
+    {
+      "antes": 4,
+      "texto": "Reembolso e jogo de graça"
+    },
+    {
+      "antes": 6,
+      "texto": "A ironia com a Steam"
+    },
+    {
+      "antes": 7,
+      "texto": "O que eu acho"
+    }
+  ]
+}
